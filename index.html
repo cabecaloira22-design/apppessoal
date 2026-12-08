@@ -268,7 +268,7 @@ const DOW=['domingo','segunda','terça','quarta','quinta','sexta','sábado'];
 const DOW3=['D','S','T','Q','Q','S','S'];
 const MES=['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];
 
-const S={uid:null,email:null,tab:'hoje',dia:null,hojeRef:null,cfg:null,cfgOver:{},metas:{},check:{},ref:{},pes:[],q:[],sim:[],livros:[],disc:[],aval:[],series:[],cardio:[],medidas:[],fotos:[],fotoUrls:{},calMes:null,estudoSeg:'enamed',treinoSeg:'musculacao',gastoDia:null,relSeg:null,dietaDia:null,loading:false,erro:null,sheetCtx:{},carregadoEm:0,sessao:null,timer:null,exAberto:null};
+const S={uid:null,email:null,tab:'hoje',dia:null,hojeRef:null,cfg:null,cfgOver:{},metas:{},check:{},ref:{},pes:[],q:[],sim:[],livros:[],disc:[],aval:[],series:[],cardio:[],medidas:[],fotos:[],fotoUrls:{},saude:{},calMes:null,estudoSeg:'enamed',treinoSeg:'musculacao',gastoDia:null,relSeg:null,dietaDia:null,loading:false,erro:null,sheetCtx:{},carregadoEm:0,sessao:null,timer:null,exAberto:null};
 
 /* ================= utilidades ================= */
 const $=s=>document.querySelector(s);
@@ -302,7 +302,7 @@ async function fetchAll(tabela,montar){let out=[];for(let from=0;;from+=1000){le
 async function carregar(silencioso){
   if(!silencioso){S.loading=true;render();}
   try{
-    const [cfgR,metR,check,pes,q,simR,livR,discR,avalR,ref,series,cardio,med,fotos]=await Promise.all([
+    const [cfgR,metR,check,pes,q,simR,livR,discR,avalR,ref,series,cardio,med,fotos,saude]=await Promise.all([
       sb.from('config').select('*').maybeSingle(),
       sb.from('metas').select('*'),
       fetchAll('checkins',x=>x.order('dia').order('item')),
@@ -316,7 +316,8 @@ async function carregar(silencioso){
       fetchAll('series',x=>x.order('dia').order('created_at')),
       fetchAll('cardio',x=>x.order('dia').order('created_at')),
       fetchAll('medidas',x=>x.order('dia')),
-      fetchAll('fotos',x=>x.order('dia').order('created_at'))
+      fetchAll('fotos',x=>x.order('dia').order('created_at')),
+      fetchAll('saude_diaria',x=>x.order('dia'))
     ]);
     for(const r of [cfgR,metR,simR,livR,discR,avalR]) if(r.error) throw r.error;
     if(!cfgR.data){const {error}=await sb.from('config').insert({user_id:S.uid,dados:{}});if(error)throw error;}
@@ -330,7 +331,7 @@ async function carregar(silencioso){
     S.pes=pes;
     if(!pes.length){const ini={user_id:S.uid,dia:meta('peso').inicio,peso_kg:meta('peso').valor_inicial,nota:'Peso inicial do plano'};const {error}=await sb.from('pesagens').insert(ini);if(!error)S.pes=[ini];}
     S.q=q;S.sim=simR.data||[];S.livros=livR.data||[];S.disc=discR.data||[];S.aval=avalR.data||[];
-    S.series=series;S.cardio=cardio;S.medidas=med;S.fotos=fotos;
+    S.series=series;S.cardio=cardio;S.medidas=med;S.fotos=fotos;S.saude={};saude.forEach(x=>{S.saude[x.dia]=x;});
     S.erro=null;S.carregadoEm=Date.now();
     carregarFotos();
   }catch(e){S.erro=e.message||String(e);}
@@ -445,7 +446,7 @@ function gastoDia(d){
   const ativs=S.cardio.filter(c=>c.dia===d);const ativ=ativs.reduce((a,c)=>a+kcalLinha(c).extra,0);
   const kmAtiv=ativs.filter(c=>c.tipo!=='Bicicleta').reduce((a,c)=>a+(Number(c.distancia_km)||0),0);
   const cp=S.check[d+'|passos'];const passos=cp&&cp.valor!=null?Number(cp.valor):null;
-  const kmPassos=passos!=null?passos*passada()/1000:0;const extraKm=passos!=null?Math.max(0,kmPassos-S.cfg.gasto.passosBase*passada()/1000-kmAtiv):0;
+  const sd=S.saude[d];const kmPassos=sd&&sd.km!=null&&passos!=null?Number(sd.km):passos!=null?passos*passada()/1000:0;const extraKm=passos!=null?Math.max(0,kmPassos-S.cfg.gasto.passosBase*passada()/1000-kmAtiv):0;
   const passosK=extraKm*0.5*k;
   return{base,musc,minM,ativ,passosK,passos,kmPassos,kmAtiv,total:base+musc+ativ+passosK};
 }
@@ -642,7 +643,7 @@ function secAtividades(){
       <button class="btn treino full"><i class="ti ti-check"></i>Salvar atividade</button></form></div>
   <div class="card"><div class="card-h"><h2>Passos</h2><span class="sub">meta ${nf(metaPassos(h))}</span></div>
     <form data-form="passosRapido" class="two" style="grid-template-columns:1fr auto"><input name="valor" inputmode="numeric" placeholder="Passos de hoje" value="${cp&&cp.valor!=null?cp.valor:''}"><button class="btn treino">Salvar</button></form>
-    <div class="bars">${bars}</div><p class="tiny" style="margin-top:8px">Veja o número no app Saúde do iPhone. O app desconta os km das atividades registradas, para não contar duas vezes.</p></div>
+    <div class="bars">${bars}</div><p class="tiny" style="margin-top:8px">${S.saude[h]?`Sincronizado do app Saúde às ${new Date(S.saude[h].recebido_em).toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'})}. `:'Digite olhando o app Saúde, ou ligue a sincronização em Progresso, Ajustes. '} O app desconta os km das atividades registradas, para não contar duas vezes.</p></div>
   ${semana?`<div class="card"><h2 style="margin-bottom:6px">Últimos 7 dias</h2>${semana}</div>`:''}`;
 }
 function secCalorias(){
@@ -657,6 +658,7 @@ function secCalorias(){
     <div class="linha"><span>Cardio e ilha</span><b>${nf(g.ativ)} kcal</b></div>
     <div class="linha"><span>Passos extras${g.passos!=null?`, ${nf(g.passos)} passos`:''}</span><b>${nf(g.passosK)} kcal</b></div>
     <div class="linha"><span><b>Total gasto</b></span><b>${nf(g.total)} kcal</b></div>
+    ${S.saude[d]&&S.saude[d].kcal_ativas!=null?`<div class="linha"><span>Energia ativa no app Saúde</span><span>${nf(S.saude[d].kcal_ativas)} kcal${S.saude[d].minutos_exercicio!=null?`, ${nf(S.saude[d].minutos_exercicio)} min`:''}</span></div>`:''}
     <div class="linha"><span><b>Comido</b></span><b>${c.kcal==null?'–':nf(c.kcal)+' kcal'}</b></div></div>
   <div class="card"><h2>Saldo dos últimos 7 dias</h2><div class="bars">${bars}</div><p class="tiny" style="margin-top:8px">Verde é déficit, vermelho é superávit.</p></div>
   <button class="btn full" data-act="tab" data-tab="progresso"><i class="ti ti-report"></i>Ver relatório da semana</button>
@@ -977,7 +979,15 @@ const acts={
   fotoDel:async({id})=>{if(!confirm('Apagar esta foto?'))return;const f=S.fotos.find(x=>x.id===id);await sb.storage.from('fotos').remove([f.caminho]);const {error}=await sb.from('fotos').delete().eq('id',id);if(error)return toast(error.message);S.fotos=S.fotos.filter(x=>x.id!==id);fecharSheet();render();},
   medalha:({id})=>{const md=MEDALHAS.find(m=>m.id===id);toast(md.ok(estatisticas())?`Conquistada: ${md.nome}`:`Ainda não: ${md.nome}`);},
   compartilhar:()=>cartao(),
-  ajustes:()=>abrirSheet(`<h2>Ajustes</h2><form data-form="ajustes"><div class="fld"><label>Seu nome</label><input name="nome" value="${esc(S.cfg.nome)}"></div><div class="two"><div class="fld"><label>Treinos por semana</label><select name="porSemana">${[4,5,6,7].map(n=>`<option ${n===S.cfg.treino.porSemana?'selected':''}>${n}</option>`).join('')}</select></div><div class="fld"><label>Data do ENAMED 2028</label><input type="date" name="enamed" value="${S.cfg.enamed.data}"></div></div><div class="two"><div class="fld"><label>Altura (cm)</label><input name="altura" inputmode="numeric" value="${S.cfg.perfil.altura}"></div><div class="fld"><label>Idade</label><input name="idade" inputmode="numeric" value="${S.cfg.perfil.idade}"></div></div><div class="fld"><label>Sua última nota no ENAMED</label><input name="nota" inputmode="decimal" value="${S.cfg.enamed.ultimaNota}"></div><button class="btn pri full">Salvar ajustes</button></form><p class="tiny" style="margin:14px 0 8px">Conta: ${esc(S.email||'')}</p><button class="btn full" data-act="sair"><i class="ti ti-logout"></i>Sair</button>`),
+  gerarChave:async()=>{if(!confirm('Gerar uma chave nova? A anterior para de funcionar e o atalho precisa ser atualizado.'))return;
+    const b=new Uint8Array(32);crypto.getRandomValues(b);const chave=btoa(String.fromCharCode(...b)).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+    const hb=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(chave));const hash=[...new Uint8Array(hb)].map(x=>x.toString(16).padStart(2,'0')).join('');
+    const {error}=await sb.from('chaves_integracao').upsert({user_id:S.uid,hash},{onConflict:'user_id'});if(error)return toast('Não gerou: '+error.message);
+    S.chaveNova=chave;abrirSheet(`<h2>Sua chave</h2><p class="sub" style="margin-bottom:10px">Copie e cole no atalho, no campo "chave". Ela aparece só agora: se perder, gere outra.</p><div class="card" style="background:var(--s2);word-break:break-all;font-family:var(--num);font-size:15px">${esc(chave)}</div><button class="btn pri full" data-act="copiarChave"><i class="ti ti-copy"></i>Copiar chave</button><p class="sub" style="margin:14px 0 6px">Endereço para o atalho:</p><div class="card" style="background:var(--s2);word-break:break-all;font-size:14px">${SB_URL}/functions/v1/saude</div><button class="btn full" data-act="copiarUrl"><i class="ti ti-copy"></i>Copiar endereço</button>`);},
+  copiarChave:async()=>{try{await navigator.clipboard.writeText(S.chaveNova);toast('Chave copiada');}catch(e){toast('Segure o texto para copiar');}},
+  copiarUrl:async()=>{try{await navigator.clipboard.writeText(SB_URL+'/functions/v1/saude');toast('Endereço copiado');}catch(e){toast('Segure o texto para copiar');}},
+  ajustes:()=>abrirSheet(`<h2>Ajustes</h2><form data-form="ajustes"><div class="fld"><label>Seu nome</label><input name="nome" value="${esc(S.cfg.nome)}"></div><div class="two"><div class="fld"><label>Treinos por semana</label><select name="porSemana">${[4,5,6,7].map(n=>`<option ${n===S.cfg.treino.porSemana?'selected':''}>${n}</option>`).join('')}</select></div><div class="fld"><label>Data do ENAMED 2028</label><input type="date" name="enamed" value="${S.cfg.enamed.data}"></div></div><div class="two"><div class="fld"><label>Altura (cm)</label><input name="altura" inputmode="numeric" value="${S.cfg.perfil.altura}"></div><div class="fld"><label>Idade</label><input name="idade" inputmode="numeric" value="${S.cfg.perfil.idade}"></div></div><div class="fld"><label>Sua última nota no ENAMED</label><input name="nota" inputmode="decimal" value="${S.cfg.enamed.ultimaNota}"></div><button class="btn pri full">Salvar ajustes</button></form><div class="card" style="margin:16px 0 0;background:var(--s2)"><h3>Sincronizar com o app Saúde</h3><p class="sub" style="margin:4px 0 10px">${(()=>{const ult=Object.values(S.saude).sort((a,b)=>a.recebido_em<b.recebido_em?1:-1)[0];return ult?`Último envio: ${new Date(ult.recebido_em).toLocaleString('pt-BR',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})}.`:'Ainda não recebeu nenhum envio do Atalhos.';})()}</p><button type="button" class="btn full" data-act="gerarChave"><i class="ti ti-key"></i>Gerar chave para o Atalhos</button></div>
+<p class="tiny" style="margin:14px 0 8px">Conta: ${esc(S.email||'')}</p><button class="btn full" data-act="sair"><i class="ti ti-logout"></i>Sair</button>`),
   novoSim:()=>abrirSheet(`<h2>Novo simulado</h2><form data-form="simulado"><div class="fld"><label>Nome</label><input name="nome" required placeholder="Simulado ENAMED 1"></div><div class="two"><div class="fld"><label>Questões</label><input name="total" inputmode="numeric" value="100" required></div><div class="fld"><label>Acertos</label><input name="acertos" inputmode="numeric" required></div></div><div class="fld"><label>Data</label><input type="date" name="dia" value="${hoje()}" max="${hoje()}"></div><button class="btn pri full">Salvar</button></form>`),
   simDel:async({id})=>{if(!confirm('Apagar este simulado?'))return;const {error}=await sb.from('simulados').delete().eq('id',id);if(error)return toast(error.message);S.sim=S.sim.filter(x=>x.id!==id);render();},
   novaDisc:()=>abrirSheet(`<h2>Nova disciplina</h2><form data-form="disciplina"><div class="fld"><label>Nome</label><input name="nome" required placeholder="Internato rural de MFC"></div><div class="two"><div class="fld"><label>Período</label><input name="periodo" placeholder="9º período"></div><div class="fld"><label>Limite de faltas</label><input name="limite" inputmode="numeric"></div></div><button class="btn pri full">Salvar</button></form>`),
