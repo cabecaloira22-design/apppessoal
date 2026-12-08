@@ -192,7 +192,7 @@ async function carregar(silencioso){
     S.cfg=mesclar(DEFAULT_CFG,S.cfgOver);
     let metas=metR.data||[];
     const faltando=METAS_INICIAIS.filter(m=>!metas.some(x=>x.chave===m.chave));
-    if(faltando.length){const {data,error}=await sb.from('metas').insert(faltando.map(m=>({...m,user_id:S.uid}))).select();if(error)throw error;metas=metas.concat(data||[]);}
+    if(faltando.length){const linhas=faltando.map(m=>({chave:m.chave,titulo:m.titulo,area:m.area,inicio:m.inicio??null,fim:m.fim??null,valor_inicial:m.valor_inicial??null,alvo:m.alvo??null,unidade:m.unidade??null,extra:m.extra??{},user_id:S.uid}));const {data,error}=await sb.from('metas').insert(linhas,{defaultToNull:false}).select();if(error)throw error;metas=metas.concat(data||[]);}
     S.metas=Object.fromEntries(metas.map(m=>[m.chave,m]));
     S.check={};check.forEach(c=>{S.check[c.dia+'|'+c.item]=c;});
     S.pes=pes;
