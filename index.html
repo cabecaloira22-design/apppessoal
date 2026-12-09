@@ -378,12 +378,13 @@ function cardioDoDia(d){
 }
 const cardioFeitoDia=d=>S.cardio.some(c=>c.dia===d)||!!(S.check[d+'|cardio']&&S.check[d+'|cardio'].feito);
 const aguaDia=d=>{const c=S.check[d+'|agua'];return c&&c.valor?Number(c.valor):0;};
-const refOk=r=>r&&['plano','troca','livre'].includes(r.status);
+const dentroDoPlano=(r,m)=>r&&r.status==='registrado'&&m&&Number(r.kcal||0)<=m.kcal*1.15+30&&Number(r.proteina||0)>=m.p*0.8;
+const refOk=(r,m)=>!!r&&(['plano','troca','livre'].includes(r.status)||dentroDoPlano(r,m));
 function dietaDia(d){
   const refs=S.cfg.dieta.refeicoes;let kcal=0,p=0,c=0,g=0,reg=0,ok=0;
   refs.forEach(m=>{const r=S.ref[d+'|'+m.id];if(!r)return;reg++;
     if(r.status==='plano'||r.status==='troca'){kcal+=m.kcal;p+=m.p;c+=m.c;g+=m.g;ok++;}
-    else if(r.status==='fora'||r.status==='livre'){kcal+=Number(r.kcal)||0;p+=Number(r.proteina)||0;if(r.status==='livre')ok++;}});
+    else if(r.status==='fora'||r.status==='livre'||r.status==='registrado'){kcal+=Number(r.kcal)||0;p+=Number(r.proteina)||0;c+=Number(r.carbo)||0;g+=Number(r.gordura)||0;if(r.status==='livre'||dentroDoPlano(r,m))ok++;}});
   return{kcal,p,c,g,reg,ok,total:refs.length,noPlano:ok===refs.length};
 }
 function itensDoDia(d){const dow=parse(d).getDay();return S.cfg.itens.map(it=>{let obrig=true;if(it.tipo==='frances')obrig=(it.dias||[]).includes(dow);if(it.tipo==='cardio'&&dow===0)obrig=false;return{...it,obrig};});}
@@ -452,7 +453,7 @@ function gastoDia(d){
 }
 function consumoDia(d){
   const refs=S.cfg.dieta.refeicoes;let kcal=0,reg=0,est=false;
-  refs.forEach(m=>{const r=S.ref[d+'|'+m.id];if(!r)return;reg++;if(r.status==='plano'||r.status==='troca')kcal+=m.kcal;else if(r.status==='fora'||r.status==='livre')kcal+=Number(r.kcal)||0;});
+  refs.forEach(m=>{const r=S.ref[d+'|'+m.id];if(!r)return;reg++;if(r.status==='plano'||r.status==='troca')kcal+=m.kcal;else if(r.status==='fora'||r.status==='livre'||r.status==='registrado')kcal+=Number(r.kcal)||0;});
   if(d<hoje()&&reg===0)return{kcal:null,reg,est:false,parcial:false};
   if(d<hoje()&&reg<refs.length)refs.forEach(m=>{if(!S.ref[d+'|'+m.id]){kcal+=m.kcal;est=true;}});
   return{kcal,reg,est,parcial:d===hoje()&&reg<refs.length};
@@ -536,11 +537,11 @@ function telaDieta(){
   const h=hoje();const d=S.dietaDia||h;const D=S.cfg.dieta;const x=dietaDia(d);const mt=D.meta;
   const agua=aguaDia(d);const copos=Math.round(mt.agua/250);const cheios=Math.min(copos,Math.round(agua/250));
   const seteDias=[...Array(7)].map((_,i)=>addDays(h,i-6));const ader=seteDias.filter(dd=>dietaDia(dd).noPlano).length;
-  const refs=D.refeicoes.map(m=>{const r=S.ref[d+'|'+m.id];const ok=refOk(r);
-    const st=!r?'':r.status==='plano'?'<span class="tag" style="background:var(--dieta-bg);color:var(--dieta)">conforme o plano</span>':r.status==='troca'?'<span class="tag" style="background:var(--dieta-bg);color:var(--dieta)">com troca</span>':r.status==='livre'?'<span class="tag" style="background:var(--ouro-bg);color:var(--ouro)">refeição livre</span>':r.status==='pulei'?'<span class="tag" style="background:var(--s3);color:var(--tx2)">pulei</span>':`<span class="tag" style="background:var(--s3);color:var(--tx2)">fora do plano${r.kcal?', '+nf(r.kcal)+' kcal':''}</span>`;
+  const refs=D.refeicoes.map(m=>{const r=S.ref[d+'|'+m.id];const ok=refOk(r,m);
+    const st=!r?'':r.status==='plano'?'<span class="tag" style="background:var(--dieta-bg);color:var(--dieta)">conforme o plano</span>':r.status==='troca'?'<span class="tag" style="background:var(--dieta-bg);color:var(--dieta)">com troca</span>':r.status==='livre'?'<span class="tag" style="background:var(--ouro-bg);color:var(--ouro)">refeição livre</span>':r.status==='pulei'?'<span class="tag" style="background:var(--s3);color:var(--tx2)">pulei</span>':r.status==='registrado'?`<span class="tag" style="background:${ok?'var(--dieta-bg)':'var(--ouro-bg)'};color:${ok?'var(--dieta)':'var(--ouro)'}">pelo Claude, ${nf(r.kcal)} kcal, ${nf(r.proteina)} g proteína${ok?'':', acima do plano'}</span>`:`<span class="tag" style="background:var(--s3);color:var(--tx2)">fora do plano${r.kcal?', '+nf(r.kcal)+' kcal':''}</span>`;
     return `<div class="meal ${ok?'feita':''}"><div class="h"><span class="hora">${m.hora}</span><div style="flex:1"><h3>${esc(m.nome)}</h3>${st}</div>${ok?'<span class="ck" style="background:var(--dieta)"><i class="ti ti-check"></i></span>':''}</div>
-    <ul>${m.itens.map(i=>`<li><span>${esc(i[0])}</span><span>${esc(i[1])}</span></li>`).join('')}</ul>
-    <div class="mac"><span><b>${m.kcal}</b> kcal</span><span><b>${m.p} g</b> proteína</span><span>${m.c} g carbo</span><span>${m.g} g gordura</span></div>
+    ${r&&r.itens?`<p class="sub" style="margin-top:8px"><b>Você comeu:</b> ${esc(r.itens)}</p><p class="tiny" style="margin-top:4px">Plano: ${m.itens.map(i=>esc(i[0])).join(', ')}</p>`:`<ul>${m.itens.map(i=>`<li><span>${esc(i[0])}</span><span>${esc(i[1])}</span></li>`).join('')}</ul>`}
+    <div class="mac">${r&&r.itens?'<span>Plano:</span>':''}<span><b>${m.kcal}</b> kcal</span><span><b>${m.p} g</b> proteína</span><span>${m.c} g carbo</span><span>${m.g} g gordura</span></div>
     <div class="acts">${r?`<button class="btn sm" data-act="refMenu" data-r="${m.id}"><i class="ti ti-pencil"></i>Mudar</button>`:`<button class="btn dieta sm" data-act="refPlano" data-r="${m.id}" data-d="${d}"><i class="ti ti-check"></i>Comi</button><button class="btn sm" data-act="refMenu" data-r="${m.id}"><i class="ti ti-arrows-exchange"></i>Trocas e outros</button>`}</div></div>`;}).join('');
   return `
   <div class="top"><div><p class="data">${d===h?'Hoje':fmtLong(d)}</p><h1>Dieta</h1></div><button class="iconbtn" data-act="dietaPlano" aria-label="Regras do plano"><i class="ti ti-info-circle"></i></button></div>
@@ -554,6 +555,7 @@ function telaDieta(){
     <div class="copos">${[...Array(copos)].map((_,i)=>`<i class="ti ti-glass-full ${i<cheios?'on':''}"></i>`).join('')}</div>
     <div class="acts" style="margin-top:4px"><button class="btn sm" data-act="agua" data-ml="-250" data-d="${d}"><i class="ti ti-minus"></i>250 ml</button><button class="btn sm" data-act="agua" data-ml="250" data-d="${d}"><i class="ti ti-plus"></i>250 ml</button><button class="btn sm" data-act="agua" data-ml="500" data-d="${d}"><i class="ti ti-plus"></i>500 ml</button></div></div>
   <h2 style="margin:18px 0 10px">Refeições</h2>
+  <p class="tiny" style="margin:-4px 0 10px">Comeu diferente? Fale no Claude, por exemplo: "registra meu almoço: 200 g de frango, 4 colheres de arroz e salada". Ele calcula e marca aqui.</p>
   ${refs}
   <div class="card"><div class="card-h"><h2>Suplementos</h2></div>
     <button class="row ${S.check[d+'|creatina']&&S.check[d+'|creatina'].feito?'feito':''}" data-act="item" data-id="creatina" data-d="${d}"><span class="ic" style="background:var(--dieta-bg);color:var(--dieta)"><i class="ti ti-pill"></i></span><span class="lbl"><span>Creatina</span><small>5 g, qualquer horário, todo dia</small></span>${S.check[d+'|creatina']&&S.check[d+'|creatina'].feito?'<span class="ck" style="background:var(--dieta)"><i class="ti ti-check"></i></span>':'<i class="ti ti-circle st" style="color:var(--tx3)"></i>'}</button>
@@ -931,7 +933,7 @@ const acts={
       case 'dieta':S.dietaDia=dia===hoje()?null:dia;S.tab='dieta';render();window.scrollTo(0,0);break;
       case 'agua':S.dietaDia=dia===hoje()?null:dia;S.tab='dieta';render();window.scrollTo(0,0);break;
     }},
-  refPlano:({r,d})=>{salvarRef(d||S.dietaDia||hoje(),r,{status:'plano',kcal:null,proteina:null});toast('Refeição marcada');},
+  refPlano:({r,d})=>{salvarRef(d||S.dietaDia||hoje(),r,{status:'plano',kcal:null,proteina:null,carbo:null,gordura:null,itens:null});toast('Refeição marcada');},
   refMenu:({r})=>{const d=S.dietaDia||hoje();const m=S.cfg.dieta.refeicoes.find(x=>x.id===r);const atual=S.ref[d+'|'+r];
     abrirSheet(`<h2>${esc(m.nome)}</h2><p class="sub" style="margin-bottom:10px">Trocas que mantêm o plano:</p><ul class="regras">${m.trocas.map(t=>`<li>${esc(t)}</li>`).join('')}</ul>
     <button class="opt" data-act="refSet" data-s="plano"><span class="opt-t">Comi conforme o plano</span></button>
@@ -939,7 +941,7 @@ const acts={
     <button class="opt" data-act="refSet" data-s="pulei"><span class="opt-t">Pulei essa refeição</span></button>
     <form data-form="refFora" style="margin-top:14px"><p class="sub" style="margin-bottom:8px">Comi outra coisa (anote uma estimativa):</p>${ehLivre(d)?'<div class="fld"><label>Foi</label><select name="tipo"><option value="livre">A refeição livre de hoje</option><option value="fora">Fora do plano</option></select></div>':''}<div class="two"><div class="fld"><label>Calorias</label><input name="kcal" inputmode="numeric"></div><div class="fld"><label>Proteína (g)</label><input name="prot" inputmode="numeric"></div></div><div class="fld"><label>O que foi</label><input name="nota" placeholder="Hambúrguer com fritas"></div><button class="btn full">Salvar como fora do plano</button></form>
     ${atual?'<button class="btn full" style="margin-top:8px" data-act="refLimpar">Desmarcar</button>':''}`,{dia:d,ref:r});},
-  refSet:({s})=>{const {dia,ref}=S.sheetCtx;fecharSheet();salvarRef(dia,ref,{status:s,kcal:null,proteina:null});},
+  refSet:({s})=>{const {dia,ref}=S.sheetCtx;fecharSheet();salvarRef(dia,ref,{status:s,kcal:null,proteina:null,carbo:null,gordura:null,itens:null});},
   refLimpar:()=>{const {dia,ref}=S.sheetCtx;fecharSheet();apagarRef(dia,ref);},
   agua:({ml,d})=>{const dia=d||hoje();const v=Math.max(0,aguaDia(dia)+Number(ml));salvarCheck(dia,'agua',{valor:v,feito:v>=S.cfg.dieta.meta.agua});},
   dietaPlano:()=>{const D=S.cfg.dieta;abrirSheet(`<h2>Como funciona o plano</h2><p class="sub" style="margin-bottom:12px">${nf(D.meta.kcal)} kcal por dia, com ${D.meta.proteina} g de proteína, ${D.meta.carbo} g de carboidrato e ${D.meta.gordura} g de gordura, em 4 refeições.</p><ul class="regras">${D.regras.map(r=>`<li>${esc(r)}</li>`).join('')}</ul><p class="fonte">Proteína alta no déficit: Helms e colegas, 2014 (2,3 a 3,1 g por kg de massa magra). Creatina: posição da ISSN, 2017 (3 a 5 g por dia). Ritmo de perda e massa magra: Garthe e colegas, 2011.</p>`);},
