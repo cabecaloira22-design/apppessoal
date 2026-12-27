@@ -1,0 +1,368 @@
+{
+ "id": "p2-jours",
+ "versao": 1,
+ "titulo": "Tu es libre quand ?",
+ "subtitulo": "Dias da semana e combinar um dia",
+ "objetivo": "entender dias e dizer quando você está livre",
+ "blocos": [
+  {
+   "tipo": "exercicios",
+   "nome": "Relembrar",
+   "itens": [
+    {
+     "t": "txt",
+     "q": "Elle ___ vingt ans.",
+     "d": "avoir",
+     "r": [
+      "a"
+     ],
+     "ex": "Idade é com avoir.",
+     "a": "a26",
+     "id": "p2-jours/0.0"
+    }
+   ]
+  },
+  {
+   "tipo": "listening",
+   "nome": "Escuta",
+   "intro": "Emma e Paul tentam marcar um café.",
+   "falas": [
+    {
+     "q": "Emma",
+     "f": "Tu es libre lundi ?",
+     "p": "Você está livre na segunda?",
+     "a": "a1"
+    },
+    {
+     "q": "Paul",
+     "f": "Non, le lundi, je travaille. Mardi, peut-être ?",
+     "p": "Não, às segundas eu trabalho. Terça, talvez?",
+     "a": "a2"
+    },
+    {
+     "q": "Emma",
+     "f": "Mardi, j'ai un cours. Et jeudi soir ?",
+     "p": "Terça tenho aula. E quinta à noite?",
+     "a": "a3"
+    },
+    {
+     "q": "Paul",
+     "f": "Jeudi soir, c'est parfait.",
+     "p": "Quinta à noite está perfeito.",
+     "a": "a4"
+    },
+    {
+     "q": "Emma",
+     "f": "Super. À jeudi !",
+     "p": "Ótimo. Até quinta!",
+     "a": "a5"
+    }
+   ],
+   "itens": [
+    {
+     "t": "mc",
+     "q": "Por que Paul não pode na segunda?",
+     "op": [
+      "Tem aula",
+      "Trabalha",
+      "Viaja",
+      "Está doente"
+     ],
+     "c": 1,
+     "ex": "Ele diz: le lundi, je travaille.",
+     "id": "p2-jours/1.0"
+    },
+    {
+     "t": "mc",
+     "q": "Que dia eles escolhem?",
+     "op": [
+      "Segunda",
+      "Terça",
+      "Quarta",
+      "Quinta"
+     ],
+     "c": 3,
+     "ex": "Jeudi soir, c'est parfait.",
+     "id": "p2-jours/1.1"
+    }
+   ]
+  },
+  {
+   "tipo": "licao",
+   "nome": "Descoberta",
+   "titulo": "Lundi ou le lundi",
+   "texto": [
+    "Sem artigo, é um dia só: lundi, je travaille é nesta segunda. Com le, é toda semana: le lundi, je travaille é às segundas.",
+    "Os dias não têm feira e terminam em di, menos dimanche, que começa com di.",
+    "Para se despedir marcando o reencontro, use à: à jeudi, à demain, à ce soir."
+   ],
+   "tabelas": [
+    {
+     "n": "A semana",
+     "l": [
+      [
+       "segunda:",
+       "lundi",
+       "a6"
+      ],
+      [
+       "terça:",
+       "mardi",
+       "a7"
+      ],
+      [
+       "quarta:",
+       "mercredi",
+       "a8"
+      ],
+      [
+       "quinta:",
+       "jeudi",
+       "a9"
+      ],
+      [
+       "sexta:",
+       "vendredi",
+       "a10"
+      ],
+      [
+       "sábado:",
+       "samedi",
+       "a11"
+      ],
+      [
+       "domingo:",
+       "dimanche",
+       "a12"
+      ]
+     ]
+    }
+   ],
+   "nota": "Mardi e mercredi confundem. Pense em Marte para mardi e Mercúrio para mercredi.",
+   "vocab": [
+    {
+     "f": "libre",
+     "p": "livre",
+     "s": "libr",
+     "e": "Tu es libre ce soir ?",
+     "o": "Para pessoa e para lugar vago.",
+     "a": "a13",
+     "id": "p2-jours/v1"
+    },
+    {
+     "f": "jeudi",
+     "p": "quinta-feira",
+     "s": "jêdí",
+     "e": "À jeudi !",
+     "o": "O eu soa como um ê com a boca arredondada.",
+     "a": "a14",
+     "id": "p2-jours/v2"
+    },
+    {
+     "f": "demain",
+     "p": "amanhã",
+     "s": "demã",
+     "e": "À demain !",
+     "o": "O n final não soa, só nasaliza.",
+     "a": "a15",
+     "id": "p2-jours/v3"
+    },
+    {
+     "f": "peut-être",
+     "p": "talvez",
+     "s": "pêtétr",
+     "e": "Mardi, peut-être.",
+     "o": "Com hífen. Sem hífen, peut être é pode ser.",
+     "a": "a16",
+     "id": "p2-jours/v4"
+    },
+    {
+     "f": "le week-end",
+     "p": "o fim de semana",
+     "s": "le uiquénd",
+     "e": "Le week-end, je dors.",
+     "o": "Com le, é todo fim de semana.",
+     "a": "a17",
+     "id": "p2-jours/v5"
+    }
+   ]
+  },
+  {
+   "tipo": "exercicios",
+   "nome": "Prática",
+   "itens": [
+    {
+     "t": "par",
+     "q": "Ligue cada palavra ao significado.",
+     "p": [
+      [
+       "lundi",
+       "segunda"
+      ],
+      [
+       "mardi",
+       "terça"
+      ],
+      [
+       "mercredi",
+       "quarta"
+      ],
+      [
+       "jeudi",
+       "quinta"
+      ],
+      [
+       "vendredi",
+       "sexta"
+      ]
+     ],
+     "ex": "",
+     "id": "p2-jours/3.0"
+    },
+    {
+     "t": "mc",
+     "q": "___, je travaille. (toda segunda)",
+     "op": [
+      "Lundi",
+      "Le lundi",
+      "Au lundi",
+      "En lundi"
+     ],
+     "c": 1,
+     "com": [
+      "Sem artigo, é só nesta segunda.",
+      "Isso. Le marca o hábito.",
+      "Francês não usa à com dia de hábito.",
+      "En não acompanha dias da semana."
+     ],
+     "ex": "Le lundi: às segundas.",
+     "id": "p2-jours/3.1"
+    },
+    {
+     "t": "mc",
+     "q": "On se voit jeudi. ___ jeudi !",
+     "op": [
+      "De",
+      "Le",
+      "À",
+      "En"
+     ],
+     "c": 2,
+     "ex": "À + dia: até quinta.",
+     "a": "a18",
+     "id": "p2-jours/3.2"
+    },
+    {
+     "t": "txt",
+     "q": "Depois de mardi vem ___.",
+     "d": "um dia",
+     "r": [
+      "mercredi"
+     ],
+     "ex": "Mardi, mercredi, jeudi.",
+     "a": "a19",
+     "id": "p2-jours/3.3"
+    },
+    {
+     "t": "esc",
+     "q": "Qual frase você ouviu?",
+     "op": [
+      "Tu es libre mardi ?",
+      "Tu es libre mercredi ?",
+      "Tu es libre samedi ?",
+      "Tu es libre jeudi ?"
+     ],
+     "c": 0,
+     "ex": "Mardi tem duas sílabas.",
+     "a": "a20",
+     "id": "p2-jours/3.4"
+    },
+    {
+     "t": "ord",
+     "q": "Estou livre quinta à noite.",
+     "w": [
+      "libre",
+      "jeudi",
+      "je",
+      "soir",
+      "suis"
+     ],
+     "r": [
+      "je suis libre jeudi soir",
+      "jeudi soir je suis libre"
+     ],
+     "ex": "O dia vem antes de soir.",
+     "a": "a21",
+     "id": "p2-jours/3.5"
+    },
+    {
+     "t": "dit",
+     "q": "Ouça e escreva a frase.",
+     "r": [
+      "je suis libre vendredi"
+     ],
+     "ex": "Je suis libre vendredi. O s de suis não soa.",
+     "a": "a22",
+     "id": "p2-jours/3.6"
+    }
+   ]
+  },
+  {
+   "tipo": "fala",
+   "nome": "Fala",
+   "intro": "",
+   "itens": [
+    {
+     "t": "rep",
+     "f": "Je suis libre jeudi soir.",
+     "p": "Estou livre quinta à noite.",
+     "a": "a23",
+     "id": "p2-jours/4.0"
+    },
+    {
+     "t": "rep",
+     "f": "À demain !",
+     "p": "Até amanhã!",
+     "a": "a24",
+     "id": "p2-jours/4.1"
+    },
+    {
+     "t": "resp",
+     "f": "Tu es libre quand ?",
+     "p": "Quando você está livre?",
+     "m": "Je suis libre…",
+     "re": "libre",
+     "a": "a25",
+     "id": "p2-jours/4.2"
+    }
+   ]
+  },
+  {
+   "tipo": "producao",
+   "nome": "Sua vez",
+   "itens": [
+    {
+     "t": "aberta",
+     "q": "Uma amiga pergunta: Tu es libre quand ? Diga um dia em que pode e um em que não pode.",
+     "m": "Je suis libre samedi, mais lundi, je travaille.",
+     "crit": [
+      {
+       "n": "Disse um dia livre",
+       "re": [
+        "libre"
+       ]
+      },
+      {
+       "n": "Citou dois dias",
+       "re": [
+        "(di|dimanche).*(di\\b|dimanche)"
+       ]
+      }
+     ],
+     "pista": "Use mais para o contraste.",
+     "id": "p2-jours/5.0"
+    }
+   ]
+  }
+ ]
+}

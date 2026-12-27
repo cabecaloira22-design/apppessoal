@@ -18,7 +18,8 @@
      ],
      "c": 1,
      "ex": "A pergunta é sobre uma coisa: qu'est-ce que.",
-     "a": "a1"
+     "a": "a1",
+     "id": "a1-05/0.0"
     },
     {
      "t": "txt",
@@ -28,7 +29,8 @@
       "du"
      ],
      "ex": "Pain é masculino: du pain.",
-     "a": "a2"
+     "a": "a2",
+     "id": "a1-05/0.1"
     },
     {
      "t": "txt",
@@ -38,7 +40,8 @@
       "ont"
      ],
      "ex": "Avoir com ils: ils ont.",
-     "a": "a3"
+     "a": "a3",
+     "id": "a1-05/0.2"
     }
    ]
   },
@@ -107,7 +110,8 @@
       "Ao trabalho"
      ],
      "c": 1,
-     "ex": "Ele diz: je suis allé à la mer."
+     "ex": "Ele diz: je suis allé à la mer.",
+     "id": "a1-05/1.0"
     },
     {
      "t": "mc",
@@ -119,7 +123,8 @@
       "Com a irmã"
      ],
      "c": 3,
-     "ex": "Ele diz: avec ma sœur."
+     "ex": "Ele diz: avec ma sœur.",
+     "id": "a1-05/1.1"
     },
     {
      "t": "mc",
@@ -131,7 +136,8 @@
       "Viu um filme"
      ],
      "c": 0,
-     "ex": "Ela diz: j'ai travaillé tout le week-end."
+     "ex": "Ela diz: j'ai travaillé tout le week-end.",
+     "id": "a1-05/1.2"
     }
    ]
   },
@@ -204,7 +210,8 @@
      "s": "iér",
      "e": "Hier, j'ai travaillé.",
      "o": "O h é mudo, e o r final soa.",
-     "a": "a20"
+     "a": "a20",
+     "id": "a1-05/v1"
     },
     {
      "f": "la mer",
@@ -212,7 +219,8 @@
      "s": "la mér",
      "e": "Je vais à la mer.",
      "o": "Mesmo som de la mère, a mãe. O contexto separa.",
-     "a": "a21"
+     "a": "a21",
+     "id": "a1-05/v2"
     },
     {
      "f": "rester",
@@ -220,7 +228,8 @@
      "s": "restê",
      "e": "Je reste à la maison.",
      "o": "Não é restar. Usa être no passado.",
-     "a": "a22"
+     "a": "a22",
+     "id": "a1-05/v3"
     },
     {
      "f": "regarder",
@@ -228,7 +237,8 @@
      "s": "regardê",
      "e": "Je regarde un film.",
      "o": "Sem preposição: regarder un film.",
-     "a": "a23"
+     "a": "a23",
+     "id": "a1-05/v4"
     },
     {
      "f": "la sœur",
@@ -236,7 +246,8 @@
      "s": "la sér",
      "e": "Ma sœur habite à Paris.",
      "o": "O irmão é le frère.",
-     "a": "a24"
+     "a": "a24",
+     "id": "a1-05/v5"
     },
     {
      "f": "le poisson",
@@ -244,7 +255,8 @@
      "s": "le puassom",
      "e": "J'aime le poisson.",
      "o": "Com um s só, poison é veneno.",
-     "a": "a25"
+     "a": "a25",
+     "id": "a1-05/v6"
     },
     {
      "f": "à la maison",
@@ -252,7 +264,8 @@
      "s": "a la mezom",
      "e": "Je suis à la maison.",
      "o": "Casa como lar, inclusive apartamento.",
-     "a": "a26"
+     "a": "a26",
+     "id": "a1-05/v7"
     }
    ]
   },
@@ -285,7 +298,8 @@
        "o peixe"
       ]
      ],
-     "ex": ""
+     "ex": "",
+     "id": "a1-05/3.0"
     },
     {
      "t": "mc",
@@ -298,7 +312,8 @@
      ],
      "c": 1,
      "ex": "Manger usa avoir: j'ai mangé.",
-     "a": "a27"
+     "a": "a27",
+     "id": "a1-05/3.1"
     },
     {
      "t": "mc",
@@ -311,7 +326,8 @@
      ],
      "c": 2,
      "ex": "Aller usa être: je suis allé.",
-     "a": "a28"
+     "a": "a28",
+     "id": "a1-05/3.2"
     },
     {
      "t": "mc",
@@ -324,7 +340,8 @@
      ],
      "c": 1,
      "ex": "Com être, o particípio concorda: elle est partie.",
-     "a": "a29"
+     "a": "a29",
+     "id": "a1-05/3.3"
     },
     {
      "t": "txt",
@@ -334,7 +351,8 @@
       "regardé"
      ],
      "ex": "Verbo em -er: particípio em -é.",
-     "a": "a30"
+     "a": "a30",
+     "id": "a1-05/3.4"
     },
     {
      "t": "txt",
@@ -344,7 +362,8 @@
       "as"
      ],
      "ex": "Avoir com tu: tu as travaillé.",
-     "a": "a31"
+     "a": "a31",
+     "id": "a1-05/3.5"
     },
     {
      "t": "txt",
@@ -354,7 +373,8 @@
       "resté"
      ],
      "ex": "Rester usa être: il est resté.",
-     "a": "a32"
+     "a": "a32",
+     "id": "a1-05/3.6"
     },
     {
      "t": "esc",
@@ -367,7 +387,8 @@
      ],
      "c": 0,
      "ex": "J'ai mangé tem o é final. Je mange termina no som de j.",
-     "a": "a33"
+     "a": "a33",
+     "id": "a1-05/3.7"
     },
     {
      "t": "ord",
@@ -384,7 +405,8 @@
       "je n'ai pas travaillé hier"
      ],
      "ex": "Ne e pas abraçam o auxiliar: n'ai pas.",
-     "a": "a34"
+     "a": "a34",
+     "id": "a1-05/3.8"
     },
     {
      "t": "ord",
@@ -401,7 +423,8 @@
       "nous sommes restés à la maison"
      ],
      "ex": "Rester com être, no plural: restés.",
-     "a": "a35"
+     "a": "a35",
+     "id": "a1-05/3.9"
     },
     {
      "t": "dit",
@@ -410,7 +433,8 @@
       "j'ai regardé un film"
      ],
      "ex": "J'ai regardé un film. Regardé termina em som de ê.",
-     "a": "a36"
+     "a": "a36",
+     "id": "a1-05/3.10"
     },
     {
      "t": "dit",
@@ -419,7 +443,8 @@
       "je suis resté à la maison"
      ],
      "ex": "Je suis resté à la maison. Rester usa être.",
-     "a": "a37"
+     "a": "a37",
+     "id": "a1-05/3.11"
     }
    ]
   },
@@ -432,25 +457,29 @@
      "t": "rep",
      "f": "Hier, j'ai travaillé.",
      "p": "Ontem eu trabalhei.",
-     "a": "a38"
+     "a": "a38",
+     "id": "a1-05/4.0"
     },
     {
      "t": "rep",
      "f": "Je suis resté à la maison.",
      "p": "Fiquei em casa.",
-     "a": "a39"
+     "a": "a39",
+     "id": "a1-05/4.1"
     },
     {
      "t": "rep",
      "f": "Nous avons mangé du poisson.",
      "p": "Nós comemos peixe.",
-     "a": "a40"
+     "a": "a40",
+     "id": "a1-05/4.2"
     },
     {
      "t": "rep",
      "f": "Je n'ai pas regardé le film.",
      "p": "Não vi o filme.",
-     "a": "a41"
+     "a": "a41",
+     "id": "a1-05/4.3"
     },
     {
      "t": "resp",
@@ -458,9 +487,39 @@
      "p": "O que você fez ontem?",
      "m": "Hier, j'ai… ou Hier, je suis…",
      "re": "hier",
-     "a": "a42"
+     "a": "a42",
+     "id": "a1-05/4.4"
+    }
+   ]
+  },
+  {
+   "tipo": "producao",
+   "nome": "Sua vez",
+   "itens": [
+    {
+     "t": "aberta",
+     "q": "Conte duas coisas que você fez ontem.",
+     "m": "Hier, j'ai travaillé et je suis allé au cinéma.",
+     "crit": [
+      {
+       "n": "Usou o passado com avoir",
+       "re": [
+        "j'ai \\w+"
+       ]
+      },
+      {
+       "n": "Situou no tempo",
+       "re": [
+        "hier"
+       ]
+      }
+     ],
+     "pista": "Hier, j'ai… Lembre que aller usa être.",
+     "id": "a1-05/5.0"
     }
    ]
   }
- ]
+ ],
+ "versao": 1,
+ "objetivo": "contar o que você fez ontem"
 }

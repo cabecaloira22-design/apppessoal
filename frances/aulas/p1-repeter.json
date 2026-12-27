@@ -1,0 +1,368 @@
+{
+ "id": "p1-repeter",
+ "versao": 1,
+ "titulo": "Vous pouvez répéter ?",
+ "subtitulo": "Pedir ajuda sem travar",
+ "objetivo": "pedir que repitam, falem devagar ou expliquem",
+ "blocos": [
+  {
+   "tipo": "exercicios",
+   "nome": "Relembrar",
+   "itens": [
+    {
+     "t": "txt",
+     "q": "Ça s'écrit ___ ?",
+     "d": "uma palavra",
+     "r": [
+      "comment"
+     ],
+     "ex": "Comment é como.",
+     "a": "a26",
+     "id": "p1-repeter/0.0"
+    }
+   ]
+  },
+  {
+   "tipo": "listening",
+   "nome": "Escuta",
+   "intro": "Marc pede informação na rua e não entende de primeira.",
+   "falas": [
+    {
+     "q": "Marc",
+     "f": "Bonjour madame. Où est la gare, s'il vous plaît ?",
+     "p": "Bom dia, senhora. Onde fica a estação, por favor?",
+     "a": "a1"
+    },
+    {
+     "q": "Dame",
+     "f": "Alors, la deuxième rue à gauche, juste après la banque.",
+     "p": "Então, a segunda rua à esquerda, logo depois do banco.",
+     "a": "a2"
+    },
+    {
+     "q": "Marc",
+     "f": "Pardon, vous pouvez répéter plus lentement ?",
+     "p": "Desculpe, a senhora pode repetir mais devagar?",
+     "a": "a3"
+    },
+    {
+     "q": "Dame",
+     "f": "Bien sûr. La deuxième rue, à gauche.",
+     "p": "Claro. A segunda rua, à esquerda.",
+     "a": "a4"
+    },
+    {
+     "q": "Marc",
+     "f": "À gauche, d'accord. Merci beaucoup !",
+     "p": "À esquerda, entendi. Muito obrigado!",
+     "a": "a5"
+    },
+    {
+     "q": "Dame",
+     "f": "Je vous en prie.",
+     "p": "De nada.",
+     "a": "a6"
+    }
+   ],
+   "itens": [
+    {
+     "t": "mc",
+     "q": "O que Marc procura?",
+     "op": [
+      "O banco",
+      "A estação",
+      "Um hotel",
+      "A padaria"
+     ],
+     "c": 1,
+     "ex": "Ele diz: où est la gare ?",
+     "id": "p1-repeter/1.0"
+    },
+    {
+     "t": "mc",
+     "q": "O que ele pede depois?",
+     "op": [
+      "Que ela o acompanhe",
+      "Que fale mais alto",
+      "Que repita mais devagar",
+      "Que escreva"
+     ],
+     "c": 2,
+     "ex": "Ele diz: vous pouvez répéter plus lentement ?",
+     "id": "p1-repeter/1.1"
+    },
+    {
+     "t": "mc",
+     "q": "Onde fica a rua?",
+     "op": [
+      "Primeira à direita",
+      "Segunda à direita",
+      "Primeira à esquerda",
+      "Segunda à esquerda"
+     ],
+     "c": 3,
+     "ex": "Ela diz: la deuxième rue, à gauche.",
+     "id": "p1-repeter/1.2"
+    }
+   ]
+  },
+  {
+   "tipo": "licao",
+   "nome": "Descoberta",
+   "titulo": "Frases de socorro",
+   "texto": [
+    "Quem fala bem não entende tudo: pede para repetir. Decore estas frases como blocos.",
+    "Vous pouvez + verbo faz qualquer pedido educado: vous pouvez répéter, vous pouvez écrire, vous pouvez m'aider.",
+    "Repetir o que você entendeu, como À gauche, d'accord, confirma a informação e dá chance de corrigirem."
+   ],
+   "tabelas": [
+    {
+     "n": "Quando você trava",
+     "l": [
+      [
+       "repetir:",
+       "Vous pouvez répéter ?",
+       "a7"
+      ],
+      [
+       "devagar:",
+       "Plus lentement, s'il vous plaît.",
+       "a8"
+      ],
+      [
+       "não entendi:",
+       "Je n'ai pas compris.",
+       "a9"
+      ],
+      [
+       "o que é:",
+       "Ça veut dire quoi ?",
+       "a10"
+      ],
+      [
+       "como se diz:",
+       "Comment on dit « obrigado » ?",
+       "a11"
+      ]
+     ]
+    }
+   ],
+   "nota": "Pardon serve para pedir desculpa e também para dizer não ouvi. Excusez-moi serve para chamar alguém.",
+   "vocab": [
+    {
+     "f": "répéter",
+     "p": "repetir",
+     "s": "rêpetê",
+     "e": "Vous pouvez répéter ?",
+     "o": "Peça sem vergonha.",
+     "a": "a12",
+     "id": "p1-repeter/v1"
+    },
+    {
+     "f": "plus lentement",
+     "p": "mais devagar",
+     "s": "plu lantemã",
+     "e": "Parlez plus lentement.",
+     "o": "Aqui o s de plus não soa.",
+     "a": "a13",
+     "id": "p1-repeter/v2"
+    },
+    {
+     "f": "je n'ai pas compris",
+     "p": "não entendi",
+     "s": "je nê pá comprí",
+     "e": "Pardon, je n'ai pas compris.",
+     "o": "Na fala rápida: j'ai pas compris.",
+     "a": "a14",
+     "id": "p1-repeter/v3"
+    },
+    {
+     "f": "à gauche",
+     "p": "à esquerda",
+     "s": "a gôch",
+     "e": "C'est à gauche.",
+     "o": "À direita é à droite.",
+     "a": "a15",
+     "id": "p1-repeter/v4"
+    },
+    {
+     "f": "je vous en prie",
+     "p": "de nada",
+     "s": "je vuzã prí",
+     "e": "Merci ! Je vous en prie.",
+     "o": "Entre amigos, de rien.",
+     "a": "a16",
+     "id": "p1-repeter/v5"
+    }
+   ]
+  },
+  {
+   "tipo": "exercicios",
+   "nome": "Prática",
+   "itens": [
+    {
+     "t": "par",
+     "q": "Ligue cada palavra ao significado.",
+     "p": [
+      [
+       "à gauche",
+       "à esquerda"
+      ],
+      [
+       "à droite",
+       "à direita"
+      ],
+      [
+       "lentement",
+       "devagar"
+      ],
+      [
+       "compris",
+       "entendido"
+      ]
+     ],
+     "ex": "",
+     "id": "p1-repeter/3.0"
+    },
+    {
+     "t": "mc",
+     "q": "Vous pouvez ___, s'il vous plaît ?",
+     "op": [
+      "répète",
+      "répétez",
+      "répéter",
+      "répété"
+     ],
+     "c": 2,
+     "ex": "Depois de pouvez, o verbo fica no infinitivo.",
+     "a": "a17",
+     "id": "p1-repeter/3.1"
+    },
+    {
+     "t": "mc",
+     "q": "Je n'ai pas ___.",
+     "op": [
+      "comprendre",
+      "compris",
+      "comprends",
+      "comprenez"
+     ],
+     "c": 1,
+     "ex": "Não entendi, no passado: je n'ai pas compris.",
+     "a": "a18",
+     "id": "p1-repeter/3.2"
+    },
+    {
+     "t": "txt",
+     "q": "Plus ___, s'il vous plaît.",
+     "d": "uma palavra",
+     "r": [
+      "lentement"
+     ],
+     "ex": "Mais devagar: plus lentement.",
+     "a": "a19",
+     "id": "p1-repeter/3.3"
+    },
+    {
+     "t": "esc",
+     "q": "Qual frase você ouviu?",
+     "op": [
+      "C'est à gauche.",
+      "C'est à droite.",
+      "C'est la gare.",
+      "C'est la banque."
+     ],
+     "c": 0,
+     "ex": "Gauche termina em som de ch.",
+     "a": "a20",
+     "id": "p1-repeter/3.4"
+    },
+    {
+     "t": "ord",
+     "q": "Desculpe, eu não entendi.",
+     "w": [
+      "compris",
+      "pardon",
+      "pas",
+      "n'ai",
+      "je"
+     ],
+     "r": [
+      "pardon je n'ai pas compris"
+     ],
+     "ex": "Ne e pas abraçam o ai.",
+     "a": "a21",
+     "id": "p1-repeter/3.5"
+    },
+    {
+     "t": "dit",
+     "q": "Ouça e escreva a frase.",
+     "r": [
+      "vous pouvez répéter"
+     ],
+     "ex": "Vous pouvez répéter ? Os três é soam como ê.",
+     "a": "a22",
+     "id": "p1-repeter/3.6"
+    }
+   ]
+  },
+  {
+   "tipo": "fala",
+   "nome": "Fala",
+   "intro": "",
+   "itens": [
+    {
+     "t": "rep",
+     "f": "Vous pouvez répéter, s'il vous plaît ?",
+     "p": "Pode repetir, por favor?",
+     "a": "a23",
+     "id": "p1-repeter/4.0"
+    },
+    {
+     "t": "rep",
+     "f": "Je n'ai pas compris.",
+     "p": "Não entendi.",
+     "a": "a24",
+     "id": "p1-repeter/4.1"
+    },
+    {
+     "t": "rep",
+     "f": "Plus lentement, s'il vous plaît.",
+     "p": "Mais devagar, por favor.",
+     "a": "a25",
+     "id": "p1-repeter/4.2"
+    }
+   ]
+  },
+  {
+   "tipo": "producao",
+   "nome": "Sua vez",
+   "itens": [
+    {
+     "t": "aberta",
+     "q": "Alguém falou rápido demais com você numa estação. Peça ajuda em uma ou duas frases.",
+     "m": "Pardon, je n'ai pas compris. Vous pouvez répéter plus lentement, s'il vous plaît ?",
+     "crit": [
+      {
+       "n": "Pediu para repetir ou falar devagar",
+       "re": [
+        "repeter",
+        "lentement"
+       ]
+      },
+      {
+       "n": "Foi educado",
+       "re": [
+        "pardon",
+        "excusez",
+        "s'il vous plait"
+       ]
+      }
+     ],
+     "pista": "Comece com pardon e use vous pouvez.",
+     "id": "p1-repeter/5.0"
+    }
+   ]
+  }
+ ]
+}

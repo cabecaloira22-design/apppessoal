@@ -3,22 +3,28 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Francês</title>
+<title>À demain</title>
 <meta name="robots" content="noindex">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Francês">
-<meta name="theme-color" content="#14213D">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="À demain">
+<meta name="theme-color" content="#FAF8F3" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121A26" media="(prefers-color-scheme: dark)">
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="icone-180.png">
 <link rel="icon" type="image/png" href="icone-192.png">
-<link rel="stylesheet" href="lib/icones.css?v=2">
-<link rel="stylesheet" href="estilo.css?v=2">
+<link rel="stylesheet" href="lib/icones.css">
+<link rel="stylesheet" href="estilo.css">
 </head>
 <body>
-<main id="app"><p class="vazio">Carregando...</p></main>
-<nav id="nav" hidden></nav>
+<div id="nova" hidden><span>Há uma versão nova.</span><button>Atualizar</button></div>
+<main id="app"><p class="vazio">Abrindo...</p></main>
+<nav id="nav" aria-label="Principal" hidden></nav>
 <script src="lib/supabase.js"></script>
-<script src="dados.js?v=2"></script>
-<script src="plataforma.js?v=2"></script>
+<script src="config.js"></script>
+<script src="motor.js"></script>
+<script src="dados.js"></script>
+<script src="sessao.js"></script>
+<script src="telas.js"></script>
 </body>
 </html>

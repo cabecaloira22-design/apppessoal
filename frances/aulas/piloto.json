@@ -19,7 +19,8 @@
      ],
      "c": 1,
      "ex": "Com nous, o verbo termina em -ons: nous parlons.",
-     "a": "r1"
+     "a": "r1",
+     "id": "piloto/0.0"
     },
     {
      "t": "mc",
@@ -32,7 +33,8 @@
      ],
      "c": 2,
      "ex": "Depois da negação, du, de la e des viram de. A quantidade é zero.",
-     "a": "r2"
+     "a": "r2",
+     "id": "piloto/0.1"
     },
     {
      "t": "mc",
@@ -45,7 +47,8 @@
      ],
      "c": 1,
      "ex": "Aller forma o passado com être: je suis allé.",
-     "a": "r3"
+     "a": "r3",
+     "id": "piloto/0.2"
     }
    ]
   },
@@ -120,7 +123,8 @@
       "Genebra"
      ],
      "c": 2,
-     "ex": "Ele diz: j'habite à Bruxelles."
+     "ex": "Ele diz: j'habite à Bruxelles.",
+     "id": "piloto/1.0"
     },
     {
      "t": "mc",
@@ -132,7 +136,8 @@
       "Foi visitar Camille"
      ],
      "c": 1,
-     "ex": "Ele diz: je travaille à Lyon cette semaine."
+     "ex": "Ele diz: je travaille à Lyon cette semaine.",
+     "id": "piloto/1.1"
     },
     {
      "t": "mc",
@@ -144,7 +149,8 @@
       "Viajou para Lyon"
      ],
      "c": 0,
-     "ex": "Ele diz: hier, je suis allé au marché."
+     "ex": "Ele diz: hier, je suis allé au marché.",
+     "id": "piloto/1.2"
     },
     {
      "t": "mc",
@@ -156,7 +162,8 @@
       "Um chá"
      ],
      "c": 3,
-     "ex": "Ele diz: je ne bois pas de café. Un thé, s'il te plaît."
+     "ex": "Ele diz: je ne bois pas de café. Un thé, s'il te plaît.",
+     "id": "piloto/1.3"
     }
    ]
   },
@@ -208,7 +215,8 @@
      "s": "abitê",
      "e": "J'habite au Brésil.",
      "o": "O h é mudo, então je vira j'.",
-     "a": "v1"
+     "a": "v1",
+     "id": "piloto/v1"
     },
     {
      "f": "travailler",
@@ -216,7 +224,8 @@
      "s": "travaiê",
      "e": "Tu travailles demain ?",
      "o": "O ll soa como um i curto.",
-     "a": "v2"
+     "a": "v2",
+     "id": "piloto/v2"
     },
     {
      "f": "chercher",
@@ -224,7 +233,8 @@
      "s": "cherchê",
      "e": "Je cherche la gare.",
      "o": "Não pede preposição: chercher quelque chose.",
-     "a": "v3"
+     "a": "v3",
+     "id": "piloto/v3"
     },
     {
      "f": "le marché",
@@ -232,7 +242,8 @@
      "s": "le marchê",
      "e": "Je vais au marché.",
      "o": "É a feira de rua, muito comum na França. Supermercado é le supermarché.",
-     "a": "v4"
+     "a": "v4",
+     "id": "piloto/v4"
     },
     {
      "f": "d'accord",
@@ -240,7 +251,8 @@
      "s": "dacór",
      "e": "D'accord, à demain !",
      "o": "Na conversa informal, vira d'acc.",
-     "a": "v5"
+     "a": "v5",
+     "id": "piloto/v5"
     },
     {
      "f": "ce soir",
@@ -248,7 +260,8 @@
      "s": "se suár",
      "e": "Tu viens ce soir ?",
      "o": "Soir é o fim do dia. Nuit é a noite de dormir.",
-     "a": "v6"
+     "a": "v6",
+     "id": "piloto/v6"
     }
    ]
   },
@@ -268,7 +281,8 @@
      ],
      "c": 3,
      "ex": "Ils pede -ent, que não se pronuncia.",
-     "a": "e1"
+     "a": "e1",
+     "id": "piloto/3.0"
     },
     {
      "t": "mc",
@@ -281,7 +295,8 @@
      ],
      "c": 1,
      "ex": "Tu quase sempre pede -s no fim.",
-     "a": "e2"
+     "a": "e2",
+     "id": "piloto/3.1"
     },
     {
      "t": "mc",
@@ -294,7 +309,8 @@
      ],
      "c": 2,
      "ex": "Un, une e des também viram de na negação.",
-     "a": "e3"
+     "a": "e3",
+     "id": "piloto/3.2"
     },
     {
      "t": "txt",
@@ -304,7 +320,8 @@
       "travaillez"
      ],
      "ex": "Vous pede -ez: vous travaillez.",
-     "a": "e4"
+     "a": "e4",
+     "id": "piloto/3.3"
     },
     {
      "t": "txt",
@@ -314,7 +331,8 @@
       "mangeons"
      ],
      "ex": "Manger guarda o e antes do -ons: nous mangeons.",
-     "a": "e5"
+     "a": "e5",
+     "id": "piloto/3.4"
     },
     {
      "t": "txt",
@@ -324,7 +342,8 @@
       "de"
      ],
      "ex": "Negação com quantidade zero: pas de thé.",
-     "a": "e6"
+     "a": "e6",
+     "id": "piloto/3.5"
     },
     {
      "t": "txt",
@@ -335,7 +354,8 @@
       "allée"
      ],
      "ex": "O particípio de aller é allé. Uma mulher escreve allée.",
-     "a": "e7"
+     "a": "e7",
+     "id": "piloto/3.6"
     },
     {
      "t": "ord",
@@ -353,7 +373,8 @@
       "tous les jours nous parlons français"
      ],
      "ex": "Ordem mais comum: sujeito, verbo, complemento e tempo.",
-     "a": "e8"
+     "a": "e8",
+     "id": "piloto/3.7"
     },
     {
      "t": "ord",
@@ -370,7 +391,8 @@
       "je ne mange pas de viande"
      ],
      "ex": "Ne e pas abraçam o verbo: ne mange pas.",
-     "a": "e9"
+     "a": "e9",
+     "id": "piloto/3.8"
     },
     {
      "t": "dit",
@@ -379,7 +401,8 @@
       "j'habite à paris"
      ],
      "ex": "J'habite à Paris. O h mudo faz je virar j'.",
-     "a": "e10"
+     "a": "e10",
+     "id": "piloto/3.9"
     },
     {
      "t": "dit",
@@ -388,7 +411,8 @@
       "nous travaillons beaucoup"
      ],
      "ex": "Nous travaillons beaucoup. O p final de beaucoup não soa.",
-     "a": "e11"
+     "a": "e11",
+     "id": "piloto/3.10"
     },
     {
      "t": "par",
@@ -415,7 +439,8 @@
        "a feira"
       ]
      ],
-     "ex": ""
+     "ex": "",
+     "id": "piloto/3.11"
     },
     {
      "t": "esc",
@@ -428,7 +453,8 @@
      ],
      "c": 0,
      "ex": "Parlez termina em som de ê.",
-     "a": "e13"
+     "a": "e13",
+     "id": "piloto/3.12"
     }
    ]
   },
@@ -441,25 +467,29 @@
      "t": "rep",
      "f": "Nous parlons français.",
      "p": "Nós falamos francês.",
-     "a": "s1"
+     "a": "s1",
+     "id": "piloto/4.0"
     },
     {
      "t": "rep",
      "f": "Je ne bois pas de café.",
      "p": "Eu não bebo café.",
-     "a": "s2"
+     "a": "s2",
+     "id": "piloto/4.1"
     },
     {
      "t": "rep",
      "f": "Hier, je suis allé au marché.",
      "p": "Ontem eu fui à feira.",
-     "a": "s3"
+     "a": "s3",
+     "id": "piloto/4.2"
     },
     {
      "t": "rep",
      "f": "J'aime beaucoup ce restaurant.",
      "p": "Gosto muito deste restaurante.",
-     "a": "s4"
+     "a": "s4",
+     "id": "piloto/4.3"
     },
     {
      "t": "resp",
@@ -467,7 +497,8 @@
      "p": "Onde você mora?",
      "m": "J'habite à…",
      "re": "habite",
-     "a": "s5"
+     "a": "s5",
+     "id": "piloto/4.4"
     },
     {
      "t": "resp",
@@ -475,9 +506,41 @@
      "p": "O que você não come?",
      "m": "Je ne mange pas de…",
      "re": "mange pas d",
-     "a": "s6"
+     "a": "s6",
+     "id": "piloto/4.5"
+    }
+   ]
+  },
+  {
+   "tipo": "producao",
+   "nome": "Sua vez",
+   "itens": [
+    {
+     "t": "aberta",
+     "q": "Escreva duas frases sobre sua rotina: uma coisa que você faz e uma que não faz.",
+     "m": "Je travaille beaucoup. Je ne mange pas de viande.",
+     "crit": [
+      {
+       "n": "Disse o que faz",
+       "re": [
+        "\\bje \\w+e\\b",
+        "j'\\w+"
+       ]
+      },
+      {
+       "n": "Usou a negação",
+       "re": [
+        "ne? .*pas",
+        "n'.*pas"
+       ]
+      }
+     ],
+     "pista": "Negue com ne… pas.",
+     "id": "piloto/5.0"
     }
    ]
   }
- ]
+ ],
+ "versao": 1,
+ "objetivo": "falar da sua rotina com verbos em -er"
 }

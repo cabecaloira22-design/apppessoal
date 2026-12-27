@@ -18,7 +18,8 @@
      ],
      "c": 1,
      "ex": "Com nous, a terminação é -ons.",
-     "a": "a1"
+     "a": "a1",
+     "id": "a1-02/0.0"
     },
     {
      "t": "txt",
@@ -28,7 +29,8 @@
       "de"
      ],
      "ex": "Depois de pas, du vira de.",
-     "a": "a2"
+     "a": "a2",
+     "id": "a1-02/0.1"
     },
     {
      "t": "mc",
@@ -41,7 +43,8 @@
      ],
      "c": 2,
      "ex": "Com tu, a terminação é -es.",
-     "a": "a3"
+     "a": "a3",
+     "id": "a1-02/0.2"
     }
    ]
   },
@@ -116,7 +119,8 @@
       "Garçom"
      ],
      "c": 2,
-     "ex": "Ele diz: je suis étudiant."
+     "ex": "Ele diz: je suis étudiant.",
+     "id": "a1-02/1.0"
     },
     {
      "t": "mc",
@@ -128,7 +132,8 @@
       "De Portugal"
      ],
      "c": 1,
-     "ex": "Ela diz: ma mère est brésilienne."
+     "ex": "Ela diz: ma mère est brésilienne.",
+     "id": "a1-02/1.1"
     },
     {
      "t": "mc",
@@ -140,7 +145,8 @@
       "20"
      ],
      "c": 0,
-     "ex": "Ela diz: j'ai vingt-trois ans."
+     "ex": "Ela diz: j'ai vingt-trois ans.",
+     "id": "a1-02/1.2"
     }
    ]
   },
@@ -233,7 +239,8 @@
      "s": "anchantê",
      "e": "Enchanté, je suis Marc.",
      "o": "Uma mulher escreve enchantée. O som é igual.",
-     "a": "a25"
+     "a": "a25",
+     "id": "a1-02/v1"
     },
     {
      "f": "avoir faim",
@@ -241,7 +248,8 @@
      "s": "avuar fã",
      "e": "J'ai faim, on mange ?",
      "o": "Sempre com avoir, nunca com être.",
-     "a": "a26"
+     "a": "a26",
+     "id": "a1-02/v2"
     },
     {
      "f": "avoir soif",
@@ -249,7 +257,8 @@
      "s": "avuar suáf",
      "e": "Tu as soif ?",
      "o": "Também com avoir.",
-     "a": "a27"
+     "a": "a27",
+     "id": "a1-02/v3"
     },
     {
      "f": "nouveau",
@@ -257,7 +266,8 @@
      "s": "nuvô",
      "e": "C'est le nouveau médecin.",
      "o": "O feminino é nouvelle.",
-     "a": "a28"
+     "a": "a28",
+     "id": "a1-02/v4"
     },
     {
      "f": "la mère",
@@ -265,7 +275,8 @@
      "s": "la mér",
      "e": "Ma mère est brésilienne.",
      "o": "O pai é le père.",
-     "a": "a29"
+     "a": "a29",
+     "id": "a1-02/v5"
     },
     {
      "f": "brésilien",
@@ -273,7 +284,8 @@
      "s": "brêziliã",
      "e": "Je suis brésilien.",
      "o": "O feminino é brésilienne, e o n final soa.",
-     "a": "a30"
+     "a": "a30",
+     "id": "a1-02/v6"
     },
     {
      "f": "mais",
@@ -281,7 +293,8 @@
      "s": "mé",
      "e": "Il est belge, mais il habite ici.",
      "o": "Não confunda com plus, que é o nosso mais.",
-     "a": "a31"
+     "a": "a31",
+     "id": "a1-02/v7"
     }
    ]
   },
@@ -314,7 +327,8 @@
        "mas"
       ]
      ],
-     "ex": ""
+     "ex": "",
+     "id": "a1-02/3.0"
     },
     {
      "t": "mc",
@@ -327,7 +341,8 @@
      ],
      "c": 2,
      "ex": "Profissão e estado pedem être: je suis.",
-     "a": "a32"
+     "a": "a32",
+     "id": "a1-02/3.1"
     },
     {
      "t": "mc",
@@ -340,7 +355,8 @@
      ],
      "c": 0,
      "ex": "Idade é com avoir: em francês você tem os anos.",
-     "a": "a33"
+     "a": "a33",
+     "id": "a1-02/3.2"
     },
     {
      "t": "mc",
@@ -353,7 +369,8 @@
      ],
      "c": 1,
      "ex": "Être com nous: nous sommes.",
-     "a": "a34"
+     "a": "a34",
+     "id": "a1-02/3.3"
     },
     {
      "t": "txt",
@@ -363,7 +380,8 @@
       "avez"
      ],
      "ex": "Avoir com vous: vous avez.",
-     "a": "a35"
+     "a": "a35",
+     "id": "a1-02/3.4"
     },
     {
      "t": "txt",
@@ -373,7 +391,8 @@
       "sont"
      ],
      "ex": "Être com elles: elles sont.",
-     "a": "a36"
+     "a": "a36",
+     "id": "a1-02/3.5"
     },
     {
      "t": "txt",
@@ -383,7 +402,8 @@
       "es"
      ],
      "ex": "Être com tu: tu es.",
-     "a": "a37"
+     "a": "a37",
+     "id": "a1-02/3.6"
     },
     {
      "t": "esc",
@@ -396,7 +416,8 @@
      ],
      "c": 1,
      "ex": "A ligação faz ils ont soar com z.",
-     "a": "a38"
+     "a": "a38",
+     "id": "a1-02/3.7"
     },
     {
      "t": "ord",
@@ -412,7 +433,8 @@
       "ma mère n'est pas française"
      ],
      "ex": "Ne vira n' antes de vogal: n'est pas.",
-     "a": "a39"
+     "a": "a39",
+     "id": "a1-02/3.8"
     },
     {
      "t": "ord",
@@ -426,7 +448,8 @@
       "j'ai très soif"
      ],
      "ex": "Avoir soif, e très vem antes de soif.",
-     "a": "a40"
+     "a": "a40",
+     "id": "a1-02/3.9"
     },
     {
      "t": "dit",
@@ -435,7 +458,8 @@
       "je suis brésilien"
      ],
      "ex": "Je suis brésilien. Com o s de suis mudo.",
-     "a": "a41"
+     "a": "a41",
+     "id": "a1-02/3.10"
     },
     {
      "t": "dit",
@@ -444,7 +468,8 @@
       "nous avons faim"
      ],
      "ex": "Nous avons faim. O s de nous liga com avons e soa z.",
-     "a": "a42"
+     "a": "a42",
+     "id": "a1-02/3.11"
     }
    ]
   },
@@ -457,25 +482,29 @@
      "t": "rep",
      "f": "Je suis brésilien.",
      "p": "Eu sou brasileiro.",
-     "a": "a43"
+     "a": "a43",
+     "id": "a1-02/4.0"
     },
     {
      "t": "rep",
      "f": "J'ai très faim.",
      "p": "Estou com muita fome.",
-     "a": "a44"
+     "a": "a44",
+     "id": "a1-02/4.1"
     },
     {
      "t": "rep",
      "f": "Nous sommes étudiants.",
      "p": "Nós somos estudantes.",
-     "a": "a45"
+     "a": "a45",
+     "id": "a1-02/4.2"
     },
     {
      "t": "rep",
      "f": "Ma mère est brésilienne.",
      "p": "Minha mãe é brasileira.",
-     "a": "a46"
+     "a": "a46",
+     "id": "a1-02/4.3"
     },
     {
      "t": "resp",
@@ -483,9 +512,40 @@
      "p": "Quantos anos você tem?",
      "m": "J'ai… ans",
      "re": "j'ai",
-     "a": "a47"
+     "a": "a47",
+     "id": "a1-02/4.4"
+    }
+   ]
+  },
+  {
+   "tipo": "producao",
+   "nome": "Sua vez",
+   "itens": [
+    {
+     "t": "aberta",
+     "q": "Apresente-se em duas frases: nome e nacionalidade ou profissão.",
+     "m": "Je m'appelle Léo. Je suis étudiant.",
+     "crit": [
+      {
+       "n": "Disse o nome",
+       "re": [
+        "je m'appelle \\w+",
+        "c'est \\w+"
+       ]
+      },
+      {
+       "n": "Usou être",
+       "re": [
+        "je suis"
+       ]
+      }
+     ],
+     "pista": "Profissão vem sem artigo.",
+     "id": "a1-02/5.0"
     }
    ]
   }
- ]
+ ],
+ "versao": 1,
+ "objetivo": "se apresentar com être e avoir"
 }

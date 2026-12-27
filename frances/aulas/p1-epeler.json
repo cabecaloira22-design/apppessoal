@@ -1,0 +1,357 @@
+{
+ "id": "p1-epeler",
+ "versao": 1,
+ "titulo": "Ça s'écrit comment ?",
+ "subtitulo": "Soletrar nome e e-mail",
+ "objetivo": "soletrar seu nome e anotar o de outra pessoa",
+ "blocos": [
+  {
+   "tipo": "exercicios",
+   "nome": "Relembrar",
+   "itens": [
+    {
+     "t": "mc",
+     "q": "Bonjour, je ___ Marc.",
+     "op": [
+      "m'appelle",
+      "appelle",
+      "c'est",
+      "suis appelle"
+     ],
+     "c": 0,
+     "ex": "Je m'appelle é uma peça só.",
+     "a": "a28",
+     "id": "p1-epeler/0.0"
+    }
+   ]
+  },
+  {
+   "tipo": "listening",
+   "nome": "Escuta",
+   "intro": "Paul faz uma reserva por telefone, e a recepcionista pede o sobrenome.",
+   "falas": [
+    {
+     "q": "Recepção",
+     "f": "Votre nom, s'il vous plaît ?",
+     "p": "Seu sobrenome, por favor?",
+     "a": "a1"
+    },
+    {
+     "q": "Paul",
+     "f": "Morel.",
+     "p": "Morel.",
+     "a": "a2"
+    },
+    {
+     "q": "Recepção",
+     "f": "Ça s'écrit comment ?",
+     "p": "Como se escreve?",
+     "a": "a3"
+    },
+    {
+     "q": "Paul",
+     "f": "M, O, R, E, L.",
+     "p": "M, O, R, E, L.",
+     "a": "a4"
+    },
+    {
+     "q": "Recepção",
+     "f": "Avec deux L ?",
+     "p": "Com dois L?",
+     "a": "a5"
+    },
+    {
+     "q": "Paul",
+     "f": "Non, avec un seul L.",
+     "p": "Não, com um L só.",
+     "a": "a6"
+    },
+    {
+     "q": "Recepção",
+     "f": "Merci, monsieur Morel.",
+     "p": "Obrigada, senhor Morel.",
+     "a": "a7"
+    }
+   ],
+   "itens": [
+    {
+     "t": "mc",
+     "q": "O que a recepcionista pede primeiro?",
+     "op": [
+      "O sobrenome",
+      "O telefone",
+      "O e-mail",
+      "A idade"
+     ],
+     "c": 0,
+     "ex": "Votre nom é o sobrenome. O primeiro nome é le prénom.",
+     "id": "p1-epeler/1.0"
+    },
+    {
+     "t": "mc",
+     "q": "Quantos L tem o nome dele?",
+     "op": [
+      "Nenhum",
+      "Um",
+      "Dois",
+      "Três"
+     ],
+     "c": 1,
+     "ex": "Ele diz: avec un seul L.",
+     "id": "p1-epeler/1.1"
+    }
+   ]
+  },
+  {
+   "tipo": "licao",
+   "nome": "Descoberta",
+   "titulo": "O alfabeto que engana brasileiro",
+   "texto": [
+    "A maioria das letras soa parecida com o português. O perigo está em poucas: E, G, J, H, U, W e Y.",
+    "G se diz jê e J se diz ji, ao contrário do que o ouvido brasileiro espera.",
+    "Letra dobrada se anuncia com deux: deux L, deux N."
+   ],
+   "tabelas": [
+    {
+     "n": "Letras traiçoeiras",
+     "l": [
+      [
+       "e de lábios redondos:",
+       "E",
+       "a8"
+      ],
+      [
+       "jê:",
+       "G",
+       "a9"
+      ],
+      [
+       "ji:",
+       "J",
+       "a10"
+      ],
+      [
+       "ache:",
+       "H",
+       "a11"
+      ],
+      [
+       "i com boca de u:",
+       "U",
+       "a12"
+      ],
+      [
+       "dublevê:",
+       "W",
+       "a13"
+      ],
+      [
+       "igrék:",
+       "Y",
+       "a14"
+      ]
+     ]
+    }
+   ],
+   "nota": "Acentos também se soletram: é é e accent aigu, è é e accent grave, ê é e accent circonflexe e ç é c cédille.",
+   "vocab": [
+    {
+     "f": "le nom",
+     "p": "o sobrenome",
+     "s": "le nom",
+     "e": "Votre nom, s'il vous plaît ?",
+     "o": "Falso amigo: nome próprio é le prénom.",
+     "a": "a15",
+     "id": "p1-epeler/v1"
+    },
+    {
+     "f": "le prénom",
+     "p": "o primeiro nome",
+     "s": "le prenom",
+     "e": "Mon prénom est Ana.",
+     "o": "Formulários pedem nom e prénom.",
+     "a": "a16",
+     "id": "p1-epeler/v2"
+    },
+    {
+     "f": "ça s'écrit comment ?",
+     "p": "como se escreve?",
+     "s": "sa sêcri comã",
+     "e": "Morel, ça s'écrit comment ?",
+     "o": "Pergunta que salva qualquer ligação.",
+     "a": "a17",
+     "id": "p1-epeler/v3"
+    },
+    {
+     "f": "épeler",
+     "p": "soletrar",
+     "s": "epelê",
+     "e": "Vous pouvez épeler ?",
+     "o": "Muito comum em atendimento.",
+     "a": "a18",
+     "id": "p1-epeler/v4"
+    },
+    {
+     "f": "arobase",
+     "p": "arroba",
+     "s": "arobaz",
+     "e": "Paul arobase exemple point fr.",
+     "o": "Ponto em e-mail é point.",
+     "a": "a19",
+     "id": "p1-epeler/v5"
+    }
+   ]
+  },
+  {
+   "tipo": "exercicios",
+   "nome": "Prática",
+   "itens": [
+    {
+     "t": "par",
+     "q": "Ligue cada palavra ao significado.",
+     "p": [
+      [
+       "le nom",
+       "o sobrenome"
+      ],
+      [
+       "le prénom",
+       "o primeiro nome"
+      ],
+      [
+       "épeler",
+       "soletrar"
+      ],
+      [
+       "arobase",
+       "arroba"
+      ]
+     ],
+     "ex": "",
+     "id": "p1-epeler/3.0"
+    },
+    {
+     "t": "esc",
+     "q": "Qual frase você ouviu?",
+     "op": [
+      "G, J, A.",
+      "J, G, A.",
+      "J, I, A.",
+      "G, I, A."
+     ],
+     "c": 0,
+     "ex": "G é jê e J é ji.",
+     "a": "a20",
+     "id": "p1-epeler/3.1"
+    },
+    {
+     "t": "esc",
+     "q": "Qual frase você ouviu?",
+     "op": [
+      "Avec deux N.",
+      "Avec un N.",
+      "Avec deux M.",
+      "Avec un M."
+     ],
+     "c": 0,
+     "ex": "Deux anuncia a letra dobrada.",
+     "a": "a21",
+     "id": "p1-epeler/3.2"
+    },
+    {
+     "t": "mc",
+     "q": "Votre ___ ? Ana. Et votre nom ? Souza.",
+     "op": [
+      "nom",
+      "prénom",
+      "point",
+      "arobase"
+     ],
+     "c": 1,
+     "ex": "Ana é o primeiro nome: prénom.",
+     "a": "a22",
+     "id": "p1-epeler/3.3"
+    },
+    {
+     "t": "txt",
+     "q": "Ça s'écrit ___ ?",
+     "d": "uma palavra",
+     "r": [
+      "comment"
+     ],
+     "ex": "Comment é como.",
+     "a": "a23",
+     "id": "p1-epeler/3.4"
+    },
+    {
+     "t": "ord",
+     "q": "Você pode soletrar, por favor?",
+     "w": [
+      "épeler",
+      "vous",
+      "s'il vous plaît",
+      "pouvez"
+     ],
+     "r": [
+      "vous pouvez épeler s'il vous plaît"
+     ],
+     "ex": "Vous pouvez abre qualquer pedido educado.",
+     "a": "a24",
+     "id": "p1-epeler/3.5"
+    },
+    {
+     "t": "dit",
+     "q": "Ouça e escreva a frase.",
+     "r": [
+      "votre nom s'il vous plaît"
+     ],
+     "ex": "Votre nom, s'il vous plaît. O t final de plaît não soa.",
+     "a": "a25",
+     "id": "p1-epeler/3.6"
+    }
+   ]
+  },
+  {
+   "tipo": "fala",
+   "nome": "Fala",
+   "intro": "",
+   "itens": [
+    {
+     "t": "rep",
+     "f": "Ça s'écrit comment ?",
+     "p": "Como se escreve?",
+     "a": "a26",
+     "id": "p1-epeler/4.0"
+    },
+    {
+     "t": "rep",
+     "f": "Vous pouvez épeler ?",
+     "p": "O senhor pode soletrar?",
+     "a": "a27",
+     "id": "p1-epeler/4.1"
+    }
+   ]
+  },
+  {
+   "tipo": "producao",
+   "nome": "Sua vez",
+   "itens": [
+    {
+     "t": "aberta",
+     "q": "Escreva como você soletra seu sobrenome para a recepção, em francês. Pode ser inventado.",
+     "m": "Souza. S, O, U, Z, A.",
+     "crit": [
+      {
+       "n": "Escreveu as letras separadas",
+       "re": [
+        "\\b[a-z][ ,-]+[a-z][ ,-]+[a-z]\\b"
+       ]
+      }
+     ],
+     "pista": "Diga o nome e depois letra por letra. Para letra dobrada, use deux.",
+     "id": "p1-epeler/5.0"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,419 @@
+{
+ "id": "p2-nombres",
+ "versao": 1,
+ "titulo": "Quel âge ?",
+ "subtitulo": "Números de 0 a 69 e idade",
+ "objetivo": "entender e dizer números, idades e telefones",
+ "blocos": [
+  {
+   "tipo": "exercicios",
+   "nome": "Relembrar",
+   "itens": [
+    {
+     "t": "mc",
+     "q": "Vous pouvez ___ ?",
+     "op": [
+      "répétez",
+      "répéter",
+      "répète",
+      "répété"
+     ],
+     "c": 1,
+     "ex": "Depois de pouvez, infinitivo.",
+     "a": "a34",
+     "id": "p2-nombres/0.0"
+    }
+   ]
+  },
+  {
+   "tipo": "listening",
+   "nome": "Escuta",
+   "intro": "Na academia, a atendente faz o cadastro de Luc.",
+   "falas": [
+    {
+     "q": "Accueil",
+     "f": "Vous avez quel âge ?",
+     "p": "Quantos anos o senhor tem?",
+     "a": "a1"
+    },
+    {
+     "q": "Luc",
+     "f": "J'ai trente-quatre ans.",
+     "p": "Tenho trinta e quatro.",
+     "a": "a2"
+    },
+    {
+     "q": "Accueil",
+     "f": "Et votre numéro de téléphone ?",
+     "p": "E seu telefone?",
+     "a": "a3"
+    },
+    {
+     "q": "Luc",
+     "f": "C'est le zéro six, douze, vingt-cinq, quarante, seize.",
+     "p": "É 06 12 25 40 16.",
+     "a": "a4"
+    },
+    {
+     "q": "Accueil",
+     "f": "Quarante et soixante ?",
+     "p": "Quarenta e sessenta?",
+     "a": "a5"
+    },
+    {
+     "q": "Luc",
+     "f": "Non, quarante et seize.",
+     "p": "Não, quarenta e dezesseis.",
+     "a": "a6"
+    },
+    {
+     "q": "Accueil",
+     "f": "C'est noté. Merci !",
+     "p": "Anotado. Obrigada!",
+     "a": "a7"
+    }
+   ],
+   "itens": [
+    {
+     "t": "mc",
+     "q": "Qual é a idade de Luc?",
+     "op": [
+      "24",
+      "34",
+      "44",
+      "14"
+     ],
+     "c": 1,
+     "ex": "Trente-quatre: 34.",
+     "id": "p2-nombres/1.0"
+    },
+    {
+     "t": "mc",
+     "q": "Como termina o telefone dele?",
+     "op": [
+      "40 60",
+      "40 16",
+      "14 16",
+      "40 06"
+     ],
+     "c": 1,
+     "com": [
+      "Foi a dúvida da atendente. Ele corrige: quarante et seize.",
+      "Isso. Seize é 16.",
+      "14 seria quatorze.",
+      "6 seria six, com i."
+     ],
+     "ex": "Seize é 16, e soixante é 60.",
+     "id": "p2-nombres/1.1"
+    }
+   ]
+  },
+  {
+   "tipo": "licao",
+   "nome": "Descoberta",
+   "titulo": "Números e idade",
+   "texto": [
+    "De 0 a 16, cada número tem nome próprio. De 17 a 19, o francês soma: dix-sept, dix-huit, dix-neuf.",
+    "Nas dezenas, use hífen: vingt-deux. Só o 1 leva et: vingt et un, trente et un.",
+    "A idade usa avoir, e a palavra ans é obrigatória: j'ai trente ans. Telefones são lidos de dois em dois."
+   ],
+   "tabelas": [
+    {
+     "n": "De 11 a 16",
+     "l": [
+      [
+       "11:",
+       "onze",
+       "a8"
+      ],
+      [
+       "12:",
+       "douze",
+       "a9"
+      ],
+      [
+       "13:",
+       "treize",
+       "a10"
+      ],
+      [
+       "14:",
+       "quatorze",
+       "a11"
+      ],
+      [
+       "15:",
+       "quinze",
+       "a12"
+      ],
+      [
+       "16:",
+       "seize",
+       "a13"
+      ]
+     ]
+    },
+    {
+     "n": "Dezenas",
+     "l": [
+      [
+       "20:",
+       "vingt",
+       "a14"
+      ],
+      [
+       "30:",
+       "trente",
+       "a15"
+      ],
+      [
+       "40:",
+       "quarante",
+       "a16"
+      ],
+      [
+       "50:",
+       "cinquante",
+       "a17"
+      ],
+      [
+       "60:",
+       "soixante",
+       "a18"
+      ]
+     ]
+    }
+   ],
+   "nota": "Treize e trente confundem o ouvido. Treize termina em z, e trente termina em t.",
+   "vocab": [
+    {
+     "f": "quel âge",
+     "p": "que idade",
+     "s": "quelaj",
+     "e": "Tu as quel âge ?",
+     "o": "As duas palavras se juntam na fala.",
+     "a": "a19",
+     "id": "p2-nombres/v1"
+    },
+    {
+     "f": "trente",
+     "p": "trinta",
+     "s": "trante",
+     "e": "J'ai trente ans.",
+     "o": "O t final soa, e liga com ans.",
+     "a": "a20",
+     "id": "p2-nombres/v2"
+    },
+    {
+     "f": "seize",
+     "p": "dezesseis",
+     "s": "séz",
+     "e": "Il a seize ans.",
+     "o": "Não confunda com six nem com soixante.",
+     "a": "a21",
+     "id": "p2-nombres/v3"
+    },
+    {
+     "f": "le numéro",
+     "p": "o número",
+     "s": "le numerô",
+     "e": "Quel est ton numéro ?",
+     "o": "Número de contar é le nombre.",
+     "a": "a22",
+     "id": "p2-nombres/v4"
+    },
+    {
+     "f": "c'est noté",
+     "p": "anotado",
+     "s": "sé notê",
+     "e": "C'est noté, merci.",
+     "o": "Fecha um atendimento.",
+     "a": "a23",
+     "id": "p2-nombres/v5"
+    }
+   ]
+  },
+  {
+   "tipo": "exercicios",
+   "nome": "Prática",
+   "itens": [
+    {
+     "t": "par",
+     "q": "Ligue cada palavra ao significado.",
+     "p": [
+      [
+       "douze",
+       "12"
+      ],
+      [
+       "treize",
+       "13"
+      ],
+      [
+       "seize",
+       "16"
+      ],
+      [
+       "quarante",
+       "40"
+      ],
+      [
+       "soixante",
+       "60"
+      ]
+     ],
+     "ex": "",
+     "id": "p2-nombres/3.0"
+    },
+    {
+     "t": "esc",
+     "q": "Qual frase você ouviu?",
+     "op": [
+      "J'ai treize ans.",
+      "J'ai trente ans.",
+      "J'ai seize ans.",
+      "J'ai soixante ans."
+     ],
+     "c": 1,
+     "ex": "Trente termina em t, que liga com ans.",
+     "a": "a24",
+     "id": "p2-nombres/3.1"
+    },
+    {
+     "t": "esc",
+     "q": "Qual frase você ouviu?",
+     "op": [
+      "Il a deux ans.",
+      "Il a douze ans.",
+      "Il a dix ans.",
+      "Il a onze ans."
+     ],
+     "c": 1,
+     "ex": "Douze termina em z.",
+     "a": "a25",
+     "id": "p2-nombres/3.2"
+    },
+    {
+     "t": "mc",
+     "q": "Elle ___ vingt ans.",
+     "op": [
+      "est",
+      "a",
+      "as",
+      "ai"
+     ],
+     "c": 1,
+     "ex": "Idade é com avoir: elle a.",
+     "a": "a26",
+     "id": "p2-nombres/3.3"
+    },
+    {
+     "t": "txt",
+     "q": "J'ai trente ___ un ans.",
+     "d": "uma palavra",
+     "r": [
+      "et"
+     ],
+     "ex": "Só o 1 leva et: trente et un.",
+     "a": "a27",
+     "id": "p2-nombres/3.4"
+    },
+    {
+     "t": "txt",
+     "q": "Escreva em palavras: 22 é vingt-___.",
+     "d": "uma palavra",
+     "r": [
+      "deux"
+     ],
+     "ex": "Vingt-deux, com hífen.",
+     "a": "a28",
+     "id": "p2-nombres/3.5"
+    },
+    {
+     "t": "ord",
+     "q": "Meu irmão tem quinze anos.",
+     "w": [
+      "frère",
+      "a",
+      "ans",
+      "mon",
+      "quinze"
+     ],
+     "r": [
+      "mon frère a quinze ans"
+     ],
+     "ex": "Avoir com ele: il a.",
+     "a": "a29",
+     "id": "p2-nombres/3.6"
+    },
+    {
+     "t": "dit",
+     "q": "Ouça e escreva a frase.",
+     "r": [
+      "j'ai quarante ans"
+     ],
+     "ex": "J'ai quarante ans. O t de quarante liga com ans.",
+     "a": "a30",
+     "id": "p2-nombres/3.7"
+    }
+   ]
+  },
+  {
+   "tipo": "fala",
+   "nome": "Fala",
+   "intro": "",
+   "itens": [
+    {
+     "t": "rep",
+     "f": "J'ai trente ans.",
+     "p": "Tenho trinta anos.",
+     "a": "a31",
+     "id": "p2-nombres/4.0"
+    },
+    {
+     "t": "rep",
+     "f": "Il a seize ans.",
+     "p": "Ele tem dezesseis anos.",
+     "a": "a32",
+     "id": "p2-nombres/4.1"
+    },
+    {
+     "t": "resp",
+     "f": "Vous avez quel âge ?",
+     "p": "Quantos anos o senhor tem?",
+     "m": "J'ai… ans",
+     "re": "j'ai",
+     "a": "a33",
+     "id": "p2-nombres/4.2"
+    }
+   ]
+  },
+  {
+   "tipo": "producao",
+   "nome": "Sua vez",
+   "itens": [
+    {
+     "t": "aberta",
+     "q": "Diga a idade de outra pessoa, real ou inventada, em uma frase.",
+     "m": "Ma sœur a vingt-huit ans.",
+     "crit": [
+      {
+       "n": "Usou avoir com a pessoa",
+       "re": [
+        "\\ba\\b.*\\bans\\b"
+       ]
+      },
+      {
+       "n": "Disse ans",
+       "re": [
+        "\\bans\\b"
+       ]
+      }
+     ],
+     "pista": "Pessoa + a + número + ans.",
+     "id": "p2-nombres/5.0"
+    }
+   ]
+  }
+ ]
+}

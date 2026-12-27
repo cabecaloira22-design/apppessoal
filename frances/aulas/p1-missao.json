@@ -1,0 +1,217 @@
+{
+ "id": "p1-missao",
+ "versao": 1,
+ "titulo": "Conhecer alguém",
+ "subtitulo": "Missão do bloco 1",
+ "objetivo": "ouvir uma apresentação, confirmar o nome e responder",
+ "missao": true,
+ "blocos": [
+  {
+   "tipo": "listening",
+   "nome": "Escuta",
+   "intro": "Numa festa, uma pessoa se apresenta para você.",
+   "falas": [
+    {
+     "q": "Nadia",
+     "f": "Salut ! Moi, c'est Nadia. Je suis une amie de Paul.",
+     "p": "Oi! Eu sou a Nadia. Sou amiga do Paul.",
+     "a": "a1"
+    },
+    {
+     "q": "Nadia",
+     "f": "J'habite à Lille, mais je travaille à Bruxelles.",
+     "p": "Moro em Lille, mas trabalho em Bruxelas.",
+     "a": "a2"
+    },
+    {
+     "q": "Nadia",
+     "f": "Et toi, tu t'appelles comment ? Tu habites où ?",
+     "p": "E você, como se chama? Onde mora?",
+     "a": "a3"
+    }
+   ],
+   "itens": [
+    {
+     "t": "mc",
+     "q": "Como ela se chama?",
+     "op": [
+      "Nadège",
+      "Nadia",
+      "Lydia",
+      "Maria"
+     ],
+     "c": 1,
+     "com": [
+      "Nadège termina em som de j. Ela disse Nadia.",
+      "Isso. Moi, c'est Nadia.",
+      "Parecido, mas o começo é na.",
+      "O começo é na, e não ma."
+     ],
+     "ex": "Moi, c'est Nadia.",
+     "id": "p1-missao/0.0"
+    },
+    {
+     "t": "mc",
+     "q": "Onde ela mora?",
+     "op": [
+      "Bruxelas",
+      "Paris",
+      "Lille",
+      "Lyon"
+     ],
+     "c": 2,
+     "com": [
+      "Em Bruxelas ela trabalha: je travaille à Bruxelles.",
+      "Paris não aparece no recado.",
+      "Isso. J'habite à Lille.",
+      "Lyon não aparece no recado."
+     ],
+     "ex": "J'habite é moro. Je travaille é trabalho.",
+     "id": "p1-missao/0.1"
+    },
+    {
+     "t": "mc",
+     "q": "O que ela quer saber?",
+     "op": [
+      "Seu nome e sua idade",
+      "Seu nome e onde você mora",
+      "Seu trabalho e sua idade",
+      "Se você conhece Paul"
+     ],
+     "c": 1,
+     "ex": "Tu t'appelles comment ? Tu habites où ?",
+     "id": "p1-missao/0.2"
+    }
+   ]
+  },
+  {
+   "tipo": "producao",
+   "nome": "Sua vez",
+   "itens": [
+    {
+     "t": "aberta",
+     "q": "Responda a Nadia: confirme o nome dela, diga o seu e onde você mora.",
+     "m": "Enchanté, Nadia. Moi, c'est Léo. J'habite à Belo Horizonte, au Brésil.",
+     "crit": [
+      {
+       "n": "Usou o nome dela",
+       "re": [
+        "nadia"
+       ]
+      },
+      {
+       "n": "Disse seu nome",
+       "re": [
+        "je m'appelle \\w+",
+        "moi,? c'est \\w+"
+       ]
+      },
+      {
+       "n": "Disse onde mora",
+       "re": [
+        "j'habite"
+       ]
+      }
+     ],
+     "pista": "Você pode começar com Enchanté, Nadia. Mulher escreve enchantée.",
+     "id": "p1-missao/1.0"
+    },
+    {
+     "t": "aberta",
+     "q": "A música está alta, e você não ouviu o nome da outra pessoa. O que você diz?",
+     "m": "Pardon, je n'ai pas compris. Tu peux répéter ?",
+     "crit": [
+      {
+       "n": "Pediu para repetir",
+       "re": [
+        "repeter",
+        "comment",
+        "pas compris"
+       ]
+      }
+     ],
+     "pista": "Entre amigos, vous pouvez vira tu peux.",
+     "id": "p1-missao/1.1"
+    }
+   ]
+  },
+  {
+   "tipo": "fala",
+   "nome": "Fala",
+   "itens": [
+    {
+     "t": "rep",
+     "f": "Enchanté, moi, c'est Léo.",
+     "p": "Prazer, eu sou o Léo.",
+     "a": "a4",
+     "id": "p1-missao/2.0"
+    },
+    {
+     "t": "resp",
+     "f": "Tu habites où ?",
+     "p": "Onde você mora?",
+     "m": "J'habite à…",
+     "re": "habite",
+     "a": "a5",
+     "id": "p1-missao/2.1"
+    }
+   ]
+  }
+ ],
+ "transferencia": {
+  "nome": "Outra apresentação",
+  "falas": [
+   {
+    "q": "Hugo",
+    "f": "Bonsoir, je m'appelle Hugo. J'habite à Nice, mais je suis suisse. Et vous ?",
+    "p": "Boa noite, me chamo Hugo. Moro em Nice, mas sou suíço. E o senhor?",
+    "a": "a6"
+   }
+  ],
+  "itens": [
+   {
+    "t": "mc",
+    "q": "De onde Hugo é?",
+    "op": [
+     "Da França",
+     "Da Suíça",
+     "Da Bélgica",
+     "Do Canadá"
+    ],
+    "c": 1,
+    "com": [
+     "Ele mora em Nice, na França, mas diz je suis suisse.",
+     "Isso. Je suis suisse.",
+     "Belga seria belge.",
+     "Canadense seria canadien."
+    ],
+    "ex": "Morar é j'habite. Ser é je suis.",
+    "id": "p1-missao/t1",
+    "k": "fr/apresentacao/escuta"
+   },
+   {
+    "t": "aberta",
+    "q": "Responda a Hugo com seu nome e sua origem.",
+    "m": "Bonsoir, je m'appelle Léo. Je suis brésilien.",
+    "crit": [
+     {
+      "n": "Disse o nome",
+      "re": [
+       "je m'appelle \\w+",
+       "c'est \\w+"
+      ]
+     },
+     {
+      "n": "Disse a origem",
+      "re": [
+       "bresilien",
+       "bresil"
+      ]
+     }
+    ],
+    "pista": "Je suis brésilien, ou brésilienne.",
+    "id": "p1-missao/t2"
+   }
+  ]
+ }
+}

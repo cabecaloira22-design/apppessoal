@@ -18,7 +18,8 @@
      ],
      "c": 1,
      "ex": "Antes de vogal: de l'eau.",
-     "a": "a1"
+     "a": "a1",
+     "id": "a1-04/0.0"
     },
     {
      "t": "txt",
@@ -28,7 +29,8 @@
       "de"
      ],
      "ex": "Negação: pas de.",
-     "a": "a2"
+     "a": "a2",
+     "id": "a1-04/0.1"
     },
     {
      "t": "txt",
@@ -38,7 +40,8 @@
       "êtes"
      ],
      "ex": "Être com vous: vous êtes.",
-     "a": "a3"
+     "a": "a3",
+     "id": "a1-04/0.2"
     }
    ]
   },
@@ -107,7 +110,8 @@
       "Às 8h30"
      ],
      "c": 3,
-     "ex": "Ele diz: à huit heures et demie."
+     "ex": "Ele diz: à huit heures et demie.",
+     "id": "a1-04/1.0"
     },
     {
      "t": "mc",
@@ -119,7 +123,8 @@
       "Viajar"
      ],
      "c": 1,
-     "ex": "Ela diz: rien de spécial."
+     "ex": "Ela diz: rien de spécial.",
+     "id": "a1-04/1.1"
     },
     {
      "t": "mc",
@@ -131,7 +136,8 @@
       "No metrô"
      ],
      "c": 2,
-     "ex": "Ela diz: devant le cinéma."
+     "ex": "Ela diz: devant le cinéma.",
+     "id": "a1-04/1.2"
     }
    ]
   },
@@ -209,7 +215,8 @@
      "s": "purcuá",
      "e": "Pourquoi tu ris ?",
      "o": "A resposta começa com parce que.",
-     "a": "a21"
+     "a": "a21",
+     "id": "a1-04/v1"
     },
     {
      "f": "où",
@@ -217,7 +224,8 @@
      "s": "u",
      "e": "Où est la gare ?",
      "o": "Com acento é onde. Sem acento, ou é o nosso ou.",
-     "a": "a22"
+     "a": "a22",
+     "id": "a1-04/v2"
     },
     {
      "f": "rien",
@@ -225,7 +233,8 @@
      "s": "riã",
      "e": "Je ne fais rien.",
      "o": "Substitui o pas na negação.",
-     "a": "a23"
+     "a": "a23",
+     "id": "a1-04/v3"
     },
     {
      "f": "commencer",
@@ -233,7 +242,8 @@
      "s": "comansê",
      "e": "Le film commence à midi.",
      "o": "Verbo regular em -er.",
-     "a": "a24"
+     "a": "a24",
+     "id": "a1-04/v4"
     },
     {
      "f": "devant",
@@ -241,7 +251,8 @@
      "s": "devan",
      "e": "Devant le cinéma.",
      "o": "O contrário é derrière.",
-     "a": "a25"
+     "a": "a25",
+     "id": "a1-04/v5"
     },
     {
      "f": "il y a",
@@ -249,7 +260,8 @@
      "s": "iliá",
      "e": "Il y a un bon film.",
      "o": "Na fala rápida vira iá.",
-     "a": "a26"
+     "a": "a26",
+     "id": "a1-04/v6"
     },
     {
      "f": "midi",
@@ -257,7 +269,8 @@
      "s": "midí",
      "e": "Je mange à midi.",
      "o": "Meia-noite é minuit.",
-     "a": "a27"
+     "a": "a27",
+     "id": "a1-04/v7"
     }
    ]
   },
@@ -290,7 +303,8 @@
        "meio-dia"
       ]
      ],
-     "ex": ""
+     "ex": "",
+     "id": "a1-04/3.0"
     },
     {
      "t": "mc",
@@ -303,7 +317,8 @@
      ],
      "c": 1,
      "ex": "A resposta é um lugar, então a pergunta é où.",
-     "a": "a28"
+     "a": "a28",
+     "id": "a1-04/3.1"
     },
     {
      "t": "mc",
@@ -316,7 +331,8 @@
      ],
      "c": 2,
      "ex": "A resposta é uma coisa: qu'est-ce que.",
-     "a": "a29"
+     "a": "a29",
+     "id": "a1-04/3.2"
     },
     {
      "t": "mc",
@@ -329,7 +345,8 @@
      ],
      "c": 1,
      "ex": "Acima de uma, heures fica no plural.",
-     "a": "a30"
+     "a": "a30",
+     "id": "a1-04/3.3"
     },
     {
      "t": "txt",
@@ -339,7 +356,8 @@
       "commence"
      ],
      "ex": "Il pede -e: le film commence.",
-     "a": "a31"
+     "a": "a31",
+     "id": "a1-04/3.4"
     },
     {
      "t": "txt",
@@ -349,7 +367,8 @@
       "demie"
      ],
      "ex": "Meia hora é et demie.",
-     "a": "a32"
+     "a": "a32",
+     "id": "a1-04/3.5"
     },
     {
      "t": "txt",
@@ -359,7 +378,8 @@
       "a"
      ],
      "ex": "Il y a é uma expressão fixa: há.",
-     "a": "a33"
+     "a": "a33",
+     "id": "a1-04/3.6"
     },
     {
      "t": "esc",
@@ -372,7 +392,8 @@
      ],
      "c": 1,
      "ex": "Dix e six rimam. Antes de heures, o x soa z.",
-     "a": "a34"
+     "a": "a34",
+     "id": "a1-04/3.7"
     },
     {
      "t": "ord",
@@ -389,7 +410,8 @@
       "qu'est-ce que tu fais ce soir"
      ],
      "ex": "Depois de qu'est-ce que, a ordem é normal.",
-     "a": "a35"
+     "a": "a35",
+     "id": "a1-04/3.8"
     },
     {
      "t": "ord",
@@ -405,7 +427,8 @@
       "je finis à sept heures"
      ],
      "ex": "A palavra heures não pode faltar.",
-     "a": "a36"
+     "a": "a36",
+     "id": "a1-04/3.9"
     },
     {
      "t": "dit",
@@ -414,7 +437,8 @@
       "il est huit heures"
      ],
      "ex": "Il est huit heures. O h de huit não se pronuncia.",
-     "a": "a37"
+     "a": "a37",
+     "id": "a1-04/3.10"
     },
     {
      "t": "dit",
@@ -423,7 +447,8 @@
       "où est la gare"
      ],
      "ex": "Où est la gare ? O acento em où separa onde de ou.",
-     "a": "a38"
+     "a": "a38",
+     "id": "a1-04/3.11"
     }
    ]
   },
@@ -436,25 +461,29 @@
      "t": "rep",
      "f": "Il est huit heures et demie.",
      "p": "São oito e meia.",
-     "a": "a39"
+     "a": "a39",
+     "id": "a1-04/4.0"
     },
     {
      "t": "rep",
      "f": "Qu'est-ce que tu fais ce soir ?",
      "p": "O que você vai fazer hoje à noite?",
-     "a": "a40"
+     "a": "a40",
+     "id": "a1-04/4.1"
     },
     {
      "t": "rep",
      "f": "Où est la gare ?",
      "p": "Onde fica a estação?",
-     "a": "a41"
+     "a": "a41",
+     "id": "a1-04/4.2"
     },
     {
      "t": "rep",
      "f": "Je finis à midi.",
      "p": "Eu termino ao meio-dia.",
-     "a": "a42"
+     "a": "a42",
+     "id": "a1-04/4.3"
     },
     {
      "t": "resp",
@@ -462,9 +491,43 @@
      "p": "Onde você mora?",
      "m": "J'habite à…",
      "re": "habite",
-     "a": "a43"
+     "a": "a43",
+     "id": "a1-04/4.4"
+    }
+   ]
+  },
+  {
+   "tipo": "producao",
+   "nome": "Sua vez",
+   "itens": [
+    {
+     "t": "aberta",
+     "q": "Convide alguém para o cinema e diga o horário.",
+     "m": "Tu veux venir au cinéma ? Le film commence à huit heures.",
+     "crit": [
+      {
+       "n": "Convidou",
+       "re": [
+        "tu veux",
+        "on va",
+        "vous voulez"
+       ]
+      },
+      {
+       "n": "Disse o horário",
+       "re": [
+        "\\d+h",
+        "heures?",
+        "midi"
+       ]
+      }
+     ],
+     "pista": "Tu veux venir… ?",
+     "id": "a1-04/5.0"
     }
    ]
   }
- ]
+ ],
+ "versao": 1,
+ "objetivo": "perguntar e dizer as horas"
 }

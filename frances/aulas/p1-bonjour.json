@@ -1,0 +1,300 @@
+{
+ "id": "p1-bonjour",
+ "versao": 1,
+ "titulo": "Bonjour !",
+ "subtitulo": "Cumprimentar e dizer seu nome",
+ "objetivo": "cumprimentar alguém e dizer seu nome",
+ "blocos": [
+  {
+   "tipo": "listening",
+   "nome": "Escuta",
+   "intro": "Uma pessoa fala com você pela primeira vez.",
+   "falas": [
+    {
+     "q": "Léa",
+     "f": "Bonjour, je m'appelle Léa. Et vous ?",
+     "p": "Bom dia, eu me chamo Léa. E o senhor, ou a senhora?",
+     "a": "a1"
+    }
+   ],
+   "itens": [
+    {
+     "t": "mc",
+     "q": "O que a pessoa está fazendo?",
+     "op": [
+      "Se apresentando",
+      "Se despedindo",
+      "Pedindo informações"
+     ],
+     "c": 0,
+     "com": [
+      "Isso. Ela diz o nome e devolve a pergunta.",
+      "Uma despedida teria au revoir. Aqui ela começa com bonjour.",
+      "Um pedido teria algo como où est. Aqui ela diz o próprio nome."
+     ],
+     "ex": "Je m'appelle Léa: eu me chamo Léa.",
+     "id": "p1-bonjour/0.0"
+    }
+   ]
+  },
+  {
+   "tipo": "licao",
+   "nome": "Descoberta",
+   "titulo": "Je m'appelle, em bloco",
+   "texto": [
+    "Guarde je m'appelle como uma peça inteira: me chamo. Não precisa desmontar agora.",
+    "Et vous ? devolve a pergunta com educação. Com amigos, use Et toi ?",
+    "Existe outro jeito, mais solto: Moi, c'est Ana. Os dois estão certos. Je m'appelle é mais neutro, e moi, c'est combina com conversa informal."
+   ],
+   "tabelas": [
+    {
+     "n": "Cumprimentos",
+     "l": [
+      [
+       "de dia:",
+       "bonjour",
+       "a2"
+      ],
+      [
+       "à noite:",
+       "bonsoir",
+       "a3"
+      ],
+      [
+       "entre amigos:",
+       "salut",
+       "a4"
+      ],
+      [
+       "para sair:",
+       "au revoir",
+       "a5"
+      ]
+     ]
+    }
+   ],
+   "nota": "Na França, entrar numa loja sem dizer bonjour soa mal-educado. Diga sempre, antes de pedir qualquer coisa.",
+   "vocab": [
+    {
+     "f": "bonjour",
+     "p": "bom dia, boa tarde, olá",
+     "s": "bonjur",
+     "e": "Bonjour, madame.",
+     "o": "Vale até o fim da tarde. Depois, bonsoir.",
+     "a": "a6",
+     "id": "p1-bonjour/v1"
+    },
+    {
+     "f": "je m'appelle",
+     "p": "eu me chamo",
+     "s": "je mapél",
+     "e": "Je m'appelle Léo.",
+     "o": "Os dois l soam como um só, e o e final some.",
+     "a": "a7",
+     "id": "p1-bonjour/v2"
+    },
+    {
+     "f": "et vous ?",
+     "p": "e o senhor, e a senhora?",
+     "s": "ê vu",
+     "e": "Je m'appelle Paul. Et vous ?",
+     "o": "O t de et nunca soa.",
+     "a": "a8",
+     "id": "p1-bonjour/v3"
+    },
+    {
+     "f": "au revoir",
+     "p": "tchau, até logo",
+     "s": "ô revuar",
+     "e": "Au revoir, à demain !",
+     "o": "Serve em qualquer situação.",
+     "a": "a9",
+     "id": "p1-bonjour/v4"
+    },
+    {
+     "f": "merci",
+     "p": "obrigado, obrigada",
+     "s": "merci",
+     "e": "Merci beaucoup.",
+     "o": "Não muda com quem fala.",
+     "a": "a10",
+     "id": "p1-bonjour/v5"
+    }
+   ]
+  },
+  {
+   "tipo": "exercicios",
+   "nome": "Prática",
+   "itens": [
+    {
+     "t": "par",
+     "q": "Ligue cada palavra ao significado.",
+     "p": [
+      [
+       "bonjour",
+       "olá"
+      ],
+      [
+       "bonsoir",
+       "boa noite"
+      ],
+      [
+       "salut",
+       "oi"
+      ],
+      [
+       "au revoir",
+       "tchau"
+      ],
+      [
+       "merci",
+       "obrigado"
+      ]
+     ],
+     "ex": "",
+     "id": "p1-bonjour/2.0"
+    },
+    {
+     "t": "mc",
+     "q": "Bonjour, je ___ Paul.",
+     "op": [
+      "m'appelle",
+      "suis appelle",
+      "appelle",
+      "c'est"
+     ],
+     "c": 0,
+     "ex": "Je m'appelle é uma peça só.",
+     "a": "a11",
+     "id": "p1-bonjour/2.1"
+    },
+    {
+     "t": "mc",
+     "q": "Salut ! Moi, ___ Léa.",
+     "op": [
+      "je",
+      "c'est",
+      "est",
+      "m'appelle"
+     ],
+     "c": 1,
+     "ex": "Moi, c'est Léa é a versão informal.",
+     "a": "a12",
+     "id": "p1-bonjour/2.2"
+    },
+    {
+     "t": "txt",
+     "q": "Je m'appelle Marc. Et ___ ? (formal)",
+     "d": "uma palavra",
+     "r": [
+      "vous"
+     ],
+     "ex": "Com quem você não conhece, use vous.",
+     "a": "a13",
+     "id": "p1-bonjour/2.3"
+    },
+    {
+     "t": "esc",
+     "q": "Qual frase você ouviu?",
+     "op": [
+      "Bonsoir, madame.",
+      "Bonjour, madame.",
+      "Au revoir, madame.",
+      "Merci, madame."
+     ],
+     "c": 0,
+     "ex": "Bonsoir é boa noite, na chegada.",
+     "a": "a14",
+     "id": "p1-bonjour/2.4"
+    },
+    {
+     "t": "ord",
+     "q": "Olá, eu me chamo Ana.",
+     "w": [
+      "m'appelle",
+      "bonjour",
+      "Ana",
+      "je"
+     ],
+     "r": [
+      "bonjour je m'appelle Ana"
+     ],
+     "ex": "Primeiro o bonjour, depois o nome.",
+     "a": "a15",
+     "id": "p1-bonjour/2.5"
+    },
+    {
+     "t": "dit",
+     "q": "Ouça e escreva a frase.",
+     "r": [
+      "au revoir"
+     ],
+     "ex": "Au revoir. Au tem som de ô.",
+     "a": "a16",
+     "id": "p1-bonjour/2.6"
+    }
+   ]
+  },
+  {
+   "tipo": "fala",
+   "nome": "Fala",
+   "intro": "",
+   "itens": [
+    {
+     "t": "rep",
+     "f": "Bonjour, je m'appelle Léo.",
+     "p": "Olá, eu me chamo Léo.",
+     "a": "a17",
+     "id": "p1-bonjour/3.0"
+    },
+    {
+     "t": "rep",
+     "f": "Et vous ?",
+     "p": "E o senhor?",
+     "a": "a18",
+     "id": "p1-bonjour/3.1"
+    },
+    {
+     "t": "resp",
+     "f": "Comment vous vous appelez ?",
+     "p": "Como o senhor se chama?",
+     "m": "Je m'appelle…",
+     "re": "appelle",
+     "a": "a19",
+     "id": "p1-bonjour/3.2"
+    }
+   ]
+  },
+  {
+   "tipo": "producao",
+   "nome": "Sua vez",
+   "itens": [
+    {
+     "t": "aberta",
+     "q": "Outra pessoa pergunta: Bonjour ! Comment vous vous appelez ? Responda sem olhar o modelo. Pode usar um nome inventado.",
+     "m": "Bonjour, je m'appelle Ana.",
+     "crit": [
+      {
+       "n": "Cumprimentou",
+       "re": [
+        "bonjour",
+        "bonsoir",
+        "salut"
+       ]
+      },
+      {
+       "n": "Disse o nome",
+       "re": [
+        "je m'appelle \\w+",
+        "c'est \\w+",
+        "je suis \\w+"
+       ]
+      }
+     ],
+     "pista": "Comece com bonjour e use je m'appelle.",
+     "id": "p1-bonjour/4.0"
+    }
+   ]
+  }
+ ]
+}

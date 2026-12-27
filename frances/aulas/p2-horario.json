@@ -1,0 +1,385 @@
+{
+ "id": "p2-horario",
+ "versao": 1,
+ "titulo": "Mudança de horário",
+ "subtitulo": "Missão do bloco 2",
+ "objetivo": "entender um recado e confirmar o novo horário",
+ "missao": true,
+ "pre": [
+  "dias da semana",
+  "et quart e moins le quart"
+ ],
+ "blocos": [
+  {
+   "tipo": "listening",
+   "nome": "Recado de voz",
+   "intro": "Uma amiga deixou um recado sobre o encontro de vocês.",
+   "falas": [
+    {
+     "q": "Amiga",
+     "f": "Salut ! Pour vendredi après-midi, on avait dit trois heures et quart.",
+     "p": "Oi! Para sexta à tarde, a gente tinha combinado às três e quinze.",
+     "a": "a1"
+    },
+    {
+     "q": "Amiga",
+     "f": "Finalement, on peut se retrouver à trois heures moins le quart, devant la gare ?",
+     "p": "Será que a gente pode se encontrar às duas e quarenta e cinco, em frente à estação?",
+     "a": "a2"
+    },
+    {
+     "q": "Amiga",
+     "f": "Dis-moi si ça te va.",
+     "p": "Me avisa se está bom para você.",
+     "a": "a3"
+    }
+   ],
+   "itens": [
+    {
+     "t": "mc",
+     "q": "O que ela quer?",
+     "op": [
+      "Cancelar",
+      "Propor outro horário",
+      "Perguntar o caminho"
+     ],
+     "c": 1,
+     "com": [
+      "Ela não cancela: mantém o encontro e pergunta se ça te va.",
+      "Isso. Ela propõe e pede confirmação.",
+      "Ela cita a estação como ponto de encontro, sem perguntar o caminho."
+     ],
+     "ex": "Finalement avisa que o plano mudou.",
+     "id": "p2-horario/sentido",
+     "k": "fr/mudanca-de-plano/escuta"
+    },
+    {
+     "t": "mc",
+     "q": "Qual é o novo horário proposto?",
+     "op": [
+      "15h15",
+      "14h45",
+      "15h45",
+      "14h15"
+     ],
+     "c": 1,
+     "com": [
+      "Você identificou o horário combinado antes. Na nova proposta, moins le quart significa que faltam quinze minutos para as três. São 14h45.",
+      "Isso. Três horas menos quinze minutos.",
+      "15h45 seria quatre heures moins le quart. Aqui a hora de referência é trois.",
+      "14h15 seria deux heures et quart. Moins le quart tira quinze minutos da hora dita."
+     ],
+     "ex": "Trois heures moins le quart são 14h45.",
+     "id": "p2-horario/novo",
+     "k": "fr/moins-le-quart/escuta",
+     "pista": "Procure a parte depois de finalement. Moins é menos."
+    },
+    {
+     "t": "mc",
+     "q": "Que horário vocês tinham combinado antes?",
+     "op": [
+      "14h45",
+      "15h15",
+      "15h45",
+      "14h15"
+     ],
+     "c": 1,
+     "com": [
+      "Esse é o novo horário. O antigo vem depois de on avait dit.",
+      "Isso. On avait dit marca o que valia antes.",
+      "15h45 não aparece no recado.",
+      "14h15 não aparece no recado."
+     ],
+     "ex": "On avait dit trois heures et quart: tínhamos dito 15h15.",
+     "id": "p2-horario/antigo",
+     "guiadaSe": "p2-horario/novo",
+     "pista": "Procure on avait dit."
+    },
+    {
+     "t": "txt",
+     "q": "Onde ela propõe o encontro? Responda em português ou francês.",
+     "d": "",
+     "r": [
+      "em frente à estação",
+      "na frente da estação",
+      "em frente a estação",
+      "devant la gare",
+      "na estação"
+     ],
+     "ex": "Devant la gare: em frente à estação.",
+     "id": "p2-horario/lugar",
+     "pista": "Procure devant."
+    }
+   ]
+  },
+  {
+   "tipo": "licao",
+   "nome": "Descoberta",
+   "titulo": "Et quart e moins le quart",
+   "relogio": true,
+   "texto": [
+    "Et quart soma quinze minutos à hora dita. Moins le quart tira quinze minutos dela.",
+    "Por isso, em moins le quart, a hora que você ouve ainda não chegou: trois heures moins le quart são 14h45."
+   ],
+   "tabelas": [
+    {
+     "n": "Compare",
+     "l": [
+      [
+       "14h45:",
+       "trois heures moins le quart",
+       "a4"
+      ],
+      [
+       "15h15:",
+       "trois heures et quart",
+       "a5"
+      ]
+     ]
+    }
+   ],
+   "nota": "Em trens e aeroportos, o horário vem em 24 horas e com minutos: quatorze heures quarante-cinq.",
+   "vocab": [
+    {
+     "f": "se retrouver",
+     "p": "se encontrar",
+     "s": "se retruvê",
+     "e": "On se retrouve à midi.",
+     "o": "Encontro combinado. Rencontrer é conhecer ou cruzar com alguém.",
+     "a": "a6",
+     "id": "p2-horario/v1"
+    },
+    {
+     "f": "finalement",
+     "p": "no fim das contas",
+     "s": "finalmã",
+     "e": "Finalement, je viens.",
+     "o": "Costuma anunciar mudança de plano.",
+     "a": "a7",
+     "id": "p2-horario/v2"
+    },
+    {
+     "f": "ça me va",
+     "p": "está bom para mim",
+     "s": "sa me vá",
+     "e": "Vendredi, ça me va.",
+     "o": "A pergunta é ça te va ?",
+     "a": "a8",
+     "id": "p2-horario/v3"
+    },
+    {
+     "f": "moins le quart",
+     "p": "quinze para",
+     "s": "muã le car",
+     "e": "Il est midi moins le quart.",
+     "o": "Vem depois da hora seguinte.",
+     "a": "a9",
+     "id": "p2-horario/v4"
+    }
+   ]
+  },
+  {
+   "tipo": "exercicios",
+   "nome": "Ditado",
+   "itens": [
+    {
+     "t": "dit",
+     "q": "Ouça e complete: à trois heures…",
+     "r": [
+      "moins le quart"
+     ],
+     "ex": "Moins le quart. O s de moins e o t de quart não soam.",
+     "a": "a10",
+     "fala": "À trois heures moins le quart.",
+     "id": "p2-horario/ditado"
+    },
+    {
+     "t": "mc",
+     "q": "Il est cinq heures et quart. Que horas são?",
+     "op": [
+      "16h45",
+      "17h15",
+      "17h45",
+      "16h15"
+     ],
+     "c": 1,
+     "com": [
+      "16h45 seria cinq heures moins le quart.",
+      "Isso. Et quart soma quinze.",
+      "17h45 seria six heures moins le quart.",
+      "16h15 seria quatre heures et quart."
+     ],
+     "ex": "Cinq heures et quart: 17h15.",
+     "id": "p2-horario/etquart",
+     "k": "fr/et-quart/leitura"
+    }
+   ]
+  },
+  {
+   "tipo": "producao",
+   "nome": "Sua resposta",
+   "itens": [
+    {
+     "t": "aberta",
+     "q": "Responda à sua amiga: confirme o novo horário e o local.",
+     "m": "Oui, ça me va. À vendredi à 14 h 45 devant la gare !",
+     "crit": [
+      {
+       "n": "Aceitou",
+       "re": [
+        "oui",
+        "ca me va",
+        "d'accord",
+        "parfait",
+        "super",
+        "ok"
+       ]
+      },
+      {
+       "n": "Confirmou o horário",
+       "re": [
+        "14h45",
+        "moins le quart"
+       ]
+      },
+      {
+       "n": "Confirmou o local",
+       "re": [
+        "gare"
+       ]
+      }
+     ],
+     "pista": "Ça me va aceita a proposta. Depois diga horário e lugar.",
+     "id": "p2-horario/confirma",
+     "k": "fr/confirmar-encontro/escrita"
+    },
+    {
+     "t": "aberta",
+     "q": "Imprevisto: você só consegue chegar às 15h. Proponha esse horário com educação.",
+     "m": "Je ne peux pas être là avant 15 h. On peut se retrouver à 15 h ?",
+     "crit": [
+      {
+       "n": "Propôs 15h",
+       "re": [
+        "15h\\b",
+        "trois heures(?! (moins|et))"
+       ]
+      },
+      {
+       "n": "Fez uma proposta ou um pedido",
+       "re": [
+        "on peut",
+        "tu peux",
+        "possible",
+        "ca te va"
+       ]
+      }
+     ],
+     "pista": "On peut se retrouver à… é uma proposta educada.",
+     "id": "p2-horario/imprevisto",
+     "k": "fr/contraproposta/escrita"
+    }
+   ]
+  },
+  {
+   "tipo": "fala",
+   "nome": "Fala",
+   "itens": [
+    {
+     "t": "rep",
+     "f": "Oui, ça me va.",
+     "p": "Sim, está bom para mim.",
+     "a": "a11",
+     "id": "p2-horario/4.0"
+    },
+    {
+     "t": "rep",
+     "f": "On se retrouve à trois heures moins le quart.",
+     "p": "A gente se encontra às 14h45.",
+     "a": "a12",
+     "id": "p2-horario/4.1"
+    }
+   ]
+  }
+ ],
+ "transferencia": {
+  "nome": "Um recado sobre o trem",
+  "falas": [
+   {
+    "q": "Collègue",
+    "f": "Le train part à cinq heures cet après-midi. On se retrouve à cinq heures moins le quart devant le kiosque ?",
+    "p": "O trem sai às cinco da tarde. A gente se encontra às quinze para as cinco em frente à banca?",
+    "a": "a13"
+   }
+  ],
+  "itens": [
+   {
+    "t": "mc",
+    "q": "A que horas é o encontro?",
+    "op": [
+     "17h",
+     "16h45",
+     "17h15",
+     "16h15"
+    ],
+    "c": 1,
+    "com": [
+     "Às 17h sai o trem. O encontro é antes.",
+     "Isso. Cinq heures moins le quart são 16h45.",
+     "17h15 seria et quart, e o trem já teria saído.",
+     "16h15 seria quatre heures et quart."
+    ],
+    "ex": "Cinq heures moins le quart: 16h45.",
+    "id": "p2-horario/t1",
+    "k": "fr/moins-le-quart/escuta",
+    "pista": "Moins le quart tira quinze minutos."
+   },
+   {
+    "t": "mc",
+    "q": "A que horas o trem parte?",
+    "op": [
+     "16h45",
+     "17h15",
+     "17h",
+     "15h"
+    ],
+    "c": 2,
+    "com": [
+     "16h45 é o horário do encontro.",
+     "17h15 não aparece no recado.",
+     "Isso. Le train part à cinq heures.",
+     "15h seria trois heures."
+    ],
+    "ex": "Le train part à cinq heures: 17h.",
+    "id": "p2-horario/t2"
+   },
+   {
+    "t": "aberta",
+    "q": "Confirme o encontro com uma frase.",
+    "m": "D'accord, à 16 h 45 devant le kiosque.",
+    "crit": [
+     {
+      "n": "Aceitou",
+      "re": [
+       "oui",
+       "ca me va",
+       "d'accord",
+       "parfait",
+       "ok"
+      ]
+     },
+     {
+      "n": "Citou o horário ou o local",
+      "re": [
+       "16h45",
+       "moins le quart",
+       "kiosque"
+      ]
+     }
+    ],
+    "pista": "D'accord + horário + lugar.",
+    "id": "p2-horario/t3"
+   }
+  ]
+ }
+}
