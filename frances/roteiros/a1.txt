@@ -218,8 +218,8 @@ V: cher = caro = xér = C'est trop cher. = Também abre cartas: Cher Paul.
 V: celui-ci = este aqui = celuí ci = Je prends celui-ci. = Feminino: celle-ci.
 V: en promotion = em promoção = ã promossion = Le pull est en promotion. = Liquidação de estação é les soldes.
 V: la carte = o cartão = la cart = Je paie par carte. = Em dinheiro: en espèces.
-M: 80 = quatre-___ = vingts / huit / vingt-dix / dix = Quatro vezes vinte: quatre-vingts.
-M: Soixante-douze é… = 72 / 62 / 612 / 82 = 60 + 12.
+M: Oitenta: quatre-___ = vingts / huit / vingt-dix / dix = Quatro vezes vinte: quatre-vingts.
+M: Quanto é soixante-douze? = 72 / 62 / 612 / 82 = 60 + 12.
 X: 75 é soixante-[quinze]. = uma palavra = 60 + 15.
 X: Ce livre [coûte] dix euros. = coûter = Verbo regular em -er.
 S: Quatre-vingt-cinq euros. / Quatre-vingt-quinze euros. / Vingt-cinq euros. = Cinq é 5, e quinze é 15.
@@ -254,7 +254,7 @@ X: Il n'y a [plus] de poisson ce soir. = uma palavra, não mais = Ne… plus de.
 O: Vocês têm uma mesa para dois? = vous avez une table pour deux = Na fala, basta subir a voz.
 C: une carafe d'eau = Eau soa ô.
 P: Peça seu prato, escolha o acompanhamento e peça água da casa. = Je vais prendre le poulet avec des légumes. Et une carafe d'eau, s'il vous plaît. = Pediu o prato:je vais prendre|je voudrais|pour moi|je prends ; Escolheu o acompanhamento:riz|legumes|avec ; Pediu água:eau = Je vais prendre… avec…
-P: Trouxeram peixe em vez de frango. Diga isso com educação. = Excusez-moi, j'ai commandé le poulet, pas le poisson. = Foi educado:excusez|pardon|desole ; Explicou a troca:poulet = J'ai commandé… é eu pedi.
+P: Trouxeram peixe em vez de frango. Diga isso com educação. = Excusez-moi, j'ai commandé le poulet, pas le poisson. = Foi educado:excusez|pardon|desole ; Explicou a troca:poulet = J'ai commandé… quer dizer eu pedi.
 L: Qu'est-ce que vous conseillez ? = O que o senhor recomenda?
 @c5-1|Ma famille|Família e possessivos|apresentar sua família
 I: Inès mostra uma foto da família a Thomas.
@@ -541,5 +541,5 @@ X: C'est le [même] prix. = mesmo = Le même.
 O: O outro quarto é maior. = l'autre chambre est plus grande = Plus antes do adjetivo.
 C: à partir de seize heures = Seize heures liga com z.
 P: Responda ao hotel: aceite o quarto, confirme o andar e diga a que horas chega. = Bonjour, j'accepte la chambre au quatrième étage. Je vais arriver vers dix-sept heures. = Aceitou:j'accepte|d'accord|ca me va|je prends ; Confirmou o quarto:quatrieme|etage|plus grande ; Disse o horário:heures?|\d+h = J'accepte… Je vais arriver…
-P: No balcão, dizem que o preço aumentou. Lembre o que foi combinado, com calma. = Excusez-moi, mais au téléphone, vous avez dit le même prix. = Foi educado:excusez|pardon|desole ; Lembrou o combinado:meme prix = Vous avez dit… = o senhor disse.
+P: No balcão, dizem que o preço aumentou. Lembre o que foi combinado, com calma. = Excusez-moi, mais au téléphone, vous avez dit le même prix. = Foi educado:excusez|pardon|desole ; Lembrou o combinado:meme prix = Vous avez dit… quer dizer o senhor disse.
 L: Je voudrais annuler ma réservation. = Queria cancelar minha reserva.
