@@ -1,0 +1,545 @@
+@c3-1|Dans mon quartier|Lugares e il y a|dizer o que existe no seu bairro
+I: Emma acaba de se mudar e pergunta sobre o bairro.
+D: Emma: Bonjour ! Je suis la nouvelle voisine. Il y a une pharmacie près d'ici ? = Oi! Sou a nova vizinha. Tem uma farmácia aqui perto?
+D: Paul: Oui, il y a une pharmacie à côté de la poste. = Sim, tem uma farmácia ao lado do correio.
+D: Emma: Et un supermarché ? = E um supermercado?
+D: Paul: En face de l'école. Il est ouvert le dimanche. = Em frente à escola. Abre aos domingos.
+D: Emma: Il y a aussi une piscine ? = Tem também uma piscina?
+D: Paul: Non, il n'y a pas de piscine, mais il y a un grand parc. = Não, não tem piscina, mas tem um parque grande.
+Q: Onde fica a farmácia? = Ao lado do correio / Em frente à escola / No parque / Atrás do supermercado = À côté de la poste.
+Q: O que não existe no bairro? = Piscina / Parque / Escola / Farmácia = Il n'y a pas de piscine.
+G: Il y a e as posições
+T: Il y a serve para tudo o que existe, no singular e no plural: il y a un parc, il y a deux cafés. Na negação: il n'y a pas de.
+T: As expressões de lugar que terminam em de se juntam ao artigo: de + le vira du, e de + les vira des. À côté du parc, mas à côté de la poste.
+R: Onde|ao lado:à côté de la poste|em frente:en face du parc|perto:près de la gare|longe:loin du centre|entre:entre la banque et le café
+N: Il y a também conta tempo: il y a deux ans quer dizer dois anos atrás.
+V: le quartier = o bairro = le cartiê = J'aime mon quartier. = Falso amigo: não é quarto.
+V: à côté de = ao lado de = a cotê de = C'est à côté de la poste. = Com le, vira à côté du.
+V: en face de = em frente a, do outro lado = ã fás de = En face de l'école. = Devant é logo na frente do prédio.
+V: ouvert = aberto = uvér = Le café est ouvert. = Fechado é fermé.
+V: le voisin = o vizinho = le vuazã = Mon voisin est belge. = No feminino, la voisine.
+M: La banque est à côté ___ parc. = du / de le / de la / des = De + le vira du.
+M: Il n'y a pas ___ hôpital ici. = d' / un / de l' / des = Na negação, de. Antes de vogal ou h mudo, d'.
+X: Il y [a] deux cafés. = uma palavra = Il y a não muda no plural.
+X: Le cinéma est en [face] de la mairie. = uma palavra = En face de.
+S: C'est près de la gare. / C'est loin de la gare. / C'est devant la gare. = Près é perto.
+O: Tem uma farmácia perto daqui? = il y a une pharmacie près d'ici = De vira d' antes de ici.
+C: il y a un grand parc = O d de grand e o c de parc: só o c soa.
+P: Descreva seu bairro em duas frases: o que tem e o que não tem. = Dans mon quartier, il y a un parc et une boulangerie. Il n'y a pas de cinéma. = Disse o que tem:il y a ; Disse o que não tem:n'y a pas = Use il y a e il n'y a pas de.
+L: Il y a une pharmacie près d'ici ? = Tem uma farmácia aqui perto?
+@c3-2|Tout droit|Pedir e dar direções|entender um caminho e explicar outro
+I: Hugo procura o museu e para uma pessoa na rua.
+D: Hugo: Excusez-moi, je cherche le musée. = Com licença, estou procurando o museu.
+D: Claire: C'est facile. Allez tout droit jusqu'au feu. = É fácil. Siga reto até o semáforo.
+D: Hugo: D'accord, tout droit. = Certo, reto.
+D: Claire: Ensuite, tournez à droite et prenez la première rue à gauche. = Depois vire à direita e pegue a primeira rua à esquerda.
+D: Hugo: À droite, puis à gauche. C'est loin ? = Direita, depois esquerda. É longe?
+D: Claire: Non, cinq minutes à pied. = Não, cinco minutos a pé.
+Q: O que ele deve fazer no semáforo? = Virar à direita / Virar à esquerda / Seguir reto / Voltar = Jusqu'au feu. Ensuite, tournez à droite.
+Q: Quanto tempo leva? = 5 minutos a pé / 5 minutos de ônibus / 15 minutos a pé / 50 minutos = Cinq minutes à pied.
+G: Dar instruções
+T: Para orientar alguém, use o verbo sem pronome: tournez, prenez, continuez. É o imperativo, na forma do vous.
+T: Com amigos, use a forma do tu. Nos verbos em -er, ela perde o s: tourne à droite, continue.
+R: Caminho|reto:allez tout droit|direita:tournez à droite|esquerda:tournez à gauche|rua:prenez la première rue|cruzar:traversez la place
+N: Cuidado com o som: tout droit é reto, e à droite é à direita. O t de droite soa, o de droit não.
+V: tout droit = reto, em frente = tu druá = Continuez tout droit. = O t final é mudo.
+V: à droite = à direita = a druat = Tournez à droite. = Aqui o t soa.
+V: le feu = o semáforo = le fe = Tournez au feu. = Também é fogo.
+V: ensuite = depois, em seguida = ãsuit = Ensuite, à gauche. = Puis tem o mesmo sentido.
+V: à pied = a pé = a piê = J'y vais à pied. = De carro é en voiture.
+M: ___ la deuxième rue à gauche. = Prenez / Prendre / Prenons-vous / Pris = Instrução com vous: prenez.
+M: Allez jusqu'___ feu. = au / à le / à la / aux = À + le vira au.
+X: Tournez à [droite], pas à gauche. = uma palavra = À droite, com e no fim.
+X: Continuez tout [droit]. = uma palavra = Reto: tout droit.
+S: Tournez à droite. / Allez tout droit. / Tournez à gauche. = O t que soa indica droite.
+O: Vire à esquerda depois do banco. = tournez à gauche après la banque = Verbo, direção e referência.
+C: prenez la première rue = Prenez la première rue.
+P: Explique a alguém como ir da sua casa até um lugar próximo, em duas ou três instruções. = Allez tout droit, puis tournez à gauche. La boulangerie est à côté de la banque. = Deu uma instrução:allez|tournez|prenez|continuez ; Disse a direção:droite|gauche|tout droit = Comece com allez, tournez ou prenez.
+L: Tournez à droite, puis allez tout droit. = Vire à direita, depois siga reto.
+@c3-3|Quelle ligne ?|Transporte e o verbo prendre|escolher um transporte e perguntar a linha
+I: Léa pergunta no metrô como chegar ao aeroporto.
+D: Léa: Pardon monsieur, quelle ligne va à l'aéroport ? = Com licença, qual linha vai ao aeroporto?
+D: Agent: Prenez la ligne quatre, direction nord. = Pegue a linha quatro, sentido norte.
+D: Léa: C'est direct ? = É direto?
+D: Agent: Non, il faut changer à la gare centrale et prendre le train. = Não, é preciso trocar na estação central e pegar o trem.
+D: Léa: Il part tous les combien ? = Ele sai a cada quanto tempo?
+D: Agent: Toutes les vingt minutes. = A cada vinte minutos.
+Q: O trajeto é direto? = Não, é preciso trocar de linha / Sim, pela linha 4 / Sim, de ônibus / Não, é preciso ir a pé = Il faut changer à la gare centrale.
+Q: De quanto em quanto tempo sai o trem? = 20 minutos / 4 minutos / 40 minutos / 1 hora = Toutes les vingt minutes.
+G: Prendre e il faut
+T: Prendre é pegar um transporte, mas também tomar café ou banho: je prends le métro, je prends un café. É irregular.
+T: Il faut + infinitivo é o jeito mais simples de dizer que algo é necessário: il faut changer. Não tem sujeito real, então nunca muda.
+R: prendre|je:prends|tu:prends|il, elle, on:prend|nous:prenons|vous:prenez|ils, elles:prennent
+N: Meio de transporte fechado leva en: en train, en voiture. Montado ou a pé leva à: à vélo, à pied.
+V: la ligne = a linha = la linh = Quelle ligne va au centre ? = O gn soa como nh.
+V: il faut = é preciso = il fô = Il faut changer ici. = Só existe na forma il.
+V: changer = trocar, fazer baldeação = xanjê = Je change à Lyon. = Trocar de roupa é se changer.
+V: l'arrêt = o ponto, a parada = larré = L'arrêt de bus est là. = Trem para na gare, metrô na station.
+V: tous les jours = todos os dias = tu lê jur = Je prends le bus tous les jours. = Feminino: toutes les heures.
+M: Nous ___ le métro. = prenons / prendons / prennent / prenez = Prendre com nous perde o d: prenons.
+M: Je vais au travail ___ vélo. = à / en / au / sur = Montado leva à: à vélo.
+X: Il [faut] changer à la gare. = uma palavra = É preciso: il faut.
+X: Tu [prends] le bus ? = prendre = Prendre com tu: tu prends.
+S: Ils prennent le train. / Il prend le train. / Ils prenaient le train. = No plural, o n soa: prennent.
+O: É preciso pegar a linha quatro. = il faut prendre la ligne quatre = Depois de il faut, infinitivo.
+C: je prends le métro = O d e o s de prends não soam.
+P: Diga como você vai ao trabalho ou à faculdade e quanto tempo leva. = Je prends le bus tous les jours. Le trajet dure vingt minutes. = Disse o transporte:je prends|en bus|en voiture|a pied|a velo|en metro ; Disse o tempo:minutes?|heures? = Je prends… ou j'y vais en…
+L: Quelle ligne va à l'aéroport ? = Qual linha vai ao aeroporto?
+@c3-4|Un aller-retour|Comprar uma passagem|comprar uma passagem com data e horário
+I: Marc compra uma passagem no guichê.
+D: Marc: Bonjour, je voudrais un billet pour Nantes, s'il vous plaît. = Bom dia, queria uma passagem para Nantes, por favor.
+D: Claire: Un aller simple ou un aller-retour ? = Só ida ou ida e volta?
+D: Marc: Un aller-retour. Je pars samedi matin et je rentre lundi. = Ida e volta. Vou sábado de manhã e volto segunda.
+D: Claire: Il y a un train à neuf heures dix. = Tem um trem às nove e dez.
+D: Marc: C'est trop tôt. Vous avez un train plus tard ? = É cedo demais. Tem um mais tarde?
+D: Claire: Oui, à onze heures. Il part du quai numéro trois. = Sim, às onze. Sai da plataforma três.
+D: Marc: Parfait. = Perfeito.
+Q: Que passagem ele compra? = Ida e volta / Só ida / Só volta / Duas idas = Un aller-retour.
+Q: A que horas é o trem que ele escolhe? = 11h / 9h10 / 9h02 / 19h = O das nove e dez era cedo demais. Ele aceita à onze heures.
+G: Partir e rentrer
+T: Partir é sair de viagem, e rentrer é voltar para casa. Para eventos já marcados, o presente basta: je pars samedi.
+T: Trop muda o sentido: très tôt é muito cedo, e trop tôt é cedo demais, um problema.
+R: partir|je:pars|tu:pars|il, elle, on:part|nous:partons|vous:partez|ils, elles:partent
+N: No bilhete, o horário vem em 24 horas: 14 h 30. Na fala do dia a dia, deux heures et demie.
+V: le billet = a passagem, o ingresso = le biiê = Un billet pour Nice. = No metrô se diz un ticket.
+V: un aller-retour = ida e volta = ã nalê retur = Un aller-retour pour Paris. = Só ida é un aller simple.
+V: le quai = a plataforma = le quê = Le train est au quai deux. = Também é o cais.
+V: tôt = cedo = tô = Je pars tôt. = Tarde é tard.
+V: trop = demais = trô = C'est trop cher. = O p não soa.
+M: Le train ___ à midi. = part / pars / partent / partir = Partir com il: part.
+M: Cent euros ? C'est ___ cher ! = trop / très de / beaucoup / tant = Trop indica excesso.
+X: Je [rentre] lundi. = rentrer = Verbo regular em -er.
+X: Un aller-[retour], s'il vous plaît. = uma palavra = Ida e volta.
+S: Le train part à deux heures. / Le train part à douze heures. / Le train part à dix heures. = Deux heures liga com som de z.
+O: Eu saio sábado e volto segunda. = je pars samedi et je rentre lundi = Datas sem preposição.
+C: je voudrais un billet = Billet termina em som de iê.
+P: Compre uma passagem: diga o destino, o tipo e o dia. = Bonjour, je voudrais un aller-retour pour Lyon. Je pars vendredi et je rentre dimanche. = Pediu com educação:je voudrais ; Disse o tipo ou destino:aller|billet|pour \w+ ; Disse o dia:di\b|demain|dimanche = Je voudrais un aller-retour pour…
+L: Je voudrais un aller-retour pour Nantes. = Queria uma ida e volta para Nantes.
+@c3-5|Arriver à l'hôtel|Missão do bloco 3|seguir uma indicação falada e confirmar a chegada|missao
+I: Sophie, da recepção do hotel, explica por mensagem de voz como você chega.
+D: Sophie: Bonjour ! Alors, pour venir de la gare, prenez le bus douze. = Oi! Então, para vir da estação, pegue o ônibus doze.
+D: Sophie: Descendez au troisième arrêt, place du Marché. = Desça na terceira parada, praça do Mercado.
+D: Sophie: Traversez la place et tournez à gauche après la pharmacie. = Cruze a praça e vire à esquerda depois da farmácia.
+D: Sophie: L'hôtel est en face du cinéma. Attention, l'accueil ferme à onze heures ! = O hotel fica em frente ao cinema. Atenção, a recepção fecha às onze!
+Q: Qual ônibus pegar? = 12 / 2 / 10 / 3 = Prenez le bus douze.
+Q: Onde virar à esquerda? = Depois da farmácia / Antes da farmácia / No cinema / Na estação = Après la pharmacie.
+Q: Qual é a pressa? = A recepção fecha às 11h / O ônibus para às 11h / O cinema fecha às 11h / O quarto será cancelado às 10h = L'accueil ferme à onze heures.
+G: Juntar as peças
+T: Numa indicação longa, segure três coisas: o transporte, onde descer e o ponto de referência final. O resto se confirma na rua.
+T: Repita para confirmar: Donc, je prends le bus douze et je descends au troisième arrêt ?
+R: Ordem|primeiro:d'abord|depois:ensuite|então:puis|por fim:enfin|ou seja:donc
+N: Descendre é descer do ônibus. Subir é monter: je monte dans le bus.
+V: descendre = descer = desãdr = Je descends ici. = Para pedir passagem: Pardon, je descends.
+V: traverser = atravessar = traversê = Traversez la rue. = Verbo regular.
+V: l'accueil = a recepção = lacói = L'accueil est ouvert. = Vem de accueillir, acolher.
+V: fermer = fechar = fermê = Le musée ferme à six heures. = Abrir é ouvrir.
+V: donc = então, portanto = donc = Donc, je tourne à gauche ? = Bom para confirmar.
+M: Je descends ___ troisième arrêt. = au / à le / en / dans = À + le vira au.
+X: L'hôtel est en face [du] cinéma. = uma palavra = De + le vira du.
+O: Primeiro eu pego o ônibus. = d'abord je prends le bus = D'abord abre a sequência.
+C: traversez la place = Traversez la place.
+P: Você desceu do ônibus e não acha o hotel. Escreva a Sophie: diga onde está e peça ajuda. = Bonjour, je suis place du Marché, devant la pharmacie. Où est l'hôtel, s'il vous plaît ? = Disse onde está:je suis ; Pediu ajuda:ou est|je cherche|vous pouvez = Je suis… Où est… ?
+L: Donc, je tourne à gauche après la pharmacie ? = Então viro à esquerda depois da farmácia?
+@c4-2|Un café, s'il vous plaît|No café|pedir, trocar o pedido e pagar a conta
+I: Emma e Marc sentam num café.
+D: Serveur: Bonjour ! Qu'est-ce que vous prenez ? = Olá! O que vão querer?
+D: Emma: Pour moi, un thé au citron. = Para mim, um chá com limão.
+D: Marc: Et moi, un café et une part de tarte aux pommes. = E eu, um café e uma fatia de torta de maçã.
+D: Serveur: Je suis désolé, il n'y a plus de tarte. = Sinto muito, não tem mais torta.
+D: Marc: Tant pis. Alors un croissant. = Fazer o quê. Então um croissant.
+D: Emma: Et l'addition, s'il vous plaît. Nous sommes pressés. = E a conta, por favor. Estamos com pressa.
+Q: O que acabou? = A torta / O croissant / O chá / O café = Il n'y a plus de tarte.
+Q: Por que Emma pede logo a conta? = Estão com pressa / Não gostou / Está sem dinheiro / O café vai fechar = Nous sommes pressés.
+G: Ne… plus e o sabor
+T: Ne… plus quer dizer não mais: il n'y a plus de tarte. Funciona como ne… pas, inclusive com o de depois.
+T: O sabor ou recheio vem com à: thé au citron, tarte aux pommes, glace à la fraise. Combine com o gênero.
+R: à + artigo|masculino:au citron|feminino:à la fraise|vogal:à l'ananas|plural:aux pommes
+N: Un café, na França, é um expresso pequeno. Para café com leite, peça un café crème.
+V: l'addition = a conta = ladission = L'addition, s'il vous plaît. = Só em restaurante. Conta de luz é la facture.
+V: ne… plus = não mais = ne plu = Je ne fume plus. = Aqui o s de plus não soa.
+V: tant pis = fazer o quê, paciência = tã pí = Il n'y a plus de pain ? Tant pis. = O contrário é tant mieux, que bom.
+V: pressé = com pressa = pressê = Je suis pressé. = Com être, não com avoir.
+V: une part = uma fatia = une par = Une part de gâteau. = Para pão se diz une tranche.
+M: Une glace ___ fraise. = à la / au / de / aux = Fraise é feminino: à la fraise.
+M: Il n'y a plus ___ lait. = de / du / le / un = Depois de plus, de.
+X: Une tarte [aux] pommes. = uma palavra = Pommes é plural: aux.
+X: Je ne mange [plus] de viande. = uma palavra, não mais = Ne… plus: não mais.
+S: Il n'y a plus de thé. / Il n'y a pas de thé. / Il y a du thé. = Plus tem o som de u francês.
+O: Para mim, um chá com limão. = pour moi un thé au citron = Pour moi abre o pedido.
+C: l'addition s'il vous plaît = O t de plaît não soa.
+P: Peça uma bebida e algo para comer. Depois peça a conta. = Pour moi, un café crème et un croissant. L'addition, s'il vous plaît. = Fez um pedido:pour moi|je voudrais|je prends ; Pediu a conta:addition = Pour moi… e l'addition.
+L: Il n'y a plus de tarte ? Tant pis. = Não tem mais torta? Paciência.
+@c4-3|Au marché|Quantidades e o pronome en|comprar por peso e dizer quanto quer
+I: Claire faz compras na feira.
+D: Hugo: Bonjour, qu'est-ce qu'il vous faut ? = Bom dia, do que precisa?
+D: Claire: Un kilo de tomates et un peu de fromage. = Um quilo de tomate e um pouco de queijo.
+D: Hugo: Voilà. Vous voulez des œufs ? = Aqui está. Quer ovos?
+D: Claire: Oui, j'en voudrais six. = Sim, queria seis.
+D: Hugo: Et des fraises ? Elles sont très bonnes. = E morangos? Estão ótimos.
+D: Claire: Non merci, j'en ai déjà beaucoup. = Não, obrigada, já tenho muitos.
+Q: Quantos ovos ela compra? = Seis / Dez / Nenhum / Doze = J'en voudrais six.
+Q: Por que ela não leva morangos? = Já tem muitos / Estão caros / Não gosta / Não estão bons = J'en ai déjà beaucoup.
+G: Quantidade + de, e en
+T: Depois de quantidade, só de: un kilo de tomates, beaucoup de pain, un peu de sel. Nunca des nem du.
+T: En substitui de + coisa, e fica antes do verbo: Tu veux des œufs ? J'en veux six. O português simplesmente omite: quero seis. O francês não pode.
+R: Quantidades|um quilo:un kilo de tomates|um pouco:un peu de sel|muito:beaucoup de fruits|garrafa:une bouteille d'eau|suficiente:assez de pain
+N: Un œuf soa com f, mas des œufs não: soa dezê, com a boca arredondada.
+V: un peu de = um pouco de = ã pe de = Un peu de lait, merci. = Para contáveis, quelques: quelques pommes.
+V: beaucoup de = muito, muitos = bocu de = Beaucoup de monde. = Nunca beaucoup des, em regra geral.
+V: l'œuf = o ovo = leuf = Un œuf, deux œufs. = O f some no plural.
+V: le fromage = o queijo = le fromaj = J'adore le fromage. = Masculino.
+V: déjà = já = dêjá = J'ai déjà mangé. = Fica entre o auxiliar e o particípio.
+M: Il y a beaucoup ___ touristes. = de / des / du / les = Quantidade + de.
+M: Tu as des frères ? Oui, j'___ ai deux. = en / y / les / des = En retoma des frères.
+X: Une bouteille [d'eau], s'il vous plaît. = água, com de = De vira d' antes de vogal.
+X: Des pommes ? J'[en] voudrais trois. = uma palavra = En é obrigatório com o número.
+S: J'en ai deux. / J'ai deux. / Il en a deux. = A ligação faz j'en ai soar jã nê.
+O: Eu queria um quilo de batatas. = je voudrais un kilo de pommes de terre = Quantidade + de.
+C: un peu de fromage = Un peu de fromage.
+P: Compre dois produtos na feira, com quantidade, e diga que já tem um terceiro. = Je voudrais un kilo de pommes et un peu de fromage. Des œufs ? Non, j'en ai déjà. = Usou quantidade com de:(kilo|peu|bouteille|beaucoup|litre|tranche)s? d ; Usou en:j'en|en ai = Un kilo de… e j'en ai déjà.
+L: J'en voudrais six, s'il vous plaît. = Queria seis, por favor.
+@c4-4|Ça coûte combien ?|Preços e números de 70 a 100|entender um preço dito rápido
+I: Karim compra um presente numa loja.
+D: Karim: Bonjour, ce sac coûte combien ? = Bom dia, quanto custa esta bolsa?
+D: Nadia: Quatre-vingt-quinze euros. = Noventa e cinco euros.
+D: Karim: C'est un peu cher. Et celui-ci ? = É um pouco caro. E este?
+D: Nadia: Soixante-dix-neuf. Il est en promotion. = Setenta e nove. Está em promoção.
+D: Karim: D'accord, je le prends. Vous acceptez la carte ? = Certo, vou levar. Aceitam cartão?
+D: Nadia: Bien sûr. = Claro.
+Q: Quanto custa a primeira bolsa? = 95 euros / 85 euros / 75 euros / 415 euros = Quatre-vingt-quinze: 80 + 15.
+Q: Quanto ele paga? = 79 euros / 69 euros / 95 euros / 99 euros = Soixante-dix-neuf: 60 + 19.
+G: De 70 a 99
+T: O francês da França conta de vinte em vinte a partir do 60: 70 é 60 + 10, 80 é 4 vezes 20, e 90 é 80 + 10.
+T: Ao ouvir quatre-vingt, espere: o que vem depois decide entre 80 e 99. Quatre-vingt-cinq é 85, e quatre-vingt-quinze é 95.
+R: Números|70:soixante-dix|75:soixante-quinze|80:quatre-vingts|90:quatre-vingt-dix|99:quatre-vingt-dix-neuf|100:cent
+N: Na Bélgica e na Suíça, 70 é septante e 90 é nonante.
+V: coûter = custar = cutê = Ça coûte dix euros. = C'est combien ? também pergunta o preço.
+V: cher = caro = xér = C'est trop cher. = Também abre cartas: Cher Paul.
+V: celui-ci = este aqui = celuí ci = Je prends celui-ci. = Feminino: celle-ci.
+V: en promotion = em promoção = ã promossion = Le pull est en promotion. = Liquidação de estação é les soldes.
+V: la carte = o cartão = la cart = Je paie par carte. = Em dinheiro: en espèces.
+M: 80 = quatre-___ = vingts / huit / vingt-dix / dix = Quatro vezes vinte: quatre-vingts.
+M: Soixante-douze é… = 72 / 62 / 612 / 82 = 60 + 12.
+X: 75 é soixante-[quinze]. = uma palavra = 60 + 15.
+X: Ce livre [coûte] dix euros. = coûter = Verbo regular em -er.
+S: Quatre-vingt-cinq euros. / Quatre-vingt-quinze euros. / Vingt-cinq euros. = Cinq é 5, e quinze é 15.
+S: Soixante-treize. / Soixante-trois. / Soixante-seize. = Treize: 60 + 13.
+O: Quanto custa esta bolsa? = ce sac coûte combien = Na fala, a pergunta vai no fim.
+C: c'est un peu cher = O r de cher soa.
+P: Pergunte o preço de algo, diga que é caro e peça outra opção. = Ce pull coûte combien ? C'est trop cher. Vous avez autre chose ? = Perguntou o preço:combien ; Reagiu ao preço:cher ; Pediu outra opção:autre|moins cher|celui = Combien, trop cher, autre chose.
+L: Quatre-vingt-quinze euros, c'est trop cher ! = Noventa e cinco euros, é caro demais!
+@c4-5|Une table pour deux|Missão do bloco 4|pedir uma refeição quando falta um prato|missao
+I: Você e Chloé chegam a um restaurante cheio.
+D: Serveur: Bonsoir, vous avez réservé ? = Boa noite, vocês reservaram?
+D: Chloé: Non. Vous avez une table pour deux ? = Não. Tem mesa para dois?
+D: Serveur: Oui, au fond, près de la fenêtre. Voici la carte. = Sim, no fundo, perto da janela. Aqui está o cardápio.
+D: Serveur: Ce soir, il n'y a plus de poisson, mais je vous conseille le poulet. = Hoje não tem mais peixe, mas recomendo o frango.
+D: Chloé: D'accord, un poulet pour moi. Il est servi avec quoi ? = Certo, um frango para mim. Vem com o quê?
+D: Serveur: Avec du riz ou des légumes. Le menu est à dix-huit euros cinquante. = Com arroz ou legumes. O menu custa dezoito e cinquenta.
+Q: Onde é a mesa? = No fundo, perto da janela / Na entrada / Do lado de fora / Perto da cozinha = Au fond, près de la fenêtre.
+Q: O que está em falta? = Peixe / Frango / Arroz / Legumes = Il n'y a plus de poisson.
+Q: Quanto custa o menu? = 18,50 / 16,50 / 80,50 / 18,15 = Dix-huit euros cinquante.
+G: No restaurante
+T: Cuidado com os falsos amigos: la carte é o cardápio, e le menu é uma refeição de preço fixo, com entrada e prato ou prato e sobremesa.
+T: Pergunte com quoi depois de preposição: avec quoi ? à quoi ? Só no começo é que vira qu'est-ce que.
+R: A refeição|entrada:l'entrée|prato:le plat|sobremesa:le dessert|bebida:la boisson|água da casa:une carafe d'eau
+N: Une carafe d'eau é água da torneira e é de graça. Água mineral se paga.
+V: la carte = o cardápio = la cart = La carte, s'il vous plaît. = Também é cartão e mapa.
+V: conseiller = recomendar, aconselhar = consseiê = Qu'est-ce que vous conseillez ? = Boa pergunta para o garçom.
+V: le poulet = o frango = le pulê = Un poulet rôti. = Não confunda com la poule, a galinha.
+V: les légumes = os legumes, as verduras = lê legüm = Des légumes verts. = Masculino.
+V: au fond = no fundo = ô fon = La table au fond. = O d não soa.
+M: Le poulet est servi avec ___ ? = quoi / que / qu'est-ce que / quel = Depois de preposição, quoi.
+X: Il n'y a [plus] de poisson ce soir. = uma palavra, não mais = Ne… plus de.
+O: Vocês têm uma mesa para dois? = vous avez une table pour deux = Na fala, basta subir a voz.
+C: une carafe d'eau = Eau soa ô.
+P: Peça seu prato, escolha o acompanhamento e peça água da casa. = Je vais prendre le poulet avec des légumes. Et une carafe d'eau, s'il vous plaît. = Pediu o prato:je vais prendre|je voudrais|pour moi|je prends ; Escolheu o acompanhamento:riz|legumes|avec ; Pediu água:eau = Je vais prendre… avec…
+P: Trouxeram peixe em vez de frango. Diga isso com educação. = Excusez-moi, j'ai commandé le poulet, pas le poisson. = Foi educado:excusez|pardon|desole ; Explicou a troca:poulet = J'ai commandé… é eu pedi.
+L: Qu'est-ce que vous conseillez ? = O que o senhor recomenda?
+@c5-1|Ma famille|Família e possessivos|apresentar sua família
+I: Inès mostra uma foto da família a Thomas.
+D: Thomas: C'est ta famille ? = É sua família?
+D: Inès: Oui. Voici mes parents et mon petit frère. = Sim. Estes são meus pais e meu irmão mais novo.
+D: Thomas: Et elle, c'est ta sœur ? = E ela, é sua irmã?
+D: Inès: Non, c'est ma cousine. Son mari est là, à droite. = Não, é minha prima. O marido dela está ali, à direita.
+D: Thomas: Ils ont des enfants ? = Eles têm filhos?
+D: Inès: Oui, leur fils a deux ans. = Sim, o filho deles tem dois anos.
+Q: Quem é a mulher da foto? = A prima / A irmã / A mãe / A amiga = C'est ma cousine.
+Q: Quem tem dois anos? = O filho da prima / O irmão de Inès / O marido / A prima = Leur fils a deux ans.
+G: Mon, ton, son
+T: O possessivo concorda com a coisa possuída, não com o dono. Son mari é o marido dela, e son livre pode ser dele ou dela.
+T: Antes de vogal, o feminino usa mon, ton, son para soar melhor: mon amie Léa, son école.
+R: Possessivos|meu, minha, meus:mon frère, ma sœur, mes parents|seu, de você:ton frère, ta sœur, tes parents|dele, dela:son frère, sa sœur, ses parents|nosso:notre fils, nos enfants|de vocês:votre fils, vos enfants|deles:leur fils, leurs enfants
+N: Les parents são os pais. Parentes em geral são la famille.
+V: les parents = os pais = lê parã = Mes parents habitent ici. = Falso amigo de parentes.
+V: le mari = o marido = le marí = Son mari est médecin. = Esposa é la femme.
+V: le fils = o filho = le fis = J'ai un fils. = O l é mudo, e o s soa.
+V: la fille = a filha, a menina = la fíi = Leur fille a dix ans. = Ma fille é minha filha. Une fille é uma menina.
+V: les enfants = os filhos, as crianças = lê zãfã = Ils ont trois enfants. = Vale para os dois sentidos.
+M: C'est ___ amie Julie. = mon / ma / mes / m' = Amie começa por vogal: mon amie.
+M: Paul et Léa vendent ___ maison. = leur / ses / leurs / son = Uma casa, de duas pessoas: leur maison.
+X: Voici Marie et [son] mari. = o marido dela = Mari é masculino: son.
+X: J'adore [mes] parents. = meus = Plural: mes.
+S: C'est leur fils. / C'est leur fille. / C'est leurs filles. = Fils soa fis.
+O: Minha irmã mora com os filhos dela. = ma sœur habite avec ses enfants = Ses, porque enfants é plural.
+C: mon petit frère = O t de petit não soa aqui.
+P: Apresente duas pessoas da sua família, reais ou inventadas. = Voici ma mère, elle s'appelle Ana. Mon frère a vingt ans et il est étudiant. = Usou possessivo:\b(mon|ma|mes)\b ; Deu uma informação:a \w+.* ans|est|habite|s'appelle|travaille = Voici ma mère… Mon frère a…
+L: Voici mes parents et ma sœur. = Estes são meus pais e minha irmã.
+@c5-2|Il est comment ?|Descrever pessoas|descrever alguém para que outra pessoa o reconheça
+I: Luc vai buscar uma amiga de Sophie na estação.
+D: Luc: Elle est comment, ton amie ? = Como é a sua amiga?
+D: Sophie: Elle est grande et brune, avec les cheveux courts. = É alta e morena, de cabelo curto.
+D: Luc: Elle porte des lunettes ? = Usa óculos?
+D: Sophie: Oui, des lunettes rouges, et une veste noire. = Sim, óculos vermelhos, e uma jaqueta preta.
+D: Luc: Et elle est sympa ? = E ela é legal?
+D: Sophie: Très gentille, mais un peu timide. = Muito gentil, mas um pouco tímida.
+Q: Como é o cabelo dela? = Curto / Longo / Loiro / Ruivo = Les cheveux courts.
+Q: De que cor é a jaqueta? = Preta / Vermelha / Marrom / Branca = Une veste noire. Os óculos é que são vermelhos.
+G: Adjetivos
+T: O adjetivo concorda com a pessoa ou coisa. Em geral o feminino ganha um e, que faz soar a consoante final: grand, grande.
+T: A maioria vem depois do substantivo: une veste noire. Alguns curtos e comuns vêm antes: grand, petit, beau, bon, jeune, vieux, nouveau.
+R: Masculino e feminino|alto:grand, grande|gentil:gentil, gentille|bonito:beau, belle|velho:vieux, vieille|feliz:heureux, heureuse
+N: Cabelo é plural: les cheveux sont courts. Le cheveu é um fio só.
+V: les cheveux = o cabelo = lê xevê = Elle a les cheveux longs. = Sempre no plural.
+V: les lunettes = os óculos = lê lunét = Je cherche mes lunettes. = Feminino plural.
+V: porter = usar, vestir, carregar = portê = Il porte un manteau. = Também é carregar.
+V: sympa = legal, simpático = sampá = Tes amis sont sympas. = Forma curta de sympathique.
+V: gentil = gentil = jãtí = Il est très gentil. = O l não soa. Feminino gentille, jãtíi.
+M: C'est une ___ maison. = belle / beau / beaux / bel = Maison é feminino: belle.
+M: Elle porte une robe ___. = blanche / blanc / blancs / blanches = Blanc vira blanche no feminino.
+X: Ma sœur est très [grande]. = grand = Feminino: grande, com d que soa.
+X: Elle est [heureuse]. = heureux = Heureux vira heureuse.
+S: Elle est petite. / Il est petit. / Ils sont petits. = No feminino, o t soa.
+O: Ele usa uma jaqueta preta. = il porte une veste noire = A cor vem depois.
+C: elle a les cheveux longs = O g de longs não soa.
+P: Descreva alguém que você conhece: aparência e um traço de personalidade. = Mon ami est grand et brun. Il porte des lunettes et il est très sympa. = Descreveu a aparência:grande?|petite?|brune?|blonde?|cheveux|lunettes|yeux ; Descreveu o jeito:sympa|gentil|timide|drole|calme|intelligent|serieu = Il est… Il a… Il porte…
+L: Elle porte des lunettes rouges. = Ela usa óculos vermelhos.
+@c5-3|J'adore, je déteste|Gostos e tempo livre|falar do que gosta e reagir ao gosto do outro
+I: Antoine e Chloé conversam sobre o fim de semana.
+D: Antoine: Qu'est-ce que tu aimes faire le week-end ? = O que você gosta de fazer no fim de semana?
+D: Chloé: J'adore cuisiner, et je fais du vélo. Et toi ? = Adoro cozinhar, e ando de bicicleta. E você?
+D: Antoine: Moi, je joue de la guitare. Je n'aime pas trop le sport. = Eu toco violão. Não gosto muito de esporte.
+D: Chloé: Moi non plus, sauf le vélo. Tu aimes le cinéma ? = Eu também não, menos bicicleta. Gosta de cinema?
+D: Antoine: Oui, surtout les vieux films. = Sim, principalmente filmes antigos.
+D: Chloé: Moi aussi ! = Eu também!
+Q: O que Antoine faz no tempo livre? = Toca violão / Anda de bicicleta / Cozinha / Joga futebol = Je joue de la guitare.
+Q: Do que os dois gostam? = Filmes antigos / Esporte / Cozinhar / Violão = Surtout les vieux films. Moi aussi.
+G: Gostar e fazer
+T: Depois de aimer, adorer e détester, use o artigo definido ou um infinitivo, sem de: j'aime le café, j'aime danser. O português diz gosto de. O francês não.
+T: Atividades usam faire de: faire du vélo, faire de la natation. Instrumentos usam jouer de, e jogos usam jouer à: jouer de la guitare, jouer au foot.
+R: Concordar|eu também:moi aussi|eu também não:moi non plus|eu não:pas moi|eu sim:moi si|depende:ça dépend
+N: Moi aussi responde a uma frase afirmativa, e moi non plus, a uma negativa.
+V: surtout = sobretudo, principalmente = surtú = J'aime surtout le soir. = O t final não soa.
+V: sauf = exceto, menos = sôf = Tous les jours sauf lundi. = O f soa.
+V: moi non plus = eu também não = muá non plu = Je n'aime pas ça. Moi non plus. = Só depois de negação.
+V: faire du vélo = andar de bicicleta = fér du velô = Je fais du vélo le samedi. = O verbo é faire.
+V: cuisiner = cozinhar = cuizinê = Il cuisine bien. = Também faire la cuisine.
+M: Je joue ___ piano. = du / au / le / de la = Instrumento: jouer de. De + le vira du.
+M: Je n'aime pas le froid. ___ = Moi non plus. / Moi aussi. / Moi si, non. / Non aussi. = Depois de negação, moi non plus.
+X: Nous [faisons] du sport. = faire = Faire com nous: faisons, que soa fezon.
+X: Il joue [au] tennis. = uma palavra = Jogo: jouer à. À + le vira au.
+S: Je joue du piano. / Je joue au piano. / Je jouais du piano. = Du tem u francês.
+O: Eu adoro cozinhar para os meus amigos. = j'adore cuisiner pour mes amis = Adorer + infinitivo, sem preposição.
+C: moi non plus = O s de plus não soa.
+P: Diga duas coisas de que gosta e uma de que não gosta. = J'adore lire et je fais de la natation. Je n'aime pas trop le foot. = Disse do que gosta:j'aime|j'adore ; Disse do que não gosta:n'aime pas|deteste = J'adore… Je n'aime pas trop…
+L: Moi non plus, je n'aime pas trop le sport. = Eu também não gosto muito de esporte.
+@c5-4|Tu viens samedi ?|Convites|convidar, aceitar e recusar com um motivo
+I: Karim convida Léa para uma festa.
+D: Karim: Salut Léa ! Samedi, je fais une fête chez moi. Tu veux venir ? = Oi, Léa! Sábado vou dar uma festa em casa. Quer vir?
+D: Léa: Ce serait super, mais je ne peux pas, je dois travailler. = Seria ótimo, mas não posso, tenho que trabalhar.
+D: Karim: Dommage ! Tu finis à quelle heure ? = Que pena! Você termina a que horas?
+D: Léa: Vers dix heures. = Lá pelas dez.
+D: Karim: Alors viens après ! La fête finit tard. = Então venha depois! A festa acaba tarde.
+D: Léa: Bon, d'accord. J'apporte quelque chose ? = Está bem. Levo alguma coisa?
+D: Karim: Un dessert, si tu veux. = Uma sobremesa, se quiser.
+Q: Por que ela recusa primeiro? = Tem que trabalhar / Vai viajar / Está doente / Tem outra festa = Je dois travailler.
+Q: O que ela vai fazer no fim? = Ir depois do trabalho / Não ir / Ir às oito / Sair mais cedo do trabalho = Viens après. Bon, d'accord.
+G: Vouloir, pouvoir, devoir
+T: Os três vêm seguidos de infinitivo: tu veux venir, je ne peux pas venir, je dois travailler.
+T: Um não seco soa mal. A fórmula é: elogio, motivo e alternativa. C'est gentil, mais je ne peux pas. Une autre fois ?
+R: Primeira pessoa|quero:je veux|posso:je peux|devo:je dois|queria:je voudrais|poderia:je pourrais
+N: Chez quer dizer na casa de, e serve também para profissionais: chez moi, chez Paul, chez le médecin.
+V: chez = na casa de = xê = On mange chez Paul. = Nunca à chez.
+V: dommage = que pena = domaj = Tu ne viens pas ? Dommage ! = Também c'est dommage.
+V: apporter = trazer, levar algo = aportê = J'apporte le vin. = Com pessoas, amener: j'amène un ami.
+V: vers = por volta de, em direção a = vér = Vers huit heures. = O s não soa.
+V: la fête = a festa = la fét = Bonne fête ! = Aniversário é l'anniversaire.
+M: Je ne ___ pas venir, désolé. = peux / peut / pouvoir / peuvent = Pouvoir com je: peux.
+M: On dîne ___ Marie. = chez / à / dans / en = Na casa de alguém: chez.
+X: Tu [veux] venir avec nous ? = vouloir = Vouloir com tu: veux.
+X: Ils [doivent] travailler. = devoir = Devoir com ils: doivent.
+S: Je dois partir. / Je veux partir. / Je peux partir. = Dois soa duá.
+O: Eu não posso vir, tenho que estudar. = je ne peux pas venir je dois étudier = Dois verbos seguidos de infinitivo.
+C: tu veux venir chez moi = O x de veux e o z de chez não soam.
+P: Um amigo convidou você para jantar sexta. Recuse com educação e proponha outro dia. = C'est gentil, mais je ne peux pas vendredi, je dois travailler. On peut dîner samedi ? = Recusou com motivo:peux pas ; Propôs outro dia:di\b.*di\b|une autre fois|demain = C'est gentil, mais… On peut… ?
+L: Je ne peux pas, je dois travailler. = Não posso, tenho que trabalhar.
+@c5-5|Bienvenue chez nous|Missão do bloco 5|receber uma visita e apresentar as pessoas|missao
+I: Claire e Paul recebem você para jantar.
+D: Claire: Bonsoir ! Entre, entre. Donne-moi ton manteau. = Boa noite! Entre, entre. Me dê seu casaco.
+D: Paul: Je te présente ma sœur, Julie. Elle est infirmière à Lille. = Apresento minha irmã, Julie. É enfermeira em Lille.
+D: Claire: Et voici notre fils, Tom. Il a six ans et il est un peu timide. = E este é nosso filho, Tom. Tem seis anos e é um pouco tímido.
+D: Paul: Assieds-toi. Qu'est-ce que tu veux boire ? = Sente-se. O que quer beber?
+D: Claire: On mange dans dix minutes. Tu n'es pas allergique au poisson ? = A gente come em dez minutos. Você não é alérgico a peixe?
+Q: Quem é Julie? = A irmã de Paul / A esposa de Paul / A irmã de Claire / Uma vizinha = Paul diz: ma sœur, Julie.
+Q: O que Claire quer saber no fim? = Se você pode comer peixe / Se você quer peixe / Se você trouxe peixe / Se você sabe cozinhar = Tu n'es pas allergique au poisson ?
+Q: Quando vão comer? = Em dez minutos / Às dez / Em duas horas / Agora = Dans dix minutes.
+G: Como visita
+T: Dans + tempo conta a partir de agora: dans dix minutes, daqui a dez minutos. En dix minutes é o tempo que se gasta.
+T: Para apresentar: je te présente, ou voici. Para responder: enchanté, ou ravi de te connaître.
+R: Boas maneiras|ao entrar:merci pour l'invitation|à mesa:bon appétit|elogio:c'est délicieux|recusar mais:merci, j'ai très bien mangé|ao sair:merci pour tout
+N: Chegar dez minutos atrasado a um jantar é bem visto. Chegar antes, não.
+V: présenter = apresentar = prezãtê = Je te présente Marc. = Com vous: je vous présente.
+V: s'asseoir = sentar-se = sassuar = Assieds-toi. = Com vous: asseyez-vous.
+V: boire = beber = buar = Tu veux boire quelque chose ? = Je bois, nous buvons.
+V: le manteau = o casaco = le mãtô = Mets ton manteau. = Tirar é enlever.
+V: ravi = encantado, muito contente = raví = Ravi de vous rencontrer. = Mulher escreve ravie.
+M: Le train part ___ cinq minutes. = dans / en / à / depuis = Daqui a: dans.
+X: Je te [présente] mon ami Luc. = présenter = Te antes do verbo.
+O: Obrigado pelo convite. = merci pour l'invitation = Merci pour + coisa.
+C: c'est délicieux = O x não soa.
+P: Agradeça o convite, cumprimente Julie e diga o que quer beber. = Merci pour l'invitation ! Enchanté, Julie. Je voudrais un verre d'eau. = Agradeceu:merci ; Cumprimentou Julie:enchante|ravi|bonsoir ; Pediu a bebida:je voudrais|je veux|un verre|du vin|de l'eau = Merci pour… Enchanté… Je voudrais…
+P: Ofereceram mais comida, e você está satisfeito. Recuse e elogie. = Merci, c'est délicieux, mais j'ai très bien mangé. = Recusou com educação:merci ; Elogiou:delicieux|tres bon|excellent|bien mange = Merci, c'est délicieux, mais…
+L: Je te présente mon ami. = Apresento meu amigo.
+@c6-1|J'ai une réservation|Hospedagem|fazer o check-in e resolver um detalhe do quarto
+I: Thomas chega a um hotel.
+D: Thomas: Bonsoir, j'ai une réservation au nom de Thomas Girard. = Boa noite, tenho uma reserva em nome de Thomas Girard.
+D: Nadia: Oui, une chambre double pour trois nuits. = Sim, um quarto de casal por três noites.
+D: Thomas: Non, deux nuits seulement. = Não, só duas noites.
+D: Nadia: Pardon, je corrige. Voici la clé, chambre deux cent douze. = Desculpe, vou corrigir. Aqui está a chave, quarto 212.
+D: Thomas: Le petit-déjeuner est compris ? = O café da manhã está incluído?
+D: Nadia: Oui, de sept heures à dix heures, au premier étage. = Sim, das sete às dez, no primeiro andar.
+Q: Quantas noites ele fica? = Duas / Três / Doze / Uma = Deux nuits seulement.
+Q: Onde é o café da manhã? = No primeiro andar / No térreo / No quarto / No segundo andar = Au premier étage.
+G: Perguntas de hotel
+T: Compris quer dizer incluído: petit-déjeuner compris, taxes comprises. Concorda com a palavra.
+T: De… à marca o intervalo: de sept heures à dix heures, du lundi au vendredi.
+R: No hotel|quarto:la chambre|chave:la clé|andar:l'étage|elevador:l'ascenseur|térreo:le rez-de-chaussée
+N: Quarto de casa ou hotel é la chambre. La pièce é qualquer cômodo, e la salle é uma sala grande.
+V: la chambre = o quarto = la xãbr = Une chambre double. = Não é câmara.
+V: la clé = a chave = la clê = J'ai perdu ma clé. = Também se escreve clef.
+V: l'étage = o andar = letaj = Au deuxième étage. = O térreo não conta.
+V: compris = incluído, entendido = comprí = Le service est compris. = Do verbo comprendre.
+V: seulement = só, somente = sélmã = Deux personnes seulement. = Também ne… que: je n'ai que dix euros.
+M: Le petit-déjeuner est ___ ? = compris / comprendre / comprise / comprend = Incluído, masculino: compris.
+M: Ouvert ___ lundi au samedi. = du / de le / des / le = De + le vira du.
+X: J'ai une réservation au [nom] de Martin. = uma palavra = Au nom de.
+X: Trois nuits ? Non, deux [seulement]. = só, somente = Seulement vem depois.
+S: Chambre deux cent deux. / Chambre deux cent douze. / Chambre deux cent dix. = Deux no fim, sem z.
+O: O café da manhã está incluído? = le petit-déjeuner est compris = Na fala, basta subir a voz.
+C: voici la clé = Voici la clé.
+P: Faça o check-in: diga que tem reserva, por quantas noites, e pergunte algo sobre o hotel. = Bonsoir, j'ai une réservation au nom de Silva, pour deux nuits. Il y a un ascenseur ? = Falou da reserva:reservation ; Disse as noites:nuits? ; Fez uma pergunta:il y a|est compris|quelle heure|ou est = J'ai une réservation au nom de…
+L: J'ai une réservation pour deux nuits. = Tenho uma reserva para duas noites.
+@c6-2|Je peux l'essayer ?|Comprar roupa|pedir tamanho, experimentar e decidir
+I: Inès procura uma calça numa loja.
+D: Hugo: Bonjour, je peux vous aider ? = Bom dia, posso ajudar?
+D: Inès: Oui, je cherche un pantalon noir, taille trente-huit. = Sim, procuro uma calça preta, tamanho 38.
+D: Hugo: Celui-ci est très joli. = Esta é muito bonita.
+D: Inès: Je peux l'essayer ? = Posso experimentar?
+D: Hugo: Bien sûr, les cabines sont au fond. Alors, ça va ? = Claro, os provadores ficam no fundo. E então, serviu?
+D: Inès: Il est trop petit. Vous l'avez en quarante ? = Está pequena demais. Tem no 40?
+D: Hugo: Oui, mais seulement en bleu. = Sim, mas só em azul.
+Q: Qual é o problema da calça? = Está pequena / Está grande / Está cara / É azul = Il est trop petit.
+Q: O que ele tem no 40? = Só azul / Só preta / As duas cores / Nenhuma = Seulement en bleu.
+G: Le, la, les antes do verbo
+T: Para não repetir a coisa, use le, la ou les antes do verbo: Tu veux ce pull ? Je le prends. Antes de vogal, l'.
+T: Com dois verbos, o pronome fica antes do segundo: je peux l'essayer, je vais le prendre.
+R: Pronomes|o:je le prends|a:je la prends|vogal:je l'essaie|os, as:je les prends|negação:je ne le prends pas
+N: Roupa tem la taille. Sapato tem la pointure.
+V: essayer = experimentar, tentar = essaiê = Je peux essayer ? = Cabine é o provador.
+V: la taille = o tamanho = la taii = Quelle est votre taille ? = Também é a altura da pessoa.
+V: le pantalon = a calça = le pãtalon = Un pantalon noir. = Singular em francês.
+V: joli = bonito = jolí = C'est joli ! = Mais leve que beau.
+V: ça me va bien = fica bem em mim = sa me vá biã = Le bleu te va bien. = Também para combinações: ça me va.
+M: Cette robe ? Je ___ prends. = la / le / les / elle = Robe é feminino: la.
+M: Les chaussures ? Je vais ___ essayer. = les / le / des / l' = Plural: les, antes do infinitivo.
+X: Ce pull est beau. Je [le] prends. = uma palavra = Pull é masculino: le.
+X: Je peux [essayer] cette veste ? = experimentar = Depois de peux, infinitivo.
+S: Je les prends. / Je le prends. / Je l'ai pris. = Les soa lê.
+O: Posso experimentar esta camisa? = je peux essayer cette chemise = Cette, porque chemise é feminino.
+C: c'est trop petit = O t final de petit não soa.
+P: Na loja, diga o que procura, o tamanho, e peça para experimentar. = Je cherche une chemise blanche, taille quarante. Je peux l'essayer ? = Disse o que procura:je cherche|je voudrais ; Disse o tamanho:taille|en \w+ ; Pediu para experimentar:essayer = Je cherche… taille… Je peux… ?
+L: Je peux l'essayer ? = Posso experimentar?
+@c6-3|J'ai mal à la tête|Pedir ajuda na farmácia|explicar um mal-estar e entender uma orientação
+I: Marc entra numa farmácia.
+D: Marc: Bonjour, j'ai mal à la tête depuis hier. = Bom dia, estou com dor de cabeça desde ontem.
+D: Sophie: Vous avez de la fièvre ? = Está com febre?
+D: Marc: Non, mais j'ai mal au dos aussi. = Não, mas estou com dor nas costas também.
+D: Sophie: Vous êtes allergique à un médicament ? = É alérgico a algum remédio?
+D: Marc: Non, je ne crois pas. = Não, acho que não.
+D: Sophie: Reposez-vous et buvez beaucoup d'eau. Si ça continue, allez voir un médecin. = Descanse e beba muita água. Se continuar, procure um médico.
+Q: Desde quando ele tem dor de cabeça? = Desde ontem / Desde hoje / Há uma semana / Há dois dias = Depuis hier.
+Q: O que ela recomenda se continuar? = Ir ao médico / Voltar à farmácia / Tomar outro remédio / Ir ao hospital já = Allez voir un médecin.
+G: Avoir mal e depuis
+T: A dor usa avoir mal à + parte do corpo: j'ai mal à la tête, au dos, aux yeux. O corpo leva artigo, não possessivo.
+T: Depuis com presente mostra o que começou antes e continua: j'habite ici depuis deux ans. O português faz igual com há.
+R: Onde dói|cabeça:j'ai mal à la tête|costas:j'ai mal au dos|barriga:j'ai mal au ventre|garganta:j'ai mal à la gorge|dentes:j'ai mal aux dents
+N: Emergência na Europa: 112. Na França, o SAMU atende no 15.
+V: avoir mal = estar com dor = avuar mal = J'ai mal au ventre. = Sempre com à.
+V: depuis = desde, há = depuí = Depuis trois jours. = Com verbo no presente.
+V: la fièvre = a febre = la fiévr = J'ai de la fièvre. = Com partitivo.
+V: le médicament = o remédio = le medicamã = Un médicament sans ordonnance. = Receita é l'ordonnance.
+V: se reposer = descansar = se repozê = Repose-toi. = Verbo reflexivo.
+M: J'ai mal ___ ventre. = au / à la / le / du = Ventre é masculino: au.
+M: J'habite ici ___ 2020. = depuis / il y a / pendant / dans = Começou e continua: depuis.
+X: Elle a mal [aux] yeux. = uma palavra = Yeux é plural: aux.
+X: J'ai de la [fièvre]. = febre = La fièvre.
+S: J'ai mal au dos. / J'ai mal aux dents. / J'ai mal au cou. = Dos soa dô.
+O: Estou com dor de garganta há dois dias. = j'ai mal à la gorge depuis deux jours = Depuis com presente.
+C: vous avez de la fièvre = Vous avez liga com z.
+P: Na farmácia, diga o que sente, desde quando, e que não tem febre. = J'ai mal à la gorge depuis hier. Je n'ai pas de fièvre. = Disse onde dói:j'ai mal a ; Disse desde quando:depuis ; Falou da febre:fievre = J'ai mal… depuis…
+L: J'ai mal à la tête depuis hier. = Estou com dor de cabeça desde ontem.
+@c6-4|On va faire autrement|Mudar de planos com futur proche|avisar uma mudança e combinar outra coisa
+I: Emma liga para Luc por causa da chuva.
+D: Emma: Luc, tu as vu la météo ? Il va pleuvoir tout l'après-midi. = Luc, viu a previsão? Vai chover a tarde toda.
+D: Luc: Oh non ! On ne va pas faire le pique-nique, alors. = Ah, não! Então não vamos fazer o piquenique.
+D: Emma: On peut aller au musée à la place. = A gente pode ir ao museu no lugar.
+D: Luc: Bonne idée. Je vais prévenir les autres. = Boa ideia. Vou avisar os outros.
+D: Emma: Moi, je vais acheter les billets. On se retrouve à trois heures ? = Eu vou comprar os ingressos. A gente se encontra às três?
+D: Luc: Ça marche ! = Combinado!
+Q: Por que mudam o plano? = Vai chover / O parque fechou / Luc está doente / Faz frio = Il va pleuvoir tout l'après-midi.
+Q: O que Luc vai fazer? = Avisar os outros / Comprar ingressos / Fazer comida / Ficar em casa = Je vais prévenir les autres.
+G: Futur proche
+T: Aller no presente + infinitivo fala do que vai acontecer: je vais acheter, il va pleuvoir. É igual ao português, sem preposição.
+T: Na negação, ne e pas abraçam aller: on ne va pas sortir. Lembre que on é o nosso a gente e usa a forma do il.
+R: aller + verbo|je:vais partir|tu:vas partir|il, elle, on:va partir|nous:allons partir|vous:allez partir|ils, elles:vont partir
+N: O tempo usa il: il pleut, il neige, il fait beau, il fait froid. Nunca est froid para clima.
+V: la météo = a previsão do tempo = la mêtêô = Regarde la météo. = Tempo de relógio é l'heure.
+V: pleuvoir = chover = plevuar = Il pleut. = Só na forma il.
+V: prévenir = avisar = prevenir = Je vais te prévenir. = Também evitar.
+V: à la place = no lugar = a la plas = On mange ici à la place. = À la place de + coisa.
+V: ça marche = combinado, funciona = sa marx = À huit heures ? Ça marche ! = Informal.
+M: Demain, nous ___ visiter Lille. = allons / allez / irons à / sommes = Aller com nous: allons.
+M: Aujourd'hui, il ___ très froid. = fait / est / a / va = Clima usa faire.
+X: Je [vais] acheter du pain. = aller = Aller com je: vais.
+X: Il va [pleuvoir] demain. = chover = Depois de va, infinitivo.
+S: Il va pleuvoir. / Il pleut. / Il a plu. = Va anuncia o futuro.
+O: A gente não vai sair hoje à noite. = on ne va pas sortir ce soir = Ne e pas em volta de va.
+C: on va partir demain = On va partir demain.
+P: Você tinha combinado praia, mas vai chover. Avise e proponha outra coisa. = Il va pleuvoir demain, alors on ne va pas aller à la plage. On peut aller au cinéma à la place ? = Deu o motivo:pleuvoir|pleut|froid|mauvais ; Propôs outra coisa:on peut|on va|a la place = Il va… On peut… à la place ?
+L: Je vais prévenir les autres. = Vou avisar os outros.
+@c6-5|Changement de réservation|Missão do bloco 6|resolver uma alteração de reserva por mensagem e conversa|missao
+I: O hotel deixou um recado sobre a sua reserva de amanhã.
+D: Nadia: Bonjour, ici l'hôtel du Parc. Nous avons un problème avec votre chambre. = Bom dia, aqui é do hotel do Parque. Temos um problema com seu quarto.
+D: Nadia: Il n'y a plus d'eau chaude au deuxième étage. = Não tem mais água quente no segundo andar.
+D: Nadia: Nous pouvons vous donner une chambre plus grande au quatrième, au même prix, mais seulement à partir de seize heures. = Podemos dar um quarto maior no quarto andar, pelo mesmo preço, mas só a partir das dezesseis horas.
+D: Nadia: Ou alors, nous annulons sans frais. Pouvez-vous nous rappeler avant ce soir ? = Ou então cancelamos sem custo. Pode nos ligar de volta antes de hoje à noite?
+Q: Qual é o problema? = Falta água quente / O quarto foi vendido / O elevador quebrou / O hotel fechou = Il n'y a plus d'eau chaude.
+Q: O que muda no quarto novo? = É maior e só fica livre às 16h / É menor e mais barato / É maior e mais caro / É igual, mas às 14h = Plus grande, au même prix, à partir de seize heures.
+Q: Até quando você deve responder? = Antes da noite / Amanhã de manhã / Até as 16h / Não precisa = Avant ce soir.
+G: Plus, moins, même
+T: Para comparar, plus ou moins antes do adjetivo: plus grand, moins cher. Igual é aussi: aussi grand que. Mesmo é le même, la même.
+T: À partir de marca o começo, e jusqu'à, o fim: à partir de seize heures, jusqu'à midi.
+R: Comparar|maior:plus grand que|menos caro:moins cher que|tão calmo quanto:aussi calme que|melhor:meilleur que|o mesmo:le même prix
+N: Plus bon não existe: use meilleur. É como melhor em português.
+V: annuler = cancelar = anulê = Je voudrais annuler. = Reserva cancelada: annulée.
+V: rappeler = ligar de volta, lembrar = rapelê = Je vous rappelle demain. = Um l ou dois: je rappelle, nous rappelons.
+V: les frais = as taxas, os custos = lê fré = Sans frais. = Sempre no plural.
+V: à partir de = a partir de = a partir de = À partir de demain. = O contrário é jusqu'à.
+V: le prix = o preço, o prêmio = le prí = C'est le même prix. = O x não soa.
+M: Cette chambre est ___ que l'autre. = meilleure / plus bonne / mieux bon / plus bien = Melhor, feminino: meilleure.
+X: C'est le [même] prix. = mesmo = Le même.
+O: O outro quarto é maior. = l'autre chambre est plus grande = Plus antes do adjetivo.
+C: à partir de seize heures = Seize heures liga com z.
+P: Responda ao hotel: aceite o quarto, confirme o andar e diga a que horas chega. = Bonjour, j'accepte la chambre au quatrième étage. Je vais arriver vers dix-sept heures. = Aceitou:j'accepte|d'accord|ca me va|je prends ; Confirmou o quarto:quatrieme|etage|plus grande ; Disse o horário:heures?|\d+h = J'accepte… Je vais arriver…
+P: No balcão, dizem que o preço aumentou. Lembre o que foi combinado, com calma. = Excusez-moi, mais au téléphone, vous avez dit le même prix. = Foi educado:excusez|pardon|desole ; Lembrou o combinado:meme prix = Vous avez dit… = o senhor disse.
+L: Je voudrais annuler ma réservation. = Queria cancelar minha reserva.

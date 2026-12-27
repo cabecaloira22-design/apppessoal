@@ -1,0 +1,401 @@
+@d7-2|On est partis tôt|Contar uma viagem|contar uma viagem na ordem em que aconteceu
+I: Léa conta a Karim a viagem que fez.
+D: Karim: Alors, ce voyage en Bretagne ? = E aí, a viagem à Bretanha?
+D: Léa: Génial ! On est partis tôt et on est arrivés à midi. = Ótima! Saímos cedo e chegamos ao meio-dia.
+D: Karim: Vous avez fait quoi ? = O que vocês fizeram?
+D: Léa: D'abord, on a visité Saint-Malo. Ensuite, on s'est baignés. L'eau était froide ! = Primeiro visitamos Saint-Malo. Depois entramos no mar. A água estava fria!
+D: Karim: Et vous n'avez pas pris le train ? = E vocês não foram de trem?
+D: Léa: Non, on a loué une voiture, mais on est tombés en panne au retour. = Não, alugamos um carro, mas ele quebrou na volta.
+Q: O que aconteceu na volta? = O carro quebrou / Perderam o trem / Choveu / Foram multados = On est tombés en panne.
+Q: O que fizeram depois da visita? = Entraram no mar / Almoçaram / Alugaram um carro / Voltaram = Ensuite, on s'est baignés.
+G: Avoir ou être no passado
+T: Usam être os verbos de deslocamento e mudança de estado, como aller, venir, partir, arriver, entrer, sortir, monter, descendre, rester, tomber, naître e mourir, e todos os reflexivos: je me suis levé.
+T: Com être, o particípio concorda com o sujeito: elle est partie, ils sont partis. Com avoir, não: elle a mangé.
+R: Particípios irregulares|fazer:fait|pegar:pris|ver:vu|ter:eu|vir:venu|colocar:mis|abrir:ouvert
+N: Quando on é um grupo, o particípio costuma ir para o plural: on est partis.
+V: tomber en panne = quebrar, enguiçar = = La voiture est tombée en panne. = Panne d'essence é ficar sem gasolina.
+V: louer = alugar = = On a loué un appartement. = Vale para quem aluga e para quem dá em aluguel.
+V: se baigner = entrar na água, tomar banho de mar = = On s'est baignés. = Banho de higiene é se laver.
+V: d'abord = primeiro = = D'abord, on a mangé. = Para ordenar o relato.
+V: le retour = a volta = = Au retour, il a plu. = A ida é l'aller.
+M: Elle ___ tombée dans la rue. = est / a / s'est / ait = Tomber usa être.
+M: Nous avons ___ le train de nuit. = pris / prendu / prit / prenu = Particípio de prendre: pris.
+X: Ils sont [arrivés] à midi. = arriver = Com être, plural: arrivés.
+X: Tu as [vu] ce film ? = voir = Particípio de voir: vu.
+S: On est partis tôt. / On est arrivés tôt. / On part tôt. = Est partis marca o passado.
+O: Primeiro, a gente alugou um carro. = d'abord on a loué une voiture = Louer usa avoir.
+C: elle est venue hier = Venue, com e, porque é ela.
+P: Conte uma viagem em três passos: saída, algo que fez e a volta. = Je suis parti samedi. J'ai visité un musée. Je suis rentré dimanche soir. = Usou être no passado:(suis|est|sommes) (parti|alle|arrive|rentre|reste) ; Usou avoir no passado:(ai|a|avons) \w+(e|u|i|is|it|s)\b = Je suis parti… J'ai… Je suis rentré…
+L: On est tombés en panne au retour. = O carro quebrou na volta.
+@d7-3|Quand j'étais petit|Hábitos do passado com o imparfait|falar de como as coisas eram
+I: Antoine fala da infância com Inès.
+D: Inès: Tu habitais où quand tu étais petit ? = Onde você morava quando era pequeno?
+D: Antoine: À la campagne. On avait une grande maison et des poules. = No interior. A gente tinha uma casa grande e galinhas.
+D: Inès: Tu allais à l'école à pied ? = Você ia à escola a pé?
+D: Antoine: Non, en bus. Il passait à sept heures, c'était dur en hiver ! = Não, de ônibus. Passava às sete, era duro no inverno!
+D: Inès: Et le soir, tu regardais la télé ? = E à noite, você via tevê?
+D: Antoine: On n'avait pas la télé. On jouait dehors jusqu'à la nuit. = A gente não tinha tevê. Brincava lá fora até anoitecer.
+Q: Como ele ia à escola? = De ônibus / A pé / De carro / De bicicleta = Non, en bus.
+Q: O que faziam à noite? = Brincavam lá fora / Viam tevê / Estudavam / Liam = On jouait dehors.
+G: Imparfait
+T: Tire o -ons da forma nous no presente e ponha as terminações: nous avons, j'avais; nous faisons, je faisais. A única exceção é être: j'étais.
+T: É o nosso imperfeito: hábitos e descrições do passado. Morava, ia, tinha, era.
+R: habiter|je:habitais|tu:habitais|il, elle, on:habitait|nous:habitions|vous:habitiez|ils, elles:habitaient
+N: Quatro formas soam igual: habitais, habitais, habitait, habitaient.
+V: la campagne = o campo, o interior = = J'ai grandi à la campagne. = Campanha política também é campagne.
+V: dehors = lá fora = = Les enfants jouent dehors. = Dentro é dedans.
+V: dur = duro, difícil = = C'est dur. = Feminino: dure.
+V: grandir = crescer = = J'ai grandi à Minas. = De pessoa. De preço, augmenter.
+V: avant = antes = = Avant, je fumais. = Abre bem uma frase no imparfait.
+M: Quand j'___ petit, je jouais au foot. = étais / ai été / suis / serais = Descrição no passado: imparfait.
+M: Avant, nous ___ du sport ensemble. = faisions / avons fait / faisons / ferions = Hábito: imparfait.
+X: Il [avait] un chien. = avoir, imparfait = Avons, av-, avait.
+X: Vous [habitiez] à Rio ? = habiter, imparfait = Vous pede -iez.
+S: Je jouais dehors. / J'ai joué dehors. / Je joue dehors. = Jouais tem um som só, sem ai na frente.
+O: Antes, eu morava no interior. = avant j'habitais à la campagne = Avant abre o hábito.
+C: c'était dur en hiver = En hiver liga com n.
+P: Conte como era sua vida aos dez anos: onde morava e o que fazia. = Quand j'avais dix ans, j'habitais à la campagne et je jouais dehors. = Situou no passado:quand j'(avais|etais)|avant|a dix ans ; Usou o imparfait:\w+(ais|ait|ions)\b = Quand j'avais dix ans, j'habitais…
+L: Quand j'étais petit, je jouais dehors. = Quando eu era pequeno, brincava lá fora.
+@d7-4|Il pleuvait quand…|Cenário e acontecimento|contar um imprevisto com contexto
+I: Claire conta a Hugo por que chegou atrasada.
+D: Hugo: Qu'est-ce qui s'est passé ? = O que aconteceu?
+D: Claire: Je marchais tranquillement quand un vélo m'a renversée. = Eu estava andando tranquila quando uma bicicleta me derrubou.
+D: Hugo: Oh là là ! Tu t'es fait mal ? = Nossa! Você se machucou?
+D: Claire: Un peu au genou. Le cycliste regardait son téléphone. = Um pouco no joelho. O ciclista estava olhando o celular.
+D: Hugo: Il s'est arrêté, au moins ? = Pelo menos ele parou?
+D: Claire: Oui, il était désolé. Il a appelé un taxi pour moi. = Sim, estava arrependido. Chamou um táxi para mim.
+Q: Por que o acidente aconteceu? = O ciclista olhava o celular / Claire corria / Chovia / O táxi freou = Il regardait son téléphone.
+Q: O que o ciclista fez depois? = Chamou um táxi / Foi embora / Chamou a polícia / Pagou o médico = Il a appelé un taxi.
+G: Imparfait ou passé composé
+T: Pense num filme. O imparfait é o cenário: o que já estava acontecendo, como era, como as pessoas estavam. O passé composé é a ação que faz a história andar.
+T: O português faz a mesma escolha: eu andava quando ele caiu, je marchais quand il est tombé. Confie nela na maioria dos casos.
+R: Os sinais|cenário:pendant que je dormais|hábito:tous les jours, je sortais|ação única:un jour, je suis sorti|de repente:soudain, il a crié
+N: Eu estava andando é só je marchais. Para insistir: j'étais en train de marcher.
+V: se passer = acontecer = = Qu'est-ce qui se passe ? = A pergunta é com qui.
+V: renverser = derrubar, atropelar = = Il a renversé son café. = Também é entornar.
+V: se faire mal = se machucar = = Je me suis fait mal. = O mal não concorda.
+V: soudain = de repente = = Soudain, la lumière s'est éteinte. = Também tout à coup.
+V: au moins = pelo menos = = Il a appelé, au moins ? = O contrário é au plus.
+M: Je dormais quand le téléphone ___. = a sonné / sonnait / sonne / sonnera = Ação que interrompe: passé composé.
+M: Il ___ beau, alors nous sommes sortis. = faisait / a fait / fait / fera = Cenário: imparfait.
+X: Pendant que je [cuisinais], il a appelé. = cuisiner = Ação em curso: imparfait.
+X: Soudain, elle [est] partie. = uma palavra = Partir usa être.
+S: Il regardait la télé. / Il a regardé la télé. / Il regarde la télé. = Regardait termina em é aberto.
+O: Eu estava dormindo quando você ligou. = je dormais quand tu as appelé = Cenário, depois ação.
+C: qu'est-ce qui s'est passé = Qu'est-ce qui, porque é o sujeito.
+P: Conte um imprevisto: o que você fazia e o que aconteceu de repente. = Je travaillais tranquillement quand l'ordinateur s'est éteint. = Montou o cenário:\w+(ais|ait|ions)\b ; Contou o que aconteceu:(quand|soudain|tout a coup).*(a|ai|est|suis|sont|ont) \w+ = Je… (imparfait) quand… (passé composé)
+L: Je marchais quand il m'a appelé. = Eu andava quando ele me ligou.
+@d7-5|Une soirée bizarre|Missão do bloco 7|entender um relato e contar o seu|missao
+I: Sophie deixa um áudio contando a noite de ontem.
+D: Sophie: Tu ne vas pas me croire ! Hier soir, je rentrais chez moi vers onze heures. = Você não vai acreditar! Ontem à noite eu voltava para casa lá pelas onze.
+D: Sophie: Il n'y avait personne dans la rue, et tout à coup, j'ai entendu de la musique. = Não havia ninguém na rua e, de repente, ouvi música.
+D: Sophie: C'était mon voisin, monsieur Petit, il jouait du violon sur son balcon, en pyjama ! = Era meu vizinho, o senhor Petit, tocando violino na sacada, de pijama!
+D: Sophie: Les gens ont ouvert leurs fenêtres, et au lieu de se plaindre, ils ont applaudi. = As pessoas abriram as janelas e, em vez de reclamar, aplaudiram.
+D: Sophie: Finalement, on est tous descendus et on a parlé jusqu'à deux heures du matin. = No fim, todos descemos e conversamos até as duas da manhã.
+Q: O que o vizinho fazia? = Tocava violino / Cantava / Ouvia rádio / Discutia = Il jouait du violon sur son balcon.
+Q: Como os vizinhos reagiram? = Aplaudiram / Reclamaram / Chamaram a polícia / Ignoraram = Au lieu de se plaindre, ils ont applaudi.
+Q: Como a noite acabou? = Todos conversaram na rua / Sophie foi dormir / O vizinho parou / Choveu = On est tous descendus et on a parlé.
+G: Fazer um relato
+T: Um bom relato tem quatro partes: gancho, cenário, virada e fim. Tu ne vas pas me croire. Je rentrais… Tout à coup… Finalement…
+T: Ne… personne é ninguém, e ne… rien é nada. No passado composto: je n'ai vu personne, mas je n'ai rien vu.
+R: Conectores do relato|gancho:tu ne vas pas me croire|virada:tout à coup|surpresa:heureusement|em vez de:au lieu de partir|fim:finalement
+N: Les gens é plural: les gens sont, enquanto em português a gente é singular. A gente, no sentido de nós, é on.
+V: croire = acreditar = = Je te crois. = Je crois que é acho que.
+V: ne… personne = ninguém = = Il n'y a personne. = Une personne é uma pessoa.
+V: se plaindre = reclamar = = Il se plaint toujours. = Reclamação formal: une réclamation.
+V: au lieu de = em vez de = = Au lieu de dormir, il lit. = Seguido de infinitivo.
+V: entendre = ouvir = = J'ai entendu un bruit. = Falso amigo: entender é comprendre.
+M: Je n'ai ___ vu. = rien / personne / aucun / jamais rien de = Rien fica antes do particípio.
+X: Il n'y avait [personne] dans la rue. = ninguém = Ne… personne.
+O: Em vez de reclamar, eles aplaudiram. = au lieu de se plaindre ils ont applaudi = Au lieu de + infinitivo.
+C: tout à coup j'ai entendu un bruit = O p de coup não soa.
+P: Conte uma noite estranha ou engraçada, real ou inventada, com cenário, virada e fim. = Hier, je regardais un film. Tout à coup, j'ai entendu un bruit. C'était mon chat. Finalement, j'ai ri. = Montou o cenário:\w+(ais|ait|ions)\b ; Marcou a virada:tout a coup|soudain|quand ; Fechou o relato:finalement|enfin|heureusement = Hier, je… Tout à coup… Finalement…
+L: Tu ne vas pas me croire ! = Você não vai acreditar!
+@d8-1|Il faudrait réserver|Reservar e perguntar por telefone|fazer uma reserva por telefone com detalhes
+I: Paul reserva uma mesa por telefone.
+D: Chloé: Restaurant Le Jardin, bonjour. = Restaurante Le Jardin, bom dia.
+D: Paul: Bonjour, je voudrais réserver une table pour samedi soir, pour six personnes. = Bom dia, gostaria de reservar uma mesa para sábado à noite, para seis pessoas.
+D: Chloé: À quelle heure ? = A que horas?
+D: Paul: Vers vingt heures. Serait-il possible d'être en terrasse ? = Por volta das vinte. Seria possível ficar no terraço?
+D: Chloé: Il ne reste que l'intérieur à cette heure-là. En terrasse, ce serait à vingt et une heures trente. = A essa hora só resta a parte interna. No terraço seria às vinte e uma e trinta.
+D: Paul: Alors à l'intérieur. L'une des personnes est végétarienne. = Então dentro. Uma das pessoas é vegetariana.
+D: Chloé: Aucun problème. C'est à quel nom ? = Sem problema. Em nome de quem?
+Q: Onde e quando eles vão jantar? = Dentro, às 20h / No terraço, às 20h / No terraço, às 21h30 / Dentro, às 21h30 = Alors à l'intérieur. O horário dele era vers vingt heures.
+Q: Que detalhe Paul informa? = Alguém é vegetariano / Alguém é alérgico / Vai ter crianças / É aniversário = L'une des personnes est végétarienne.
+G: Pedir com o condicional
+T: O condicional suaviza: je voudrais, pourriez-vous, serait-il possible de. No telefone, ele é quase obrigatório.
+T: Ne… que quer dizer só: il ne reste que l'intérieur é só resta a parte interna. Não é negação.
+R: Pedidos educados|gostaria:je voudrais réserver|poderia:pourriez-vous m'aider ?|seria possível:serait-il possible de changer ?|gostaria de saber:j'aimerais savoir
+N: Na abertura e no fim da ligação: Allô ? Bonjour, … Merci, bonne journée, au revoir.
+V: réserver = reservar = = J'ai réservé une table. = Reserva é la réservation.
+V: rester = restar, ficar = = Il reste deux places. = Il reste é impessoal.
+V: aucun = nenhum = = Aucun problème. = Feminino: aucune.
+V: en terrasse = na área externa = = On mange en terrasse ? = Muito usado em cafés.
+V: j'aimerais = eu gostaria = = J'aimerais partir. = Condicional de aimer.
+M: ___-vous parler plus fort, s'il vous plaît ? = Pourriez / Pouvoir / Pourrez que / Pouvez à = Pedido educado: pourriez-vous.
+M: Je n'ai ___ dix euros. = que / pas / plus que de / rien = Ne… que: só.
+X: Je [voudrais] réserver une chambre. = vouloir, condicional = Forma educada.
+X: Serait-il possible [de] changer la date ? = uma palavra = Possible de + infinitivo.
+S: Il ne reste que deux places. / Il ne reste pas deux places. / Il reste encore deux places. = Que restringe: só duas.
+O: Gostaria de reservar uma mesa para quatro. = je voudrais réserver une table pour quatre = Je voudrais + infinitivo.
+C: aucun problème = Aucun problème.
+P: Reserve uma mesa por telefone: dia, hora, número de pessoas e um pedido especial. = Bonjour, je voudrais réserver une table pour quatre personnes, vendredi à vingt heures. Serait-il possible d'être près de la fenêtre ? = Pediu com educação:voudrais|aimerais|serait ; Disse dia e hora:di\b.*(heures?|\d+h) ; Fez um pedido especial:possible|pourriez|vegetar|terrasse|fenetre = Je voudrais réserver… Serait-il possible de…
+L: Serait-il possible d'être en terrasse ? = Seria possível ficar no terraço?
+@d8-2|Ça ne marche plus|Explicar um problema em casa|descrever um defeito e pedir conserto
+I: Nadia liga para o proprietário do apartamento.
+D: Nadia: Bonjour monsieur, je vous appelle parce que le chauffage ne marche plus. = Bom dia, estou ligando porque o aquecimento não funciona mais.
+D: Marc: Depuis quand ? = Desde quando?
+D: Nadia: Depuis mardi. Et il y a une fuite dans la salle de bains. = Desde terça. E tem um vazamento no banheiro.
+D: Marc: Vous avez fermé l'eau ? = A senhora fechou a água?
+D: Nadia: Oui, je l'ai fermée, mais ça coule encore un peu. = Sim, fechei, mas ainda pinga um pouco.
+D: Marc: Je vous envoie un plombier demain matin. = Mando um encanador amanhã de manhã.
+D: Nadia: Merci. Il peut m'appeler avant de passer ? = Obrigada. Ele pode me ligar antes de passar?
+Q: Quais são os dois problemas? = Aquecimento e vazamento / Luz e vazamento / Aquecimento e porta / Água quente e luz = Le chauffage et une fuite.
+Q: O que Nadia pede? = Que o encanador ligue antes / Que venha hoje / Desconto no aluguel / Outro apartamento = Il peut m'appeler avant de passer ?
+G: Pronomes me, te, le, nous, vous
+T: O pronome fica antes do verbo: je vous appelle, il m'aide. No passado composto, antes do auxiliar: je l'ai fermée.
+T: Com avoir, o particípio concorda com o objeto que vem antes. L'eau é feminino, então je l'ai fermée. Na escrita aparece, na fala quase nunca.
+R: Ordem|presente:je vous appelle|negação:je ne vous appelle pas|passado:je vous ai appelé|dois verbos:il peut m'appeler
+N: Marcher é andar, mas para aparelhos é funcionar: ça marche, ça ne marche pas.
+V: la fuite = o vazamento = = Il y a une fuite d'eau. = Também é fuga.
+V: le chauffage = o aquecimento = = Le chauffage est cassé. = Quebrado é cassé.
+V: le plombier = o encanador = = J'ai appelé le plombier. = O b soa.
+V: couler = escorrer, pingar = = Le robinet coule. = Torneira é le robinet.
+V: envoyer = enviar = = Je vous envoie un message. = O y vira i: j'envoie.
+M: La porte ? Je l'ai ___. = fermée / fermé / fermer / fermés = O objeto feminino vem antes.
+M: Tu peux ___ aider ? = m' / me le / moi / je = Antes de vogal, m'.
+X: La machine ne [marche] plus. = marcher = Funcionar: marcher.
+X: Je [vous] appelle demain, monsieur. = uma palavra = Formal: vous antes do verbo.
+S: Je l'ai fermé. / Je le ferme. / Je les ferme. = L'ai marca o passado.
+O: Ele pode me ligar antes de passar? = il peut m'appeler avant de passer = Avant de + infinitivo.
+C: ça ne marche plus = O s de plus não soa.
+P: Escreva ao proprietário: diga o problema, desde quando, e o que você quer. = Bonjour, la douche ne marche plus depuis lundi. Pourriez-vous envoyer un plombier, s'il vous plaît ? = Descreveu o problema:marche (pas|plus)|fuite|casse|en panne ; Disse desde quando:depuis ; Fez um pedido:pourriez|pouvez|voudrais|peut = … ne marche plus depuis… Pourriez-vous… ?
+L: Il y a une fuite dans la salle de bains. = Tem um vazamento no banheiro.
+@d8-3|Plus grand, moins cher|Comparar e escolher|comparar duas opções e justificar a escolha
+I: Thomas e Emma escolhem um apartamento.
+D: Thomas: Le premier appartement est plus lumineux que le deuxième. = O primeiro apartamento é mais claro que o segundo.
+D: Emma: Oui, mais il est moins bien situé. = Sim, mas é menos bem localizado.
+D: Thomas: Le deuxième coûte autant, et il a une pièce de moins. = O segundo custa o mesmo e tem um cômodo a menos.
+D: Emma: Mais on aurait moins de transport. C'est ce qui compte le plus pour moi. = Mas a gente teria menos transporte. É o que mais conta para mim.
+D: Thomas: C'est vrai. Et le quartier est le plus calme de la ville. = É verdade. E o bairro é o mais calmo da cidade.
+D: Emma: Alors, on prend le deuxième ? = Então ficamos com o segundo?
+Q: Qual é a vantagem do primeiro? = É mais claro / É mais barato / É mais calmo / É mais perto = Plus lumineux.
+Q: Por que Emma prefere o segundo? = Fica mais bem localizado / É maior / É mais claro / É mais barato = Moins de transport. C'est ce qui compte le plus.
+G: Comparar
+T: Com adjetivo: plus, moins, aussi… que. Com substantivo: plus de, moins de, autant de… que. Com verbo: plus, moins, autant.
+T: Superlativo é artigo + plus: le plus calme de la ville. Note o de, onde o português usa da.
+R: Irregulares|melhor, adjetivo:meilleur|melhor, advérbio:mieux|pior:pire|o melhor:le meilleur|o melhor, com verbo:le mieux
+N: Bon vira meilleur, e bien vira mieux: ce café est meilleur, il chante mieux.
+V: lumineux = claro, iluminado = = Une pièce lumineuse. = Para ambientes.
+V: autant = tanto, o mesmo tanto = = Il gagne autant que moi. = Com substantivo: autant de.
+V: la pièce = o cômodo = = Un trois-pièces. = Também é moeda e peça de teatro.
+V: compter = contar, importar = = Ça compte pour moi. = Compter sur é contar com.
+V: calme = calmo = = Un quartier calme. = O l soa.
+M: Ce vin est ___ que l'autre. = meilleur / mieux / plus bon / bien = Adjetivo: meilleur.
+M: Il y a ___ de bruit ici qu'au centre. = moins / aussi / meilleur / plus que = Com substantivo: moins de.
+X: Elle chante [mieux] que moi. = bien, no comparativo = Bien vira mieux.
+X: C'est la rue [la] plus belle de Paris. = uma palavra = O artigo se repete.
+S: Il est moins cher. / Il est plus cher. / Il est aussi cher. = Moins soa muã.
+O: O primeiro é mais caro que o segundo. = le premier est plus cher que le deuxième = Plus… que.
+C: il travaille autant que moi = O t final de autant não soa.
+P: Compare duas cidades ou dois lugares e diga qual prefere e por quê. = Belo Horizonte est plus grande que Valadares, mais Valadares est moins chère. Je préfère Belo Horizonte parce qu'il y a plus de choix. = Comparou:(plus|moins|aussi|autant|meilleure?|mieux).*que ; Justificou:parce qu|car|pour = … est plus… que… Je préfère… parce que…
+L: C'est ce qui compte le plus pour moi. = É o que mais conta para mim.
+@d8-4|Tu devrais voir un médecin|Saúde e conselhos|entender sintomas e dar conselhos
+I: Chloé percebe que Luc não está bem.
+D: Chloé: Tu as mauvaise mine. Qu'est-ce que tu as ? = Você está com cara ruim. O que você tem?
+D: Luc: Je dors mal, et je tousse depuis une semaine. = Durmo mal, e estou tossindo há uma semana.
+D: Chloé: Tu devrais voir un médecin. = Você deveria ver um médico.
+D: Luc: Je n'ai pas le temps. J'ai trop de travail. = Não tenho tempo. Tenho trabalho demais.
+D: Chloé: Justement ! À ta place, je prendrais deux jours de repos. = Pois é! No seu lugar, eu tiraria dois dias de descanso.
+D: Luc: Tu as raison. Je vais prendre rendez-vous. = Você tem razão. Vou marcar uma consulta.
+D: Chloé: Et arrête de boire du café le soir ! = E pare de tomar café à noite!
+Q: Há quanto tempo Luc tosse? = Uma semana / Dois dias / Um mês / Desde ontem = Depuis une semaine.
+Q: O que ele decide? = Marcar consulta / Viajar / Trabalhar menos / Tomar remédio = Je vais prendre rendez-vous.
+G: Dar conselhos
+T: Do mais suave ao mais direto: tu pourrais, tu devrais, il faut, e o imperativo. À ta place, je… usa o condicional.
+T: Imperativo negativo com pronome: ne t'inquiète pas. Afirmativo: repose-toi.
+R: Conselhos|suave:tu pourrais dormir plus|conselho:tu devrais voir un médecin|no seu lugar:à ta place, je partirais|direto:arrête de fumer|calma:ne t'inquiète pas
+N: Rendez-vous serve para médico, trabalho e encontro amoroso. O contexto separa.
+V: avoir mauvaise mine = estar com cara ruim = = Il a mauvaise mine. = O contrário: bonne mine.
+V: tousser = tossir = = Elle tousse beaucoup. = A tosse é la toux.
+V: prendre rendez-vous = marcar consulta = = J'ai pris rendez-vous. = Desmarcar: annuler.
+V: avoir raison = ter razão = = Tu as raison. = Estar errado: avoir tort.
+V: arrêter de = parar de = = J'ai arrêté de fumer. = Seguido de infinitivo.
+M: Tu ___ te reposer, tu es fatigué. = devrais / devras à / dois de / devais que = Conselho: tu devrais.
+M: À ta place, je ___ la vérité. = dirais / dis que / disais de / dire = No seu lugar: condicional.
+X: Arrête [de] crier ! = uma palavra = Arrêter de + infinitivo.
+X: Tu as [raison]. = razão = Avoir raison.
+S: Tu devrais dormir. / Tu devais dormir. / Tu dois dormir. = O r marca o condicional: devrais.
+O: Você deveria descansar um pouco. = tu devrais te reposer un peu = Te antes do infinitivo.
+C: ne t'inquiète pas = Ne t'inquiète pas.
+P: Uma amiga dorme mal e está estressada. Dê dois conselhos. = Tu devrais te coucher plus tôt. À ta place, je boirais moins de café. = Deu um conselho:tu (devrais|pourrais)|il faut|a ta place|arrete ; Deu dois:(devrais|pourrais|faut|place|arrete|essaie).*(devrais|pourrais|faut|place|arrete|essaie) = Tu devrais… À ta place, je…
+L: À ta place, je prendrais deux jours de repos. = No seu lugar, eu tiraria dois dias.
+@d8-5|Une réclamation|Missão do bloco 8|ler uma mensagem e responder a uma reclamação por escrito|missao,ler
+I: Você vendeu um telefone pela internet e recebeu esta mensagem.
+D: Julien: Bonjour, j'ai reçu le téléphone hier, mais il y a plusieurs problèmes. = Olá, recebi o telefone ontem, mas há vários problemas.
+D: Julien: Dans l'annonce, vous aviez écrit « comme neuf ». Or, l'écran est rayé et la batterie se vide en deux heures. = No anúncio, você tinha escrito "como novo". Só que a tela está riscada e a bateria acaba em duas horas.
+D: Julien: De plus, le chargeur n'était pas dans le colis. = Além disso, o carregador não estava no pacote.
+D: Julien: Je pourrais le garder si vous me remboursez cinquante euros. Sinon, je vous le renvoie et j'attends un remboursement complet. = Eu poderia ficar com ele se você me devolver cinquenta euros. Se não, mando de volta e espero o reembolso total.
+D: Julien: Merci de me répondre avant vendredi. Cordialement, Julien. = Peço que responda antes de sexta. Atenciosamente, Julien.
+Q: O que falta no pacote? = O carregador / A bateria / A capa / A nota = Le chargeur n'était pas dans le colis.
+Q: O que ele propõe primeiro? = Ficar com o telefone e receber 50 euros / Trocar o telefone / Devolver já / Pagar 50 euros a mais = Je pourrais le garder si vous me remboursez cinquante euros.
+Q: O que quer dizer or aqui? = Só que, no entanto / Ou / Agora / Ouro = Or introduz um fato que contradiz o anterior.
+G: Reclamar por escrito
+T: Uma reclamação eficaz tem fato, expectativa, pedido e prazo. Sem insulto, com condicional e com data.
+T: Merci de + infinitivo é um pedido firme e educado: merci de me répondre avant vendredi.
+R: Conectores|além disso:de plus|só que:or|senão:sinon|por isso:c'est pourquoi|no entanto:cependant
+N: Cordialement fecha a maioria dos e-mails. Bisous é só para íntimos.
+V: rembourser = reembolsar = = Vous serez remboursé. = Reembolso é le remboursement.
+V: le colis = o pacote = = J'ai reçu un colis. = O s não soa.
+V: rayé = riscado, listrado = = L'écran est rayé. = Uma camisa listrada: rayée.
+V: garder = ficar com, guardar = = Gardez la monnaie. = Fique com o troco.
+V: sinon = senão = = Dépêche-toi, sinon on part. = Uma palavra só.
+M: Merci ___ me répondre rapidement. = de / à / pour / que = Merci de + infinitivo.
+X: Répondez avant lundi, [sinon] j'annule. = senão = Sinon, junto.
+O: Você poderia me reembolsar? = pourriez-vous me rembourser = Inversão no pedido formal.
+C: l'écran est rayé = L'écran est rayé.
+P: Responda a Julien: reconheça o problema, dê sua posição e proponha uma solução. = Bonjour Julien, je suis désolé pour le chargeur, je l'ai oublié. Je peux vous rembourser trente euros et vous l'envoyer demain. Cordialement, Léo. = Reconheceu:desole|excuse|regrette|oublie ; Propôs uma solução:rembours|envo|propos|je peux|je pourrais ; Fechou a mensagem:cordialement|bonne journee|merci = Je suis désolé pour… Je peux vous…
+P: Agora escreva você uma reclamação curta sobre um hotel barulhento. = Bonjour, j'ai dormi dans votre hôtel samedi. La chambre était très bruyante. Je voudrais un remboursement partiel. Merci de me répondre. = Contou o fato:etait|avait|j'ai \w+ ; Fez um pedido:voudrais|pourriez|merci de|demande = Fato, expectativa, pedido e prazo.
+L: Merci de me répondre avant vendredi. = Peço que me responda antes de sexta.
+@d9-1|Je me lève à six heures|Rotina com verbos pronominais|descrever sua rotina completa
+I: Hugo, que trabalha à noite, fala da rotina com Léa.
+D: Léa: Tu te lèves à quelle heure ? = A que horas você se levanta?
+D: Hugo: Vers quatorze heures ! Je travaille la nuit à l'hôpital. = Lá pelas catorze! Trabalho à noite no hospital.
+D: Léa: Et tu ne t'ennuies pas tout seul ? = E não se entedia sozinho?
+D: Hugo: Non, on s'entend bien dans l'équipe. Je me couche vers huit heures. = Não, a gente se dá bem na equipe. Me deito lá pelas oito.
+D: Léa: Moi, je me réveille avec le soleil et je m'endors devant la télé. = Eu acordo com o sol e durmo na frente da tevê.
+D: Hugo: On ne se verra pas souvent, alors ! = Então a gente não vai se ver muito!
+Q: A que horas Hugo vai dormir? = Às 8h / Às 14h / Às 20h / À meia-noite = Je me couche vers huit heures. Ele trabalha à noite.
+Q: Como é a relação com a equipe? = Boa / Tensa / Ele não conhece ninguém / Ele trabalha só = On s'entend bien.
+G: Verbos pronominais
+T: O pronome muda com a pessoa: je me lève, tu te lèves, il se lève, nous nous levons. No infinitivo também: je vais me lever, e não se lever.
+T: Alguns mudam de sentido: entendre é ouvir, e s'entendre é se dar bem. Appeler é chamar, e s'appeler é ter por nome.
+R: se lever|je:me lève|tu:te lèves|il, elle, on:se lève|nous:nous levons|vous:vous levez|ils, elles:se lèvent
+N: No passado, sempre être: je me suis levé, elle s'est couchée.
+V: se lever = levantar-se = = Je me lève tôt. = O acento muda: nous nous levons.
+V: se coucher = deitar-se = = Il se couche tard. = O pôr do sol: le coucher du soleil.
+V: s'entendre = se dar bem = = On s'entend bien. = Com alguém: s'entendre avec.
+V: s'ennuyer = entediar-se = = Je m'ennuie. = Y vira i: je m'ennuie.
+V: s'endormir = adormecer = = Elle s'endort vite. = Dormir é o estado, s'endormir é o começo.
+M: Je vais ___ coucher. = me / se / te / moi = O pronome segue o sujeito: je, me.
+M: Hier, elle ___ levée tard. = s'est / s'a / a / est se = No passado, être: s'est levée.
+X: Nous [nous] levons à sept heures. = uma palavra = Nous repete: nous nous levons.
+X: Ils s'[entendent] très bien. = entendre = Se dar bem: s'entendre.
+S: Je me lève tôt. / Je me lave tôt. / Je me levais tôt. = Lève tem é aberto, lave tem a.
+O: A gente se dá bem no trabalho. = on s'entend bien au travail = S'entendre bien.
+C: je me couche vers minuit = Je me couche vers minuit.
+P: Descreva seu dia, do acordar ao dormir, com três verbos pronominais. = Je me réveille à six heures, je me douche et je me couche vers onze heures. = Usou pronominais:je m'?e? ?\w+.*je m'?e? ?\w+ ; Disse um horário:heures?|\d+h|midi|minuit = Je me réveille… je me… je me couche…
+L: Je me réveille à six heures. = Eu acordo às seis.
+@d9-2|Je lui ai dit|Contar conversas com lui e leur|relatar o que disse a alguém e o que decidiu
+I: Sophie e Antoine falam de um presente.
+D: Sophie: Tu as parlé à ta mère pour son anniversaire ? = Falou com sua mãe sobre o aniversário dela?
+D: Antoine: Oui, je lui ai téléphoné hier. Elle ne veut pas de cadeau ! = Sim, liguei para ela ontem. Ela não quer presente!
+D: Sophie: On ne peut pas arriver les mains vides. = A gente não pode chegar de mãos vazias.
+D: Antoine: Je lui ai proposé un week-end à la mer. Ça lui plaît. = Propus um fim de semana na praia. Ela gosta da ideia.
+D: Sophie: Et tes parents, ils y vont ensemble ? = E seus pais, vão juntos?
+D: Antoine: Oui, je vais leur offrir l'hôtel. = Sim, vou dar o hotel para eles.
+Q: Qual vai ser o presente? = Um fim de semana na praia / Um jantar / Nada / Um telefone = Un week-end à la mer.
+Q: O que Antoine vai pagar? = O hotel / O trem / O restaurante / A viagem toda = Je vais leur offrir l'hôtel.
+G: Le ou lui
+T: Lui é a ele ou a ela, e leur é a eles. Use quando o verbo pede à + pessoa: parler à, téléphoner à, dire à, demander à, donner à.
+T: Le, la, les são para verbos diretos: je la vois, je l'aide, je les attends. Atenção: em francês é téléphoner à quelqu'un, mas appeler quelqu'un.
+R: Compare|eu a vejo:je la vois|eu falo com ela:je lui parle|eu os espero:je les attends|eu digo a eles:je leur dis|negação:je ne lui parle pas
+N: Leur pronome nunca leva s: je leur parle. Leurs com s só como possessivo: leurs amis.
+V: le cadeau = o presente = = C'est un cadeau pour toi. = Plural: cadeaux.
+V: offrir = dar de presente = = Il m'a offert un livre. = Particípio: offert.
+V: plaire à = agradar a = = Ça me plaît. = Funciona como gustar em espanhol: ça lui plaît.
+V: ensemble = juntos = = On travaille ensemble. = Nunca varia.
+V: vide = vazio = = La bouteille est vide. = Cheio é plein.
+M: Marie ? Je ___ ai téléphoné hier. = lui / la / l' / leur = Téléphoner à: lui.
+M: Mes amis ? Je ___ attends devant le cinéma. = les / leur / lui / eux = Attendre é direto: les.
+X: Mes parents ? Je [leur] écris souvent. = uma palavra = Écrire à eles: leur, sem s.
+X: Ce film me [plaît]. = plaire = Me agrada: ça me plaît.
+S: Je lui parle. / Je leur parle. / Je les parle. = Lui soa luí.
+O: Eu disse a verdade para ela. = je lui ai dit la vérité = Dire à: lui.
+C: ça lui plaît beaucoup = Ça lui plaît beaucoup.
+P: Conte o que você disse ou deu a alguém nesta semana, sem repetir o nome da pessoa. = J'ai vu mon frère. Je lui ai donné un livre et je lui ai parlé de mon voyage. = Usou lui ou leur:\b(lui|leur)\b (ai|donne|dis|parle|ecri|offr|demand|telephon|propos) = Je lui ai dit… Je lui ai donné…
+L: Je lui ai téléphoné hier. = Liguei para ela ontem.
+@d9-3|Dans dix ans|Projetos com o futur simple|falar de planos e fazer previsões
+I: Karim e Inès imaginam o futuro.
+D: Karim: Tu te vois où dans dix ans ? = Onde você se vê daqui a dez anos?
+D: Inès: Je serai médecin, j'espère. J'habiterai peut-être à l'étranger. = Serei médica, espero. Talvez eu more no exterior.
+D: Karim: Moi, j'aurai mon restaurant. Tu viendras manger gratuitement ! = Eu vou ter meu restaurante. Você vai comer de graça!
+D: Inès: Quand je passerai te voir, tu feras ton gâteau au chocolat ? = Quando eu passar para te ver, você faz seu bolo de chocolate?
+D: Karim: Promis. Et si tout va bien, on fêtera ça tous ensemble. = Prometido. E, se tudo der certo, a gente comemora todos juntos.
+Q: Onde Inès talvez more? = No exterior / No interior / Com Karim / Em Paris = À l'étranger.
+Q: O que Karim promete? = Fazer um bolo / Viajar / Abrir um hotel / Pagar o jantar = Tu feras ton gâteau ? Promis.
+G: Futur simple
+T: Junte ao infinitivo as terminações -ai, -as, -a, -ons, -ez, -ont: j'habiterai. Os irregulares mudam o começo: ser-, aur-, ir-, fer-, viendr-, pourr-, verr-.
+T: Depois de quand, o francês usa o futuro: quand je serai grand. Depois de si, usa o presente: si tout va bien.
+R: Irregulares|être:je serai|avoir:j'aurai|aller:j'irai|faire:je ferai|venir:je viendrai|pouvoir:je pourrai|voir:je verrai
+N: Para o que já está decidido e próximo, a fala prefere je vais + infinitivo. O futur simple soa mais distante ou solene.
+V: à l'étranger = no exterior = = Il travaille à l'étranger. = Un étranger é um estrangeiro.
+V: gratuit = grátis = = C'est gratuit. = Livre, sem ser de graça, é libre.
+V: espérer = esperar, ter esperança = = J'espère que tu viendras. = Esperar alguém é attendre.
+V: fêter = comemorar = = On va fêter ton diplôme. = De la fête.
+V: promettre = prometer = = Je te promets. = Particípio: promis.
+M: Quand je ___ à Paris, je t'appellerai. = serai / suis / serais / étais = Quand + futuro.
+M: S'il ___ beau demain, on ira à la plage. = fait / fera / ferait / a fait = Si + presente.
+X: L'année prochaine, nous [irons] au Canada. = aller, futuro = Aller: ir-.
+X: Tu [pourras] venir samedi ? = pouvoir, futuro = Pouvoir: pourr-, com dois r.
+S: Je parlerai avec lui. / Je parlerais avec lui. / Je parlais avec lui. = Com o r antes do final: futuro ou condicional. Aqui, futuro, em é fechado.
+O: Quando você chegar, a gente vai comer. = quand tu arriveras on mangera = Futuro nos dois verbos.
+C: on verra bien = On verra bien: vamos ver.
+P: Diga três coisas sobre você daqui a cinco anos. = Dans cinq ans, je serai médecin. J'habiterai à Belo Horizonte et je parlerai français. = Situou no futuro:dans \w+ ans|quand|plus tard ; Usou o futuro:\w+rai\b.*\w+rai\b = Dans cinq ans, je serai… j'aurai…
+L: Dans dix ans, je serai médecin. = Daqui a dez anos, serei médico.
+@d9-4|Celui qui parle|Dar detalhes com qui, que, où|identificar pessoas e coisas com precisão
+I: Emma mostra o escritório ao novo colega, Luc.
+D: Emma: Le bureau où tu vas travailler est là-bas. = A sala onde você vai trabalhar é ali.
+D: Luc: Et l'homme qui parle au téléphone, c'est qui ? = E o homem que está ao telefone, quem é?
+D: Emma: C'est Marc, le collègue que j'ai remplacé cet été. = É o Marc, o colega que eu substituí neste verão.
+D: Luc: Et la femme avec qui il déjeunait ? = E a mulher com quem ele almoçava?
+D: Emma: C'est la directrice. Elle est exigeante, mais c'est quelqu'un qui écoute. = É a diretora. É exigente, mas é alguém que escuta.
+D: Luc: D'accord. Et la machine à café ? C'est ce que je veux savoir ! = Certo. E a máquina de café? É isso que quero saber!
+Q: Quem é Marc? = O colega que Emma substituiu / O diretor / O novo colega / O marido de Emma = Le collègue que j'ai remplacé.
+Q: Como é a diretora? = Exigente, mas sabe ouvir / Simpática e distraída / Impaciente / Tímida = Elle est exigeante, mais c'est quelqu'un qui écoute.
+G: Qui, que, où
+T: Qui é o sujeito do verbo seguinte: l'homme qui parle. Que é o objeto: l'homme que je connais. Truque: se logo depois vem um verbo, é qui. Se vem um sujeito, é que.
+T: Où vale para lugar e para tempo: le bureau où je travaille, le jour où je suis arrivé.
+R: Relativos|sujeito:l'ami qui m'aide|objeto:l'ami que j'aide|lugar:la ville où j'habite|tempo:l'année où je suis né|com preposição:l'ami avec qui je travaille
+N: Que vira qu' antes de vogal. Qui nunca muda.
+V: remplacer = substituir = = Je remplace Marie. = Nous remplaçons, com cedilha.
+V: exigeant = exigente = = Un chef exigeant. = Exigências: des exigences.
+V: quelqu'un = alguém = = Il y a quelqu'un ? = Alguma coisa: quelque chose.
+V: là-bas = lá, ali = = Il habite là-bas. = Mais longe que là.
+V: ce que = o que = = Je sais ce que tu veux. = Como sujeito: ce qui.
+M: Le film ___ j'ai vu était long. = que / qui / où / dont = Depois vem sujeito: que.
+M: La femme ___ habite ici est actrice. = qui / que / où / quelle = Depois vem verbo: qui.
+X: C'est la ville [où] je suis né. = uma palavra = Lugar: où, com acento.
+X: Je ne comprends pas ce [que] tu dis. = uma palavra = Ce que tu dis.
+S: C'est lui qui parle. / C'est lui qu'il parle. / C'est lui, il parle. = Qui + verbo.
+O: O livro que você me deu é ótimo. = le livre que tu m'as donné est super = Que, porque vem sujeito.
+C: le jour où je suis arrivé = Où também marca tempo.
+P: Descreva um lugar e uma pessoa importantes para você, com qui, que ou où. = Valadares est la ville où je suis né. Mon père est quelqu'un qui travaille beaucoup. = Usou um relativo:\b(qui|que|qu'|ou)\b ; Usou dois:\b(qui|que|qu'\w+|ou)\b.*\b(qui|que|qu'\w+|ou)\b = C'est la ville où… C'est quelqu'un qui…
+L: C'est quelqu'un qui écoute. = É alguém que escuta.
+@d9-5|Un nouveau départ|Missão do bloco 9 e fim do A2|entender planos de mudança e responder com perguntas e conselhos|missao
+I: Um áudio de Claire, que vai mudar de vida.
+D: Claire: Salut ! J'ai une grande nouvelle : j'ai démissionné ! = Oi! Tenho uma grande novidade: pedi demissão!
+D: Claire: Je m'ennuyais dans mon travail depuis des mois, et je ne m'entendais plus avec mon chef. = Eu me entediava no trabalho há meses e não me dava mais com meu chefe.
+D: Claire: En septembre, je partirai à Bordeaux, où je suivrai une formation de cuisinière. = Em setembro vou para Bordeaux, onde farei um curso de cozinheira.
+D: Claire: Mes parents sont inquiets. Je leur ai dit que j'avais des économies, mais ça ne les rassure pas. = Meus pais estão preocupados. Eu disse que tinha economias, mas isso não os tranquiliza.
+D: Claire: Et toi, qu'est-ce que tu ferais à ma place ? = E você, o que faria no meu lugar?
+Q: Por que ela saiu do emprego? = Tédio e conflito com o chefe / Salário baixo / Doença / A empresa fechou = Je m'ennuyais, et je ne m'entendais plus avec mon chef.
+Q: O que ela vai fazer em Bordeaux? = Um curso de cozinha / Abrir um restaurante / Morar com os pais / Procurar emprego = Une formation de cuisinière.
+Q: Como os pais reagiram? = Estão preocupados / Estão contentes / Estão bravos / Não sabem = Mes parents sont inquiets.
+G: Juntar os tempos
+T: Numa conversa real, os tempos se misturam: imparfait para a causa, passé composé para a decisão, futuro para o plano e condicional para a opinião.
+T: Reagir vem antes de aconselhar: Quelle bonne nouvelle ! Je te comprends. Depois, a pergunta ou o conselho.
+R: Reagir|surpresa:c'est pas vrai !|alegria:je suis content pour toi|empatia:je te comprends|dúvida:tu es sûr de toi ?|apoio:tu as bien fait
+N: Na fala, o ne some muito: c'est pas vrai. Na escrita, mantenha.
+V: démissionner = pedir demissão = = Il a démissionné. = Ser demitido: être licencié.
+V: la formation = o curso, a formação = = Une formation de deux ans. = Suivre une formation.
+V: inquiet = preocupado = = Elle est inquiète. = Preocupar-se: s'inquiéter.
+V: rassurer = tranquilizar = = Ça me rassure. = Le contrário: inquiéter.
+V: les économies = as economias = = J'ai des économies. = Faire des économies é economizar.
+M: Qu'est-ce que tu ___ à ma place ? = ferais / feras que / faisais à / fais si = Hipótese: condicional.
+X: Je [leur] ai dit la vérité, à mes parents. = uma palavra = Dire à eles: leur.
+O: Estou contente por você. = je suis content pour toi = Pour toi, não par.
+C: tu as bien fait = Tu as bien fait: você fez bem.
+P: Responda a Claire: reaja, faça uma pergunta e dê um conselho. = Quelle bonne nouvelle ! Tu vas habiter où ? À ta place, j'appellerais mes parents chaque semaine pour les rassurer. = Reagiu:content|bonne nouvelle|bravo|super|comprends|felicitations|bien fait ; Fez uma pergunta:tu (vas|as|es)|est-ce que|combien|quand|ou ; Aconselhou:devrais|a ta place|pourrais|il faut = Quelle bonne nouvelle ! … ? À ta place, je…
+P: E você, o que mudaria na sua vida se pudesse? Duas ou três frases. = J'aimerais habiter à l'étranger. Je travaillerais moins et je voyagerais plus. = Usou o condicional:\w+rais\b = J'aimerais… Je…rais
+L: Je suis content pour toi. = Estou contente por você.
