@@ -1,6 +1,6 @@
 # Progresso
 
-Situação em 27/12/2026, versão 3.0.0.
+Situação em 27/12/2026, versão 3.0.1.
 
 ## Funciona e foi testado com servidor falso no Chromium
 
@@ -23,7 +23,7 @@ Conta única, gravação no aparelho e na nuvem, retomada no ponto, uso sem inte
 
 ## Não testado
 
-iPhone físico, WebKit, VoiceOver, microfone real, atualização de versão com aula em curso, login real nesta versão.
+iPhone físico, WebKit, VoiceOver, microfone real, login real nesta versão.
 
 ## Próxima ação
 
