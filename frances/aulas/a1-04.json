@@ -1,0 +1,470 @@
+{
+ "id": "a1-04",
+ "titulo": "À quelle heure ?",
+ "subtitulo": "Horas, números e perguntas",
+ "blocos": [
+  {
+   "tipo": "exercicios",
+   "nome": "Revisão",
+   "itens": [
+    {
+     "t": "mc",
+     "q": "Je bois ___ eau.",
+     "op": [
+      "du",
+      "de l'",
+      "des",
+      "de la"
+     ],
+     "c": 1,
+     "ex": "Antes de vogal: de l'eau.",
+     "a": "a1"
+    },
+    {
+     "t": "txt",
+     "q": "Il n'a pas ___ pain.",
+     "d": "uma palavra",
+     "r": [
+      "de"
+     ],
+     "ex": "Negação: pas de.",
+     "a": "a2"
+    },
+    {
+     "t": "txt",
+     "q": "Vous ___ français ?",
+     "d": "être",
+     "r": [
+      "êtes"
+     ],
+     "ex": "Être com vous: vous êtes.",
+     "a": "a3"
+    }
+   ]
+  },
+  {
+   "tipo": "listening",
+   "nome": "Listening",
+   "intro": "Paul e Léa combinam de ir ao cinema.",
+   "falas": [
+    {
+     "q": "Paul",
+     "f": "Salut Léa ! Qu'est-ce que tu fais ce soir ?",
+     "p": "Oi, Léa! O que você vai fazer hoje à noite?",
+     "a": "a4"
+    },
+    {
+     "q": "Léa",
+     "f": "Rien de spécial. Pourquoi ?",
+     "p": "Nada de especial. Por quê?",
+     "a": "a5"
+    },
+    {
+     "q": "Paul",
+     "f": "Il y a un bon film au cinéma. Tu veux venir ?",
+     "p": "Tem um bom filme no cinema. Quer vir?",
+     "a": "a6"
+    },
+    {
+     "q": "Léa",
+     "f": "Oui ! Il commence à quelle heure ?",
+     "p": "Sim! A que horas começa?",
+     "a": "a7"
+    },
+    {
+     "q": "Paul",
+     "f": "À huit heures et demie.",
+     "p": "Às oito e meia.",
+     "a": "a8"
+    },
+    {
+     "q": "Léa",
+     "f": "Parfait. Je finis le travail à sept heures.",
+     "p": "Perfeito. Saio do trabalho às sete.",
+     "a": "a9"
+    },
+    {
+     "q": "Paul",
+     "f": "Où est-ce qu'on se retrouve ?",
+     "p": "Onde a gente se encontra?",
+     "a": "a10"
+    },
+    {
+     "q": "Léa",
+     "f": "Devant le cinéma, à huit heures et quart.",
+     "p": "Em frente ao cinema, às oito e quinze.",
+     "a": "a11"
+    }
+   ],
+   "itens": [
+    {
+     "t": "mc",
+     "q": "A que horas começa o filme?",
+     "op": [
+      "Às 7h",
+      "Às 8h",
+      "Às 8h15",
+      "Às 8h30"
+     ],
+     "c": 3,
+     "ex": "Ele diz: à huit heures et demie."
+    },
+    {
+     "t": "mc",
+     "q": "O que Léa ia fazer hoje à noite?",
+     "op": [
+      "Trabalhar",
+      "Nada de especial",
+      "Estudar",
+      "Viajar"
+     ],
+     "c": 1,
+     "ex": "Ela diz: rien de spécial."
+    },
+    {
+     "t": "mc",
+     "q": "Onde eles se encontram?",
+     "op": [
+      "No trabalho de Léa",
+      "Em casa",
+      "Em frente ao cinema",
+      "No metrô"
+     ],
+     "c": 2,
+     "ex": "Ela diz: devant le cinéma."
+    }
+   ]
+  },
+  {
+   "tipo": "licao",
+   "nome": "Gramática",
+   "titulo": "Perguntar e dizer as horas",
+   "texto": [
+    "Há três jeitos de perguntar. O falado só sobe a voz: tu viens ? O neutro usa est-ce que: est-ce que tu viens ? O formal inverte: viens-tu ?",
+    "Est-ce que não se traduz. Ele só avisa que vem uma pergunta, e o resto da frase fica na ordem normal.",
+    "Nas horas, a palavra heures é obrigatória: il est huit heures. Em português ela some, em francês não."
+   ],
+   "tabelas": [
+    {
+     "n": "Perguntas",
+     "l": [
+      [
+       "o quê:",
+       "qu'est-ce que tu fais ?",
+       "a12"
+      ],
+      [
+       "onde:",
+       "où est-ce que tu habites ?",
+       "a13"
+      ],
+      [
+       "quando:",
+       "quand est-ce que tu viens ?",
+       "a14"
+      ],
+      [
+       "por quê:",
+       "pourquoi est-ce que tu ris ?",
+       "a15"
+      ]
+     ]
+    },
+    {
+     "n": "Horas",
+     "l": [
+      [
+       "8h:",
+       "huit heures",
+       "a16"
+      ],
+      [
+       "8h15:",
+       "huit heures et quart",
+       "a17"
+      ],
+      [
+       "8h30:",
+       "huit heures et demie",
+       "a18"
+      ],
+      [
+       "8h45:",
+       "neuf heures moins le quart",
+       "a19"
+      ],
+      [
+       "12h:",
+       "il est midi",
+       "a20"
+      ]
+     ]
+    }
+   ],
+   "nota": "De 70 em diante o francês soma: 70 é soixante-dix, 80 é quatre-vingts e 90 é quatre-vingt-dix. Na Bélgica se diz septante e nonante.",
+   "vocab": [
+    {
+     "f": "pourquoi",
+     "p": "por que",
+     "s": "purcuá",
+     "e": "Pourquoi tu ris ?",
+     "o": "A resposta começa com parce que.",
+     "a": "a21"
+    },
+    {
+     "f": "où",
+     "p": "onde",
+     "s": "u",
+     "e": "Où est la gare ?",
+     "o": "Com acento é onde. Sem acento, ou é o nosso ou.",
+     "a": "a22"
+    },
+    {
+     "f": "rien",
+     "p": "nada",
+     "s": "riã",
+     "e": "Je ne fais rien.",
+     "o": "Substitui o pas na negação.",
+     "a": "a23"
+    },
+    {
+     "f": "commencer",
+     "p": "começar",
+     "s": "comansê",
+     "e": "Le film commence à midi.",
+     "o": "Verbo regular em -er.",
+     "a": "a24"
+    },
+    {
+     "f": "devant",
+     "p": "em frente a",
+     "s": "devan",
+     "e": "Devant le cinéma.",
+     "o": "O contrário é derrière.",
+     "a": "a25"
+    },
+    {
+     "f": "il y a",
+     "p": "há, tem",
+     "s": "iliá",
+     "e": "Il y a un bon film.",
+     "o": "Na fala rápida vira iá.",
+     "a": "a26"
+    },
+    {
+     "f": "midi",
+     "p": "meio-dia",
+     "s": "midí",
+     "e": "Je mange à midi.",
+     "o": "Meia-noite é minuit.",
+     "a": "a27"
+    }
+   ]
+  },
+  {
+   "tipo": "exercicios",
+   "nome": "Exercícios",
+   "itens": [
+    {
+     "t": "par",
+     "q": "Ligue cada palavra ao significado.",
+     "p": [
+      [
+       "pourquoi",
+       "por que"
+      ],
+      [
+       "où",
+       "onde"
+      ],
+      [
+       "rien",
+       "nada"
+      ],
+      [
+       "devant",
+       "em frente a"
+      ],
+      [
+       "midi",
+       "meio-dia"
+      ]
+     ],
+     "ex": ""
+    },
+    {
+     "t": "mc",
+     "q": "___ tu habites ? À Lyon.",
+     "op": [
+      "Quand est-ce que",
+      "Où est-ce que",
+      "Pourquoi est-ce que",
+      "Qu'est-ce que"
+     ],
+     "c": 1,
+     "ex": "A resposta é um lugar, então a pergunta é où.",
+     "a": "a28"
+    },
+    {
+     "t": "mc",
+     "q": "___ tu manges ? Du pain.",
+     "op": [
+      "Où est-ce que",
+      "Quand est-ce que",
+      "Qu'est-ce que",
+      "Pourquoi est-ce que"
+     ],
+     "c": 2,
+     "ex": "A resposta é uma coisa: qu'est-ce que.",
+     "a": "a29"
+    },
+    {
+     "t": "mc",
+     "q": "Il est huit ___.",
+     "op": [
+      "heure",
+      "heures",
+      "l'heure",
+      "temps"
+     ],
+     "c": 1,
+     "ex": "Acima de uma, heures fica no plural.",
+     "a": "a30"
+    },
+    {
+     "t": "txt",
+     "q": "Le film ___ à midi.",
+     "d": "commencer",
+     "r": [
+      "commence"
+     ],
+     "ex": "Il pede -e: le film commence.",
+     "a": "a31"
+    },
+    {
+     "t": "txt",
+     "q": "Il est neuf heures et ___. (9h30)",
+     "d": "uma palavra",
+     "r": [
+      "demie"
+     ],
+     "ex": "Meia hora é et demie.",
+     "a": "a32"
+    },
+    {
+     "t": "txt",
+     "q": "Il y ___ un cinéma ici.",
+     "d": "uma palavra",
+     "r": [
+      "a"
+     ],
+     "ex": "Il y a é uma expressão fixa: há.",
+     "a": "a33"
+    },
+    {
+     "t": "esc",
+     "q": "Qual frase você ouviu?",
+     "op": [
+      "Il est deux heures.",
+      "Il est dix heures.",
+      "Il est douze heures.",
+      "Il est six heures."
+     ],
+     "c": 1,
+     "ex": "Dix e six rimam. Antes de heures, o x soa z.",
+     "a": "a34"
+    },
+    {
+     "t": "ord",
+     "q": "O que você faz hoje à noite?",
+     "w": [
+      "que",
+      "ce",
+      "tu",
+      "qu'est-ce",
+      "soir",
+      "fais"
+     ],
+     "r": [
+      "qu'est-ce que tu fais ce soir"
+     ],
+     "ex": "Depois de qu'est-ce que, a ordem é normal.",
+     "a": "a35"
+    },
+    {
+     "t": "ord",
+     "q": "Eu termino às sete horas.",
+     "w": [
+      "sept",
+      "à",
+      "je",
+      "heures",
+      "finis"
+     ],
+     "r": [
+      "je finis à sept heures"
+     ],
+     "ex": "A palavra heures não pode faltar.",
+     "a": "a36"
+    },
+    {
+     "t": "dit",
+     "q": "Ouça e escreva a frase.",
+     "r": [
+      "il est huit heures"
+     ],
+     "ex": "Il est huit heures. O h de huit não se pronuncia.",
+     "a": "a37"
+    },
+    {
+     "t": "dit",
+     "q": "Ouça e escreva a frase.",
+     "r": [
+      "où est la gare"
+     ],
+     "ex": "Où est la gare ? O acento em où separa onde de ou.",
+     "a": "a38"
+    }
+   ]
+  },
+  {
+   "tipo": "fala",
+   "nome": "Fala",
+   "intro": "Ouça, toque no microfone e fale.",
+   "itens": [
+    {
+     "t": "rep",
+     "f": "Il est huit heures et demie.",
+     "p": "São oito e meia.",
+     "a": "a39"
+    },
+    {
+     "t": "rep",
+     "f": "Qu'est-ce que tu fais ce soir ?",
+     "p": "O que você vai fazer hoje à noite?",
+     "a": "a40"
+    },
+    {
+     "t": "rep",
+     "f": "Où est la gare ?",
+     "p": "Onde fica a estação?",
+     "a": "a41"
+    },
+    {
+     "t": "rep",
+     "f": "Je finis à midi.",
+     "p": "Eu termino ao meio-dia.",
+     "a": "a42"
+    },
+    {
+     "t": "resp",
+     "f": "Où est-ce que tu habites ?",
+     "p": "Onde você mora?",
+     "m": "J'habite à…",
+     "re": "habite",
+     "a": "a43"
+    }
+   ]
+  }
+ ]
+}

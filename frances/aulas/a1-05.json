@@ -1,0 +1,466 @@
+{
+ "id": "a1-05",
+ "titulo": "Hier soir",
+ "subtitulo": "O passado com avoir e com être",
+ "blocos": [
+  {
+   "tipo": "exercicios",
+   "nome": "Revisão",
+   "itens": [
+    {
+     "t": "mc",
+     "q": "___ tu fais ? Rien.",
+     "op": [
+      "Où est-ce que",
+      "Qu'est-ce que",
+      "Quand est-ce que",
+      "Pourquoi est-ce que"
+     ],
+     "c": 1,
+     "ex": "A pergunta é sobre uma coisa: qu'est-ce que.",
+     "a": "a1"
+    },
+    {
+     "t": "txt",
+     "q": "Je mange ___ pain.",
+     "d": "uma palavra",
+     "r": [
+      "du"
+     ],
+     "ex": "Pain é masculino: du pain.",
+     "a": "a2"
+    },
+    {
+     "t": "txt",
+     "q": "Ils ___ deux enfants.",
+     "d": "avoir",
+     "r": [
+      "ont"
+     ],
+     "ex": "Avoir com ils: ils ont.",
+     "a": "a3"
+    }
+   ]
+  },
+  {
+   "tipo": "listening",
+   "nome": "Listening",
+   "intro": "Na segunda-feira, Claire pergunta a Luc sobre o fim de semana.",
+   "falas": [
+    {
+     "q": "Claire",
+     "f": "Salut Luc ! Tu as passé un bon week-end ?",
+     "p": "Oi, Luc! Passou um bom fim de semana?",
+     "a": "a4"
+    },
+    {
+     "q": "Luc",
+     "f": "Oui, super ! Samedi, je suis allé à la mer.",
+     "p": "Sim, ótimo! No sábado fui à praia.",
+     "a": "a5"
+    },
+    {
+     "q": "Claire",
+     "f": "Avec qui ?",
+     "p": "Com quem?",
+     "a": "a6"
+    },
+    {
+     "q": "Luc",
+     "f": "Avec ma sœur. Nous avons mangé du poisson.",
+     "p": "Com minha irmã. Comemos peixe.",
+     "a": "a7"
+    },
+    {
+     "q": "Claire",
+     "f": "Et dimanche ?",
+     "p": "E no domingo?",
+     "a": "a8"
+    },
+    {
+     "q": "Luc",
+     "f": "Dimanche, je suis resté à la maison. J'ai regardé un film.",
+     "p": "No domingo fiquei em casa. Vi um filme.",
+     "a": "a9"
+    },
+    {
+     "q": "Claire",
+     "f": "Moi, j'ai travaillé tout le week-end.",
+     "p": "Eu trabalhei o fim de semana todo.",
+     "a": "a10"
+    },
+    {
+     "q": "Luc",
+     "f": "Oh, ma pauvre ! Tu veux un café ?",
+     "p": "Ah, coitada! Quer um café?",
+     "a": "a11"
+    }
+   ],
+   "itens": [
+    {
+     "t": "mc",
+     "q": "Aonde Luc foi no sábado?",
+     "op": [
+      "Ao cinema",
+      "À praia",
+      "À montanha",
+      "Ao trabalho"
+     ],
+     "c": 1,
+     "ex": "Ele diz: je suis allé à la mer."
+    },
+    {
+     "t": "mc",
+     "q": "Com quem ele foi?",
+     "op": [
+      "Com um amigo",
+      "Com Claire",
+      "Com a mãe",
+      "Com a irmã"
+     ],
+     "c": 3,
+     "ex": "Ele diz: avec ma sœur."
+    },
+    {
+     "t": "mc",
+     "q": "O que Claire fez?",
+     "op": [
+      "Trabalhou",
+      "Viajou",
+      "Dormiu",
+      "Viu um filme"
+     ],
+     "c": 0,
+     "ex": "Ela diz: j'ai travaillé tout le week-end."
+    }
+   ]
+  },
+  {
+   "tipo": "licao",
+   "nome": "Gramática",
+   "titulo": "Passé composé",
+   "texto": [
+    "O passado do dia a dia tem duas partes: avoir ou être no presente, mais o particípio. J'ai mangé quer dizer eu comi.",
+    "Nos verbos em -er, o particípio termina em -é: mangé, regardé, travaillé.",
+    "A maioria usa avoir. Usam être os verbos de ir, vir, chegar, partir e ficar: aller, venir, arriver, partir, rester. Com être, o particípio concorda: elle est allée."
+   ],
+   "tabelas": [
+    {
+     "n": "Com avoir",
+     "l": [
+      [
+       "j'",
+       "ai mangé",
+       "a12"
+      ],
+      [
+       "tu",
+       "as mangé",
+       "a13"
+      ],
+      [
+       "elle",
+       "a mangé",
+       "a14"
+      ],
+      [
+       "nous",
+       "avons mangé",
+       "a15"
+      ]
+     ]
+    },
+    {
+     "n": "Com être",
+     "l": [
+      [
+       "je",
+       "suis allé",
+       "a16"
+      ],
+      [
+       "tu",
+       "es allé",
+       "a17"
+      ],
+      [
+       "elle",
+       "est allée",
+       "a18"
+      ],
+      [
+       "nous",
+       "sommes allés",
+       "a19"
+      ]
+     ]
+    }
+   ],
+   "nota": "Na negação, ne e pas abraçam só o primeiro verbo: je n'ai pas mangé, je ne suis pas allé.",
+   "vocab": [
+    {
+     "f": "hier",
+     "p": "ontem",
+     "s": "iér",
+     "e": "Hier, j'ai travaillé.",
+     "o": "O h é mudo, e o r final soa.",
+     "a": "a20"
+    },
+    {
+     "f": "la mer",
+     "p": "o mar, a praia",
+     "s": "la mér",
+     "e": "Je vais à la mer.",
+     "o": "Mesmo som de la mère, a mãe. O contexto separa.",
+     "a": "a21"
+    },
+    {
+     "f": "rester",
+     "p": "ficar",
+     "s": "restê",
+     "e": "Je reste à la maison.",
+     "o": "Não é restar. Usa être no passado.",
+     "a": "a22"
+    },
+    {
+     "f": "regarder",
+     "p": "olhar, assistir",
+     "s": "regardê",
+     "e": "Je regarde un film.",
+     "o": "Sem preposição: regarder un film.",
+     "a": "a23"
+    },
+    {
+     "f": "la sœur",
+     "p": "a irmã",
+     "s": "la sér",
+     "e": "Ma sœur habite à Paris.",
+     "o": "O irmão é le frère.",
+     "a": "a24"
+    },
+    {
+     "f": "le poisson",
+     "p": "o peixe",
+     "s": "le puassom",
+     "e": "J'aime le poisson.",
+     "o": "Com um s só, poison é veneno.",
+     "a": "a25"
+    },
+    {
+     "f": "à la maison",
+     "p": "em casa",
+     "s": "a la mezom",
+     "e": "Je suis à la maison.",
+     "o": "Casa como lar, inclusive apartamento.",
+     "a": "a26"
+    }
+   ]
+  },
+  {
+   "tipo": "exercicios",
+   "nome": "Exercícios",
+   "itens": [
+    {
+     "t": "par",
+     "q": "Ligue cada palavra ao significado.",
+     "p": [
+      [
+       "hier",
+       "ontem"
+      ],
+      [
+       "la mer",
+       "o mar"
+      ],
+      [
+       "rester",
+       "ficar"
+      ],
+      [
+       "la sœur",
+       "a irmã"
+      ],
+      [
+       "le poisson",
+       "o peixe"
+      ]
+     ],
+     "ex": ""
+    },
+    {
+     "t": "mc",
+     "q": "Hier, j'___ mangé du poisson.",
+     "op": [
+      "suis",
+      "ai",
+      "as",
+      "est"
+     ],
+     "c": 1,
+     "ex": "Manger usa avoir: j'ai mangé.",
+     "a": "a27"
+    },
+    {
+     "t": "mc",
+     "q": "Samedi, je ___ allé à la mer.",
+     "op": [
+      "ai",
+      "vais",
+      "suis",
+      "es"
+     ],
+     "c": 2,
+     "ex": "Aller usa être: je suis allé.",
+     "a": "a28"
+    },
+    {
+     "t": "mc",
+     "q": "Elle est ___ à midi.",
+     "op": [
+      "parti",
+      "partie",
+      "partis",
+      "partir"
+     ],
+     "c": 1,
+     "ex": "Com être, o particípio concorda: elle est partie.",
+     "a": "a29"
+    },
+    {
+     "t": "txt",
+     "q": "Nous avons ___ un film.",
+     "d": "regarder",
+     "r": [
+      "regardé"
+     ],
+     "ex": "Verbo em -er: particípio em -é.",
+     "a": "a30"
+    },
+    {
+     "t": "txt",
+     "q": "Tu ___ travaillé hier ?",
+     "d": "avoir",
+     "r": [
+      "as"
+     ],
+     "ex": "Avoir com tu: tu as travaillé.",
+     "a": "a31"
+    },
+    {
+     "t": "txt",
+     "q": "Il est ___ à la maison.",
+     "d": "rester",
+     "r": [
+      "resté"
+     ],
+     "ex": "Rester usa être: il est resté.",
+     "a": "a32"
+    },
+    {
+     "t": "esc",
+     "q": "Qual frase você ouviu?",
+     "op": [
+      "J'ai mangé du poisson.",
+      "Je mange du poisson.",
+      "J'aime le poisson.",
+      "J'ai mangé du poison."
+     ],
+     "c": 0,
+     "ex": "J'ai mangé tem o é final. Je mange termina no som de j.",
+     "a": "a33"
+    },
+    {
+     "t": "ord",
+     "q": "Ontem eu não trabalhei.",
+     "w": [
+      "pas",
+      "n'ai",
+      "hier",
+      "travaillé",
+      "je"
+     ],
+     "r": [
+      "hier je n'ai pas travaillé",
+      "je n'ai pas travaillé hier"
+     ],
+     "ex": "Ne e pas abraçam o auxiliar: n'ai pas.",
+     "a": "a34"
+    },
+    {
+     "t": "ord",
+     "q": "Nós ficamos em casa.",
+     "w": [
+      "sommes",
+      "la",
+      "restés",
+      "à",
+      "nous",
+      "maison"
+     ],
+     "r": [
+      "nous sommes restés à la maison"
+     ],
+     "ex": "Rester com être, no plural: restés.",
+     "a": "a35"
+    },
+    {
+     "t": "dit",
+     "q": "Ouça e escreva a frase.",
+     "r": [
+      "j'ai regardé un film"
+     ],
+     "ex": "J'ai regardé un film. Regardé termina em som de ê.",
+     "a": "a36"
+    },
+    {
+     "t": "dit",
+     "q": "Ouça e escreva a frase.",
+     "r": [
+      "je suis resté à la maison"
+     ],
+     "ex": "Je suis resté à la maison. Rester usa être.",
+     "a": "a37"
+    }
+   ]
+  },
+  {
+   "tipo": "fala",
+   "nome": "Fala",
+   "intro": "Ouça, toque no microfone e fale.",
+   "itens": [
+    {
+     "t": "rep",
+     "f": "Hier, j'ai travaillé.",
+     "p": "Ontem eu trabalhei.",
+     "a": "a38"
+    },
+    {
+     "t": "rep",
+     "f": "Je suis resté à la maison.",
+     "p": "Fiquei em casa.",
+     "a": "a39"
+    },
+    {
+     "t": "rep",
+     "f": "Nous avons mangé du poisson.",
+     "p": "Nós comemos peixe.",
+     "a": "a40"
+    },
+    {
+     "t": "rep",
+     "f": "Je n'ai pas regardé le film.",
+     "p": "Não vi o filme.",
+     "a": "a41"
+    },
+    {
+     "t": "resp",
+     "f": "Qu'est-ce que tu as fait hier ?",
+     "p": "O que você fez ontem?",
+     "m": "Hier, j'ai… ou Hier, je suis…",
+     "re": "hier",
+     "a": "a42"
+    }
+   ]
+  }
+ ]
+}

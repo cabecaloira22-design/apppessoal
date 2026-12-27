@@ -1,0 +1,14 @@
+{"linhas":[
+{"n":1,"nome":"Primeiros passos","cor":"#F2B705","tinta":"#14213D","aulas":[
+ {"id":"piloto","t":"Au café","g":"Verbos em -er e a negação"},{"id":"a1-02","t":"Qui es-tu ?","g":"Être, avoir e apresentações"},{"id":"a1-03","t":"À la boulangerie","g":"Artigos e partitivo"},{"id":"a1-04","t":"À quelle heure ?","g":"Horas, números e perguntas"},{"id":"a1-05","t":"Hier soir","g":"Passé composé"}]},
+{"n":2,"nome":"Meu dia","cor":"#00936B","tinta":"#FFFFFF","aulas":[
+ {"t":"Le matin","g":"Verbos reflexivos"},{"t":"Je vais, je viens","g":"Aller, venir e as preposições"},{"t":"Demain","g":"Futur proche"},{"t":"Je peux ?","g":"Pouvoir, vouloir, devoir"},{"t":"Toujours ou jamais","g":"Frequência e negações"}]},
+{"n":3,"nome":"À mesa","cor":"#D1495B","tinta":"#FFFFFF","aulas":[
+ {"t":"Au marché","g":"Quantidades e o pronome en"},{"t":"Au restaurant","g":"Pedir, reclamar e pagar"},{"t":"La recette","g":"Imperativo"},{"t":"Plus ou moins","g":"Comparar"},{"t":"Chez des amis","g":"Convidar, aceitar e recusar"}]},
+{"n":4,"nome":"Na cidade","cor":"#0077B6","tinta":"#FFFFFF","aulas":[
+ {"t":"Tout droit","g":"Pedir e dar direções"},{"t":"Le métro","g":"O pronome y"},{"t":"L'appartement","g":"Descrever lugares"},{"t":"Les achats","g":"Este, esse, aquele"},{"t":"Il fait beau","g":"Clima e planos"}]},
+{"n":5,"nome":"Gente","cor":"#7B4FB5","tinta":"#FFFFFF","aulas":[
+ {"t":"Ma famille","g":"Possessivos"},{"t":"Il est comment ?","g":"Adjetivos e concordância"},{"t":"Je le connais","g":"Pronomes le, la, les"},{"t":"Je lui parle","g":"Pronomes lui e leur"},{"t":"Au travail","g":"Profissões e rotina"}]},
+{"n":6,"nome":"Contar histórias","cor":"#D96C06","tinta":"#14213D","aulas":[
+ {"t":"Quand j'étais petit","g":"Imparfait"},{"t":"Le voyage","g":"Imparfait ou passé composé"},{"t":"Un jour","g":"Futur simple"},{"t":"À mon avis","g":"Dar opinião"},{"t":"Examen A2","g":"Simulado nos moldes do DELF"}]}
+]}

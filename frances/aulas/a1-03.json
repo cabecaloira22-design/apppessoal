@@ -1,0 +1,458 @@
+{
+ "id": "a1-03",
+ "titulo": "À la boulangerie",
+ "subtitulo": "Masculino, feminino e du, de la, des",
+ "blocos": [
+  {
+   "tipo": "exercicios",
+   "nome": "Revisão",
+   "itens": [
+    {
+     "t": "mc",
+     "q": "Tu ___ soif ?",
+     "op": [
+      "es",
+      "as",
+      "a",
+      "ai"
+     ],
+     "c": 1,
+     "ex": "Avoir soif: tu as soif.",
+     "a": "a1"
+    },
+    {
+     "t": "txt",
+     "q": "Nous ___ étudiants.",
+     "d": "être",
+     "r": [
+      "sommes"
+     ],
+     "ex": "Être com nous: nous sommes.",
+     "a": "a2"
+    },
+    {
+     "t": "mc",
+     "q": "J'___ vingt ans.",
+     "op": [
+      "suis",
+      "ai",
+      "as",
+      "est"
+     ],
+     "c": 1,
+     "ex": "Idade é com avoir.",
+     "a": "a3"
+    }
+   ]
+  },
+  {
+   "tipo": "listening",
+   "nome": "Listening",
+   "intro": "Uma cliente compra o café da manhã na padaria de Hugo.",
+   "falas": [
+    {
+     "q": "Hugo",
+     "f": "Bonjour, madame. Vous désirez ?",
+     "p": "Bom dia, senhora. O que deseja?",
+     "a": "a4"
+    },
+    {
+     "q": "Cliente",
+     "f": "Bonjour. Je voudrais une baguette, s'il vous plaît.",
+     "p": "Bom dia. Eu queria uma baguete, por favor.",
+     "a": "a5"
+    },
+    {
+     "q": "Hugo",
+     "f": "Très bien. Et avec ça ?",
+     "p": "Muito bem. Mais alguma coisa?",
+     "a": "a6"
+    },
+    {
+     "q": "Cliente",
+     "f": "Vous avez des croissants ?",
+     "p": "O senhor tem croissants?",
+     "a": "a7"
+    },
+    {
+     "q": "Hugo",
+     "f": "Oui, bien sûr. Combien ?",
+     "p": "Sim, claro. Quantos?",
+     "a": "a8"
+    },
+    {
+     "q": "Cliente",
+     "f": "Deux, s'il vous plaît. Et de la confiture.",
+     "p": "Dois, por favor. E geleia.",
+     "a": "a9"
+    },
+    {
+     "q": "Hugo",
+     "f": "Désolé, je n'ai pas de confiture aujourd'hui.",
+     "p": "Desculpe, hoje não tenho geleia.",
+     "a": "a10"
+    },
+    {
+     "q": "Cliente",
+     "f": "Ce n'est pas grave. C'est combien ?",
+     "p": "Não tem problema. Quanto é?",
+     "a": "a11"
+    },
+    {
+     "q": "Hugo",
+     "f": "Quatre euros, madame.",
+     "p": "Quatro euros, senhora.",
+     "a": "a12"
+    }
+   ],
+   "itens": [
+    {
+     "t": "mc",
+     "q": "Quantos croissants ela compra?",
+     "op": [
+      "Um",
+      "Dois",
+      "Três",
+      "Quatro"
+     ],
+     "c": 1,
+     "ex": "Ela diz: deux, s'il vous plaît."
+    },
+    {
+     "t": "mc",
+     "q": "O que está em falta?",
+     "op": [
+      "Baguete",
+      "Croissant",
+      "Geleia",
+      "Manteiga"
+     ],
+     "c": 2,
+     "ex": "Ele diz: je n'ai pas de confiture."
+    },
+    {
+     "t": "mc",
+     "q": "Quanto ela paga?",
+     "op": [
+      "2 euros",
+      "4 euros",
+      "14 euros",
+      "5 euros"
+     ],
+     "c": 1,
+     "ex": "Ele diz: quatre euros."
+    }
+   ]
+  },
+  {
+   "tipo": "licao",
+   "nome": "Gramática",
+   "titulo": "Le, la, un, une e o partitivo",
+   "texto": [
+    "Todo substantivo tem gênero, e nem sempre é o mesmo do português: le lait é masculino como leite, mas la voiture é o carro. Aprenda a palavra sempre com o artigo.",
+    "Para uma quantidade indefinida, o português não usa nada: como pão. O francês exige du, de la, de l' ou des: je mange du pain.",
+    "Na negação, todos viram de: je ne mange pas de pain. Com aimer, use le, la ou les, porque você fala do produto em geral: j'aime le pain."
+   ],
+   "tabelas": [
+    {
+     "n": "Partitivo",
+     "l": [
+      [
+       "masculino:",
+       "du pain",
+       "a13"
+      ],
+      [
+       "feminino:",
+       "de la confiture",
+       "a14"
+      ],
+      [
+       "vogal:",
+       "de l'eau",
+       "a15"
+      ],
+      [
+       "plural:",
+       "des croissants",
+       "a16"
+      ],
+      [
+       "negação:",
+       "pas de pain",
+       "a17"
+      ]
+     ]
+    }
+   ],
+   "nota": "Antes de vogal ou h mudo, le e la viram l': l'eau, l'hôtel.",
+   "vocab": [
+    {
+     "f": "je voudrais",
+     "p": "eu queria",
+     "s": "je vudré",
+     "e": "Je voudrais un café.",
+     "o": "É a forma educada de pedir. Je veux soa seco.",
+     "a": "a18"
+    },
+    {
+     "f": "le pain",
+     "p": "o pão",
+     "s": "le pã",
+     "e": "Je mange du pain.",
+     "o": "O n final não soa.",
+     "a": "a19"
+    },
+    {
+     "f": "le beurre",
+     "p": "a manteiga",
+     "s": "le bér",
+     "e": "Du pain avec du beurre.",
+     "o": "Masculino, ao contrário do português.",
+     "a": "a20"
+    },
+    {
+     "f": "l'eau",
+     "p": "a água",
+     "s": "lô",
+     "e": "Je bois de l'eau.",
+     "o": "Três vogais e um som só: ô.",
+     "a": "a21"
+    },
+    {
+     "f": "la confiture",
+     "p": "a geleia",
+     "s": "la confitír",
+     "e": "J'aime la confiture.",
+     "o": "O u francês é um i dito com a boca de u.",
+     "a": "a22"
+    },
+    {
+     "f": "combien",
+     "p": "quanto",
+     "s": "combiã",
+     "e": "C'est combien ?",
+     "o": "Serve para preço e quantidade.",
+     "a": "a23"
+    },
+    {
+     "f": "aujourd'hui",
+     "p": "hoje",
+     "s": "ojurduí",
+     "e": "Aujourd'hui, je travaille.",
+     "o": "O apóstrofo faz parte da palavra.",
+     "a": "a24"
+    }
+   ]
+  },
+  {
+   "tipo": "exercicios",
+   "nome": "Exercícios",
+   "itens": [
+    {
+     "t": "par",
+     "q": "Ligue cada palavra ao significado.",
+     "p": [
+      [
+       "le pain",
+       "o pão"
+      ],
+      [
+       "le beurre",
+       "a manteiga"
+      ],
+      [
+       "l'eau",
+       "a água"
+      ],
+      [
+       "combien",
+       "quanto"
+      ],
+      [
+       "aujourd'hui",
+       "hoje"
+      ]
+     ],
+     "ex": ""
+    },
+    {
+     "t": "mc",
+     "q": "Je mange ___ pain.",
+     "op": [
+      "de la",
+      "du",
+      "des",
+      "le"
+     ],
+     "c": 1,
+     "ex": "Pain é masculino, e a quantidade é indefinida: du pain.",
+     "a": "a25"
+    },
+    {
+     "t": "mc",
+     "q": "Elle boit ___ eau.",
+     "op": [
+      "du",
+      "de la",
+      "de l'",
+      "des"
+     ],
+     "c": 2,
+     "ex": "Antes de vogal: de l'.",
+     "a": "a26"
+    },
+    {
+     "t": "mc",
+     "q": "Je n'ai pas ___ beurre.",
+     "op": [
+      "du",
+      "le",
+      "un",
+      "de"
+     ],
+     "c": 3,
+     "ex": "Na negação, du vira de.",
+     "a": "a27"
+    },
+    {
+     "t": "mc",
+     "q": "J'aime ___ confiture.",
+     "op": [
+      "la",
+      "de la",
+      "une",
+      "du"
+     ],
+     "c": 0,
+     "ex": "Com aimer, use o artigo definido: la.",
+     "a": "a28"
+    },
+    {
+     "t": "txt",
+     "q": "Tu manges ___ croissants ?",
+     "d": "uma palavra",
+     "r": [
+      "des"
+     ],
+     "ex": "Plural indefinido: des.",
+     "a": "a29"
+    },
+    {
+     "t": "txt",
+     "q": "Je voudrais ___ baguette.",
+     "d": "uma palavra",
+     "r": [
+      "une"
+     ],
+     "ex": "Baguette é feminino: une baguette.",
+     "a": "a30"
+    },
+    {
+     "t": "esc",
+     "q": "Qual frase você ouviu?",
+     "op": [
+      "Je voudrais du pain.",
+      "Je voudrais deux pains.",
+      "Je veux du pain.",
+      "Je voudrais un bain."
+     ],
+     "c": 0,
+     "ex": "Du tem o som de u francês. Deux soa mais aberto.",
+     "a": "a31"
+    },
+    {
+     "t": "ord",
+     "q": "Eu queria água, por favor.",
+     "w": [
+      "s'il vous plaît",
+      "voudrais",
+      "l'eau",
+      "je",
+      "de"
+     ],
+     "r": [
+      "je voudrais de l'eau s'il vous plaît",
+      "s'il vous plaît je voudrais de l'eau"
+     ],
+     "ex": "Água sem quantidade definida: de l'eau.",
+     "a": "a32"
+    },
+    {
+     "t": "ord",
+     "q": "Ela não come manteiga.",
+     "w": [
+      "de",
+      "mange",
+      "elle",
+      "beurre",
+      "pas",
+      "ne"
+     ],
+     "r": [
+      "elle ne mange pas de beurre"
+     ],
+     "ex": "Pas de, sem artigo.",
+     "a": "a33"
+    },
+    {
+     "t": "dit",
+     "q": "Ouça e escreva a frase.",
+     "r": [
+      "je voudrais un café"
+     ],
+     "ex": "Je voudrais un café. O s de voudrais não soa.",
+     "a": "a34"
+    },
+    {
+     "t": "dit",
+     "q": "Ouça e escreva a frase.",
+     "r": [
+      "c'est combien"
+     ],
+     "ex": "C'est combien ? É a pergunta de preço mais comum.",
+     "a": "a35"
+    }
+   ]
+  },
+  {
+   "tipo": "fala",
+   "nome": "Fala",
+   "intro": "Ouça, toque no microfone e fale.",
+   "itens": [
+    {
+     "t": "rep",
+     "f": "Je voudrais une baguette, s'il vous plaît.",
+     "p": "Eu queria uma baguete, por favor.",
+     "a": "a36"
+    },
+    {
+     "t": "rep",
+     "f": "Je n'ai pas de beurre.",
+     "p": "Não tenho manteiga.",
+     "a": "a37"
+    },
+    {
+     "t": "rep",
+     "f": "C'est combien ?",
+     "p": "Quanto é?",
+     "a": "a38"
+    },
+    {
+     "t": "rep",
+     "f": "J'aime le pain.",
+     "p": "Eu gosto de pão.",
+     "a": "a39"
+    },
+    {
+     "t": "resp",
+     "f": "Vous désirez ?",
+     "p": "O que o senhor deseja?",
+     "m": "Je voudrais…",
+     "re": "je voudrais",
+     "a": "a40"
+    }
+   ]
+  }
+ ]
+}

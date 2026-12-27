@@ -1,55 +1,483 @@
 {
- "id":"piloto","titulo":"Au café","subtitulo":"Aula-piloto. Verbos em -er e a negação",
- "blocos":[
-  {"tipo":"exercicios","nome":"Revisão","intro":"Três frases do seu teste de nível, para começar.","itens":[
-   {"t":"mc","q":"Nous ___ français.","op":["parle","parlons","parlez","parlent"],"c":1,"ex":"Com nous, o verbo termina em -ons: nous parlons.","a":"r1"},
-   {"t":"mc","q":"Je ne mange pas ___ viande.","op":["de la","du","de","la"],"c":2,"ex":"Depois da negação, du, de la e des viram de. A quantidade é zero.","a":"r2"},
-   {"t":"mc","q":"Hier, je ___ allé au cinéma.","op":["ai","suis","vais","est"],"c":1,"ex":"Aller forma o passado com être: je suis allé.","a":"r3"}
-  ]},
-  {"tipo":"listening","nome":"Listening","intro":"Thomas e Camille se conhecem num café em Lyon. Ouça duas vezes antes de responder. O texto só aparece no fim.",
-   "falas":[
-    {"q":"Thomas","f":"Salut ! Moi, c'est Thomas. Tu t'appelles comment ?","p":"Oi! Eu sou o Thomas. Como você se chama?","a":"d1"},
-    {"q":"Camille","f":"Salut, moi, c'est Camille. Tu habites ici, à Lyon ?","p":"Oi, eu sou a Camille. Você mora aqui, em Lyon?","a":"d2"},
-    {"q":"Thomas","f":"Non, j'habite à Bruxelles. Je travaille à Lyon cette semaine.","p":"Não, moro em Bruxelas. Trabalho em Lyon esta semana.","a":"d3"},
-    {"q":"Camille","f":"Ah, d'accord. Et tu aimes la ville ?","p":"Ah, entendi. E você gosta da cidade?","a":"d4"},
-    {"q":"Thomas","f":"Oui, beaucoup ! Hier, je suis allé au marché. On mange très bien ici.","p":"Sim, muito! Ontem fui à feira. Come-se muito bem aqui.","a":"d5"},
-    {"q":"Camille","f":"C'est vrai. Tu veux un café ?","p":"É verdade. Você quer um café?","a":"d6"},
-    {"q":"Thomas","f":"Non merci, je ne bois pas de café. Un thé, s'il te plaît.","p":"Não, obrigado, não bebo café. Um chá, por favor.","a":"d7"},
-    {"q":"Camille","f":"Nous cherchons un restaurant pour ce soir. Tu viens avec nous ?","p":"Estamos procurando um restaurante para hoje à noite. Você vem com a gente?","a":"d8"},
-    {"q":"Thomas","f":"Avec plaisir !","p":"Com prazer!","a":"d9"}],
-   "itens":[
-    {"t":"mc","q":"Onde Thomas mora?","op":["Lyon","Paris","Bruxelas","Genebra"],"c":2,"ex":"Ele diz: j'habite à Bruxelles."},
-    {"t":"mc","q":"Por que ele está em Lyon?","op":["Está de férias","Está trabalhando","Está estudando","Foi visitar Camille"],"c":1,"ex":"Ele diz: je travaille à Lyon cette semaine."},
-    {"t":"mc","q":"O que ele fez ontem?","op":["Foi à feira","Foi ao cinema","Foi a um restaurante","Viajou para Lyon"],"c":0,"ex":"Ele diz: hier, je suis allé au marché."},
-    {"t":"mc","q":"O que ele pede para beber?","op":["Um café","Uma água","Um suco","Um chá"],"c":3,"ex":"Ele diz: je ne bois pas de café. Un thé, s'il te plaît."}]},
-  {"tipo":"licao","nome":"Gramática","titulo":"O presente dos verbos em -er",
-   "texto":["A maioria dos verbos franceses termina em -er. Tire o -er e coloque a terminação da pessoa. Vale para parler, habiter, travailler, chercher e aimer.","Na fala, parle, parles e parlent têm o mesmo som. Por isso o francês nunca pode esconder o pronome, como o português faz em \"falo\"."],
-   "tabela":[["je","parle","g1"],["tu","parles","g2"],["il, elle, on","parle","g3"],["nous","parlons","g4"],["vous","parlez","g5"],["ils, elles","parlent","g6"]],
-   "nota":"Em manger, o nous ganha um e: nous mangeons. Sem ele, o g teria som duro, como em \"gato\".",
-   "vocab":[
-    {"f":"habiter","p":"morar","s":"abitê","e":"J'habite au Brésil.","o":"O h é mudo, então je vira j'.","a":"v1"},
-    {"f":"travailler","p":"trabalhar","s":"travaiê","e":"Tu travailles demain ?","o":"O ll soa como um i curto.","a":"v2"},
-    {"f":"chercher","p":"procurar","s":"cherchê","e":"Je cherche la gare.","o":"Não pede preposição: chercher quelque chose.","a":"v3"},
-    {"f":"le marché","p":"a feira, o mercado","s":"le marchê","e":"Je vais au marché.","o":"É a feira de rua, muito comum na França. Supermercado é le supermarché.","a":"v4"},
-    {"f":"d'accord","p":"certo, combinado","s":"dacór","e":"D'accord, à demain !","o":"Na conversa informal, vira d'acc.","a":"v5"},
-    {"f":"ce soir","p":"hoje à noite","s":"se suár","e":"Tu viens ce soir ?","o":"Soir é o fim do dia. Nuit é a noite de dormir.","a":"v6"}]},
-  {"tipo":"exercicios","nome":"Exercícios","intro":"Múltipla escolha, completar, montar a frase e ditado.","itens":[
-   {"t":"mc","q":"Ils ___ à Paris.","op":["habite","habites","habitons","habitent"],"c":3,"ex":"Ils pede -ent, que não se pronuncia.","a":"e1"},
-   {"t":"mc","q":"Tu ___ la ville ?","op":["aime","aimes","aimez","aiment"],"c":1,"ex":"Tu quase sempre pede -s no fim.","a":"e2"},
-   {"t":"mc","q":"Je n'ai pas ___ voiture.","op":["une","la","de","des"],"c":2,"ex":"Un, une e des também viram de na negação.","a":"e3"},
-   {"t":"txt","q":"Vous ___ demain ?","d":"travailler","r":["travaillez"],"ex":"Vous pede -ez: vous travaillez.","a":"e4"},
-   {"t":"txt","q":"Nous ___ à midi.","d":"manger","r":["mangeons"],"ex":"Manger guarda o e antes do -ons: nous mangeons.","a":"e5"},
-   {"t":"txt","q":"Elle ne boit pas ___ thé.","d":"uma palavra","r":["de"],"ex":"Negação com quantidade zero: pas de thé.","a":"e6"},
-   {"t":"txt","q":"Hier, je suis ___ au marché.","d":"aller","r":["allé","allée"],"ex":"O particípio de aller é allé. Uma mulher escreve allée.","a":"e7"},
-   {"t":"ord","q":"Nós falamos francês todos os dias.","w":["français","jours","nous","tous","parlons","les"],"r":["nous parlons français tous les jours","tous les jours nous parlons français"],"ex":"Ordem mais comum: sujeito, verbo, complemento e tempo.","a":"e8"},
-   {"t":"ord","q":"Eu não como carne.","w":["pas","viande","je","mange","de","ne"],"r":["je ne mange pas de viande"],"ex":"Ne e pas abraçam o verbo: ne mange pas.","a":"e9"},
-   {"t":"dit","q":"Ouça e escreva a frase.","r":["j'habite à paris"],"ex":"J'habite à Paris. O h mudo faz je virar j'.","a":"e10"},
-   {"t":"dit","q":"Ouça e escreva a frase.","r":["nous travaillons beaucoup"],"ex":"Nous travaillons beaucoup. O p final de beaucoup não soa.","a":"e11"}]},
-  {"tipo":"fala","nome":"Fala","intro":"Ouça, toque no microfone e fale. O site mostra quais palavras entendeu.","itens":[
-   {"t":"rep","f":"Nous parlons français.","p":"Nós falamos francês.","a":"s1"},
-   {"t":"rep","f":"Je ne bois pas de café.","p":"Eu não bebo café.","a":"s2"},
-   {"t":"rep","f":"Hier, je suis allé au marché.","p":"Ontem eu fui à feira.","a":"s3"},
-   {"t":"rep","f":"J'aime beaucoup ce restaurant.","p":"Gosto muito deste restaurante.","a":"s4"},
-   {"t":"resp","f":"Tu habites où ?","p":"Onde você mora?","m":"J'habite à…","re":"habite","a":"s5"},
-   {"t":"resp","f":"Qu'est-ce que tu ne manges pas ?","p":"O que você não come?","m":"Je ne mange pas de…","re":"mange pas d","a":"s6"}]}
- ]}
+ "id": "piloto",
+ "titulo": "Au café",
+ "subtitulo": "Verbos em -er e a negação",
+ "blocos": [
+  {
+   "tipo": "exercicios",
+   "nome": "Revisão",
+   "intro": "Três frases do seu teste de nível, para começar.",
+   "itens": [
+    {
+     "t": "mc",
+     "q": "Nous ___ français.",
+     "op": [
+      "parle",
+      "parlons",
+      "parlez",
+      "parlent"
+     ],
+     "c": 1,
+     "ex": "Com nous, o verbo termina em -ons: nous parlons.",
+     "a": "r1"
+    },
+    {
+     "t": "mc",
+     "q": "Je ne mange pas ___ viande.",
+     "op": [
+      "de la",
+      "du",
+      "de",
+      "la"
+     ],
+     "c": 2,
+     "ex": "Depois da negação, du, de la e des viram de. A quantidade é zero.",
+     "a": "r2"
+    },
+    {
+     "t": "mc",
+     "q": "Hier, je ___ allé au cinéma.",
+     "op": [
+      "ai",
+      "suis",
+      "vais",
+      "est"
+     ],
+     "c": 1,
+     "ex": "Aller forma o passado com être: je suis allé.",
+     "a": "r3"
+    }
+   ]
+  },
+  {
+   "tipo": "listening",
+   "nome": "Listening",
+   "intro": "Thomas e Camille se conhecem num café em Lyon. Ouça duas vezes antes de responder. O texto só aparece no fim.",
+   "falas": [
+    {
+     "q": "Thomas",
+     "f": "Salut ! Moi, c'est Thomas. Tu t'appelles comment ?",
+     "p": "Oi! Eu sou o Thomas. Como você se chama?",
+     "a": "d1"
+    },
+    {
+     "q": "Camille",
+     "f": "Salut, moi, c'est Camille. Tu habites ici, à Lyon ?",
+     "p": "Oi, eu sou a Camille. Você mora aqui, em Lyon?",
+     "a": "d2"
+    },
+    {
+     "q": "Thomas",
+     "f": "Non, j'habite à Bruxelles. Je travaille à Lyon cette semaine.",
+     "p": "Não, moro em Bruxelas. Trabalho em Lyon esta semana.",
+     "a": "d3"
+    },
+    {
+     "q": "Camille",
+     "f": "Ah, d'accord. Et tu aimes la ville ?",
+     "p": "Ah, entendi. E você gosta da cidade?",
+     "a": "d4"
+    },
+    {
+     "q": "Thomas",
+     "f": "Oui, beaucoup ! Hier, je suis allé au marché. On mange très bien ici.",
+     "p": "Sim, muito! Ontem fui à feira. Come-se muito bem aqui.",
+     "a": "d5"
+    },
+    {
+     "q": "Camille",
+     "f": "C'est vrai. Tu veux un café ?",
+     "p": "É verdade. Você quer um café?",
+     "a": "d6"
+    },
+    {
+     "q": "Thomas",
+     "f": "Non merci, je ne bois pas de café. Un thé, s'il te plaît.",
+     "p": "Não, obrigado, não bebo café. Um chá, por favor.",
+     "a": "d7"
+    },
+    {
+     "q": "Camille",
+     "f": "Nous cherchons un restaurant pour ce soir. Tu viens avec nous ?",
+     "p": "Estamos procurando um restaurante para hoje à noite. Você vem com a gente?",
+     "a": "d8"
+    },
+    {
+     "q": "Thomas",
+     "f": "Avec plaisir !",
+     "p": "Com prazer!",
+     "a": "d9"
+    }
+   ],
+   "itens": [
+    {
+     "t": "mc",
+     "q": "Onde Thomas mora?",
+     "op": [
+      "Lyon",
+      "Paris",
+      "Bruxelas",
+      "Genebra"
+     ],
+     "c": 2,
+     "ex": "Ele diz: j'habite à Bruxelles."
+    },
+    {
+     "t": "mc",
+     "q": "Por que ele está em Lyon?",
+     "op": [
+      "Está de férias",
+      "Está trabalhando",
+      "Está estudando",
+      "Foi visitar Camille"
+     ],
+     "c": 1,
+     "ex": "Ele diz: je travaille à Lyon cette semaine."
+    },
+    {
+     "t": "mc",
+     "q": "O que ele fez ontem?",
+     "op": [
+      "Foi à feira",
+      "Foi ao cinema",
+      "Foi a um restaurante",
+      "Viajou para Lyon"
+     ],
+     "c": 0,
+     "ex": "Ele diz: hier, je suis allé au marché."
+    },
+    {
+     "t": "mc",
+     "q": "O que ele pede para beber?",
+     "op": [
+      "Um café",
+      "Uma água",
+      "Um suco",
+      "Um chá"
+     ],
+     "c": 3,
+     "ex": "Ele diz: je ne bois pas de café. Un thé, s'il te plaît."
+    }
+   ]
+  },
+  {
+   "tipo": "licao",
+   "nome": "Gramática",
+   "titulo": "O presente dos verbos em -er",
+   "texto": [
+    "A maioria dos verbos franceses termina em -er. Tire o -er e coloque a terminação da pessoa. Vale para parler, habiter, travailler, chercher e aimer.",
+    "Na fala, parle, parles e parlent têm o mesmo som. Por isso o francês nunca pode esconder o pronome, como o português faz em \"falo\"."
+   ],
+   "tabela": [
+    [
+     "je",
+     "parle",
+     "g1"
+    ],
+    [
+     "tu",
+     "parles",
+     "g2"
+    ],
+    [
+     "il, elle, on",
+     "parle",
+     "g3"
+    ],
+    [
+     "nous",
+     "parlons",
+     "g4"
+    ],
+    [
+     "vous",
+     "parlez",
+     "g5"
+    ],
+    [
+     "ils, elles",
+     "parlent",
+     "g6"
+    ]
+   ],
+   "nota": "Em manger, o nous ganha um e: nous mangeons. Sem ele, o g teria som duro, como em \"gato\".",
+   "vocab": [
+    {
+     "f": "habiter",
+     "p": "morar",
+     "s": "abitê",
+     "e": "J'habite au Brésil.",
+     "o": "O h é mudo, então je vira j'.",
+     "a": "v1"
+    },
+    {
+     "f": "travailler",
+     "p": "trabalhar",
+     "s": "travaiê",
+     "e": "Tu travailles demain ?",
+     "o": "O ll soa como um i curto.",
+     "a": "v2"
+    },
+    {
+     "f": "chercher",
+     "p": "procurar",
+     "s": "cherchê",
+     "e": "Je cherche la gare.",
+     "o": "Não pede preposição: chercher quelque chose.",
+     "a": "v3"
+    },
+    {
+     "f": "le marché",
+     "p": "a feira, o mercado",
+     "s": "le marchê",
+     "e": "Je vais au marché.",
+     "o": "É a feira de rua, muito comum na França. Supermercado é le supermarché.",
+     "a": "v4"
+    },
+    {
+     "f": "d'accord",
+     "p": "certo, combinado",
+     "s": "dacór",
+     "e": "D'accord, à demain !",
+     "o": "Na conversa informal, vira d'acc.",
+     "a": "v5"
+    },
+    {
+     "f": "ce soir",
+     "p": "hoje à noite",
+     "s": "se suár",
+     "e": "Tu viens ce soir ?",
+     "o": "Soir é o fim do dia. Nuit é a noite de dormir.",
+     "a": "v6"
+    }
+   ]
+  },
+  {
+   "tipo": "exercicios",
+   "nome": "Exercícios",
+   "intro": "Múltipla escolha, completar, montar a frase e ditado.",
+   "itens": [
+    {
+     "t": "mc",
+     "q": "Ils ___ à Paris.",
+     "op": [
+      "habite",
+      "habites",
+      "habitons",
+      "habitent"
+     ],
+     "c": 3,
+     "ex": "Ils pede -ent, que não se pronuncia.",
+     "a": "e1"
+    },
+    {
+     "t": "mc",
+     "q": "Tu ___ la ville ?",
+     "op": [
+      "aime",
+      "aimes",
+      "aimez",
+      "aiment"
+     ],
+     "c": 1,
+     "ex": "Tu quase sempre pede -s no fim.",
+     "a": "e2"
+    },
+    {
+     "t": "mc",
+     "q": "Je n'ai pas ___ voiture.",
+     "op": [
+      "une",
+      "la",
+      "de",
+      "des"
+     ],
+     "c": 2,
+     "ex": "Un, une e des também viram de na negação.",
+     "a": "e3"
+    },
+    {
+     "t": "txt",
+     "q": "Vous ___ demain ?",
+     "d": "travailler",
+     "r": [
+      "travaillez"
+     ],
+     "ex": "Vous pede -ez: vous travaillez.",
+     "a": "e4"
+    },
+    {
+     "t": "txt",
+     "q": "Nous ___ à midi.",
+     "d": "manger",
+     "r": [
+      "mangeons"
+     ],
+     "ex": "Manger guarda o e antes do -ons: nous mangeons.",
+     "a": "e5"
+    },
+    {
+     "t": "txt",
+     "q": "Elle ne boit pas ___ thé.",
+     "d": "uma palavra",
+     "r": [
+      "de"
+     ],
+     "ex": "Negação com quantidade zero: pas de thé.",
+     "a": "e6"
+    },
+    {
+     "t": "txt",
+     "q": "Hier, je suis ___ au marché.",
+     "d": "aller",
+     "r": [
+      "allé",
+      "allée"
+     ],
+     "ex": "O particípio de aller é allé. Uma mulher escreve allée.",
+     "a": "e7"
+    },
+    {
+     "t": "ord",
+     "q": "Nós falamos francês todos os dias.",
+     "w": [
+      "français",
+      "jours",
+      "nous",
+      "tous",
+      "parlons",
+      "les"
+     ],
+     "r": [
+      "nous parlons français tous les jours",
+      "tous les jours nous parlons français"
+     ],
+     "ex": "Ordem mais comum: sujeito, verbo, complemento e tempo.",
+     "a": "e8"
+    },
+    {
+     "t": "ord",
+     "q": "Eu não como carne.",
+     "w": [
+      "pas",
+      "viande",
+      "je",
+      "mange",
+      "de",
+      "ne"
+     ],
+     "r": [
+      "je ne mange pas de viande"
+     ],
+     "ex": "Ne e pas abraçam o verbo: ne mange pas.",
+     "a": "e9"
+    },
+    {
+     "t": "dit",
+     "q": "Ouça e escreva a frase.",
+     "r": [
+      "j'habite à paris"
+     ],
+     "ex": "J'habite à Paris. O h mudo faz je virar j'.",
+     "a": "e10"
+    },
+    {
+     "t": "dit",
+     "q": "Ouça e escreva a frase.",
+     "r": [
+      "nous travaillons beaucoup"
+     ],
+     "ex": "Nous travaillons beaucoup. O p final de beaucoup não soa.",
+     "a": "e11"
+    },
+    {
+     "t": "par",
+     "q": "Ligue cada palavra ao significado.",
+     "p": [
+      [
+       "chercher",
+       "procurar"
+      ],
+      [
+       "habiter",
+       "morar"
+      ],
+      [
+       "d'accord",
+       "combinado"
+      ],
+      [
+       "ce soir",
+       "hoje à noite"
+      ],
+      [
+       "le marché",
+       "a feira"
+      ]
+     ],
+     "ex": ""
+    },
+    {
+     "t": "esc",
+     "q": "Qual frase você ouviu?",
+     "op": [
+      "Vous parlez français ?",
+      "Vous parliez français ?",
+      "Tu parles français ?",
+      "Nous parlons français ?"
+     ],
+     "c": 0,
+     "ex": "Parlez termina em som de ê.",
+     "a": "e13"
+    }
+   ]
+  },
+  {
+   "tipo": "fala",
+   "nome": "Fala",
+   "intro": "Ouça, toque no microfone e fale. O site mostra quais palavras entendeu.",
+   "itens": [
+    {
+     "t": "rep",
+     "f": "Nous parlons français.",
+     "p": "Nós falamos francês.",
+     "a": "s1"
+    },
+    {
+     "t": "rep",
+     "f": "Je ne bois pas de café.",
+     "p": "Eu não bebo café.",
+     "a": "s2"
+    },
+    {
+     "t": "rep",
+     "f": "Hier, je suis allé au marché.",
+     "p": "Ontem eu fui à feira.",
+     "a": "s3"
+    },
+    {
+     "t": "rep",
+     "f": "J'aime beaucoup ce restaurant.",
+     "p": "Gosto muito deste restaurante.",
+     "a": "s4"
+    },
+    {
+     "t": "resp",
+     "f": "Tu habites où ?",
+     "p": "Onde você mora?",
+     "m": "J'habite à…",
+     "re": "habite",
+     "a": "s5"
+    },
+    {
+     "t": "resp",
+     "f": "Qu'est-ce que tu ne manges pas ?",
+     "p": "O que você não come?",
+     "m": "Je ne mange pas de…",
+     "re": "mange pas d",
+     "a": "s6"
+    }
+   ]
+  }
+ ]
+}
