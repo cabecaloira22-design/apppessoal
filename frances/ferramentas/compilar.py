@@ -193,10 +193,11 @@ def base(j,extra):
     return j
 def main():
     so=[x for x in sys.argv[1:] if x.endswith('.txt')]
-    arqs=so or sorted(glob.glob(R+'/roteiros/*.txt'));A=[x for f in arqs for x in ler(f)]
+    arqs=so or sorted(f for f in glob.glob(R+'/roteiros/*.txt') if not f.endswith('palavras.txt'));A=[x for f in arqs for x in ler(f)]
     if so:  # para conferir um complemento, traz também a aula que ele completa
         falta={x['id'] for x in A if x['mais']}
         for f in glob.glob(R+'/roteiros/*.txt'):
+            if f.endswith('palavras.txt'): continue
             if f not in so and falta: n=len(erros);A+=[x for x in ler(f) if not x['mais'] and x['id'] in falta];del erros[n:]
     mais={}
     for x in A:
@@ -225,7 +226,11 @@ def main():
     for i in J:
         if i not in vistas: er(i,'tem roteiro e não está no curso.json')
     vb=json.load(open(R+'/verbos.json'));
+    P=[]
+    for l in open(R+'/roteiros/palavras.txt',encoding='utf8'):   # palavras com imagem: id|francês|português|tema|nível|nota
+        if l.strip(): i,f,p,t,n,o=l.rstrip('\n').split('|');P.append([int(i),f,p,t,n,o,som(f[0].upper()+f[1:]+'.')])
+    json.dump(P,open(R+'/palavras.json','w'),ensure_ascii=False,separators=(',',':'))
     json.dump(clipes,open(R+'/ferramentas/clipes.json','w'),ensure_ascii=False,indent=0)
-    print('\n'.join(erros[:80]));print(len(erros),'erros,',len(avisos),'avisos,',len(J),'aulas,',len(clipes),'clipes')
+    print('\n'.join(erros[:80]));print(len(erros),'erros,',len(avisos),'avisos,',len(J),'aulas,',len(P),'palavras,',len(clipes),'clipes')
     if '-v' in sys.argv: print('\n'.join(avisos))
 if __name__=='__main__': main()

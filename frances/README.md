@@ -8,8 +8,9 @@ App pessoal de francês. Site estático em https://cabecaloira22-design.github.i
 - `motor.js`: correção, revisão espaçada, métricas e plano. Lógica pura, com a data sempre recebida de fora.
 - `dados.js`: gravação no aparelho (IndexedDB), fila de envio, sincronização, conflitos e cópia de segurança.
 - `sessao.js`: áudio, questões, fala e andamento da aula. `telas.js`: as cinco abas e os ajustes.
+- `palavras.js`: palavras com imagem. As questões são montadas na hora a partir de `palavras.json`.
 - `sw.js`: uso sem internet. Só responde por esta pasta e nunca guarda dados da conta.
-- `curso.json`, `pacotes/` (um arquivo por nível), `som/`, `verbos.json`, `cenas.json`, `audio/` (verbos e padaria): conteúdo. `pacotes/` e `som/` são gerados: não edite à mão.
+- `curso.json`, `pacotes/` (um arquivo por nível), `som/`, `palavras.json`, `img/`, `verbos.json`, `cenas.json`, `audio/` (verbos e padaria): conteúdo. `pacotes/` e `som/` são gerados: não edite à mão.
 - `roteiros/`: o texto das 240 aulas, que é o que se edita. `GUIA.md` explica o formato e `PLANO.md`, o currículo.
 - `migracoes/`: SQL já aplicado. As tabelas `frances_*` são da versão anterior e ficaram intactas.
 
@@ -35,8 +36,10 @@ Podem ficar públicos: URL do projeto, chave `anon`, aulas e áudios. Nunca colo
 4. Aumente a versão em `sw.js` e `config.js`. Sem isso, o iPhone continua com a versão antiga.
 5. Rode os testes.
 
+As palavras com imagem ficam em `roteiros/palavras.txt` (`id|francês|português|tema|nível|nota`). O id é o da imagem e não muda. `ferramentas/imagens.py` gera `img/`.
+
 `ferramentas/ordens.json` guarda a segunda ordem aceita nas questões de montar frase.
 
 Outra voz: ajuste `HOMENS`, `MULHERES` e `VOZ2` em `compilar.py` e as vozes em `gerar_audio.py`. Outro idioma: novo `curso` em `config.js` e novos pacotes, porque os registros já são separados por curso.
 
-Vozes sintéticas do projeto Piper: siwis (dados SIWIS, CC BY 4.0) e upmc (dados UPMC, CC BY-SA 4.0). Ícones Tabler (MIT).
+Vozes sintéticas do projeto Piper: siwis (dados SIWIS, CC BY 4.0) e upmc (dados UPMC, CC BY-SA 4.0). Ícones Tabler (MIT). Imagens: pictogramas de Sergio Palao para o ARASAAC (https://arasaac.org), propriedade do Governo de Aragão, licença CC BY-NC-SA 4.0, redimensionados e, em cerca de 35 casos, com selo ou texto apagado. As de id 20001 a 20007 são do Mulberry Symbols (CC BY-SA 4.0). A licença do ARASAAC proíbe uso comercial: para vender este app, seria preciso trocar as imagens ou pedir autorização.

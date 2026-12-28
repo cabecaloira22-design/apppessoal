@@ -49,6 +49,7 @@ async def main():
         """Responde a etapa atual e avança."""
         st=await g.evaluate("({v:S.p.v,x:S.p.x,i:S.i,n:S.ordem.length,d:!!S.p.dial})");v,x=st['v'],st['x']
         if v=='dialogo': await g.click('[data-dial="1"]');await g.wait_for_timeout(700 if st['i']<3 else 400);await g.wait_for_function('parar===null');await g.click('[data-seg]')
+        elif v=='palavra' and await g.query_selector('#js'): await g.click('#vf')
         elif v in('texto','licao','palavra'): await g.click('[data-seg]')
         elif v=='carta': await g.click('#mo');await g.click('[data-n=sim]')
         elif v=='aberta': await g.fill('#tx',x['m'] if certa else 'bla');await g.click('#vf');await g.click('[data-n=certo]')
@@ -174,11 +175,30 @@ async def main():
     async with g.expect_download() as d: await g.click('#ics')
     ics=open(await (await d.value).path()).read();ok('lembrete repete nos dias escolhidos','RRULE:FREQ=WEEKLY;BYDAY=SU' in ics)
     await sinc(g);await g.click('#sa');await g.wait_for_selector('#em');ok('sair limpa o aparelho',await g.evaluate("D.eventos.length")==0 and 'Léo' not in await g.inner_text('body'))
-    # 13. larguras, letra grande, escuro
+    # 13. palavras com imagem
+    c5,g5=await nova();await entrar(g5);await g5.wait_for_selector('.foco');await g5.click('[data-sub="palavras"]');await g5.wait_for_selector('#ap1');await foto(g5,'25-palavras',True)
+    ok('todas as palavras têm imagem e áudio no pacote',await g5.evaluate("FIG.lista.length>2900&&FIG.lista.every(w=>w.img&&w.a&&TEMAS_FIG.some(t=>t[0]===w.tema))"))
+    ruim=await g5.evaluate("FIG.lista.flatMap(w=>['m','e'].map(t=>itemFig(w,t))).filter(x=>x.op.length!==4||new Set(x.op).size!==4).map(x=>x.id)");ok('toda questão tem quatro alternativas diferentes',not ruim,ruim[:5])
+    await g5.fill('#bf','maca');await foto(g5,'26-busca');ok('busca sem acento nas duas línguas','la pomme' in await g5.inner_text('#gr'));await g5.fill('#bf','')
+    n0=await g5.evaluate("D.eventos.length");await g5.click('[data-c=fn][data-v="5"]');await g5.click('#ap1');await g5.wait_for_selector('.verbete .fig');await foto(g5,'27-palavra-nova')
+    k=await g5.evaluate('S.p.w.id');n=await g5.evaluate('S.ordem.length');await g5.click('#js');await g5.wait_for_function('S.i===1');ok('já sei pula os exercícios e volta em 30 dias',n-await g5.evaluate('S.ordem.length')==3 and await g5.evaluate("k=>Motor.entre(D.hoje(),Motor.cartas(D.eventos)[k].vence)",k)==30)
+    for q in range(4): await certo(g5)
+    await foto(g5,'28-qual-palavra');await certo(g5,False)
+    while await g5.evaluate("S.p.x&&S.p.x.t")!='esc': await certo(g5)
+    await foto(g5,'29-qual-imagem');await g5.click("[data-op='0']");await g5.click('#vf');await g5.wait_for_selector('#pe.ok');await foto(g5,'30-imagem-certa');await g5.click('#vf')
+    await reabrir(g5);await g5.evaluate("aba='praticar';sub=['palavras'];mostrar()");await g5.click('#cn');ok('retoma o treino de palavras',await g5.evaluate("S.chave")=='palavras')
+    while await g5.evaluate("S.p.x.t!=='txt'||!S.p.x.sem"): await certo(g5)
+    await foto(g5,'31-escrever');await g5.fill('#tx',await g5.evaluate('S.p.x.sem'));await g5.click('#vf');ok('sem artigo é quase',await g5.inner_text('#msg h3')=='Quase');await g5.click('#vf');await ate_fim(g5)
+    ok('as cinco palavras entram na revisão',await g5.evaluate("estadoFig().vistas.size")==5)
+    await g5.evaluate("window.__relogio=864e5;aba='revisar';sub=null;mostrar()");o=await g5.evaluate("passosRevisao(Motor.fila(Motor.cartas(D.eventos),D.hoje()).map(c=>c.k).filter(k=>k.startsWith('fig/')),Motor.cartas(D.eventos),{})");ok('amanhã voltam quatro, com imagem',len(o)==4 and all(i.endswith('/m') for i in o),o)
+    await g5.evaluate("aba='praticar';sub=['palavras','fruits'];mostrar()");await foto(g5,'32-tema');await g5.click('#co');ok('esconder as palavras',await g5.evaluate("document.querySelectorAll('.cf.cb').length")>10);await g5.click('#te');await ate_fim(g5)
+    ok('palavras das aulas ganham imagem',await g5.evaluate("Object.values(CT.vocab).filter(w=>w.img&&!FIG.por[w.id]).length")>300)
+    await g5.evaluate("sub=null;aba='evolucao';mostrar()");await g5.evaluate("sub=['exemplos','vocabulario'];mostrar()");ok('evolução mostra respostas de palavras','Qual é a palavra' in await g5.inner_text('#app'))
+    # 14. larguras, letra grande, escuro
     c3,g3=await nova(320,568);await entrar(g3);await g3.wait_for_selector('.foco');L=[]
     for z in(100,150):
         await g3.add_style_tag(content=f'html{{font-size:{z}%}}')
-        for a in["aba='hoje';sub=null","aba='curso';sub=null","aba='praticar';sub=null","aba='revisar';sub=null","aba='evolucao';sub=null","sub=['ajustes']","sub=['verbos']","sub=['treino']"]:
+        for a in["aba='hoje';sub=null","aba='curso';sub=null","aba='praticar';sub=null","aba='revisar';sub=null","aba='evolucao';sub=null","sub=['ajustes']","sub=['verbos']","sub=['treino']","sub=['palavras']","sub=['palavras','maison']"]:
             w=await g3.evaluate(f"({a},mostrar(),document.documentElement.scrollWidth)".replace(";sub",",sub"));L.append((z,a,w)) if w>320 else None
     ok('sem rolagem lateral em 320 px, letra a 100% e 150%',not L,L);await foto(g3,'22-320-grande')
     c4,g4=await nova(dark=True);await entrar(g4);await g4.wait_for_selector('.foco');await foto(g4,'23-escuro')

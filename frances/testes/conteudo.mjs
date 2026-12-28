@@ -15,6 +15,7 @@ for(const nv of curso.niveis){const c={nivel:nv.id,aulas:0,questoes:0,producoes:
         if(x.t==='ord'&&!x.r.every(r=>M.limpar(r).split(' ').sort().join(' ')===M.limpar(x.w.join(' ')).split(' ').sort().join(' ')))er.push(x.id+': palavras não montam a resposta');
         if(x.t==='aberta'){if(!x.pista)er.push(x.id+': sem pista');M.verCriterios(x.crit,x.m).filter(q=>!q.ok).forEach(q=>er.push(`${x.id}: o modelo não cumpre "${q.n}"`));}}}}
   tab.push(c);}
+for(const [i,f,p,t,n,o,a] of ler('palavras.json')){if(!f||!p||!t||!n)er.push('palavra incompleta '+i);midia.add(a);if(!fs.existsSync(new URL(`../som/${a}.mp3`,import.meta.url)))er.push('falta som de '+f);if(!fs.existsSync(new URL(`../img/${i}.webp`,import.meta.url)))er.push('falta imagem de '+f);}
 console.table(tab);const s=k=>tab.reduce((t,c)=>t+c[k],0);console.log({aulas:s('aulas'),questoes:s('questoes'),producoes:s('producoes'),expressoes:s('expressoes'),audios:midia.size});
 for(const c of ler('cenas.json'))c.turnos.forEach((t,i)=>M.verCriterios(t.crit,t.m).filter(q=>!q.ok).forEach(q=>er.push(`cena ${c.id} turno ${i+1}: modelo não cumpre "${q.n}"`)));
 if(er.length){console.error(er.slice(0,60).join('\n'),'\n'+er.length,'erros');process.exit(1);}console.log('Conteúdo válido');
