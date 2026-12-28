@@ -297,7 +297,7 @@ M: La petite chambre est ___ chère : quarante euros, et l'autre, cent euros. = 
 M: Cet hôtel est aussi calme ___ l'autre. = que / de / comme / du = Toda comparação com plus, moins ou aussi continua com que.
 M: Mon frère et moi, nous avons la ___ chambre. = même / mêmes / meilleur / aussi = Um quarto só para os dois: la même chambre.
 M: L'accueil est ouvert de huit heures ___ minuit. = à / jusque / en / au = De… à. Sem o de, seria jusqu'à minuit.
-X: Ce restaurant est bon, mais l'autre est [meilleur]. = mais bom, uma palavra = Plus bon não existe: meilleur.
+X: Ce restaurant est bon, mais l'autre est [meilleur]. = mais bom, adjetivo no masculino = Plus bon não existe: meilleur.
 X: La chambre est libre à [partir] de midi. = uma palavra = À partir de marca o começo.
 X: Le train est [plus] rapide que le bus. = mais = Plus + adjetivo + que.
 X: Je voudrais [modifier|changer] ma réservation. = alterar = Depois de je voudrais, infinitivo.

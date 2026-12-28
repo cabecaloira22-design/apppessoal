@@ -272,7 +272,7 @@
     {
      "t": "aberta",
      "q": "Outra pessoa pergunta: Bonjour ! Comment vous vous appelez ? Responda sem olhar o modelo. Pode usar um nome inventado.",
-     "m": "Bonjour, je m'appelle Ana.",
+     "m": "Bonjour, je m'appelle Léo.",
      "crit": [
       {
        "n": "Cumprimentou",

@@ -103,13 +103,16 @@
        "n": "Disse seu nome",
        "re": [
         "je m'appelle \\w+",
-        "moi,? c'est \\w+"
+        "c'est (?!nadia)\\w+",
+        "je suis \\w+"
        ]
       },
       {
        "n": "Disse onde mora",
        "re": [
-        "j'habite"
+        "j'habite",
+        "je vis",
+        "je viens d"
        ]
       }
      ],
@@ -126,7 +129,11 @@
        "re": [
         "repeter",
         "comment",
-        "pas compris"
+        "pas compris",
+        "entendu",
+        "redire",
+        "ton nom",
+        "quoi"
        ]
       }
      ],
@@ -198,7 +205,8 @@
       "n": "Disse o nome",
       "re": [
        "je m'appelle \\w+",
-       "c'est \\w+"
+       "c'est \\w+",
+       "je suis (?!bresil)\\w+"
       ]
      },
      {

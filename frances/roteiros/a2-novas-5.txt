@@ -18,7 +18,7 @@ Q: Quem era o cliente? = O diretor de uma escola / O dono do restaurante / Um cr
 G: Quand, pendant que, pendant
 T: Pendant que é enquanto: liga duas ações que correm ao mesmo tempo, em geral no imparfait. Pendant que je nettoyais, il riait. O que é obrigatório antes de uma frase com verbo.
 T: Pendant sozinho vem antes de um nome ou de uma duração: pendant le repas, durante a refeição; pendant deux mois, por dois meses. Nunca diga pendant que le repas.
-T: Quand muda com o tempo. Com o passé composé, marca um momento: quand il est parti, il m'a laissé sa carte. Com o imparfait, marca hábito: quand j'avais cours, je travaillais le soir.
+T: Quand muda com o tempo. Com o passé composé, marca um momento: quand il est parti, il m'a laissé sa carte. Com o imparfait, costuma marcar hábito ou época: quand j'étais étudiant, je travaillais le soir.
 R: Ligar duas ações|ao mesmo tempo:pendant que je travaillais, il dormait|antes de um nome:pendant le service|duração:pendant deux mois|um momento:quand je suis arrivé, il est parti|hábito:quand j'étais étudiant, je travaillais le soir
 R: Falar do emprego|função:j'étais serveur|lugar:je travaillais dans un café|salário:on me payait à l'heure|aprendizado:j'ai appris à écouter
 N: Boulot é a palavra informal para trabalho e está em toda conversa. No currículo ou na entrevista, prefira travail, emploi ou expérience. Um trabalho de férias é un job d'été.
@@ -103,11 +103,11 @@ V: à l'avance = com antecedência = = Prévenez-nous deux jours à l'avance. = 
 V: le compte rendu = a ata, o relatório = = Qui écrit le compte rendu ? = O p de compte não soa.
 M: Chut ! Elle est ___ dormir. = en train de / en train à / en train / venant de = Ação em curso: être en train de.
 M: Il n'est plus là, il ___ partir. = vient de / va / est en train de / vient = Já saiu, há pouco: venir de.
-M: Il est midi moins cinq. Le cours est décalé ___ une heure, il commence à treize heures. = d' / à / pour / en = A diferença vem com de: d'une heure.
+M: Le cours de onze heures est décalé ___ deux heures : il commence à treize heures. = de / à / pour / en = A diferença vem com de: onze mais duas são treze. Com à, viria a hora nova: à treize heures.
 M: Vous ___ de rater le bus : il est passé il y a une minute. = venez / allez / êtes / avez = Passado recente: venir de.
 M: On avance la réunion ___ neuf heures, au lieu de dix. = à / de / pour / en = A hora nova vem com à.
 M: Désolé pour hier, j'ai eu ___ de dernière minute. = un empêchement / une empêche / un impediment / un empêché = Imprevisto que impede de ir: un empêchement.
-X: Je [viens] de lui écrire il y a cinq minutes. = venir, no presente = Acabei de: je viens de.
+X: Je [viens] de lui écrire, elle va bientôt répondre. = venir, no presente = Acabei de: je viens de.
 X: Ne le dérange pas, il est en [train] de travailler. = uma palavra = Être en train de.
 X: La réunion est décalée [à] onze heures, salle deux. = uma palavra = Nova hora: à.
 X: Ça [tombe] bien, je voulais te parler. = tomber, no presente = Ça tombe bien: vem a calhar.
@@ -129,8 +129,8 @@ D2: Directrice: Enfin, on est en train de repeindre la salle bleue : n'y entrez 
 Q2: Quando será a reunião que era na segunda? = Quarta / Terça / Quinta / Sexta = Le point de lundi est reporté à mercredi.
 Q2: O que Karim deve fazer na terça? = Mostrar o texto à diretora / Apresentar o projeto ao cliente / Reservar o restaurante / Pintar a sala = Karim, montrez-moi votre texte mardi.
 Q2: Por que não se pode entrar na sala azul? = Está sendo pintada / Está reservada para o cliente / Está trancada / Está sendo limpa = On est en train de repeindre la salle bleue.
-P: Você não pode ir à reunião de amanhã às 10h. Escreva à equipe: avise, explique e proponha outra hora. = Bonjour à tous, je viens d'apprendre que j'ai un rendez-vous important demain matin. Est-ce qu'on peut décaler la réunion à quatorze heures ? Désolé pour ce changement. Léo = Explicou:rendez-vous|empechement|parce qu|malade|train|retard|cours|examen|car ; Propôs mudança:decaler|reporter|avancer|changer|plutot ; Deu uma nova hora ou dia:heures?|\d+h|lundi|mardi|mercredi|jeudi|vendredi|apres-midi|midi = Bonjour, j'ai un empêchement… Est-ce qu'on peut décaler… à… ?
-P: Mande uma mensagem a um amigo: diga o que acabou de fazer, o que está fazendo e o que vai fazer hoje. = Je viens de finir mes cours et je suis en train de préparer un café. Ce soir, je vais courir avec mon frère. Tu veux venir ? = Passado recente:viens (de|d') ?|venons (de|d') ?|vient (de|d') ? ; Em curso:en train (de|d') ? ; Futuro próximo:\b(vais|va|allons) (\w+ |m')?\w+(er|ir|re|oir)\b = Je viens de… Je suis en train de… Ce soir, je vais…
+P: Você não pode ir à reunião de amanhã às 10h. Escreva à equipe: avise, explique e proponha outra hora. = Bonjour à tous, je viens d'apprendre que j'ai un rendez-vous important demain matin. Est-ce qu'on peut décaler la réunion à quatorze heures ? Désolé pour ce changement. Léo = Explicou:rendez-vous|empechement|parce qu|malade|train|retard|cours|examen|car|travail|medecin|probleme|a cause|urgence|garde|reunion importante ; Propôs mudança:decaler|reporter|avancer|changer|plutot|deplacer|repousser|on peut|pourrait|possible ; Deu uma nova hora ou dia:heures?|\d+h|lundi|mardi|mercredi|jeudi|vendredi|apres-midi|midi = Bonjour, j'ai un empêchement… Est-ce qu'on peut décaler… à… ?
+P: Mande uma mensagem a um amigo: diga o que acabou de fazer, o que está fazendo e o que vai fazer hoje. = Je viens de finir mes cours et je suis en train de préparer un café. Ce soir, je vais courir avec mon frère. Tu veux venir ? = Passado recente:viens (de|d') ?|venons (de|d') ?|vient (de|d') ? ; Em curso:en train (de|d') ? ; Futuro próximo:\b(vais|va|allons) |\w+(rai|rons)\b = Je viens de… Je suis en train de… Ce soir, je vais…
 L: Je viens de commander mon déjeuner. = Acabei de pedir meu almoço.
 L: Tout le monde est en train de s'installer. = Todo mundo está se acomodando.
 L: On peut décaler la réunion d'une heure ? = Podemos adiar a reunião em uma hora?
@@ -197,8 +197,8 @@ D2: Agent: Et si un message vous demande votre mot de passe, ne répondez pas ! 
 Q2: O que não se deve fazer antes de ir embora? = Desligar o computador / Salvar os arquivos / Fechar os programas / Deixar o computador ligado = N'éteignez pas votre ordinateur.
 Q2: O que fazer se a tela ficar azul de manhã? = Reiniciar uma vez / Ligar para o serviço / Trocar a senha / Tirar da tomada = Si l'écran reste bleu, redémarrez une seule fois.
 Q2: O que fazer com uma mensagem que pede a senha? = Não responder / Reenviar ao serviço / Trocar a senha / Subir ao segundo andar = Si un message vous demande votre mot de passe, ne répondez pas !
-P: Um colega escreve: Mon téléphone ne s'allume plus ! Dê três instruções, com pelo menos um si. = D'abord, branche ton téléphone et attends dix minutes. Ensuite, appuie sur le bouton pendant quelques secondes. Si ça ne marche pas, apporte-le-moi demain ou va au magasin. = Usou uma condição:\bsi (ca|tu|le|l'|on|rien|elle|vous|la)|s'il ; Deu instruções:branche|appuie|appuye|attend|redemarre|allume|essaie|essaye|charge|change ; Encadeou os passos:d'abord|ensuite|puis|apres|enfin|et = D'abord,… Ensuite,… Si ça ne marche pas,…
-P: Escreva ao serviço de informática: descreva o problema, diga o que já tentou e peça ajuda. = Bonjour, mon ordinateur ne marche plus depuis ce matin et l'écran reste noir. J'ai déjà redémarré deux fois, mais rien ne change. Est-ce que quelqu'un peut m'aider avant midi ? Merci. Léo = Descreveu o problema:marche|plante|noir|bleu|lent|bloque|allume|casse|probleme ; Disse o que tentou:j'ai (deja )?\w+(e|u|is|it|s)\b ; Pediu ajuda:aide|aider|pouvez|pourriez|quelqu'un = Mon ordinateur… J'ai déjà… Est-ce que quelqu'un peut… ?
+P: Um colega escreve: Mon téléphone ne s'allume plus ! Dê três instruções, com pelo menos um si. = D'abord, branche ton téléphone et attends dix minutes. Ensuite, appuie sur le bouton pendant quelques secondes. Si ça ne marche pas, apporte-le-moi demain ou va au magasin. = Usou uma condição:\bsi\b|s'il ; Deu instruções:branche|appuie|appuye|attend|redemarre|allume|essaie|essaye|charge|change|eteins|appelle|verifie|mets|retire|regarde|\bva\b|prends ; Encadeou os passos:d'abord|ensuite|puis|apres|enfin|et = D'abord,… Ensuite,… Si ça ne marche pas,…
+P: Escreva ao serviço de informática: descreva o problema, diga o que já tentou e peça ajuda. = Bonjour, mon ordinateur ne marche plus depuis ce matin et l'écran reste noir. J'ai déjà redémarré deux fois, mais rien ne change. Est-ce que quelqu'un peut m'aider avant midi ? Merci. Léo = Descreveu o problema:marche|plante|noir|bleu|lent|bloque|allume|casse|probleme|fonctionne|eteint|demarre|internet|fichier|mot de passe ; Disse o que tentou:\bai (\w+ )?(\w+ )?\w+(e|u|is|it|s)\b ; Pediu ajuda:aide|aider|pouvez|pourriez|quelqu'un|que faire|dois|solution|conseil = Mon ordinateur… J'ai déjà… Est-ce que quelqu'un peut… ?
 L: Si ça ne marche pas, appelle-moi. = Se não funcionar, me liga.
 L: Mon ordinateur a encore planté. = Meu computador travou de novo.
 L: Éteins-le, attends un peu, puis rallume-le. = Desligue, espere um pouco e depois ligue de novo.
@@ -258,7 +258,7 @@ C: Quelqu'un a pris mon sac. = Quelqu'un: apóstrofo e nasal no fim.
 I2: Reportagem de rádio sobre como os estudantes se preparam para as provas.
 D2: Journaliste: Nous avons demandé à cent étudiants où ils révisent. = Perguntamos a cem estudantes onde eles estudam para as provas.
 D2: Journaliste: La plupart restent chez eux, mais certains préfèrent les cafés. = A maioria fica em casa, mas alguns preferem os cafés.
-D2: Journaliste: Et Paul, vous allez quelque part en particulier ? = E você, Paul, vai a algum lugar em especial?
+D2: Journaliste: Et vous, Paul, vous allez quelque part en particulier ? = E você, Paul, vai a algum lugar em especial?
 D2: Paul: Oui, à la laverie ! Il y fait chaud, et personne ne me dérange. = Vou, à lavanderia! Lá é quentinho, e ninguém me incomoda.
 D2: Journaliste: À la laverie ? Quelqu'un vous a donné cette idée ? = À lavanderia? Alguém deu essa ideia a você?
 D2: Paul: Non, ma machine était en panne. J'y suis allé avec mes livres. = Não, minha máquina estava quebrada. Fui para lá com meus livros.
@@ -321,7 +321,7 @@ O: Eu o devolvi a ele. = je le lui ai rendu = A coisa, depois lui, depois o auxi
 O: Ela me emprestou (a chave). = elle me l'a prêtée = Me vem antes de l'.
 O: Eu não o dei a ela. = je ne le lui ai pas donné = Ne e pas cercam os pronomes e o auxiliar.
 C: Je te le rends demain matin. = Te le rends: três sílabas curtas. Rends com ds mudo.
-C: La clé, je la lui ai donnée. = Donnée com dois e, por causa de la clé.
+C: La clé, je la lui ai donnée. = Donnée termina em ée, por causa de la clé.
 I2: Élise deixa um recado de voz para Marc sobre um livro.
 D2: Élise: Salut Marc ! Tu te souviens de mon livre sur les volcans ? = Oi, Marc! Você se lembra do meu livro sobre os vulcões?
 D2: Élise: Je te l'ai prêté en mars, mais il est à la bibliothèque, pas à moi ! = Eu te emprestei em março, mas ele é da biblioteca, não é meu!
@@ -332,8 +332,8 @@ D2: Élise: Je lui ai tout expliqué, et il me le donnera le soir. Merci ! = Exp
 Q2: De quem é o livro? = Da biblioteca / De Élise / De Marc / Do vizinho = Il est à la bibliothèque, pas à moi !
 Q2: Por que Élise tem pressa? = O prazo já passou / Ela vai viajar / Precisa do livro para um trabalho / O vizinho quer ler = J'ai déjà douze jours de retard.
 Q2: O que Marc deve fazer de manhã? = Deixar o livro com o vizinho / Levar o livro à biblioteca / Entregar o livro a Élise / Ligar para a bibliotecária = Donne-le à mon voisin du premier.
-P: Um amigo pergunta: Tu as toujours mon parapluie ? Diga que já devolveu, a quem, e quando. Use dois pronomes. = Ton parapluie ? Non, je l'ai donné à ta sœur. Je le lui ai rendu samedi, après le dîner. Elle ne te l'a pas dit ? = Usou dois pronomes:\b(le|la|les) lui\b|\b(me|te) (le|la|les)\b|\b(me|te) l' ?a ; Disse quando:hier|lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche|semaine|matin|soir|jours = Ton parapluie ? Je le lui ai…
-P: Escreva a um colega: peça de volta algo que você emprestou, diga quando emprestou e por que precisa. = Salut Hugo ! Tu as encore mon livre d'anatomie ? Je te l'ai prêté il y a un mois et j'en ai besoin pour l'examen de lundi. Tu peux me le rendre demain ? Merci ! = Lembrou o empréstimo:te (l'|les )ai pretee?s? ; Disse por quê:besoin|parce qu|pour|car|examen ; Pediu de volta:rendre|rapporter|recuperer|rends = Tu as encore… ? Je te l'ai prêté… Tu peux me le rendre… ?
+P: Um amigo pergunta: Tu as toujours mon parapluie ? Diga que já devolveu, a quem, e quando. Use dois pronomes. = Ton parapluie ? Non, je l'ai donné à ta sœur. Je le lui ai rendu samedi, après le dîner. Elle ne te l'a pas dit ? = Usou dois pronomes:\b(le|la|les) lui\b|\b(me|te) (le|la|les)\b|\b(me|te) l' ?a ; Disse quando:hier|lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche|semaine|matin|soir|jours|mois|midi|heures|dernier = Ton parapluie ? Je le lui ai…
+P: Escreva a um colega: peça de volta algo que você emprestou, diga quando emprestou e por que precisa. = Salut Hugo ! Tu as encore mon livre d'anatomie ? Je te l'ai prêté il y a un mois et j'en ai besoin pour l'examen de lundi. Tu peux me le rendre demain ? Merci ! = Lembrou o empréstimo:(te (l'|les )|t')ai (\w+ )?pretee?s? ; Disse por quê:besoin|parce qu|pour|car|examen ; Pediu de volta:rendre|rapporter|recuperer|rends = Tu as encore… ? Je te l'ai prêté… Tu peux me le rendre… ?
 L: Je la lui ai donnée. = Dei a chave para ele.
 L: Tu peux me le rendre demain ? = Você pode me devolver amanhã?
 L: Je te l'ai prêté en mars. = Eu te emprestei em março.

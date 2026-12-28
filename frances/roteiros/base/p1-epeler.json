@@ -160,7 +160,7 @@
      "p": "o sobrenome",
      "s": "le nom",
      "e": "Votre nom, s'il vous plaît ?",
-     "o": "Falso amigo: nome próprio é le prénom.",
+     "o": "Falso amigo: o primeiro nome é le prénom.",
      "a": "a15",
      "id": "p1-epeler/v1"
     },
@@ -344,7 +344,7 @@
       {
        "n": "Escreveu as letras separadas",
        "re": [
-        "\\b[a-z][ ,-]+[a-z][ ,-]+[a-z]\\b"
+        "\\b[a-z][ ,-]+(deux )?[a-z][ ,-]+(deux )?[a-z]\\b"
        ]
       }
      ],

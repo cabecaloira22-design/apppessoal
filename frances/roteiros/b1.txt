@@ -18,7 +18,7 @@ V: à moitié = pela metade = = La bouteille est à moitié vide. = Metade: la m
 V: une assurance = um seguro = = J'ai pris une assurance. = Segurança é la sécurité.
 V: poser = pôr, colocar = = Pose ton sac ici. = Poser une question: fazer uma pergunta.
 V: se tromper = enganar-se = = Je me suis trompé de train. = Se tromper de + coisa errada.
-M: Quand il est arrivé, le film ___ déjà commencé. = avait / a / était / aurait = Anterior a outro passado: avait commencé.
+M: Quand il est arrivé, le film ___ déjà commencé. = avait / a / avais / aurait = Anterior a outro passado: avait commencé.
 M: Elle était fatiguée parce qu'elle ___ mal dormi. = avait / était / a eu / aurait = Causa anterior: avait dormi.
 X: Ils étaient déjà [partis] quand j'ai appelé. = partir = Com être, concorda: partis.
 X: Je m'[étais] trompé d'adresse. = être, imparfait = Reflexivo: m'étais trompé.
@@ -50,10 +50,10 @@ M: C'est le livre ___ j'ai besoin. = dont / que / qui / où = Avoir besoin de: d
 M: Voilà la raison pour ___ je suis venu. = laquelle / lequel / quoi / dont = Raison é feminino: laquelle.
 X: L'homme [dont] la voiture est rouge est mon voisin. = cujo, uma palavra = Dont + artigo.
 X: J'ai besoin [de] repos. = uma palavra = Avoir besoin de.
-S: Ce dont je parle. / Ce que je parle. / Ceux dont je parle. = Ce dont: aquilo de que.
+S: Ce dont je parle. / Celui dont je parle. / Ce dont tu parles. = Ce dont: aquilo de que. Celui dont fala de alguém ou de um objeto já citado.
 O: É a pessoa de quem te falei. = c'est la personne dont je t'ai parlé = Parler de: dont.
 C: tu peux compter sur moi = Tu peux compter sur moi.
-P: Fale de algo com que você sonha e de alguém com quem pode contar. = Le voyage dont je rêve, c'est le Japon. Ma sœur est la personne sur qui je peux compter. = Usou dont:dont ; Usou preposição com relativo:(sur|avec|pour|a) (qui|laquelle|lequel|lesquel) = Le voyage dont je rêve… la personne sur qui…
+P: Fale de algo com que você sonha e de alguém com quem pode contar. = Le voyage dont je rêve, c'est le Japon. Ma sœur est la personne sur qui je peux compter. = Usou dont:dont ; Usou preposição com relativo:(sur|avec|pour|a|en|chez|de) (qui|laquelle|lequel|lesquel)|auquel|auxquel = Le voyage dont je rêve… la personne sur qui…
 L: C'est le film dont je t'ai parlé. = É o filme de que te falei.
 @e10-3|J'y pense, j'en parle|Y e en na conversa|retomar ideias sem repetir
 I: Hugo hesita diante de uma proposta de emprego.
@@ -71,7 +71,7 @@ T: Para pessoas, o mais correto é à lui, d'elle: je pense à elle, je parle de
 R: Compare|penso nisso:j'y pense|falo disso:j'en parle|vou lá:j'y vais|venho de lá:j'en viens|já esperava:je m'y attendais|tenho vontade:j'en ai envie
 N: Penser à é ter em mente. Penser de é ter opinião: qu'est-ce que tu en penses ?
 V: s'attendre à = esperar, prever = = Je m'y attendais. = Attendre é esperar alguém.
-V: regretter = arrepender-se, lamentar = = Je ne regrette rien. = Falso amigo de regredir.
+V: regretter = arrepender-se, lamentar = = Je ne regrette rien. = Regredir é régresser.
 V: avoir envie de = ter vontade de = = J'ai envie d'un café. = Envie também é inveja.
 V: au fond = no fundo = = Au fond, il a raison. = Sentido literal e figurado.
 V: le poste = a vaga, o cargo = = Un poste à temps plein. = La poste, feminino, é o correio.
@@ -138,8 +138,8 @@ M: Il est parti sans ___ au revoir. = dire / disant / dit / a dit = Sans + infin
 X: Dans ce texte, il s'[agit] d'une lettre. = agir = Il s'agit de.
 O: Ela brigou com o irmão. = elle s'est disputée avec son frère = Reflexivo com être.
 C: personne ne se souvenait d'elle = Personne ne: ninguém, como sujeito.
-P: Resuma a história em três ou quatro frases, sem copiar o texto. = Un couple a découvert une vieille lettre dans sa maison. Elle était pour Jeanne, qui habite à Marseille. Son frère lui demandait pardon, mais il est mort avant sa réponse. = Disse quem achou:couple|paul|anne|lemoine|homme et une femme ; Disse o conteúdo:pardon|frere ; Disse o fim:mort|decede|trop tard = L'article raconte l'histoire de…
-P: Escreva o que Jeanne teria dito ao casal no telefone. = Merci d'avoir cherché. Je croyais que mon frère m'avait oubliée. Je regrette de ne pas l'avoir appelé. = Agradeceu ou reagiu:merci|je n'y crois pas|incroyable|emue ; Falou do irmão:frere = Merci de m'avoir… Je croyais que…
+P: Resuma a história em três ou quatro frases, sem copiar o texto. = Un couple a découvert une vieille lettre dans sa maison. Elle était pour Jeanne, qui habite à Marseille. Son frère lui demandait pardon, mais il est mort avant sa réponse. = Disse quem achou:couple|paul|anne|lemoine|homme et une femme ; Disse o conteúdo:pardon|frere ; Disse o fim:mort|decede|disparu|trop tard|jamais = L'article raconte l'histoire de…
+P: Escreva o que Jeanne teria dito ao casal no telefone. = Merci d'avoir cherché. Je croyais que mon frère m'avait oubliée. Je regrette de ne pas l'avoir appelé. = Agradeceu ou reagiu:merci|crois pas|incroyable|emu|touche|pleur|surpris|heureu|content ; Falou do irmão:frere = Merci de m'avoir… Je croyais que…
 L: L'article raconte l'histoire d'une lettre. = O artigo conta a história de uma carta.
 @e11-1|Il faut que tu viennes|Necessidade e desejo com o subjuntivo|pedir algo a alguém com insistência
 I: Inès tenta convencer Karim a sair de casa.
@@ -153,7 +153,7 @@ Q: Por que Karim hesita? = Teme um karaokê / Está doente / Brigou com Paul / T
 Q: Qual é a condição dele? = Sair antes da meia-noite / Não cantar / Chegar tarde / Levar amigos = À condition qu'on parte avant minuit.
 G: Subjonctif
 T: Aparece depois de que quando há vontade, necessidade, emoção ou dúvida: il faut que, je veux que, j'ai peur que. O português também usa o subjuntivo aí.
-T: Formação: a forma ils do presente sem -ent, com -e, -es, -e, -ions, -iez, -ent: ils prennent, que je prenne. Só se usa se os dois sujeitos forem diferentes. Com o mesmo sujeito, infinitivo: je veux partir.
+T: Formação: a forma ils do presente sem -ent, com -e, -es, -e, -ent: ils prennent, que je prenne. Nous e vous ficam iguais ao imparfait: que nous prenions. Só se usa se os dois sujeitos forem diferentes. Com o mesmo sujeito, infinitivo: je veux partir.
 R: Irregulares|être:que je sois|avoir:que j'aie|aller:que j'aille|faire:que je fasse|pouvoir:que je puisse|savoir:que je sache
 N: Espérer que pede indicativo: j'espère que tu viendras. É diferente do português.
 V: avoir peur que = ter medo de que = = J'ai peur qu'il soit malade. = Com o mesmo sujeito: avoir peur de.
@@ -168,7 +168,7 @@ X: Il faut que j'[aille] chez le médecin. = aller = Que j'aille.
 S: Il faut que tu viennes. / Il faut que tu tiennes. / Je sais que tu viens. = Viennes: o n soa.
 O: Eu quero que você saiba a verdade. = je veux que tu saches la vérité = Savoir: que tu saches.
 C: il faut que je parte = Il faut que je parte: o t soa.
-P: Convença um amigo a fazer algo, com duas razões. = Il faut que tu fasses du sport ! Je veux que tu sois en forme, et ça te fera du bien. = Usou que + subjuntivo:(faut|veux|voudrais|aimerais|prefere|prefererais|peur) qu ; Deu uma razão:parce qu|car|pour|ca te|et = Il faut que tu… Je veux que tu…
+P: Convença um amigo a fazer algo, com duas razões. = Il faut que tu fasses du sport ! Je veux que tu sois en forme, et ça te fera du bien. = Usou que + subjuntivo:(faut|faudrait|vaut mieux|veux|voudrais|aimerais|souhaite|prefere|prefererais|peur) qu ; Deu uma razão:parce qu|car|pour|ca te|et = Il faut que tu… Je veux que tu…
 L: Il faut que tu viennes ! = Você precisa vir!
 @e11-2|À mon avis|Dar opinião e discordar|dar opinião e discordar com cortesia
 I: Emma e Thomas discutem o trabalho a distância.
@@ -197,7 +197,7 @@ X: Ça [dépend] du prix. = dépendre = Dépendre de.
 S: Je ne suis pas d'accord. / Je suis bien d'accord. / Je ne suis plus d'accord. = Pas nega.
 O: Na minha opinião, é cedo demais. = à mon avis c'est trop tôt = À mon avis abre a frase.
 C: je ne suis pas tout à fait d'accord = Tout à fait se diz tutafé.
-P: Dê sua opinião sobre o celular em sala de aula: posição, concessão e razão. = À mon avis, il faut l'interdire. C'est vrai qu'il peut être utile, mais il distrait trop les élèves. = Deu a posição:a mon avis|je pense|je trouve|selon moi|je crois ; Concedeu:c'est vrai|certes|je comprends|meme si ; Opôs:mais|cependant|pourtant = À mon avis… C'est vrai que… mais…
+P: Dê sua opinião sobre o celular em sala de aula: posição, concessão e razão. = À mon avis, il faut l'interdire. C'est vrai qu'il peut être utile, mais il distrait trop les élèves. = Deu a posição:a mon avis|je pense|je trouve|selon moi|je crois ; Concedeu:c'est vrai|certes|je comprends|meme si|bien qu|d'accord|raison ; Opôs:mais|cependant|pourtant = À mon avis… C'est vrai que… mais…
 L: Je ne suis pas tout à fait d'accord. = Não concordo totalmente.
 @e11-3|À cause de la grève|Causa e consequência|explicar por que algo aconteceu e o que provocou
 I: Uma reportagem de rádio sobre os transportes.
@@ -221,7 +221,7 @@ V: tellement = tanto, tão = = J'ai tellement faim ! = Com substantivo: tellemen
 M: ___ son aide, j'ai fini à temps. = Grâce à / À cause de / Parce que / Comme = Causa boa: grâce à.
 M: ___ il pleuvait, nous sommes rentrés. = Comme / Grâce à / Donc / À cause de = Causa no começo, com frase: comme.
 X: Le match est annulé à [cause] de la neige. = uma palavra = À cause de + substantivo.
-X: Il parle [tellement] vite que je ne comprends rien. = tão = Tellement… que.
+X: Il parle [tellement|si] vite que je ne comprends rien. = tão = Tellement… que, ou si… que.
 S: C'est grâce à lui. / C'est à cause de lui. / C'est à côté de lui. = Grâce à elogia, à cause de acusa.
 O: Por causa do trânsito, cheguei atrasado. = à cause de la circulation je suis arrivé en retard = Trânsito é la circulation.
 C: c'est pourquoi je suis venu = C'est pourquoi je suis venu.
@@ -239,7 +239,7 @@ Q: Por que o barco é má ideia? = Luc enjoa / É caro / Não sabe nadar / Sophi
 Q: O que eles decidem? = Viajar no fim de semana / Jogar na loteria / Comprar um barco / Parar de trabalhar = Et si on partait déjà ce week-end ?
 G: Si + imparfait
 T: Possível: si + presente, futuro. Si on réserve, ce sera moins cher. Imaginário: si + imparfait, condicional. Si j'étais riche, j'achèterais.
-T: Nunca use condicional nem futuro logo depois de si. O português usa o subjuntivo, se eu fosse, e o francês usa o imparfait.
+T: Nunca use condicional nem futuro logo depois do si de hipótese. O si de pergunta indireta aceita os dois: je ne sais pas si elle viendra. O português usa o subjuntivo, se eu fosse, e o francês usa o imparfait.
 R: Hipóteses|possível:si tu viens, on mangera|imaginário:si tu venais, on mangerait|convite:et si on partait ?|conselho:si j'étais toi, je partirais
 N: Et si on + imparfait é um convite informal muito usado.
 V: gagner = ganhar = = Il a gagné le match. = Ganhar presente é recevoir.
@@ -281,7 +281,7 @@ M: On cherche une solution pour que tout le monde ___ content. = soit / est / se
 X: J'ai peur qu'ils [aillent] ailleurs. = aller = Que + ils: aillent.
 O: É proibido estacionar aqui. = il est interdit de se garer ici = Interdit de + infinitivo.
 C: je suis plutôt contre = Plutôt: antes, mais para.
-P: Tome posição sobre carros no centro da sua cidade: posição, razão, concessão e proposta. = Je suis pour, parce que l'air est trop pollué. Certes, les commerçants ont peur, mais il faudrait que les bus soient plus nombreux. = Tomou posição:je suis (plutot )?(pour|contre)|a mon avis|je pense ; Deu a razão:parce qu|car|puisqu|a cause ; Concedeu:certes|c'est vrai|je comprends|meme si ; Propôs:il faudrait|on pourrait|on devrait|il faut|propose = Je suis pour… parce que… Certes… Il faudrait que…
+P: Tome posição sobre carros no centro da sua cidade: posição, razão, concessão e proposta. = Je suis pour, parce que l'air est trop pollué. Certes, les commerçants ont peur, mais il faudrait que les bus soient plus nombreux. = Tomou posição:je suis (plutot |tout a fait )?(pour|contre|favorable|oppose)|a mon avis|je (pense|trouve|crois)|selon moi ; Deu a razão:parce qu|car|puisqu|a cause ; Concedeu:certes|c'est vrai|je comprends|meme si|bien qu|d'accord|raison ; Propôs:il faudrait|on pourrait|on devrait|il faut|propose = Je suis pour… parce que… Certes… Il faudrait que…
 P: Responda ao comerciante Marc com respeito, em duas frases. = Je comprends votre inquiétude. Mais si le centre devient plus agréable, les gens y resteront plus longtemps. = Reconheceu:comprends|raison|vrai|inquietude ; Contra-argumentou:mais|cependant|pourtant|si = Je comprends votre… Mais si…
 L: Je suis plutôt pour, mais à une condition. = Sou mais a favor, mas com uma condição.
 @e12-1|Parlez-moi de vous|A entrevista de emprego|apresentar seu percurso e suas qualidades
@@ -296,7 +296,7 @@ D: Hugo: Et vous seriez disponible à partir de quand ? = E a partir de quando e
 Q: Por que ela saiu do cargo? = Queria mais responsabilidade / Foi demitida / Mudou de cidade / Salário baixo = Prendre plus de responsabilités.
 Q: Como ela trata o defeito? = Admite e mostra o que faz para melhorar / Nega / Diz que é perfeccionista / Muda de assunto = J'ai du mal à déléguer, mais j'y travaille.
 G: Pendant, depuis, il y a
-T: Pendant é duração terminada: j'ai travaillé pendant trois ans. Depuis é o que continua: je travaille ici depuis trois ans. Il y a é um ponto no passado: j'ai commencé il y a trois ans.
+T: Pendant é duração com começo e fim: j'ai travaillé pendant trois ans. Depuis é o que continua: je travaille ici depuis trois ans. Il y a é um ponto no passado: j'ai commencé il y a trois ans.
 T: Avoir du mal à + infinitivo é ter dificuldade de, mais suave que je ne sais pas.
 R: Falar de si|percurso:mon parcours|terminado:pendant trois ans|continua:depuis 2024|ponto:il y a deux ans|qualidade:je suis rigoureux
 N: Na entrevista, vous sempre. Sensible é sensível, e raisonnable é sensato.
@@ -318,7 +318,7 @@ L: J'ai du mal à déléguer, mais j'y travaille. = Tenho dificuldade de delegar
 I: Paul ajuda Emma a organizar os estudos.
 D: Emma: Comment tu as appris l'italien si vite ? = Como você aprendeu italiano tão rápido?
 D: Paul: En écoutant la radio tous les matins, et en parlant avec ma voisine. = Ouvindo rádio toda manhã e falando com minha vizinha.
-D: Emma: Moi, je m'endors en lisant la grammaire. = Eu durmo lendo gramática.
+D: Emma: Moi, je m'endors en lisant la grammaire. = Eu pego no sono lendo gramática.
 D: Paul: Normal ! On retient mieux en utilisant les mots tout de suite. = Normal! A gente memoriza melhor usando as palavras na hora.
 D: Emma: Donc, tu ne prenais pas de notes ? = Então você não tomava notas?
 D: Paul: Si, mais courtes, et je les relisais en prenant mon café. = Tomava, mas curtas, e relia tomando meu café.
@@ -341,7 +341,7 @@ X: Tu ne comprends pas ? [Si], très bien ! = sim = Contradiz a negativa: si.
 S: En partant, il a souri. / En parlant, il a souri. / En passant, il a souri. = Partant: ao sair.
 O: Ele estuda ouvindo música. = il étudie en écoutant de la musique = En écoutant.
 C: j'apprends en faisant = Faisant soa fezã.
-P: Explique como você aprende melhor, com dois gérondifs. = J'apprends mieux en écrivant et en expliquant aux autres. = Usou o gérondif:en \w+ant\b ; Usou dois:en \w+ant\b.*en \w+ant\b = J'apprends mieux en… et en…
+P: Explique como você aprende melhor, com dois gérondifs. = J'apprends mieux en écrivant et en expliquant aux autres. = Usou o gérondif:\ben (\w+[ ']){0,2}\w+ant\b ; Usou dois:\ben (\w+[ ']){0,2}\w+ant\b.*\b(en|et) (\w+[ ']){0,2}\w+ant\b = J'apprends mieux en… et en…
 L: On retient mieux en utilisant les mots. = A gente memoriza melhor usando as palavras.
 @e12-3|Le projet a été accepté|Informar com a voz passiva|dar uma notícia destacando o fato
 I: Uma reunião de equipe começa com novidades.
@@ -366,7 +366,7 @@ V: le budget = o orçamento = = Le budget est serré. = Orçamento de serviço: 
 M: La lettre a ___ envoyée hier. = été / étée / eu / être = Passiva no passado: a été.
 M: La maison a été construite ___ mon grand-père. = par / pour / de / avec = Agente: par.
 X: Les résultats seront [annoncés] demain. = annoncer = Concorda com résultats.
-X: [On] m'a dit que tu partais. = uma palavra = Sujeito indeterminado: on.
+X: [On] m'a dit que tu partais. = sujeito indeterminado, uma palavra = Sujeito indeterminado: on.
 S: La réunion est reportée. / La réunion est rapportée. / La réunion est emportée. = Reportée: adiada.
 O: A decisão será tomada amanhã. = la décision sera prise demain = Prendre une décision.
 C: le projet a été accepté = Le projet a été accepté.
@@ -396,16 +396,16 @@ M: Si j'avais su, je ne ___ pas venu. = serais / aurais / suis / serai = Venir u
 M: Tu aurais ___ me le dire ! = pu / pouvoir / peux / pouvait = Particípio de pouvoir: pu.
 X: J'[aurais] dû t'écouter. = avoir, condicional = Eu deveria ter: j'aurais dû.
 X: Si tu m'[avais] appelé, je serais venu. = avoir = Si + plus-que-parfait.
-S: J'aurais pu partir. / J'aurai pu partir. / J'aurais dû partir. = Pu: poderia ter.
+S: J'aurais pu partir. / J'avais pu partir. / J'aurais dû partir. = Aurais pu: poderia ter. Aurais dû: deveria ter.
 O: Eu deveria ter estudado mais. = j'aurais dû étudier davantage = Dû + infinitivo.
 C: tu aurais pu me prévenir = Tu aurais pu me prévenir.
 P: Conte algo que você deveria ter feito e o que teria mudado. = J'aurais dû partir plus tôt. Si j'étais parti à midi, je n'aurais pas raté le train. = Lamentou:aurais (du|pu|aime|prefere) ; Imaginou outro fim:\bs(i|'il).*(avais|avait|etais|etait).*(aurais|serais|aurait|serait) = J'aurais dû… Si j'avais… j'aurais…
 L: J'aurais dû préparer davantage. = Eu deveria ter preparado mais.
 @e12-5|Un poste à pourvoir|Missão do bloco 12 e fim do B1|ler um anúncio de vaga e se candidatar por escrito|missao,ler
 I: Leia o anúncio e avalie se a vaga combina com você.
-D: Annonce: L'association Horizons recherche un ou une chargée de communication, en CDD d'un an renouvelable, basé à Nantes. = A associação Horizons procura um ou uma responsável de comunicação, em contrato de um ano renovável, em Nantes.
+D: Annonce: L'association Horizons recherche un chargé ou une chargée de communication, en CDD d'un an renouvelable. Le poste est basé à Nantes. = A associação Horizons procura um ou uma responsável de comunicação, em contrato de um ano renovável. O cargo é em Nantes.
 D: Annonce: Vos missions : animer les réseaux sociaux, rédiger une lettre mensuelle et organiser deux événements par an. = Suas tarefas: cuidar das redes sociais, redigir um boletim mensal e organizar dois eventos por ano.
-D: Annonce: Une première expérience est souhaitée, mais les débutants motivés seront étudiés. La maîtrise d'une langue étrangère serait un atout. = Uma primeira experiência é desejável, mas iniciantes motivados serão considerados. O domínio de uma língua estrangeira seria um diferencial.
+D: Annonce: Une première expérience est souhaitée, mais les candidatures de débutants motivés seront étudiées. La maîtrise d'une langue étrangère serait un atout. = Uma primeira experiência é desejável, mas candidaturas de iniciantes motivados serão analisadas. O domínio de uma língua estrangeira seria um diferencial.
 D: Annonce: Le télétravail est possible deux jours par semaine, après une période d'essai de deux mois effectuée sur place. = O trabalho remoto é possível dois dias por semana, depois de um período de experiência de dois meses feito no local.
 D: Annonce: Merci d'adresser votre candidature avant le 15 mars, en précisant vos disponibilités. = Envie sua candidatura antes de 15 de março, informando sua disponibilidade.
 Q: A experiência é obrigatória? = Não, é desejável / Sim, um ano / Sim, dois anos / Não é mencionada = Souhaitée quer dizer desejada.
@@ -414,7 +414,7 @@ Q: O que é un atout? = Uma vantagem / Uma exigência / Um risco / Uma tarefa = 
 G: Candidatar-se
 T: O e-mail tem quatro partes: objeto e vaga, quem você é, por que combina e disponibilidade. Suite à votre annonce abre bem.
 T: Fecho formal: Dans l'attente de votre réponse, je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées. Em e-mail curto, bastam Cordialement ou Bien cordialement.
-R: No mundo do trabalho|contrato fixo:un CDI|temporário:un CDD|estágio:un stage|currículo:un CV|carta:une lettre de motivation
+R: No mundo do trabalho|sem prazo final:un CDI|temporário:un CDD|estágio:un stage|currículo:un CV|carta:une lettre de motivation
 N: Un curriculum se diz CV. Uma carta de recomendação é une lettre de recommandation.
 V: un atout = um trunfo, um ponto forte = = Parler anglais est un atout. = Vem dos jogos de cartas.
 V: souhaité = desejável = = Expérience souhaitée. = Obrigatório: exigé, requis.
@@ -426,5 +426,5 @@ X: Parler trois langues est un [atout]. = trunfo = Un atout.
 O: Estou disponível a partir de abril. = je suis disponible à partir d'avril = De vira d' antes de vogal.
 C: dans l'attente de votre réponse = Dans l'attente de votre réponse.
 P: Escreva o e-mail de candidatura: vaga, quem você é, um ponto forte e disponibilidade. = Madame, Monsieur, suite à votre annonce, je vous propose ma candidature. Je suis étudiant et je parle trois langues, ce qui serait un atout. Je suis disponible à partir de mars. Cordialement, Léo Silva. = Citou a vaga:annonce|poste|candidature ; Mostrou um ponto forte:atout|experience|je parle|capable|j'ai (travaille|organise|gere) ; Disse a disponibilidade:disponible|a partir d ; Fechou:cordialement|salutations = Suite à votre annonce… Je suis disponible…
-P: Eles respondem que você não tem experiência. Defenda-se em duas frases. = C'est vrai que je débute, mais j'ai organisé un congrès à l'université. J'apprends vite et je suis très motivé. = Reconheceu:c'est vrai|certes|il est vrai|en effet ; Contra-argumentou:mais|cependant|pourtant = C'est vrai que… mais…
+P: Eles respondem que você não tem experiência. Defenda-se em duas frases. = C'est vrai que je débute, mais j'ai organisé un congrès à l'université. J'apprends vite et je suis très motivé. = Reconheceu:c'est vrai|certes|il est vrai|en effet|je comprends|je sais|d'accord|raison|meme si|bien qu ; Contra-argumentou:mais|cependant|pourtant = C'est vrai que… mais…
 L: Je suis disponible à partir du mois prochain. = Estou disponível a partir do mês que vem.

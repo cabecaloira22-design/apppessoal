@@ -123,7 +123,7 @@ D2: Thomas: Maintenant, quand on me dit de passer, je demande en riant : c'est v
 Q2: Qual foi a gafe de Thomas? = Levou ao pé da letra um convite vago / Chegou atrasado à casa do colega / Levou o presente errado / Recusou a comida = Cette phrase est souvent une façon d'être gentil, et pas une vraie invitation.
 Q2: Como terminou a visita? = Com uma tarde agradável em família / Com um pedido de desculpas / Com um jantar no restaurante / Com o colega irritado = J'ai passé un après-midi formidable.
 Q2: Que fait Thomas depuis cette histoire ? = Il demande si l'invitation est sérieuse / Il refuse toutes les invitations / Il téléphone le lendemain / Il invite ses collègues chez lui = C'est vrai, ou c'est par politesse ?
-P: Conte um choque cultural que você viveu ou imagina viver na França: o que esperava, o que aconteceu e como reagiu. = À Paris, j'ai dit bonjour à tout le monde dans le métro. Bien que je sois quelqu'un de sociable, je me suis senti ridicule, parce que personne ne répondait. Malgré tout, une vieille dame m'a souri. = Contou no passado:(j'ai|je suis|je me suis|on a|on m'a) \w+ ; Usou bien que ou malgré:bien qu|malgre ; Disse como reagiu:senti|surpris|content|gene|ridicule|souri|compris|desole|excuse|reagi = À…, j'ai… Bien que je sois… Malgré…
+P: Conte um choque cultural que você viveu ou imagina viver na França: o que esperava, o que aconteceu e como reagiu. = À Paris, j'ai dit bonjour à tout le monde dans le métro. Bien que je sois quelqu'un de sociable, je me suis senti ridicule, parce que personne ne répondait. Malgré tout, une vieille dame m'a souri. = Contou no passado:(j'ai|je suis|je me suis|on a|on m'a) \w+ ; Usou bien que ou malgré:bien qu|malgre ; Disse como reagiu:senti|surpris|content|gene|ridicule|souri|compris|desole|excuse|reagi|honte|rigol|ri\b|repondu|demande|etonn|choque|peur|appris|parti = À…, j'ai… Bien que je sois… Malgré…
 P: Dê três conselhos a um francês convidado para uma festa na sua cidade. = N'arrive pas à l'heure exacte : tu serais le premier ! Même si tu n'as plus faim, goûte à tout. Et si on te propose de danser, accepte, bien que ce soit difficile au début. = Deu conselhos:n'\w+ pas|ne \w+ pas|il faut|tu (dois|devrais|peux)|\b(arrive|apporte|goute|accepte|viens|prends|demande|mange|danse|parle) ; Usou uma ressalva:bien qu|malgre|meme s = N'arrive pas… Même si… Il faut…
 L: Malgré sa surprise, elle a été adorable. = Apesar da surpresa, ela foi um amor.
 L: Bien que je sois fatigué, je viens. = Embora eu esteja cansado, eu vou.
@@ -283,7 +283,7 @@ V: sans hésiter = sem hesitar = = Elle a accepté sans hésiter. = Hesitar entr
 V: tomber malade = ficar doente, adoecer = = Il est tombé malade en mars. = Com être. Para doença, não use rester nem devenir.
 V: regretter de = arrepender-se de = = Je regrette d'avoir crié. = Com infinitivo. Na carta formal, lamentar.
 V: en somme = em suma = = En somme, tout le monde est content. = Também bref, na conversa.
-V: autant = é melhor, tanto faz então = = Il pleut, autant rester ici. = Autant + infinitivo: já que é assim, melhor.
+V: autant = já que é assim, é melhor = = Il pleut, autant rester ici. = Autant + infinitivo: já que é assim, melhor.
 V: toute ma vie = a vida toda = = Je m'en souviendrai toute ma vie. = Português: artigo. Francês: possessivo.
 V: par peur = por medo = = Il n'a rien dit par peur. = Sem artigo. Par peur de se tromper.
 V: une librairie = uma livraria = = Elle travaille dans une librairie. = A biblioteca é la bibliothèque.
@@ -315,7 +315,7 @@ D2: Élise: Et si tu pars, tu vas me manquer. Mais ça, ce n'est pas une raison 
 Q2: De que Élise se arrepende de verdade? = Do motivo da recusa / De ter ficado / De ter aberto a livraria / De ter visitado a cidade = C'est d'avoir dit non par peur.
 Q2: O que não existiria se ela tivesse ido? = A livraria dela / A amizade com Emma / O apartamento dela / O cargo em Lisboa = Si j'étais partie, elle n'existerait pas.
 Q2: Que conseille-t-elle à Emma ? = D'aller voir la ville avant de décider / D'accepter tout de suite / De rester pour leur amitié / D'ouvrir un commerce = Passe trois jours là-bas… et décide après.
-P: Pense numa escolha importante da sua vida. O que seria diferente hoje se você tivesse escolhido outra coisa? = Si j'avais choisi le droit au lieu de la médecine, je travaillerais déjà. J'aurais plus de temps, mais mes amis de la fac me manqueraient. Je ne regrette pas d'avoir choisi ce chemin. = Montou a hipótese no passado:\bs(i|'il).*(avais|avait|etais|etait|avions|etions) \w+ ; Disse o efeito hoje:\w+r(ais|ait|ions|aient)\b ; Falou de arrependimento:regrett|heureu|content|dommage = Si j'avais choisi…, je… aujourd'hui. Je ne regrette pas de…
+P: Pense numa escolha importante da sua vida. O que seria diferente hoje se você tivesse escolhido outra coisa? Diga também se você se arrepende. = Si j'avais choisi le droit au lieu de la médecine, je travaillerais déjà. J'aurais plus de temps, mais mes amis de la fac me manqueraient. Je ne regrette pas d'avoir choisi ce chemin. = Montou a hipótese no passado:\bs(i|'il).*(avais|avait|etais|etait|avions|etions) \w+ ; Disse o efeito hoje:\w+r(ais|ait|ions|aient)\b ; Falou de arrependimento:regrett|heureu|content|dommage = Si j'avais choisi…, je… aujourd'hui. Je ne regrette pas de…
 P: Você está morando fora. Escreva a alguém da família dizendo do que e de quem sente falta. = Salut maman, tout va bien ici, mais tu me manques. Les repas du dimanche me manquent aussi. Je ne regrette pas d'être parti, mais j'ai un peu le mal du pays. = Disse de quem sente falta:(me|m') ?manqu ; Falou de uma segunda coisa:aussi|et|surtout|mal du pays|manqu.*manqu ; Equilibrou:mais|pourtant|malgre|heureusement|cependant = Tu me manques. … me manquent aussi. Mais…
 L: Tu me manques beaucoup. = Sinto muito a sua falta.
 L: Si j'étais resté, je gagnerais plus. = Se eu tivesse ficado, ganharia mais.
@@ -346,14 +346,14 @@ V: se tromper d'arrêt = errar a parada = = Je me suis trompé d'arrêt. = Se tr
 V: sous-estimer = subestimar = = J'ai sous-estimé la difficulté. = Contrário: surestimer.
 V: geler = congelar = = Le lac a gelé cette nuit. = Il gèle: está geando, faz menos de zero.
 V: patiner = patinar = = On patine sur la rivière. = Patins: des patins.
-V: une chorale = um coral = = Elle chante dans une chorale. = Feminino. O recife é le corail.
+V: une chorale = um coral = = Elle chante dans une chorale. = Feminino. O do mar é le corail.
 V: une bande d'amis = uma turma de amigos = = C'est ma bande d'amis du lycée. = Banda de música é un groupe.
 V: attirer = atrair = = Ce projet m'attire beaucoup. = Falso parente de atirar, que é tirer.
 V: la solitude = a solidão = = La solitude me fait peur. = Sozinho: seul.
 V: soutenir = apoiar = = Ma famille me soutient. = Conjuga como tenir. Um apoio: un soutien.
 V: s'en mordre les doigts = arrepender-se amargamente = = Il a refusé, et il s'en mord les doigts. = Imagem: morder os dedos de arrependimento.
 V: à ma place = no meu lugar = = Que ferais-tu à ma place ? = À ta place, com condicional, dá conselho.
-M: Je comprends que tu ___ peur de partir seul. = aies / as / auras / avais eu = Comprendre que, no sentido de achar natural: subjuntivo.
+M: Je comprends que tu ___ peur de partir seul. = aies / es / ait / avoir = Comprendre que, no sentido de achar natural: subjuntivo.
 M: ___ me fait peur, c'est la solitude. = Ce qui / Ce que / Ce dont / Qui = Sujeito de fait: ce qui.
 M: ___ le prix du billet, ils sont venus me voir. = Malgré / Bien que / Même si / Pourtant = Com substantivo: malgré.
 M: Si tu avais dit oui, tu ___ déjà là-bas. = serais / seras / étais / aurais = Efeito hoje: condicional de être.
@@ -369,7 +369,7 @@ O: Se eu tivesse recusado, eu me arrependeria. = si j'avais refusé, je le regre
 C: malgré la distance, il me soutient = Soutient: como tient, com t mudo.
 C: c'est à toi de décider = C'est à: faz a ligação com t.
 I2: LER Um amigo escreve pedindo conselho.
-D2: Thomas: Salut ! J'ai une nouvelle, et j'ai besoin de ton avis. On m'accepte pour un semestre à Liège, en Belgique. = Oi! Tenho uma novidade e preciso da sua opinião. Me aceitaram para um semestre em Liège, na Bélgica.
+D2: Thomas: Salut ! J'ai une nouvelle, et j'ai besoin de ton avis. J'ai été accepté pour un semestre à Liège, en Belgique. = Oi! Tenho uma novidade e preciso da sua opinião. Fui aceito para um semestre em Liège, na Bélgica.
 D2: Thomas: Ce qui m'attire, c'est le stage : l'équipe est excellente, et j'aurais un vrai projet à moi. = O que me atrai é o estágio: a equipe é excelente, e eu teria um projeto só meu.
 D2: Thomas: Ce dont j'ai peur, c'est la solitude. Bien que je sois bavard, je mets des mois à me faire de vrais amis. = Do que eu tenho medo é da solidão. Embora eu seja falante, levo meses para fazer amigos de verdade.
 D2: Thomas: En plus, ma copine reste ici. Elle dit qu'elle me soutient, mais je vois bien qu'elle est triste. = Além disso, minha namorada fica aqui. Ela diz que me apoia, mas dá para ver que está triste.

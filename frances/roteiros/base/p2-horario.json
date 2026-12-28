@@ -24,7 +24,7 @@
     {
      "q": "Amiga",
      "f": "Finalement, on peut se retrouver à trois heures moins le quart, devant la gare ?",
-     "p": "Será que a gente pode se encontrar às duas e quarenta e cinco, em frente à estação?",
+     "p": "Mudança de plano: a gente pode se encontrar às quinze para as três, em frente à estação?",
      "a": "a2"
     },
     {
@@ -232,14 +232,19 @@
         "d'accord",
         "parfait",
         "super",
-        "ok"
+        "\\bok\\b",
+        "ca marche",
+        "entendu",
+        "pas de probleme",
+        "bien sur"
        ]
       },
       {
        "n": "Confirmou o horário",
        "re": [
         "14h45",
-        "moins le quart"
+        "moins le quart",
+        "quatorze heures quarante-cinq"
        ]
       },
       {
@@ -261,7 +266,8 @@
       {
        "n": "Propôs 15h",
        "re": [
-        "15h\\b",
+        "15h(00)?\\b",
+        "quinze heures",
         "trois heures(?! (moins|et))"
        ]
       },
@@ -271,7 +277,11 @@
         "on peut",
         "tu peux",
         "possible",
-        "ca te va"
+        "ca te va",
+        "on se retrouve",
+        "d'accord",
+        "je propose",
+        "on pourrait"
        ]
       }
      ],
@@ -365,7 +375,10 @@
        "ca me va",
        "d'accord",
        "parfait",
-       "ok"
+       "\\bok\\b",
+       "ca marche",
+       "entendu",
+       "super"
       ]
      },
      {

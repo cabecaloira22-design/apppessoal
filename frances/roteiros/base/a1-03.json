@@ -297,7 +297,7 @@
       "de la",
       "du",
       "des",
-      "le"
+      "de"
      ],
      "c": 1,
      "ex": "Pain é masculino, e a quantidade é indefinida: du pain.",
@@ -323,7 +323,7 @@
      "q": "Je n'ai pas ___ beurre.",
      "op": [
       "du",
-      "le",
+      "de la",
       "un",
       "de"
      ],
@@ -349,7 +349,7 @@
     {
      "t": "txt",
      "q": "Tu manges ___ croissants ?",
-     "d": "uma palavra",
+     "d": "quantidade indefinida, uma palavra",
      "r": [
       "des"
      ],
@@ -360,7 +360,7 @@
     {
      "t": "txt",
      "q": "Je voudrais ___ baguette.",
-     "d": "uma palavra",
+     "d": "artigo indefinido",
      "r": [
       "une"
      ],
@@ -496,13 +496,17 @@
       {
        "n": "Pediu com educação",
        "re": [
-        "je voudrais"
+        "je voudrais",
+        "j'aimerais",
+        "je vais prendre",
+        "s'il vous plait"
        ]
       },
       {
        "n": "Perguntou o preço",
        "re": [
-        "combien"
+        "combien",
+        "quel est le prix"
        ]
       }
      ],

@@ -39,7 +39,7 @@ D2: Thomas: Tu me montres tes photos ? = Você me mostra as fotos?
 D2: Nadia: Impossible, mon appareil est tombé dans le lac ! = Impossível, minha câmera caiu no lago!
 Q2: Como Nadia voltou para casa? = Num ônibus noturno / No último trem / De carro / No primeiro trem da manhã = J'ai raté le dernier train, alors j'ai pris un car de nuit.
 Q2: Por que ela não pode mostrar as fotos? = A câmera caiu na água / Esqueceu a câmera nos Alpes / A bateria acabou / O tempo estava fechado = Mon appareil est tombé dans le lac.
-V: rater = perder o trem, o ônibus = = J'ai raté mon bus ce matin. = Só para o que passa sem você. Perder um objeto é perdre.
+V: rater = perder o trem, o ônibus = = J'ai raté mon bus ce matin. = Também rater un examen, ir mal na prova. Perder um objeto é perdre.
 V: la randonnée = a trilha, a caminhada longa = = On a fait une randonnée de dix kilomètres. = Na conversa, muita gente diz une rando.
 V: le car = o ônibus de viagem = = Le car part à minuit. = Na cidade é le bus. Não confunda com o car do inglês.
 V: rentrer = voltar para casa = = Nous sommes rentrés dimanche soir. = Já inclui a ideia de casa: não precisa dizer à la maison.
@@ -78,9 +78,9 @@ V: ronfler = roncar = = Mon père ronfle toutes les nuits. = O ronco: le ronflem
 V: avoir l'habitude de = ter o costume de = = On avait l'habitude de dîner tôt. = Seguido de infinitivo.
 V: chaque = cada, todo = = Chaque été, on allait à la mer. = Sempre no singular: chaque jour, mas tous les jours.
 V: à l'époque = na época, naquele tempo = = À l'époque, il n'y avait pas internet. = Também à cette époque-là.
-M: Chaque été, ma cousine ___ avec nous. = venait / venais / venaient / venir = Ma cousine é elle: venait. As três primeiras soam igual, mas só uma concorda.
+M: Chaque été, ma cousine ___ avec nous. = venait / venais / venaient / venir = Ma cousine é elle: venait. Venait, venais e venaient soam igual, mas só venait concorda.
 M: À l'époque, les enfants n'___ pas de portable. = avaient / avait / auraient / ont = Les enfants pede plural, e à l'époque pede imparfait: avaient.
-M: À quatre ans, il ne ___ pas encore lire. = savait / sait / savais / saura = Estado no passado, com il: savait.
+M: Quand il avait quatre ans, il ne ___ pas encore lire. = savait / sait / savais / saura = Estado no passado, com il: savait.
 X: Mon grand-père [ronflait] toutes les nuits. = ronfler, imparfait = Hábito no passado, com il: -ait.
 X: Nous [mangions] sur la terrasse. = manger, imparfait = Antes de i, o e extra some: mangions, mas je mangeais.
 X: Quand vous [étiez] petits, vous aviez un chien ? = être, imparfait = Être parte de ét-: vous étiez.

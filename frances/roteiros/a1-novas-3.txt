@@ -46,7 +46,7 @@ X: Il [fait] mauvais, on reste à la maison. = faire = Tempo feio: il fait mauva
 S: Il y a du vent. / Il y a du vin. / Il y a dix ans. = Vent tem a nasal de ã. Vin tem outra nasal, com a boca mais aberta para os lados.
 S: Il fait chaud. / Il fait beau. / Il fait froid. = Chaud soa xô.
 O: Está fazendo vinte graus hoje. = il fait vingt degrés aujourd'hui = Temperatura: il fait.
-O: Quando chove, eu fico em casa. = quand il pleut je reste à la maison = O pronome il é obrigatório.
+O: Quando chove, eu fico em casa. = quand il pleut, je reste à la maison = O pronome il é obrigatório.
 O: Há muitas nuvens esta manhã. = il y a beaucoup de nuages ce matin = Beaucoup de, sem des.
 C: il fait très beau ce matin = O s de très não soa aqui.
 C: il y a du vent et des nuages = Vent termina em t mudo.
@@ -60,8 +60,8 @@ D2: Journaliste: Attention, à la montagne, il y a de l'orage ce soir ! = Atenç
 Q2: Onde o guarda-chuva é necessário o dia todo? = No norte / No oeste / No centro / No sul = Dans le nord, il pleut toute la journée.
 Q2: Qual é a temperatura no sul? = 32 graus / 17 graus / 22 graus / 30 graus = Trente-deux degrés.
 Q2: No centro, qual é a melhor hora para um piquenique? = À tarde / De manhã / À noite / Nenhuma, chove o dia todo = Du soleil l'après-midi.
-P: Conte a um amigo francês como está o tempo hoje na sua cidade e o que você vai fazer. = Aujourd'hui, il fait chaud : trente degrés ! Il y a du soleil, mais aussi des nuages. Je vais à la piscine. = Usou il fait:il fait ; Deu outro detalhe:il y a|degres|il pleut|soleil|vent|nuage ; Disse o que vai fazer:\b(je|on) (vais|va|reste|sors|sort|fais|fait|prends|prend|peux|peut) = Aujourd'hui, il fait… Il y a…
-P: Uma amiga francesa vem ao Brasil em julho. Diga como é o tempo na sua região e o que ela deve trazer. = En juillet, c'est l'hiver ici, mais il fait doux. Il ne pleut pas beaucoup. Prends un pull pour le soir et ton maillot de bain. = Falou do tempo:il fait|il pleut|il ne pleut|il y a ; Disse o que trazer:prends|apporte|il faut|tu peux = En juillet, il fait… Prends…
+P: Conte a um amigo francês como está o tempo hoje na sua cidade e o que você vai fazer. = Aujourd'hui, il fait chaud : trente degrés ! Il y a du soleil, mais aussi des nuages. Je vais à la piscine. = Usou il fait:il fait ; Deu outro detalhe:il y a|degres|il pleut|soleil|vent|nuage ; Disse o que vai fazer:\b(je|on|nous) (vais|va|allons|reste|sors|sort|fais|fait|prends|prend|peux|peut|travaille|etudie|joue|mange|regarde|nage|dors|marche|revise|veux|dois|me)|\bj'(etudie|ai |invite|apprends) = Aujourd'hui, il fait… Il y a…
+P: Uma amiga francesa vem ao Brasil em julho. Diga como é o tempo na sua região e o que ela deve trazer. = En juillet, c'est l'hiver ici, mais il fait doux. Il ne pleut pas beaucoup. Prends un pull pour le soir et ton maillot de bain. = Falou do tempo:il fait|il pleut|il ne pleut|il y a ; Disse o que trazer:prends|apporte|il (te |vous )?faut|tu peux|tu dois|besoin|oublie pas|\bmets\b = En juillet, il fait… Prends…
 L: Il fait quel temps chez toi ? = Como está o tempo aí?
 L: Il y a du vent, mais il ne fait pas froid. = Está ventando, mas não faz frio.
 L: Prends ton parapluie, il pleut ! = Leve o guarda-chuva, está chovendo!
@@ -119,7 +119,7 @@ C: je mets ma chemise blanche = O ts de mets não soa.
 C: il me faut une autre valise = Faut une se diz com ou sem ligação do t.
 I2: Sophie chegou ao aeroporto, mas a mala dela não. Ela fala com um funcionário.
 D2: Agent: Bonjour madame. Elle est comment, votre valise ? = Boa tarde, senhora. Como é sua mala?
-D2: Sophie: Elle est petite et bleue, avec une ceinture jaune. = É pequena e azul, com uma faixa amarela.
+D2: Sophie: Elle est petite et bleue, avec une étiquette jaune. = É pequena e azul, com uma etiqueta amarela.
 D2: Agent: Et qu'est-ce qu'il y a dans la valise ? = E o que tem na mala?
 D2: Sophie: Des chemises, une jupe grise et des chaussures de sport. = Camisas, uma saia cinza e tênis.
 D2: Agent: J'ai une valise bleue ici, mais elle est pleine de livres. = Tenho uma mala azul aqui, mas está cheia de livros.
@@ -130,7 +130,7 @@ Q2: Como é a mala de Sophie? = Pequena e azul / Grande e azul / Pequena e amare
 Q2: Por que a mala que o funcionário achou não é a dela? = Está cheia de livros / É de outra cor / Está vazia / É grande demais = Elle est pleine de livres.
 Q2: Do que ela precisa para a noite? = Um pijama e pasta de dente / Uma saia e tênis / Um livro e um pijama / Uma camisa e sapatos = Il me faut un pyjama et du dentifrice.
 P: Você vai passar três dias num lugar frio. Diga o que põe na mala e do que ainda precisa. = Je mets un gros pull, deux pantalons et des chaussettes dans ma valise. J'ai besoin d'un manteau, et il me faut aussi des bottes. = Disse o que põe:je mets|je prends ; Citou roupas:(pull|pantalon|chemise|chaussette|chaussure|manteau|botte|veste|bonnet).*(pull|pantalon|chemise|chaussette|chaussure|manteau|botte|veste|bonnet) ; Disse do que precisa:besoin d|il me faut = Je mets… J'ai besoin de… Il me faut…
-P: Sua mala não chegou ao aeroporto. Descreva a mala e o que tem nela. = Bonjour, je cherche ma valise. Elle est grande et noire. Dans la valise, il y a des chemises blanches et une ceinture marron. = Descreveu a mala:elle est|ma valise est|une valise ; Disse uma cor:noire?|bleue?|verte?|grise?|blanche|rouge|jaune|marron|orange|rose ; Disse o que tem:il y a|j'ai = Elle est… Dans la valise, il y a…
+P: Sua mala não chegou ao aeroporto. Descreva a mala e o que tem nela. = Bonjour, je cherche ma valise. Elle est grande et noire. Dans la valise, il y a des chemises blanches et une ceinture marron. = Descreveu a mala:elle est|ma valise est|une valise ; Disse uma cor:noire?|blanc|bleue?|verte?|grise?|blanche|rouge|jaune|marron|orange|rose ; Disse o que tem:il y a|j'ai = Elle est… Dans la valise, il y a…
 L: J'ai besoin d'un manteau chaud. = Preciso de um casaco quente.
 L: Il me faut aussi des chaussures noires. = Também preciso de sapatos pretos.
 L: Tu mets trop de choses dans ta valise ! = Você põe coisa demais na sua mala!
@@ -196,7 +196,7 @@ D2: Marc: Et ce soir, il dîne chez nous. Tu as fait les courses ? = E hoje à n
 Q2: Por que Marc pegou um táxi? = Perdeu o ônibus / Esqueceu o computador / Estava chovendo / O carro quebrou = J'ai raté le bus, donc j'ai pris un taxi.
 Q2: Como ele recuperou o computador? = O motorista levou ao escritório / Ele foi buscar na empresa de táxi / A esposa achou em casa / Ele comprou outro = Le chauffeur a apporté l'ordinateur au bureau.
 Q2: Que surpresa espera a esposa? = Um convidado para o jantar / Um computador novo / Um jantar fora / Um presente = Ce soir, il dîne chez nous.
-P: Conte três coisas que você fez ontem. = Hier matin, j'ai travaillé à l'hôpital. À midi, j'ai mangé avec un ami. Le soir, j'ai regardé un film. = Usou o passado duas vezes:(j'ai|on a|nous avons) \w+.*(j'ai|on a|nous avons) \w+ ; Situou no tempo:hier|matin|midi|soir|apres|samedi|dimanche = Hier matin, j'ai… À midi, j'ai…
+P: Conte três coisas que você fez ontem. = Hier matin, j'ai travaillé à l'hôpital. À midi, j'ai mangé avec un ami. Le soir, j'ai regardé un film. = Usou o passado duas vezes:(j'ai|on a|nous avons|je suis|on est|nous sommes|je me suis) \w+.*(j'ai|on a|nous avons|je suis|on est|nous sommes|je me suis) \w+ ; Situou no tempo:hier|matin|midi|soir|apres|samedi|dimanche = Hier matin, j'ai… À midi, j'ai…
 P: Você esqueceu ou perdeu algo. Conte o quê, onde procurou e se encontrou. = J'ai perdu mes clés hier soir. J'ai cherché partout, dans mon sac et sous le lit, mais je n'ai pas trouvé. = Disse o que aconteceu:j'ai (perdu|oublie) ; Disse que procurou:cherche|regarde ; Disse o resultado:trouve = J'ai perdu… J'ai cherché… Je n'ai pas…
 L: J'ai visité un musée avec ma sœur. = Visitei um museu com minha irmã.
 L: Je n'ai pas trouvé mon portable. = Não achei meu celular.
@@ -217,7 +217,7 @@ Q: Que problema ela encontrou na chegada? = O hotel estava fechado / O trem atra
 Q: Onde ela passou a primeira noite? = Na estação / No hotel / Na casa de Julien / No trem = Je suis allée à la gare et j'ai dormi sur un banc.
 Q: O que aconteceu no hotel no dia seguinte? = Ela caiu na escada / Ela dormiu o dia todo / Ela perdeu a chave / Ela brigou com o recepcionista = Je suis tombée dans l'escalier.
 G: Os verbos que pedem être
-T: Um grupo pequeno de verbos faz o passado com être: aller, venir, arriver, partir, entrer, sortir, monter, descendre, rester, tomber, naître, mourir, e os da família de volta, rentrer e revenir.
+T: Um grupo pequeno de verbos faz o passado com être: aller, venir, arriver, partir, entrer, sortir, monter, descendre, rester, tomber, naître, mourir, e os da família de volta: rentrer, revenir e retourner.
 T: Quase todos falam de mudar de lugar ou de estado, mas nem todo movimento entra: j'ai voyagé, j'ai marché. Por isso vale a pena decorar o grupo em pares.
 T: Com être, o particípio concorda com o sujeito, como um adjetivo: il est parti, elle est partie, ils sont partis. Na maioria deles, a diferença não se ouve, só se escreve.
 T: Na negação, ne e pas abraçam être: je ne suis pas sorti.
@@ -227,7 +227,7 @@ N: Voltar tem três traduções. Rentrer é voltar para casa. Revenir é voltar 
 V: arriver = chegar = arrivê = Je suis arrivé en avance. = Também é conseguir: je n'arrive pas à dormir.
 V: sortir = sair = sortir = Elle est sortie à huit heures. = Falso amigo de sortear. Sair de viagem é partir.
 V: entrer = entrar = ãtrê = Il est entré sans parler. = Entrar num lugar: entrer dans.
-V: monter = subir = mõtê = Ils sont montés dans le train. = Falso amigo: montar um móvel também é monter, mas aí o passado vai com avoir.
+V: monter = subir = mõtê = Ils sont montés dans le train. = Montar um móvel também é monter, mas aí o passado vai com avoir.
 V: tomber = cair = tõbê = Il est tombé dans la rue. = Adoecer é tomber malade.
 V: rentrer = voltar para casa = rãtrê = Je suis rentré tard. = Já traz a ideia de casa, então chez moi é opcional.
 V: retourner = voltar a um lugar = returnê = Je suis retourné à Lyon en mai. = Devolver um objeto é rendre.
@@ -258,14 +258,14 @@ D2: Narratrice: En juin, un petit chat est parti de sa maison, à Liège. = Em j
 D2: Narratrice: Il est monté dans un camion, et le chauffeur n'a rien vu. = Subiu num caminhão, e o motorista não viu nada.
 D2: Narratrice: Le camion est arrivé à Marseille deux jours après. = O caminhão chegou a Marselha dois dias depois.
 D2: Narratrice: Le chat est descendu et il est entré dans une boulangerie. = O gato desceu e entrou numa padaria.
-D2: Narratrice: Il est resté trois mois avec la boulangère. = Ficou três meses com a padeira.
+D2: Narratrice: Il est resté trois mois chez la boulangère. = Ficou três meses na casa da padeira.
 D2: Narratrice: En septembre, sa famille a vu sa photo sur Internet. = Em setembro, a família viu a foto dele na internet.
 D2: Narratrice: Samedi, le chat est rentré à Liège, mais cette fois, en train ! = Sábado, o gato voltou para Liège, mas desta vez de trem!
 Q2: Como o gato chegou a Marselha? = Num caminhão / De trem / No carro da família / A pé = Il est monté dans un camion.
-Q2: Onde ele viveu durante três meses? = Com uma padeira / Com o motorista / Na estação / Na rua = Il est resté trois mois avec la boulangère.
+Q2: Onde ele viveu durante três meses? = Na casa de uma padeira / Na casa do motorista / Na estação / Na rua = Il est resté trois mois chez la boulangère.
 Q2: Como a família encontrou o gato? = Viu uma foto na internet / Recebeu uma ligação do motorista / Viajou a Marselha por acaso / Leu um cartaz na estação = Sa famille a vu sa photo sur Internet.
-P: Conte uma viagem curta: quando partiu, aonde foi e quando voltou. = Je suis parti vendredi matin. Je suis allé à Ouro Preto avec des amis. Nous sommes restés deux jours, et je suis rentré dimanche soir. = Disse quando partiu:(je suis|nous sommes|on est) parti ; Disse aonde foi:(je suis|nous sommes|on est) alle ; Contou a volta:rentre|revenu = Je suis parti… Je suis allé… Je suis rentré…
-P: Conte sua noite de ontem com um verbo com être e outro com avoir. = Hier soir, je suis resté à la maison. J'ai mangé une pizza et j'ai lu un livre. = Usou être:(je suis|on est|nous sommes) (alle|reste|sorti|parti|rentre|venu|arrive|tombe|retourne|entre|monte|descendu) ; Usou avoir:(j'ai|on a|nous avons) \w+ = Hier soir, je suis… J'ai…
+P: Conte uma viagem curta: quando partiu, aonde foi e quando voltou. = Je suis parti vendredi matin. Je suis allé à Ouro Preto avec des amis. Nous sommes restés deux jours, et je suis rentré dimanche soir. = Disse quando partiu:(je suis|nous sommes|on est) parti|j'ai (pris|voyage)|quitte ; Disse aonde foi:(je suis|nous sommes|on est) (alle|arrive)|visite ; Contou a volta:rentre|revenu|retourne|retour = Je suis parti… Je suis allé… Je suis rentré…
+P: Conte sua noite de ontem com um verbo com être e outro com avoir. = Hier soir, je suis resté à la maison. J'ai mangé une pizza et j'ai lu un livre. = Usou être:\b(suis|est|sommes) (pas )?(couche|leve|endormi|douche|repose|alle|reste|sorti|parti|rentre|venu|arrive|tombe|retourne|entre|monte|descendu) ; Usou avoir:(j'ai|on a|nous avons) \w+ = Hier soir, je suis… J'ai…
 L: Je suis parti dimanche et je suis rentré hier. = Viajei no domingo e voltei ontem.
 L: Elle est tombée dans l'escalier. = Ela caiu na escada.
 L: Nous ne sommes pas sortis hier soir. = Nós não saímos ontem à noite.
@@ -317,7 +317,7 @@ S: C'était long. / C'est long. / Ce n'était pas long. = Était acrescenta duas
 S: Il y avait du soleil. / Il y a du soleil. / Il va y avoir du soleil. = Avait soa avé.
 O: Não tinha restaurante na praia. = il n'y avait pas de restaurant sur la plage = Na praia: sur la plage.
 O: Foi longo, mas a paisagem é magnífica. = c'était long mais le paysage est magnifique = C'était avalia a viagem.
-O: Nós comemos peixe, estava delicioso. = nous avons mangé du poisson c'était délicieux = O fato com avons mangé, a opinião com c'était.
+O: Nós comemos peixe, estava delicioso. = nous avons mangé du poisson, c'était délicieux = O fato com avons mangé, a opinião com c'était.
 C: c'était un peu long = O g de long não soa.
 C: il y avait un bon restaurant = Avait termina em ait e soa é.
 I2: Thomas pergunta a Inès sobre as férias dela à beira-mar.
@@ -412,9 +412,9 @@ Q2: O que levar no primeiro dia de aula? = Um caderno e uma foto / Um caderno e 
 Q2: O que acontece nas tardes de quarta? = Visitas / Aulas na sala 12 / Provas / Reuniões com a diretora = Il n'y a pas de cours, mais nous organisons des visites.
 Q2: O que fazer para ir ao museu com a escola? = Responder ao e-mail antes de sexta / Pagar na secretaria na segunda / Telefonar para a diretora / Ir direto ao museu na quarta = Répondez à ce mail avant vendredi.
 Q2: Por que levar um sanduíche? = A lanchonete está fechada / A lanchonete é cara / A aula termina tarde / O museu não vende comida = La cafétéria est fermée cette semaine.
-P: Escrita guiada, 40 palavras ou mais. Conte a um amigo seu último fim de semana: aonde foi, com quem, o que fez e como foi. = Salut Paul ! Samedi, je suis allé à la plage avec ma sœur. Il a fait très beau. Nous avons nagé et nous avons mangé du poisson. Dimanche, je suis resté à la maison parce que j'ai travaillé. C'était un bon week-end. Et toi, tu as fait quoi ? À bientôt, Léo = Disse aonde foi ou onde ficou:suis (alle|reste|parti|sorti|retourne)|sommes (alle|reste|parti|sorti) ; Contou o que fez:(j'ai|on a|nous avons) \w+ ; Disse com quem:\bavec\b|\bseul\b ; Deu sua opinião:c'etait|super|genial|j'ai (aime|adore) ; Cumprimentou e se despediu:(salut|bonjour|cher|coucou).*(a bientot|bises|je t'embrasse|a plus|amities|ciao|bonne) = Salut… Samedi, je suis allé… J'ai… C'était…
+P: Escrita guiada, 40 palavras ou mais. Conte a um amigo seu último fim de semana: aonde foi, com quem, o que fez e como foi. = Salut Paul ! Samedi, je suis allé à la plage avec ma sœur. Il a fait très beau. Nous avons nagé et nous avons mangé du poisson. Dimanche, je suis resté à la maison parce que j'ai travaillé. C'était un bon week-end. Et toi, tu as fait quoi ? À bientôt, Léo = Disse aonde foi ou onde ficou:suis (alle|reste|parti|sorti|retourne)|(sommes|on est) (alle|reste|parti|sorti)|visite ; Contou o que fez:(j'ai|on a|nous avons) \w+ ; Disse com quem:\bavec\b|\bseul\b|\bchez (mes|mon|ma)\b ; Deu sua opinião:c'etait|super|genial|j'ai (aime|adore) ; Cumprimentou e se despediu:(salut|bonjour|cher|coucou).*(a bientot|bises|je t'embrasse|bisous|a plus|a (lundi|demain|samedi|la prochaine)|amities|ciao|bonne) = Salut… Samedi, je suis allé… J'ai… C'était…
 P: Mensagem formal. Escreva a um hotel: diga as datas, peça um quarto, faça uma pergunta e agradeça. = Bonjour Madame, je voudrais réserver une chambre pour deux personnes, du dix au douze mai. Est-ce que le petit-déjeuner est compris ? Merci d'avance pour votre réponse. Cordialement, Léo = Abriu em tom formal:bonjour|madame|monsieur ; Pediu o quarto:chambre ; Deu as datas:janvier|fevrier|mars|avril|\bmai\b|juin|juillet|aout|septembre|octobre|novembre|decembre|lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche ; Fez uma pergunta:est-ce que|il y a|y a-t-il|est compris|quelle? |combien|a quelle heure|pouvez-vous|vous avez|avez-vous ; Agradeceu ou se despediu:merci|cordialement = Bonjour Madame, je voudrais réserver… du… au…
-P: Dê sua opinião em três ou quatro frases: férias na praia ou na montanha? Diga o que prefere e por quê. = Moi, je préfère la montagne parce qu'il ne fait pas trop chaud. J'aime les randonnées et le calme. À mon avis, la plage est belle, mais il y a toujours trop de monde. = Disse o que prefere:je prefere|j'aime (mieux|plus|beaucoup)|j'adore ; Deu um motivo:parce qu|\bcar\b ; Falou da praia ou da montanha:montagne|plage|\bmer\b ; Fez um contraste ou deu opinião:\bmais\b|a mon avis|je trouve|pour moi|je pense = Je préfère… parce que… À mon avis,…
-L: Je suis brésilien et j'apprends le français depuis cette année. = Sou brasileiro e estudo francês desde este ano.
+P: Dê sua opinião em três ou quatro frases: férias na praia ou na montanha? Diga o que prefere e por quê. = Moi, je préfère la montagne parce qu'il ne fait pas trop chaud. J'aime les randonnées et le calme. À mon avis, la plage est belle, mais il y a toujours trop de monde. = Disse o que prefere:je prefere|j'aime (mieux|plus|beaucoup)|j'adore ; Deu um motivo:parce qu|\bcar\b|\bcomme\b ; Falou da praia ou da montanha:montagne|plage|\bmer\b ; Fez um contraste ou deu opinião:\bmais\b|a mon avis|je trouve|pour moi|je pense = Je préfère… parce que… À mon avis,…
+L: Je suis brésilien et j'apprends le français depuis janvier. = Sou brasileiro e estudo francês desde janeiro.
 L: Je voudrais une chambre pour deux nuits, s'il vous plaît. = Eu queria um quarto por duas noites, por favor.
 L: Samedi, je suis allé à la mer, et c'était génial ! = No sábado fui à praia, e foi ótimo!

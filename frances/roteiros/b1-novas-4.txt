@@ -126,7 +126,7 @@ D2: Chloé: Il y a un bouton sous l'appareil. C'est à la page deux du mode d'em
 Q2: O que é preciso fazer para o despertador parar? = Ficar dez segundos em pé no tapete / Apertar o botão de cima / Tirar as pilhas / Pisar duas vezes no tapete = Rester debout dessus pendant dix secondes.
 Q2: Onde estava o tapete? = Diante do chuveiro / Ainda na caixa / Ao pé da cama / Embaixo do aparelho = Je l'ai mis devant la douche.
 Q2: Qu'est-ce que Karim n'a sans doute pas fait ? = Lire le mode d'emploi / Ouvrir la boîte / Régler l'heure / Garder le tapis = Tudo o que ele pergunta está no manual, a começar pela página dois.
-P: Descreva um objeto que você usa todo dia sem dizer o nome dele: aparência, função e vantagem. = C'est un petit objet rond, en métal, qu'on porte au poignet. Il sert à savoir l'heure. Grâce à lui, je n'arrive jamais en retard. = Descreveu o objeto:petit|grand|rond|carre|plat|long|leger|lourd|en (metal|bois|plastique|verre|tissu|papier|cuir) ; Disse para que serve:ser(t|vent) a|permet|pour \w+ ; Deu uma vantagem ou um uso:grace a|gagner|jamais|plus|mieux|facile|pratique|utile = C'est un objet… Il sert à… Grâce à lui…
+P: Descreva um objeto que você usa todo dia sem dizer o nome dele: aparência, função e vantagem. = C'est un petit objet rond, en métal, qu'on porte au poignet. Il sert à savoir l'heure. Grâce à lui, je n'arrive jamais en retard. = Descreveu o objeto:petit|grand|rond|carre|plat|long|leger|lourd|epais|fin|noir|blanc|bleu|rouge|vert|en (metal|bois|plastique|verre|tissu|papier|cuir) ; Disse para que serve:ser(t|vent) a|permet|pour \w+ ; Deu uma vantagem ou um uso:grace a|gagner|jamais|plus|mieux|facile|pratique|utile = C'est un objet… Il sert à… Grâce à lui…
 P: Invente um aparelho que resolva um problema da sua rotina. Diga como funciona. = J'ai inventé un sac grâce auquel on n'oublie plus rien. Quand un livre manque, une lampe rouge clignote. Il marche à piles et permet aux étudiants de partir tranquilles. = Usou grâce a + relativo:grace (auquel|a laquelle|auxquels|auxquelles) ; Usou permettre de ou servir à:permet|permettr|ser(t|vent|vira) a ; Explicou o funcionamento:quand|des que|il suffit|appu|marche|il faut|si = J'ai inventé un… grâce auquel… Il permet de…
 L: Ça a marché du premier coup ! = Funcionou de primeira!
 L: Il suffit d'appuyer sur ce bouton. = Basta apertar este botão.
@@ -220,7 +220,7 @@ V: passer de… à… = passar de… para… = = Le prix est passé de dix à do
 V: augmenter de = aumentar (tanto) = = Le loyer a augmenté de cinq pour cent. = O de introduz a diferença.
 V: une hausse = uma alta, um aumento = = Une hausse des prix. = Contrário: une baisse.
 V: légèrement = ligeiramente = = Le chiffre a légèrement baissé. = Fica entre o auxiliar e o particípio.
-V: un tiers = um terço = = Un tiers des places est libre. = O s não soa. Les deux tiers: dois terços.
+V: un tiers = um terço = = Un tiers des places sont libres. = O s não soa. Les deux tiers: dois terços.
 V: un quart = um quarto (1/4) = = Un quart du budget. = Cômodo da casa é une chambre.
 V: près de = quase, perto de = = Près de mille personnes sont venues. = Com número, quer dizer um pouco menos.
 V: doubler = dobrar = = Le prix a doublé en un an. = Na estrada, é ultrapassar.
@@ -293,9 +293,9 @@ V: tant mieux = melhor assim, que bom = = Tu viens ? Tant mieux ! = Contrário: 
 V: confier = confiar, entregar = = Je te confie mes clés. = Confiar em alguém é faire confiance à.
 V: un balai = uma vassoura = = Passe le balai dans la cuisine. = Le ballet, a dança, soa igual.
 V: prendre de la valeur = valorizar-se = = Cette maison a pris de la valeur. = Contrário: perdre de la valeur.
-M: Dès que tu ___ tes devoirs, on sortira. = auras fini / as fini / finisses / aies fini = Anterior a um futuro: futur antérieur.
+M: Dès que tu ___ tes devoirs, on sortira. = auras fini / avais fini / finisses / aies fini = Anterior a um futuro: futur antérieur.
 M: Une fois qu'elle ___ arrivée, nous commencerons. = sera / aura / soit / ait = Arriver usa être: sera arrivée.
-M: Quand nous ___ mangé, je ferai la vaisselle. = aurons / serons / ayons / avons = Manger usa avoir, aqui no futuro: aurons.
+M: Quand nous ___ mangé, je ferai la vaisselle. = aurons / serons / ayons / avions = Manger usa avoir, aqui no futuro: aurons.
 M: Dans dix ans, on ___ inventé autre chose. = aura / a / avait / sera = Concluído até uma data futura: aura inventé.
 M: Quand tu ___ à Paris l'été prochain, tu verras la tour. = iras / ailles / allais / irais = Quand + futuro: iras. Não há subjuntivo aqui.
 X: Je te rendrai ton livre dès que je l'[aurai] lu. = avoir = Aurai lu: ação que termina antes de devolver.
@@ -359,7 +359,7 @@ M: Je doute que ce casque ___ mes nuits plus utiles. = rende / rend / rendra / r
 M: Le produit ___ on parle partout n'a jamais été testé. = dont / que / auquel / lequel = Parler de: dont.
 M: Qui a ___ cette étude ? Personne ne le sait. = mené / fait que / tenu / porté = Mener une étude. Tenir e porter não combinam com étude.
 M: L'enquête a été réalisée ___ dix clients seulement. = auprès de / près / envers / depuis = Auprès de indica quem foi ouvido.
-M: Une fois que vous ___ votre argent, vous découvrirez les petits caractères. = aurez dépensé / avez dépensé / ayez dépensé / dépensiez = Antes de outro futuro: futur antérieur.
+M: Une fois que vous ___ votre argent, vous découvrirez les petits caractères. = aurez dépensé / aviez dépensé / ayez dépensé / dépensiez = Antes de outro futuro: futur antérieur.
 X: Neuf clients [sur] dix sont contents. = uma palavra = Nove em cada dez: neuf sur dix.
 X: Selon l'annonce, la mémoire progresse [de] quarante pour cent. = uma palavra = A variação pede de.
 X: L'étude a-t-[elle] été publiée ? = uma palavra = O pronome repete étude, feminino.

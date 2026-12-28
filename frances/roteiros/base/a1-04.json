@@ -207,7 +207,7 @@
      ]
     }
    ],
-   "nota": "De 70 em diante o francês soma: 70 é soixante-dix, 80 é quatre-vingts e 90 é quatre-vingt-dix. Na Bélgica se diz septante e nonante.",
+   "nota": "De 70 em diante o francês faz contas: 70 é soixante-dix, 80 é quatre-vingts e 90 é quatre-vingt-dix. Na Bélgica se diz septante e nonante.",
    "vocab": [
     {
      "f": "pourquoi",
@@ -391,7 +391,7 @@
       "Il est six heures."
      ],
      "c": 1,
-     "ex": "Dix e six rimam. Antes de heures, o x soa z.",
+     "ex": "Todos ligam com heures com som de z. Dix e six rimam: ouça o d no começo.",
      "a": "a34",
      "id": "a1-04/3.7"
     },
@@ -510,7 +510,12 @@
        "re": [
         "tu veux",
         "on va",
-        "vous voulez"
+        "vous voulez",
+        "tu viens",
+        "vous venez",
+        "on peut",
+        "ca te dit",
+        "tu aimerais"
        ]
       },
       {
@@ -518,7 +523,8 @@
        "re": [
         "\\d+h",
         "heures?",
-        "midi"
+        "midi",
+        "minuit"
        ]
       }
      ],

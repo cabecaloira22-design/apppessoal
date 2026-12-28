@@ -59,7 +59,7 @@ D2: Narratrice: Il y a deux ans, son village a donné son nom à une école. = H
 Q2: O que Adèle levava às ilhas? = Correspondência / Turistas / Peixe / Livros = Elle a livré le courrier dans les îles.
 Q2: Com que idade ela começou a sair no barco do pai? = Oito anos / Doze anos / Vinte e dois anos / Trinta anos = Dès l'âge de huit ans.
 Q2: O que aconteceu há dois anos? = Uma escola recebeu o nome dela / Ela se aposentou / O barco foi vendido / Publicaram um livro sobre ela = Son village a donné son nom à une école.
-P: Conte a vida de um parente ou de um personagem inventado: quando nasceu, algo que durou um tempo, um fato de anos atrás e algo que continua hoje. = Mon grand-père est né en 1945 dans une ferme. Il a travaillé dans une banque pendant quarante ans. Il a pris sa retraite il y a vingt ans. Il habite à la campagne depuis 2010. = Disse quando nasceu:\bnee?\b.*\b(en|le|au|dans)\b ; Marcou uma duração:pendant ; Marcou um ponto no passado:il y a (longtemps|[\w-]+ (ans?|annees?|mois|semaines?|jours?)) ; Contou algo que continua:depuis = Il est né en… Il a travaillé pendant… Il y a… ans, il… Il habite… depuis…
+P: Conte a vida de um parente ou de um personagem inventado: quando nasceu, algo que durou um tempo, um fato de anos atrás e algo que continua hoje. = Mon grand-père est né en 1945 dans une ferme. Il a travaillé dans une banque pendant quarante ans. Il a pris sa retraite il y a vingt ans. Il habite à la campagne depuis 2010. = Disse quando nasceu:\bnee?\b.*\b(en|le|au|dans)\b ; Marcou uma duração:pendant|durant ; Marcou um ponto no passado:il y a (longtemps|[\w' -]+ (ans?|annees?|mois|semaines?|jours?)) ; Contou algo que continua:depuis = Il est né en… Il a travaillé pendant… Il y a… ans, il… Il habite… depuis…
 L: J'ai conduit des trains pendant vingt ans. = Conduzi trens durante vinte anos.
 L: Dès la première page, j'ai adoré. = Já na primeira página, adorei.
 L: Je vends des livres depuis deux mille dix-huit. = Vendo livros desde dois mil e dezoito.
@@ -151,7 +151,7 @@ V: avoir bon caractère = ter bom gênio = = Elle a bon caractère, tout le mond
 V: fidèle = leal, fiel = = C'est un ami fidèle. = Mesma forma no masculino e no feminino.
 V: timide = tímido = = Au début, il était timide. = Tímido não é froid: froid é quem parece distante.
 V: généreux = generoso = = Ta sœur est très généreuse. = Feminino em -euse.
-V: jaloux = ciumento, invejoso = = Il est jaloux de son frère. = Vale para ciúme e para inveja. Sempre com de.
+V: jaloux = ciumento, invejoso = = Il est jaloux de son frère. = Vale para ciúme e para inveja. Antes da pessoa, vem de.
 V: bavard = falante, tagarela = = Mon coiffeur est très bavard. = O verbo: bavarder, bater papo.
 V: têtu = teimoso = = Mon père est têtu. = Feminino: têtue. O som não muda.
 V: paresseux = preguiçoso = = Le dimanche, je suis paresseux. = Preguiça: la paresse. Na fala, avoir la flemme é estar com preguiça.
@@ -187,7 +187,7 @@ D2: Antoine: Et il est encore plus têtu qu'avant ! = E ele está ainda mais tei
 Q2: Como era Antoine na escola? = Calado / Tagarela / Teimoso / Brigão = Moi, je parlais rarement.
 Q2: O que mudou a relação entre os dois? = Paul o defendeu diante de um professor / Eles fizeram um trabalho juntos / Paul pediu desculpas / Eles foram morar juntos = Il s'est levé et il m'a défendu.
 Q2: Como é o contato deles hoje? = Conversam por telefone com frequência / Moram na mesma cidade / Só se veem nas férias / Quase não se falam = On s'appelle régulièrement.
-P: Descreva seu melhor amigo ou sua melhor amiga: duas qualidades, um defeito e um exemplo do que essa pessoa já fez. Use um advérbio em -ment. = Mon meilleur ami s'appelle Rafael. Il est généreux et patient, mais il est têtu. L'an dernier, il m'a aidé à préparer un examen difficile. Franchement, je lui fais confiance. = Descreveu o caráter:gener|patient|fidel|gentil|drole|dou(x|ce)|timide|calme|sympa|franc|bavard|attenti|sincere|intelligent|bon caractere|serieu|honnete|optimiste ; Citou um defeito:mais|par contre|defaut ; Contou algo que a pessoa fez:\b(a|ont|est|m'a|l'a|s'est)\b \w+(e|ee|i|u|is|it|ert)\b ; Usou um advérbio em -ment:\b(?!appartement|moment|comment|medicament)\w{3,}ment\b = Il est… et…, mais… Un jour, il m'a… Franchement, …
+P: Descreva seu melhor amigo ou sua melhor amiga: duas qualidades, um defeito e um exemplo do que essa pessoa já fez. Use um advérbio em -ment. = Mon meilleur ami s'appelle Rafael. Il est généreux et patient, mais il est têtu. L'an dernier, il m'a aidé à préparer un examen difficile. Franchement, je lui fais confiance. = Descreveu o caráter:gener|patient|fidel|gentil|drole|dou(x|ce)|timide|calme|sympa|franc|bavard|attenti|sincere|intelligent|bon caractere|serieu|honnete|optimiste ; Citou um defeito:mais|par contre|defaut ; Contou algo que a pessoa fez:\b(a|ai|ont|est|avons)\b (\w+ )?\w+(e|ee|i|u|is|it|ert)\b ; Usou um advérbio em -ment:\b(?!appartement|moment|comment|medicament)\w{3,}ment\b = Il est… et…, mais… Un jour, il m'a… Franchement, …
 L: C'est un vieil ami, et il est très fidèle. = É um velho amigo, e muito leal.
 L: Franchement, il est toujours en retard ! = Sinceramente, ele está sempre atrasado!
 L: J'ai compris que je pouvais lui faire confiance. = Entendi que podia confiar nele.

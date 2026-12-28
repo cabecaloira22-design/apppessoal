@@ -25,7 +25,7 @@ X: Il fait [si|tellement] froid que le lac a gelé. = tão, uma palavra = Si ou 
 X: L'accident est dû [au] brouillard. = à + artigo = Brouillard é masculino: à + le vira au.
 S: Comme il pleut, on reste. / Quand il pleut, on reste. / S'il pleut, on reste. = Comme dá a causa. Quand é hábito, e si, condição.
 O: A tempestade causou um acidente. = la tempête a provoqué un accident = Provoquer é direto e usa avoir.
-O: O trem atrasou por causa da neve. = le train est en retard à cause de la neige = À cause de + substantivo com artigo.
+O: O trem está atrasado por causa da neve. = le train est en retard à cause de la neige = À cause de + substantivo com artigo.
 C: c'est à cause du mauvais temps = De + le vira du. O ps de temps não soa.
 L: Il fait si froid que le lac a gelé. = Está tão frio que o lago congelou.
 L: Je plaisante, bien sûr ! = Estou brincando, claro!
@@ -102,7 +102,7 @@ I2: LER Um site sobre carreiras conta a trajetória de Nadia.
 D2: Article: Il y a dix ans, Nadia Ferrand défendait des entreprises devant les tribunaux. Aujourd'hui, elle fabrique des chaises dans son atelier. = Há dez anos, Nadia Ferrand defendia empresas nos tribunais. Hoje, fabrica cadeiras na própria oficina.
 D2: Article: Elle a été avocate pendant huit ans. « Je gagnais bien ma vie, mais je ne dormais plus », se souvient-elle. = Ela foi advogada durante oito anos. "Eu ganhava bem, mas não dormia mais", lembra.
 D2: Article: Le déclic ? Une vieille table, réparée pendant ses vacances. Dès son retour, elle s'est inscrite à une formation de menuiserie. = O estalo? Uma mesa velha, consertada nas férias. Assim que voltou, ela se inscreveu num curso de marcenaria.
-D2: Article: Les premiers mois ont été difficiles : elle gagnait trois fois moins, et certains clients la prenaient pour la secrétaire. = Os primeiros meses foram difíceis: ela ganhava três vezes menos, e alguns clientes achavam que era a secretária.
+D2: Article: Les premiers mois ont été difficiles : elle gagnait trois fois moins, et certains clients la prenaient pour la secrétaire. = Os primeiros meses foram difíceis: ela ganhava um terço do que ganhava antes, e alguns clientes achavam que era a secretária.
 D2: Article: Depuis deux ans, elle est à son compte, et ses anciens collègues lui commandent des bureaux. = Há dois anos ela trabalha por conta própria, e os ex-colegas encomendam escrivaninhas dela.
 D2: Article: Son conseil pour un entretien : « Ne cachez pas vos changements, expliquez ce qu'ils vous ont appris. » = O conselho dela para uma entrevista: "Não escondam suas mudanças, expliquem o que elas ensinaram a vocês."
 Q2: O que levou Nadia a mudar de profissão? = O conserto de uma mesa / Uma demissão / O convite de um colega / A morte de um cliente = Le déclic ? Une vieille table, réparée pendant ses vacances.

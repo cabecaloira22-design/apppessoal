@@ -1,7 +1,7 @@
 """Fluxos no navegador, com servidor falso. Nunca toca na conta real. Uso: python3 testes/fluxos.py [chromium|webkit] [pasta das capturas]"""
 import asyncio,json,re,sys,os,base64,threading,http.server,functools
 from playwright.async_api import async_playwright
-RAIZ=os.path.abspath(os.path.join(os.path.dirname(__file__),'..','..'));MOTOR=sys.argv[1] if len(sys.argv)>1 else 'chromium';FOTOS=sys.argv[2] if len(sys.argv)>2 else None
+RAIZ=os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..'));MOTOR=sys.argv[1] if len(sys.argv)>1 else 'chromium';FOTOS=sys.argv[2] if len(sys.argv)>2 else None
 class Q(http.server.SimpleHTTPRequestHandler):
     def log_message(s,*a): pass
 srv=http.server.ThreadingHTTPServer(('127.0.0.1',0),functools.partial(Q,directory=os.path.dirname(RAIZ)));threading.Thread(target=srv.serve_forever,daemon=True).start()
@@ -79,7 +79,7 @@ async def main():
     async def ate_fim(g):
         while await g.evaluate('!!S&&S.i<S.ordem.length'): await certo(g)
         await g.wait_for_selector('.resumo');await g.wait_for_function("!document.querySelector('.go')?.disabled")
-    async def ir_aula(g,i): await g.evaluate("sub=null;aba='curso';mostrar()");await g.click(f'[data-aula="{i}"]');await g.wait_for_selector('.topo')
+    async def ir_aula(g,i): await g.evaluate("i=>{sub=null;aba='curso';nvSel=CT.nivel[i];mostrar()}",i);await g.click(f'[data-aula="{i}"]');await g.wait_for_selector('.topo')
 
     # 1. primeiro acesso
     c,g=await nova();await g.goto(BASE);await g.wait_for_selector('#em');await foto(g,'01-entrar');ok('sem sessão não mostra dados',await g.is_hidden('#nav'))

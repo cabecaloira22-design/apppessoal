@@ -530,7 +530,8 @@
        "n": "Disse o nome",
        "re": [
         "je m'appelle \\w+",
-        "c'est \\w+"
+        "c'est \\w+",
+        "nom est \\w+"
        ]
       },
       {

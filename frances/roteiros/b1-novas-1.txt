@@ -1,7 +1,7 @@
 @B1-1-5|Un drôle de fait divers|Os três tempos do passado juntos|contar um acontecimento estranho na ordem certa e com suspense
 I: Hugo, padeiro numa cidade pequena, conta à rádio o que aconteceu de madrugada.
 D: Journaliste: Hugo, vous êtes boulanger et vous avez vécu une drôle de nuit. Racontez-nous. = Hugo, o senhor é padeiro e viveu uma noite bem estranha. Conte para nós.
-D: Hugo: Il était quatre heures du matin et il pleuvait. J'allais ouvrir l'atelier quand j'ai remarqué que la porte était entrouverte. = Eram quatro da manhã e chovia. Eu ia abrir o ateliê quando reparei que a porta estava entreaberta.
+D: Hugo: Il était quatre heures du matin et il pleuvait. J'allais ouvrir la boulangerie quand j'ai remarqué que la porte était entrouverte. = Eram quatro da manhã e chovia. Eu ia abrir a padaria quando reparei que a porta estava entreaberta.
 D: Journaliste: Vous aviez oublié de la fermer ? = O senhor tinha esquecido de fechar?
 D: Hugo: Non, justement, je l'avais fermée la veille avant de partir. Alors j'ai pensé à un cambriolage. = Pois é, não. Eu tinha fechado na véspera, antes de ir embora. Aí pensei num arrombamento.
 D: Journaliste: Et vous êtes entré ? = E o senhor entrou?
@@ -10,8 +10,8 @@ D: Journaliste: Il y avait donc quelqu'un… = Então havia alguém…
 D: Hugo: Au moment où les gendarmes ont allumé la lumière, on a vu le voleur : un poney, la tête dans les brioches ! = No momento em que os policiais acenderam a luz, vimos o ladrão: um pônei, com a cabeça nos brioches!
 D: Journaliste: Un poney ! Mais comment était-il entré ? = Um pônei! Mas como ele tinha entrado?
 D: Hugo: Il avait poussé la porte avec le nez. La serrure était cassée et je n'avais rien remarqué. = Tinha empurrado a porta com o focinho. A fechadura estava quebrada e eu não tinha percebido nada.
-Q: Por que Hugo pensou num arrombamento? = A porta que ele tinha fechado estava entreaberta / Ele viu uma luz acesa no ateliê / O dinheiro do caixa tinha sumido / Um vizinho ligou para avisar = Je l'avais fermée la veille avant de partir, mas a porta était entrouverte.
-Q: O que ele fez antes de ouvir o barulho? = Chamou a polícia / Entrou devagar no ateliê / Voltou para casa / Acendeu a luz = Après avoir appelé les gendarmes, j'ai attendu dehors.
+Q: Por que Hugo pensou num arrombamento? = A porta que ele tinha fechado estava entreaberta / Ele viu uma luz acesa na padaria / O dinheiro do caixa tinha sumido / Um vizinho ligou para avisar = Je l'avais fermée la veille avant de partir, mas a porta était entrouverte.
+Q: O que ele fez antes de ouvir o barulho? = Chamou a polícia / Entrou devagar na padaria / Voltou para casa / Acendeu a luz = Après avoir appelé les gendarmes, j'ai attendu dehors.
 Q: Comment le poney est-il entré ? = En poussant une porte à la serrure cassée / Par une fenêtre ouverte / Avec un client du matin / Par une porte que Hugo avait oublié de fermer = Il avait poussé la porte avec le nez. La serrure était cassée.
 G: Contar com três planos
 T: Você já conhece as três peças. O trabalho agora é montar a cena: imparfait para o cenário (il pleuvait), passé composé para cada coisa que acontece (j'ai entendu), plus-que-parfait para o que veio antes (j'avais fermé).
@@ -22,7 +22,7 @@ R: O mesmo instante em três planos|cenário:il pleuvait|ação:j'ai entendu un 
 N: Un fait divers é a notícia de crime, acidente ou caso curioso que enche a página local do jornal. No plural: des faits divers. O t de fait não soa.
 V: un fait divers = uma notícia policial ou curiosa = = J'ai lu un fait divers incroyable ce matin. = É o nome da seção no jornal: les faits divers.
 V: un drôle de = um estranho, um curioso = = Il a un drôle d'accent. = Antes do substantivo, drôle de é estranho. Depois do verbo, drôle é engraçado: il est drôle.
-V: tout à coup = de repente = = Tout à coup, le chien a aboyé. = Sinônimo: soudain. Liga: tutacu.
+V: tout à coup = de repente = = Tout à coup, le chien a aboyé. = Sinônimo: soudain. Há ligação: o t de tout soa antes de à.
 V: au moment où = no momento em que = = Il est parti au moment où je suis arrivée. = Com tempo, o relativo é où, nunca que.
 V: un cambriolage = um arrombamento, um furto em imóvel = = Il y a eu un cambriolage dans mon immeuble. = Quem faz é un cambrioleur. Assalto a pessoa é une agression.
 V: entrouvert = entreaberto = = La fenêtre est restée entrouverte. = Entre + ouvert. No feminino, o t final soa.
@@ -180,7 +180,7 @@ D2: Karim: Lundi ? Dans ce cas, je préparerai tout mon dossier avant notre rend
 Q2: Qual erro Karim cometeu no e-mail? = Esqueceu os anexos / Errou a data / Não assinou / Escreveu para a pessoa errada = Je n'ai trouvé aucune pièce jointe.
 Q2: Quando vai ser a reunião? = Sexta às 16h / Quinta às 14h30 / Segunda ao meio-dia / Sexta às 14h30 = Vendredi à seize heures, alors.
 Q2: Pourquoi Karim doit-il se dépêcher ? = La candidature se termine lundi / Son examen est lundi / Elle part en vacances / Il n'y a plus de places = La date limite de candidature est lundi, à midi.
-P: Escreva um e-mail formal a um professor que você não conhece para pedir um encontro. Apresente-se, explique o motivo, dê sua disponibilidade e despeça-se. = Monsieur, étudiant en quatrième année de médecine, je souhaiterais faire un stage dans votre laboratoire. Pourriez-vous m'accorder un rendez-vous ? Je suis disponible le mardi et le jeudi matin. Vous trouverez mon CV en pièce jointe. Je vous remercie par avance de votre réponse et vous prie d'agréer, Monsieur, mes salutations distinguées. = Abriu com a forma certa:^\s*(madame|monsieur) ; Apresentou-se:etudiant|etudie|je suis|je m'appelle|medecin ; Pediu com condicional:pourriez|souhaiterais|voudrais|aimerais|serait il|serait-il ; Disse quando pode:disponible|libre|matin|apres-midi|lundi|mardi|mercredi|jeudi|vendredi|semaine ; Despediu-se:salutations|cordialement|respectueusement = Monsieur, je souhaiterais… Pourriez-vous… Cordialement…
+P: Escreva um e-mail formal a um professor que você não conhece para pedir um encontro. Apresente-se, explique o motivo, dê sua disponibilidade e despeça-se. = Monsieur, étudiant en quatrième année de médecine, je souhaiterais faire un stage dans votre laboratoire. Pourriez-vous m'accorder un rendez-vous ? Je suis disponible le mardi et le jeudi matin. Vous trouverez mon CV en pièce jointe. Je vous remercie par avance de votre réponse et vous prie d'agréer, Monsieur, mes salutations distinguées. = Abriu com a forma certa:^\s*(bonjour )?(madame|monsieur|docteur|professeur) ; Apresentou-se:etudiant|etudie|je suis|je m'appelle|medecin ; Pediu com condicional:pourriez|souhaiterais|voudrais|aimerais|serait il|serait-il ; Disse quando pode:disponible|libre|matin|apres-midi|lundi|mardi|mercredi|jeudi|vendredi|semaine ; Despediu-se:salutations|cordialement|respectueusement = Monsieur, je souhaiterais… Pourriez-vous… Cordialement…
 P: Você percebeu que esqueceu o anexo. Escreva o segundo e-mail, curto e educado. = Monsieur, je suis confus : j'ai oublié la pièce jointe dans mon message précédent. Vous la trouverez dans ce mail. Veuillez m'excuser. Bien cordialement. = Admitiu a falha:oubli|confus|erreur ; Falou do anexo:piece jointe|document|joint|joins|joindre|cv ; Desculpou-se:excus|desole|confus|pardon = Je suis confus : j'ai oublié…
 L: Pourriez-vous m'accorder un rendez-vous ? = A senhora poderia me receber?
 L: Serait-il possible de se voir vendredi ? = Seria possível nos vermos na sexta?
@@ -221,7 +221,7 @@ V: frapper = chamar a atenção, impressionar = = Ce détail m'a frappé. = O pr
 M: Autrefois, on ___ de longues lettres. = écrivait / écrit / écrira / écrive = Hábito de outra época: imparfait.
 M: Il a déménagé : il n'habite ___ ici. = plus / rien / personne / plus de = Situação que acabou: ne… plus.
 M: De nos jours, presque tout le monde ___ un téléphone. = a / avait / ont / aurait eu = De nos jours + presente, e tout le monde pede singular.
-M: Désolé, je n'ai ___ monnaie. = plus de / plus / plus que / plus la = Com substantivo: ne… plus de.
+M: Désolé, je n'ai ___ monnaie. = plus de / plus / plus que / plus des = Com substantivo: ne… plus de.
 M: Elle a soixante-dix ans et elle sort ___ moi ! = autant que / autant de / aussi que / tant de = Com verbo: autant que.
 X: Avant, il fumait ; maintenant, il ne fume [plus]. = não… mais = Ne… plus: a situação mudou.
 X: La rue est vide : il n'y a plus [personne]. = ninguém = Plus personne: mais ninguém.
@@ -235,12 +235,12 @@ C: On ne se téléphone plus jamais. = Plus com s que não soa. Téléphone tem 
 C: À mon époque, la vie coûtait moins cher. = Coûtait com acento circunflexo e -ait. Moins cher com ch.
 I2: Uma reportagem sobre duas pessoas que dividem um apartamento em Nantes.
 D2: Journaliste: Antoine a vingt-trois ans et Sophie, soixante-dix-huit. Il habite chez elle : le loyer est faible, en échange de quelques services. = Antoine tem vinte e três anos, e Sophie, setenta e oito. Ele mora na casa dela: o aluguel é baixo, em troca de alguns favores.
-D2: Antoine: Au début, je venais pour le prix, c'est vrai. Aujourd'hui, je n'ai plus du tout envie d'habiter seul. = No começo eu vinha pelo preço, é verdade. Hoje não tenho mais a menor vontade de morar sozinho.
+D2: Antoine: Au début, c'était pour le prix, c'est vrai. Aujourd'hui, je n'ai plus du tout envie d'habiter seul. = No começo era pelo preço, é verdade. Hoje não tenho mais a menor vontade de morar sozinho.
 D2: Sophie: Il m'aide avec les courses et l'ordinateur. Moi, je lui apprends à cuisiner. Il ne savait même pas faire une omelette ! = Ele me ajuda com as compras e o computador. Eu ensino ele a cozinhar. Não sabia nem fazer omelete!
 D2: Journaliste: Vous vous disputez parfois ? = Vocês brigam às vezes?
 D2: Sophie: À cause du chauffage ! J'ai toujours froid et lui, toujours trop chaud. Alors il vit en tee-shirt et moi, en gros pull. = Por causa do aquecedor! Estou sempre com frio, e ele, sempre com calor. Então ele vive de camiseta, e eu, de blusão.
 D2: Antoine: Ce qui m'a frappé en arrivant, c'est son agenda : elle sort plus que moi ! Le jeudi, c'est moi qui l'attends pour dîner. = O que me impressionou quando cheguei foi a agenda dela: ela sai mais do que eu! Na quinta, sou eu que espero por ela para jantar.
-Q2: Por que Antoine foi morar lá, no começo? = O aluguel era baixo / Ele conhecia Sophie / Era perto da faculdade / Queria aprender a cozinhar = Au début, je venais pour le prix.
+Q2: Por que Antoine foi morar lá, no começo? = O aluguel era baixo / Ele conhecia Sophie / Era perto da faculdade / Queria aprender a cozinhar = Au début, c'était pour le prix.
 Q2: Qual é o motivo das discussões? = A temperatura da casa / O barulho à noite / A limpeza da cozinha / As compras = À cause du chauffage !
 Q2: Quel cliché cette histoire contredit-elle ? = Les personnes âgées restent chez elles / Les jeunes n'aiment pas la musique / Les hommes cuisinent mal / Les étudiants ont peu d'argent = Elle sort plus que moi !
 P: Compare a vida dos seus avós com a sua: um costume que acabou, algo que melhorou e sua opinião. = Autrefois, mes grands-parents passaient leurs soirées à discuter devant la maison. De nos jours, on ne le fait plus, c'est dommage. Par contre, on voyage plus facilement qu'avant. Pour moi, ce n'était pas mieux avant : c'était différent. = Falou do passado:(autrefois|avant|epoque|quand).*(ait|aient|ions)\b|(ait|aient)\b.*(autrefois|avant|epoque) ; Disse o que acabou ou mudou:\bplus\b|moins ; Falou de hoje:de nos jours|aujourd'hui|maintenant|actuellement ; Deu sua opinião:pour moi|a mon avis|je trouve|je pense|je crois|dommage|mieux|je prefere = Autrefois… De nos jours, on ne… plus… Pour moi…

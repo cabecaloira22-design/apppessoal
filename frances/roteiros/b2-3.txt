@@ -51,7 +51,7 @@ O: E se a gente dividisse as despesas? = et si on partageait les frais = Les fra
 O: O senhor aceitaria vir mais cedo? = accepteriez-vous de venir plus tôt = Accepter de + infinitif ; l'inversion rend la demande plus polie.
 O: Está fora de cogitação ele pagar sozinho. = il est hors de question qu'il paie seul = Le portugais met l'infinitif ; ici, il faut que + subjonctif.
 C: Nous avons trouvé un terrain d'entente. = Entente avec en puis en ; trouvé, sans accord.
-C: Et si vous terminiez à dix-neuf heures ? = Terminiez, imparfait en -iez ; liaison en z dans neuf heures : on entend neuv heures.
+C: Et si vous terminiez à dix-neuf heures ? = Terminiez, imparfait en -iez ; le f de neuf se prononce v devant heures : on entend neuv heures.
 I2: LER Le message envoyé le soir même par la directrice aux deux responsables.
 D2: Directrice: Chère Claire, cher Marc, je vous confirme par écrit ce dont nous sommes convenus cet après-midi, afin que chacun puisse informer ses adhérents. = Cara Claire, caro Marc, confirmo por escrito o que combinamos hoje à tarde, para que cada um possa informar seus associados.
 D2: Directrice: Le judo occupera la salle de dix-sept heures trente à dix-neuf heures quinze. Le quart d'heure suivant servira à ranger les tapis et à aérer. La chorale m'a demandé d'insister sur ce dernier point. = O judô vai ocupar a sala das cinco e meia às sete e quinze. Os quinze minutos seguintes serão para guardar os tapetes e arejar. O coral me pediu para insistir neste último ponto.
@@ -61,7 +61,7 @@ Q2: À quoi sert le quart d'heure entre les deux activités ? = À remettre la s
 Q2: Que se passera-t-il si les travaux se prolongent ? = Une nouvelle réunion aura lieu / Le judo quittera la salle / La chorale changera d'école / L'accord sera reconduit sans discussion = Au cas où les travaux dureraient plus longtemps, nous nous reverrions en février.
 Q2: Pourquoi ne faut-il pas arriver trop tôt ? = Un autre cours occupe la salle / La directrice est encore en réunion / Les tapis ne sont pas livrés / Le ménage n'est pas fini = La salle accueille un cours de violon.
 P: Vous et votre colocataire voulez tous les deux la grande chambre. Proposez un accord en quatre phrases : reconnaissez son besoin, faites une offre, demandez quelque chose en échange. = Je comprends que tu aies besoin de place pour ton piano. Et si tu prenais la grande chambre jusqu'en juin ? En contrepartie, tu paierais cinquante euros de plus par mois et je garderais le balcon. On pourrait refaire le point cet été. = Reconnaître le besoin de l'autre:je comprends|je sais que|tu as besoin|c'est vrai|tu as raison|je vois ; Faire une offre:et si|on pourrait|je te propose|je propose|tu pourrais|j'accepte ; Demander une contrepartie:contrepartie|en echange|de ton cote|a condition|par contre|en revanche = Et si tu + imparfait ? En contrepartie, tu…
-P: Un vendeur demande deux cents euros pour un vélo d'occasion. Négociez en trois phrases, avec un argument précis. = Votre vélo me plaît beaucoup, mais les freins sont à changer. Accepteriez-vous de me le laisser à cent soixante euros ? En échange, je viens le chercher ce soir et je paie en liquide. = Donner un argument:mais|frein|pneu|use|rayure|reparer|changer|vieux|ancien|abime ; Proposer un prix:euros ; Employer une formule de négociation:accepteriez|pourriez|et si|en echange|en contrepartie|la poire|je vous propose|seriez-vous = Un compliment, un défaut, un chiffre, une contrepartie.
+P: Un vendeur demande deux cents euros pour un vélo d'occasion. Négociez en trois phrases, avec un argument précis. = Votre vélo me plaît beaucoup, mais les freins sont à changer. Accepteriez-vous de me le laisser à cent soixante euros ? En échange, je viens le chercher ce soir et je paie en liquide. = Donner un argument:mais|frein|pneu|use|rayure|reparer|changer|vieux|ancien|abime ; Proposer un prix:euro|\d{2}|cent|cinquante|soixante|vingt ; Employer une formule de négociation:accepteriez|pourriez|et si|en echange|en contrepartie|la poire|je vous propose|seriez-vous = Un compliment, un défaut, un chiffre, une contrepartie.
 L: Et si on coupait la poire en deux ? = E se a gente rachasse a diferença?
 L: Il est hors de question que je paie tout. = Está fora de cogitação eu pagar tudo.
 L: Accepteriez-vous de décaler la réunion ? = O senhor aceitaria mudar o horário da reunião?
@@ -89,7 +89,7 @@ T: Le registre dépend de la relation, du lieu et du support, et non de la valeu
 T: À l'oral familier, le ne disparaît, tu devient t' devant voyelle, il y a devient y a : t'as vu, y a personne. Reconnaissez ces formes, employez-les avec vos proches, et rétablissez-les par écrit.
 T: Le soutenu passe par l'inversion (pourriez-vous), par des noms abstraits (un délai, un entretien) et par des verbes précis : solliciter, accorder, transmettre.
 T: Le vous n'est pas toujours froid, le tu n'est pas toujours gentil. Attendez que l'autre propose : on peut se tutoyer ? Le portugais você ne correspond exactement à aucun des deux.
-R: Un verbe, trois tons|familier:tu peux me filer ton bouquin ?|courant:tu peux me donner ton livre ?|soutenu:pourriez-vous me prêter votre ouvrage ?
+R: Un verbe, trois tons|familier:tu peux me filer ton bouquin ?|courant:tu peux me prêter ton livre ?|soutenu:pourriez-vous me prêter votre ouvrage ?
 R: Du familier au soutenu|bosser:travailler, exercer une activité|crevé:fatigué, épuisé|un truc:une chose, un élément|marrant:drôle, amusant|je m'en fiche:ça m'est égal, cela m'est indifférent
 N: Une professeure est la forme courante aujourd'hui pour une femme ; à l'oral, les élèves disent la prof. Pour lui parler, on dit madame, sans ajouter son nom de famille ni son métier.
 V: crevé = morto de cansaço = = Je suis crevé, je vais me coucher. = Familier. Courant : épuisé. Un pneu crevé est un pneu furado.
@@ -108,12 +108,12 @@ M: Dans un courriel à une directrice, on écrit : « ___ me recevoir jeudi ? »
 M: Le contraire familier de « ça m'intéresse » est : « ___ ». = je m'en fiche / cela m'indiffère / je n'y attache pas d'intérêt / je m'en réjouis = Je m'en fiche est familier ; les deux suivantes sont soutenues, et la dernière dit autre chose.
 M: Mon train a eu une heure de ___. = retard / délai / tard / attente de = Un délai est un prazo ; un atraso est un retard.
 M: Je vous serais reconnaissant de bien ___ m'accorder un délai. = vouloir / voulu / veuillez / voudriez = Formule figée : bien vouloir + infinitif.
-M: Arrête, tu te ___ de moi ! = moques / rires / fiches pas / moquer = Se moquer de quelqu'un, à la deuxième personne.
+M: Arrête, tu te ___ de moi ! = moques / rires / ficher / moquer = Se moquer de quelqu'un, à la deuxième personne.
 M: Dans un rapport, on remplace « y a plein de trucs à revoir » par : « ___ ». = plusieurs points sont à revoir / y a plusieurs choses à revoir / faut revoir plein de choses / ça, c'est à revoir = Phrase complète, sujet exprimé, vocabulaire précis.
 X: Version courante de « t'as pas vu Paul ? » : tu [n'as] pas vu Paul ? = deux éléments, avec la négation = On rétablit tu et ne : tu n'as pas.
-X: Je vous prie de bien vouloir m'[accorder] un délai de deux jours. = verbe, équivalent soutenu de donner = Accorder un délai.
+X: Je vous prie de bien vouloir m'[accorder|octroyer] un délai de deux jours. = verbe, équivalent soutenu de donner = Accorder un délai ; octroyer est encore plus soutenu.
 X: Fais un [brouillon] avant d'écrire la version finale. = première version d'un texte = Un brouillon.
-X: Serait-il [possible] de déplacer notre rendez-vous ? = adjectif = Serait-il possible de + infinitif : demande polie et neutre.
+X: Serait-il [possible|envisageable] de déplacer notre rendez-vous ? = adjectif = Serait-il possible de + infinitif : demande polie et neutre.
 X: Vous avez rendu votre travail dans les [temps], bravo. = un mot = Dans les temps : sans retard. Temps prend toujours un s.
 O: Seria possível entregar o trabalho na segunda? = serait-il possible de rendre le devoir lundi = On rend un devoir au professeur ; lundi sans préposition.
 O: Não consegui terminar dentro do prazo. = je n'ai pas pu terminer dans les temps = Pas se place entre l'auxiliaire et le participe.
@@ -153,7 +153,7 @@ T: À condition que, pourvu que et sous réserve que demandent le subjonctif. Si
 T: À moins que + subjonctif exprime l'exception, a não ser que. Un ne sans valeur négative l'accompagne souvent à l'écrit : à moins qu'il ne pleuve veut dire « sauf s'il pleut ». Sauf si garde l'indicatif.
 T: Au cas où est suivi du conditionnel, ce qui surprend les lusophones, habitués à caso haja. On dit : au cas où il y aurait un problème.
 T: Tant que + indicatif fixe une durée qui vaut condition : tant qu'il est là, je ne viens pas. Au futur, les deux verbes sont au futur : tant qu'il sera là, je ne viendrai pas.
-R: Condition et mode|subjonctif:à condition qu'il vienne|subjonctif, le seul nécessaire:pourvu qu'il vienne|subjonctif, exception:à moins qu'il ne vienne|infinitif, même sujet:à condition de venir|conditionnel, précaution:au cas où il viendrait|indicatif, exception:sauf s'il vient
+R: Condition et mode|subjonctif:à condition qu'il vienne|subjonctif, condition suffisante:pourvu qu'il vienne|subjonctif, exception:à moins qu'il ne vienne|infinitif, même sujet:à condition de venir|conditionnel, précaution:au cas où il viendrait|indicatif, exception:sauf s'il vient
 N: En tête d'une exclamation, pourvu que exprime un souhait et non une condition : pourvu qu'il fasse beau ! C'est l'équivalent de tomara que, avec le même subjonctif.
 V: être partant pour = topar = = Je suis partante pour un pique-nique. = Familier mais accepté dans un message cordial.
 V: sous réserve que = desde que, sob a condição de que = = J'accepte, sous réserve que le prix soit fixe. = Registre administratif. Avec un nom : sous réserve de places disponibles.
@@ -311,7 +311,7 @@ M: Vous trouverez ___ une copie du contrat. = ci-joint / ci-jointement / joindre
 M: L'appareil livré ne correspond pas ___ ma commande. = à / de / avec / pour = Correspondre à.
 X: Le retour du colis se fera à vos [frais]. = nom pluriel, « despesas » = À vos frais : c'est vous qui payez.
 X: Je me réserve le [droit] d'annuler la commande. = nom = Se réserver le droit de + infinitif.
-X: [Faute] de place, nous avons refusé trois inscriptions. = nom, exprime le manque = Faute de + nom sans article.
+X: [Faute] de place, nous avons refusé trois inscriptions. = nom, exprime le manque, commence par f = Faute de + nom sans article.
 X: Je vous prie d'[agréer], Madame, l'expression de mes salutations distinguées. = verbe de la formule finale = Agréer : accepter, dans les formules de politesse.
 X: Malgré trois appels, je suis [resté] sans réponse, précise Léo. = rester = Rester se conjugue avec être ; accord avec Léo, masculin.
 O: Por falta de tempo, não pude ligar. = faute de temps je n'ai pas pu appeler = Faute de + nom sans article.
@@ -337,7 +337,7 @@ L: Merci de me le confirmer par écrit. = Peço que me confirme isso por escrito
 
 @B2-3-6|Six amis, un gîte|Missão: resolver um conflito negociando|negociar uma solução, formalizá-la por escrito e avisar os amigos|missao
 I: Julien a réservé un gîte pour six amis. À quatre jours du départ, la propriétaire l'appelle.
-D: Emma: Monsieur Julien ? C'est Emma, du gîte des Tilleuls. J'ai une nouvelle un peu embarrassante. J'ai loué la maison deux fois pour le même week-end. = Seu Julien? É a Emma, da casa dos Tilleuls. Tenho uma notícia um pouco constrangedora. Aluguei a casa duas vezes para o mesmo fim de semana.
+D: Emma: Bonjour, vous êtes bien Julien ? C'est Emma, du gîte des Tilleuls. J'ai une nouvelle un peu embarrassante. J'ai loué la maison deux fois pour le même week-end. = Bom dia, o senhor é o Julien? É a Emma, da casa dos Tilleuls. Tenho uma notícia um pouco constrangedora. Aluguei a casa duas vezes para o mesmo fim de semana.
 D: Julien: Pardon ? Nous avons réservé en février, et les six billets de train ne sont pas remboursables ! = Como é? Nós reservamos em fevereiro, e as seis passagens de trem não são reembolsáveis!
 D: Emma: Je sais, et je vous présente toutes mes excuses. L'autre réservation, c'est un mariage, avec quarante invités. Je peux difficilement les déplacer. = Eu sei, e lhe peço mil desculpas. A outra reserva é um casamento, com quarenta convidados. Fica difícil transferir essa gente.
 D: Julien: Si je comprends bien, c'est donc nous que vous déplacez. = Se entendi bem, então somos nós que a senhora vai transferir.
@@ -360,7 +360,7 @@ T: Au groupe d'amis, on change de ton : phrases courtes, on au lieu de nous, une
 T: Annoncez d'abord la mauvaise nouvelle, puis la compensation. Dans l'autre sens, le lecteur se sent piégé.
 R: Même contenu, deux tons|annoncer, formel:je vous informe d'un changement de logement|annoncer, familier:bon, il y a eu un souci avec le gîte|demander, formel:je vous serais reconnaissant de me répondre avant midi|demander, familier:dites-moi vite si ça vous va|accepter, formel:nous acceptons, sous réserve que le transport soit assuré|accepter, familier:ça marche, tant qu'elle vient nous chercher
 N: Un gîte est une maison de vacances louée meublée, souvent à la campagne. On y fait sa cuisine soi-même. Dans une chambre d'hôtes, on loue une pièce chez l'habitant, et le petit déjeuner est compris.
-V: embarrassant = constrangedor = = Il a posé une question embarrassante. = Faux ami partiel : embarrassé veut dire gêné. Pour une grossesse, on dit enceinte.
+V: embarrassant = constrangedor = = Il a posé une question embarrassante. = La situation est embarrassante ; la personne est embarrassée, c'est-à-dire gênée.
 V: déplacer = transferir, remanejar = = On a déplacé le rendez-vous à jeudi. = Pour un objet, une date ou des personnes.
 V: faire un geste = dar um desconto, fazer uma gentileza = = Le vendeur a fait un geste sur le prix. = Sous-entend une réduction ou un effort commercial.
 V: être prêt à = estar disposto a = = Je suis prêt à discuter. = À ne pas confondre avec près de, qui indique la proximité.
@@ -376,7 +376,7 @@ M: Nous acceptons votre offre, à condition que vous ___ nous chercher. = veniez
 M: La maison est libre. Je ___ laisserais au même prix, propose Emma à Julien. = vous la / la vous / vous le / lui la = Vous précède la ; la reprend la maison.
 M: Dans un message à la propriétaire, on écrit : « ___ me confirmer le prix ? » = Pourriez-vous / Tu peux / Vous pouvez pas / Ça vous dit de = Demande formelle : conditionnel et inversion.
 M: Au cas où le train ___ du retard, je vous appellerai. = aurait / ait / aura / a = Au cas où + conditionnel.
-M: Emma a reconnu qu'elle ___ la maison deux fois. = avait louée / avait loué / a louée / louerait = PROVISOIRE
+M: Emma a reconnu qu'elle ___ la maison deux fois. = avait loué / avait louée / ait loué / avait louer = Fait antérieur : plus-que-parfait. Pas d'accord, car le complément, la maison, suit le verbe.
 M: Suite ___ notre conversation, voici ma proposition. = à / de / avec / sur = Suite à + nom.
 X: Et si vous nous [faisiez] une réduction de trente pour cent ? = faire = Et si + imparfait pour proposer.
 X: Il a mal [pris] la nouvelle, et je le comprends. = prendre = Mal prendre quelque chose : en être blessé ou fâché.
@@ -384,7 +384,7 @@ X: Je suis prêt [à] en parler avec les autres. = préposition = Être prêt à
 X: Nous viendrons, à moins que les trains ne [soient] en grève. = être = À moins que + subjonctif.
 X: C'est vous qui [avez] fait l'erreur, madame. = auxiliaire avoir = Le verbe s'accorde avec vous.
 O: Estou disposto a esperar até amanhã. = je suis prêt à attendre jusqu'à demain = Prêt à + infinitif ; jusqu'à demain.
-O: Se entendi bem, a casa não está livre. = si je comprends bien la maison n'est pas libre = Le français met ici le présent : si je comprends bien.
+O: Se entendi bem, a casa não está livre. = si je comprends bien la maison n'est pas libre = Formule courante au présent ; si j'ai bien compris se dit aussi.
 O: Ela deu um desconto de trinta por cento. = elle a fait une réduction de trente pour cent = On fait une réduction.
 C: Je vous la laisserais au même prix. = Laisserais, conditionnel en -ais : c'est une offre, pas encore une promesse.
 C: Elle a fait un geste sur le prix. = Geste au masculin ; prix se termine par un x muet.

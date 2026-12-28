@@ -25,7 +25,7 @@ X: Le cinéma est en [face] de la mairie. = uma palavra = En face de.
 S: C'est près de la gare. / C'est loin de la gare. / C'est devant la gare. = Près é perto.
 O: Tem uma farmácia perto daqui? = il y a une pharmacie près d'ici = De vira d' antes de ici.
 C: il y a un grand parc = O d de grand e o c de parc: só o c soa.
-P: Descreva seu bairro em duas frases: o que tem e o que não tem. = Dans mon quartier, il y a un parc et une boulangerie. Il n'y a pas de cinéma. = Disse o que tem:il y a ; Disse o que não tem:n'y a pas = Use il y a e il n'y a pas de.
+P: Descreva seu bairro em duas frases: o que tem e o que não tem. = Dans mon quartier, il y a un parc et une boulangerie. Il n'y a pas de cinéma. = Disse o que tem:il y a ; Disse o que não tem:n'y a (pas|plus|aucun)|\by a pas = Use il y a e il n'y a pas de.
 L: Il y a une pharmacie près d'ici ? = Tem uma farmácia aqui perto?
 @c3-2|Tout droit|Pedir e dar direções|entender um caminho e explicar outro
 I: Hugo procura o museu e para uma pessoa na rua.
@@ -53,7 +53,7 @@ X: Tournez à [droite], pas à gauche. = uma palavra = À droite, com e no fim.
 X: Continuez tout [droit]. = uma palavra = Reto: tout droit.
 S: Tournez à droite. / Allez tout droit. / Tournez à gauche. = O t que soa indica droite.
 O: Vire à esquerda depois do banco. = tournez à gauche après la banque = Verbo, direção e referência.
-C: prenez la première rue = Prenez la première rue.
+C: prenez la première rue = O z de prenez não soa. Première leva acento grave e um e final.
 P: Explique a alguém como ir da sua casa até um lugar próximo, em duas ou três instruções. = Allez tout droit, puis tournez à gauche. La boulangerie est à côté de la banque. = Deu uma instrução:allez|tournez|prenez|continuez ; Disse a direção:droite|gauche|tout droit = Comece com allez, tournez ou prenez.
 L: Tournez à droite, puis allez tout droit. = Vire à direita, depois siga reto.
 @c3-3|Quelle ligne ?|Transporte e o verbo prendre|escolher um transporte e perguntar a linha
@@ -77,13 +77,13 @@ V: changer = trocar, fazer baldeação = xanjê = Je change à Lyon. = Trocar de
 V: l'arrêt = o ponto, a parada = larré = L'arrêt de bus est là. = Trem para na gare, metrô na station.
 V: tous les jours = todos os dias = tu lê jur = Je prends le bus tous les jours. = Feminino: toutes les heures.
 M: Nous ___ le métro. = prenons / prendons / prennent / prenez = Prendre com nous perde o d: prenons.
-M: Je vais au travail ___ vélo. = à / en / au / sur = Montado leva à: à vélo.
+M: Je vais au travail ___ vélo. = à / dans / au / sur = Montado leva à: à vélo. Muita gente também diz en vélo.
 X: Il [faut] changer à la gare. = uma palavra = É preciso: il faut.
 X: Tu [prends] le bus ? = prendre = Prendre com tu: tu prends.
 S: Ils prennent le train. / Il prend le train. / Ils prenaient le train. = No plural, o n soa: prennent.
 O: É preciso pegar a linha quatro. = il faut prendre la ligne quatre = Depois de il faut, infinitivo.
 C: je prends le métro = O d e o s de prends não soam.
-P: Diga como você vai ao trabalho ou à faculdade e quanto tempo leva. = Je prends le bus tous les jours. Le trajet dure vingt minutes. = Disse o transporte:je prends|en bus|en voiture|a pied|a velo|en metro ; Disse o tempo:minutes?|heures? = Je prends… ou j'y vais en…
+P: Diga como você vai ao trabalho ou à faculdade e quanto tempo leva. = Je prends le bus tous les jours. Le trajet dure vingt minutes. = Disse o transporte:je prends|j'y vais|je vais|en bus|en voiture|a pied|a velo|en metro|en train ; Disse o tempo:minutes?|\bmin\b|heures?|\d+h = Je prends… ou j'y vais en…
 L: Quelle ligne va à l'aéroport ? = Qual linha vai ao aeroporto?
 @c3-4|Un aller-retour|Comprar uma passagem|comprar uma passagem com data e horário
 I: Marc compra uma passagem no guichê.
@@ -110,10 +110,10 @@ M: Le train ___ à midi. = part / pars / partent / partir = Partir com il: part.
 M: Cent euros ? C'est ___ cher ! = trop / très de / beaucoup / tant = Trop indica excesso.
 X: Je [rentre] lundi. = rentrer = Verbo regular em -er.
 X: Un aller-[retour], s'il vous plaît. = uma palavra = Ida e volta.
-S: Le train part à deux heures. / Le train part à douze heures. / Le train part à dix heures. = Deux heures liga com som de z.
+S: Le train part à deux heures. / Le train part à douze heures. / Le train part à dix heures. = Os três ligam com som de z, então ouça a vogal: deux, douze ou dix.
 O: Eu saio sábado e volto segunda. = je pars samedi et je rentre lundi = Datas sem preposição.
 C: je voudrais un billet = Billet termina em som de iê.
-P: Compre uma passagem: diga o destino, o tipo e o dia. = Bonjour, je voudrais un aller-retour pour Lyon. Je pars vendredi et je rentre dimanche. = Pediu com educação:je voudrais ; Disse o tipo ou destino:aller|billet|pour \w+ ; Disse o dia:di\b|demain|dimanche = Je voudrais un aller-retour pour…
+P: Compre uma passagem: diga o destino, o tipo e o dia. = Bonjour, je voudrais un aller-retour pour Lyon. Je pars vendredi et je rentre dimanche. = Pediu com educação:je voudrais|j'aimerais|s'il vous plait ; Disse o tipo ou destino:aller|billet|pour \w+ ; Disse o dia:di\b|demain|dimanche|aujourd'hui|ce soir|week-end|\ble \d+ = Je voudrais un aller-retour pour…
 L: Je voudrais un aller-retour pour Nantes. = Queria uma ida e volta para Nantes.
 @c3-5|Arriver à l'hôtel|Missão do bloco 3|seguir uma indicação falada e confirmar a chegada|missao
 I: Sophie, da recepção do hotel, explica por mensagem de voz como você chega.
@@ -127,18 +127,18 @@ Q: Qual é a pressa? = A recepção fecha às 11h / O ônibus para às 11h / O c
 G: Juntar as peças
 T: Numa indicação longa, segure três coisas: o transporte, onde descer e o ponto de referência final. O resto se confirma na rua.
 T: Repita para confirmar: Donc, je prends le bus douze et je descends au troisième arrêt ?
-R: Ordem|primeiro:d'abord|depois:ensuite|então:puis|por fim:enfin|ou seja:donc
+R: Ordem|primeiro:d'abord|depois:ensuite|em seguida:puis|por fim:enfin|portanto:donc
 N: Descendre é descer do ônibus. Subir é monter: je monte dans le bus.
 V: descendre = descer = desãdr = Je descends ici. = Para pedir passagem: Pardon, je descends.
 V: traverser = atravessar = traversê = Traversez la rue. = Verbo regular.
-V: l'accueil = a recepção = lacói = L'accueil est ouvert. = Vem de accueillir, acolher.
+V: l'accueil = a recepção = lakéi = L'accueil est ouvert. = Vem de accueillir, acolher.
 V: fermer = fechar = fermê = Le musée ferme à six heures. = Abrir é ouvrir.
 V: donc = então, portanto = donc = Donc, je tourne à gauche ? = Bom para confirmar.
 M: Je descends ___ troisième arrêt. = au / à le / en / dans = À + le vira au.
 X: L'hôtel est en face [du] cinéma. = uma palavra = De + le vira du.
-O: Primeiro eu pego o ônibus. = d'abord je prends le bus = D'abord abre a sequência.
-C: traversez la place = Traversez la place.
-P: Você desceu do ônibus e não acha o hotel. Escreva a Sophie: diga onde está e peça ajuda. = Bonjour, je suis place du Marché, devant la pharmacie. Où est l'hôtel, s'il vous plaît ? = Disse onde está:je suis ; Pediu ajuda:ou est|je cherche|vous pouvez = Je suis… Où est… ?
+O: Primeiro, eu pego o ônibus. = d'abord je prends le bus = D'abord abre a sequência.
+C: traversez la place = O z de traversez não soa. Place termina em ce, com som de s.
+P: Você desceu do ônibus e não acha o hotel. Escreva a Sophie: diga onde está e peça ajuda. = Bonjour, je suis place du Marché, devant la pharmacie. Où est l'hôtel, s'il vous plaît ? = Disse onde está:je suis|je me trouve|je vois ; Pediu ajuda:ou est|je cherche|vous pouvez|aider|ou se trouve|comment = Je suis… Où est… ?
 L: Donc, je tourne à gauche après la pharmacie ? = Então viro à esquerda depois da farmácia?
 @c4-2|Un café, s'il vous plaît|No café|pedir, trocar o pedido e pagar a conta
 I: Emma e Marc sentam num café.
@@ -167,7 +167,7 @@ X: Je ne mange [plus] de viande. = uma palavra, não mais = Ne… plus: não mai
 S: Il n'y a plus de thé. / Il n'y a pas de thé. / Il y a du thé. = Plus tem o som de u francês.
 O: Para mim, um chá com limão. = pour moi un thé au citron = Pour moi abre o pedido.
 C: l'addition s'il vous plaît = O t de plaît não soa.
-P: Peça uma bebida e algo para comer. Depois peça a conta. = Pour moi, un café crème et un croissant. L'addition, s'il vous plaît. = Fez um pedido:pour moi|je voudrais|je prends ; Pediu a conta:addition = Pour moi… e l'addition.
+P: Peça uma bebida e algo para comer. Depois peça a conta. = Pour moi, un café crème et un croissant. L'addition, s'il vous plaît. = Fez um pedido:pour moi|je voudrais|j'aimerais|je prends|je vais prendre|s'il vous plait ; Pediu a conta:addition = Pour moi… e l'addition.
 L: Il n'y a plus de tarte ? Tant pis. = Não tem mais torta? Paciência.
 @c4-3|Au marché|Quantidades e o pronome en|comprar por peso e dizer quanto quer
 I: Claire faz compras na feira.
@@ -180,7 +180,7 @@ D: Claire: Non merci, j'en ai déjà beaucoup. = Não, obrigada, já tenho muito
 Q: Quantos ovos ela compra? = Seis / Dez / Nenhum / Doze = J'en voudrais six.
 Q: Por que ela não leva morangos? = Já tem muitos / Estão caros / Não gosta / Não estão bons = J'en ai déjà beaucoup.
 G: Quantidade + de, e en
-T: Depois de quantidade, só de: un kilo de tomates, beaucoup de pain, un peu de sel. Nunca des nem du.
+T: Depois de quantidade, só de: un kilo de tomates, beaucoup de pain, un peu de sel. Em geral, nada de des nem du.
 T: En substitui de + coisa, e fica antes do verbo: Tu veux des œufs ? J'en veux six. O português simplesmente omite: quero seis. O francês não pode.
 R: Quantidades|um quilo:un kilo de tomates|um pouco:un peu de sel|muito:beaucoup de fruits|garrafa:une bouteille d'eau|suficiente:assez de pain
 N: Un œuf soa com f, mas des œufs não: soa dezê, com a boca arredondada.
@@ -195,8 +195,8 @@ X: Une bouteille [d'eau], s'il vous plaît. = água, com de = De vira d' antes d
 X: Des pommes ? J'[en] voudrais trois. = uma palavra = En é obrigatório com o número.
 S: J'en ai deux. / J'ai deux. / Il en a deux. = A ligação faz j'en ai soar jã nê.
 O: Eu queria um quilo de batatas. = je voudrais un kilo de pommes de terre = Quantidade + de.
-C: un peu de fromage = Un peu de fromage.
-P: Compre dois produtos na feira, com quantidade, e diga que já tem um terceiro. = Je voudrais un kilo de pommes et un peu de fromage. Des œufs ? Non, j'en ai déjà. = Usou quantidade com de:(kilo|peu|bouteille|beaucoup|litre|tranche)s? d ; Usou en:j'en|en ai = Un kilo de… e j'en ai déjà.
+C: un peu de fromage = Peu e de têm vogais parecidas. Fromage termina em ge, com som de j.
+P: Compre dois produtos na feira, com quantidade, e diga que já tem um terceiro. = Je voudrais un kilo de pommes et un peu de fromage. Des œufs ? Non, j'en ai déjà. = Usou quantidade com de:(kilo|peu|bouteille|beaucoup|litre|tranche|gramme|douzaine|livre|boite|paquet|assez)s? d ; Usou en:j'en|en ai = Un kilo de… e j'en ai déjà.
 L: J'en voudrais six, s'il vous plaît. = Queria seis, por favor.
 @c4-4|Ça coûte combien ?|Preços e números de 70 a 100|entender um preço dito rápido
 I: Karim compra um presente numa loja.
@@ -224,9 +224,9 @@ X: 75 é soixante-[quinze]. = uma palavra = 60 + 15.
 X: Ce livre [coûte] dix euros. = coûter = Verbo regular em -er.
 S: Quatre-vingt-cinq euros. / Quatre-vingt-quinze euros. / Vingt-cinq euros. = Cinq é 5, e quinze é 15.
 S: Soixante-treize. / Soixante-trois. / Soixante-seize. = Treize: 60 + 13.
-O: Quanto custa esta bolsa? = ce sac coûte combien = Na fala, a pergunta vai no fim.
+O: Esta bolsa custa quanto? = ce sac coûte combien = Na fala, combien vai no fim. Mais cuidado: combien coûte ce sac ?
 C: c'est un peu cher = O r de cher soa.
-P: Pergunte o preço de algo, diga que é caro e peça outra opção. = Ce pull coûte combien ? C'est trop cher. Vous avez autre chose ? = Perguntou o preço:combien ; Reagiu ao preço:cher ; Pediu outra opção:autre|moins cher|celui = Combien, trop cher, autre chose.
+P: Pergunte o preço de algo, diga que é caro e peça outra opção. = Ce pull coûte combien ? C'est trop cher. Vous avez autre chose ? = Perguntou o preço:combien|quel est le prix ; Reagiu ao preço:cher ; Pediu outra opção:autre|moins cher|celui|celle|promotion = Combien, trop cher, autre chose.
 L: Quatre-vingt-quinze euros, c'est trop cher ! = Noventa e cinco euros, é caro demais!
 @c4-5|Une table pour deux|Missão do bloco 4|pedir uma refeição quando falta um prato|missao
 I: Você e Chloé chegam a um restaurante cheio.
@@ -241,7 +241,7 @@ Q: O que está em falta? = Peixe / Frango / Arroz / Legumes = Il n'y a plus de p
 Q: Quanto custa o menu? = 18,50 / 16,50 / 80,50 / 18,15 = Dix-huit euros cinquante.
 G: No restaurante
 T: Cuidado com os falsos amigos: la carte é o cardápio, e le menu é uma refeição de preço fixo, com entrada e prato ou prato e sobremesa.
-T: Pergunte com quoi depois de preposição: avec quoi ? à quoi ? Só no começo é que vira qu'est-ce que.
+T: Pergunte com quoi depois de preposição: avec quoi ? à quoi ? Sem preposição, no começo da pergunta, use qu'est-ce que.
 R: A refeição|entrada:l'entrée|prato:le plat|sobremesa:le dessert|bebida:la boisson|água da casa:une carafe d'eau
 N: Une carafe d'eau é água da torneira e é de graça. Água mineral se paga.
 V: la carte = o cardápio = la cart = La carte, s'il vous plaît. = Também é cartão e mapa.
@@ -253,8 +253,8 @@ M: Le poulet est servi avec ___ ? = quoi / que / qu'est-ce que / quel = Depois d
 X: Il n'y a [plus] de poisson ce soir. = uma palavra, não mais = Ne… plus de.
 O: Vocês têm uma mesa para dois? = vous avez une table pour deux = Na fala, basta subir a voz.
 C: une carafe d'eau = Eau soa ô.
-P: Peça seu prato, escolha o acompanhamento e peça água da casa. = Je vais prendre le poulet avec des légumes. Et une carafe d'eau, s'il vous plaît. = Pediu o prato:je vais prendre|je voudrais|pour moi|je prends ; Escolheu o acompanhamento:riz|legumes|avec ; Pediu água:eau = Je vais prendre… avec…
-P: Trouxeram peixe em vez de frango. Diga isso com educação. = Excusez-moi, j'ai commandé le poulet, pas le poisson. = Foi educado:excusez|pardon|desole ; Explicou a troca:poulet = J'ai commandé… quer dizer eu pedi.
+P: Peça seu prato, escolha o acompanhamento e peça água da casa. = Je vais prendre le poulet avec des légumes. Et une carafe d'eau, s'il vous plaît. = Pediu o prato:je vais prendre|je voudrais|j'aimerais|pour moi|je prends ; Escolheu o acompanhamento:riz|legumes|avec ; Pediu água:eau = Je vais prendre… avec…
+P: Trouxeram peixe em vez de frango. Diga isso com educação. = Excusez-moi, j'ai commandé le poulet, pas le poisson. = Foi educado:excusez|pardon|desole|s'il vous plait ; Explicou a troca:poulet = J'ai commandé… quer dizer eu pedi.
 L: Qu'est-ce que vous conseillez ? = O que o senhor recomenda?
 @c5-1|Ma famille|Família e possessivos|apresentar sua família
 I: Inès mostra uma foto da família a Thomas.
@@ -280,7 +280,7 @@ M: C'est ___ amie Julie. = mon / ma / mes / m' = Amie começa por vogal: mon ami
 M: Paul et Léa vendent ___ maison. = leur / ses / leurs / son = Uma casa, de duas pessoas: leur maison.
 X: Voici Marie et [son] mari. = o marido dela = Mari é masculino: son.
 X: J'adore [mes] parents. = meus = Plural: mes.
-S: C'est leur fils. / C'est leur fille. / C'est leurs filles. = Fils soa fis.
+S: C'est leur fils. / C'est leur fille. / C'est leur frère. = Fils soa fis.
 O: Minha irmã mora com os filhos dela. = ma sœur habite avec ses enfants = Ses, porque enfants é plural.
 C: mon petit frère = O t de petit não soa aqui.
 P: Apresente duas pessoas da sua família, reais ou inventadas. = Voici ma mère, elle s'appelle Ana. Mon frère a vingt ans et il est étudiant. = Usou possessivo:\b(mon|ma|mes)\b ; Deu uma informação:a \w+.* ans|est|habite|s'appelle|travaille = Voici ma mère… Mon frère a…
@@ -312,7 +312,7 @@ X: Elle est [heureuse]. = heureux = Heureux vira heureuse.
 S: Elle est petite. / Il est petit. / Ils sont petits. = No feminino, o t soa.
 O: Ele usa uma jaqueta preta. = il porte une veste noire = A cor vem depois.
 C: elle a les cheveux longs = O g de longs não soa.
-P: Descreva alguém que você conhece: aparência e um traço de personalidade. = Mon ami est grand et brun. Il porte des lunettes et il est très sympa. = Descreveu a aparência:grande?|petite?|brune?|blonde?|cheveux|lunettes|yeux ; Descreveu o jeito:sympa|gentil|timide|drole|calme|intelligent|serieu = Il est… Il a… Il porte…
+P: Descreva alguém que você conhece: aparência e um traço de personalidade. = Mon ami est grand et brun. Il porte des lunettes et il est très sympa. = Descreveu a aparência:grande?|petite?|brune?|blonde?|cheveux|lunettes|yeux|mince|\bbeau|belle|jolie?|barbe|rousse|\broux ; Descreveu o jeito:sympa|gentil|timide|drole|calme|intelligent|serieu|bavard|genereu|patient|amusant|marrant|aimable|agreable|joyeu|tranquille|optimiste|adorable = Il est… Il a… Il porte…
 L: Elle porte des lunettes rouges. = Ela usa óculos vermelhos.
 @c5-3|J'adore, je déteste|Gostos e tempo livre|falar do que gosta e reagir ao gosto do outro
 I: Antoine e Chloé conversam sobre o fim de semana.
@@ -341,7 +341,7 @@ X: Il joue [au] tennis. = uma palavra = Jogo: jouer à. À + le vira au.
 S: Je joue du piano. / Je joue au piano. / Je jouais du piano. = Du tem u francês.
 O: Eu adoro cozinhar para os meus amigos. = j'adore cuisiner pour mes amis = Adorer + infinitivo, sem preposição.
 C: moi non plus = O s de plus não soa.
-P: Diga duas coisas de que gosta e uma de que não gosta. = J'adore lire et je fais de la natation. Je n'aime pas trop le foot. = Disse do que gosta:j'aime|j'adore ; Disse do que não gosta:n'aime pas|deteste = J'adore… Je n'aime pas trop…
+P: Diga duas coisas de que gosta e uma de que não gosta. = J'adore lire et je fais de la natation. Je n'aime pas trop le foot. = Disse do que gosta:j'aime|j'adore|je prefere ; Disse do que não gosta:aime pas|aime .*pas|deteste|horreur = J'adore… Je n'aime pas trop…
 L: Moi non plus, je n'aime pas trop le sport. = Eu também não gosto muito de esporte.
 @c5-4|Tu viens samedi ?|Convites|convidar, aceitar e recusar com um motivo
 I: Karim convida Léa para uma festa.
@@ -355,7 +355,7 @@ D: Karim: Un dessert, si tu veux. = Uma sobremesa, se quiser.
 Q: Por que ela recusa primeiro? = Tem que trabalhar / Vai viajar / Está doente / Tem outra festa = Je dois travailler.
 Q: O que ela vai fazer no fim? = Ir depois do trabalho / Não ir / Ir às oito / Sair mais cedo do trabalho = Viens après. Bon, d'accord.
 G: Vouloir, pouvoir, devoir
-T: Os três vêm seguidos de infinitivo: tu veux venir, je ne peux pas venir, je dois travailler.
+T: Os três podem vir seguidos de infinitivo, sem preposição: tu veux venir, je ne peux pas venir, je dois travailler.
 T: Um não seco soa mal. A fórmula é: elogio, motivo e alternativa. C'est gentil, mais je ne peux pas. Une autre fois ?
 R: Primeira pessoa|quero:je veux|posso:je peux|devo:je dois|queria:je voudrais|poderia:je pourrais
 N: Chez quer dizer na casa de, e serve também para profissionais: chez moi, chez Paul, chez le médecin.
@@ -371,7 +371,7 @@ X: Ils [doivent] travailler. = devoir = Devoir com ils: doivent.
 S: Je dois partir. / Je veux partir. / Je peux partir. = Dois soa duá.
 O: Eu não posso vir, tenho que estudar. = je ne peux pas venir je dois étudier = Dois verbos seguidos de infinitivo.
 C: tu veux venir chez moi = O x de veux e o z de chez não soam.
-P: Um amigo convidou você para jantar sexta. Recuse com educação e proponha outro dia. = C'est gentil, mais je ne peux pas vendredi, je dois travailler. On peut dîner samedi ? = Recusou com motivo:peux pas ; Propôs outro dia:di\b.*di\b|une autre fois|demain = C'est gentil, mais… On peut… ?
+P: Um amigo convidou você para jantar sexta. Recuse com educação e proponha outro dia. = C'est gentil, mais je ne peux pas vendredi, je dois travailler. On peut dîner samedi ? = Recusou com motivo:peux pas|peux malheureusement pas|pas possible|pas libre|suis pris|suis occupe|je dois ; Propôs outro dia:di\b.*di\b|samedi|dimanche|lundi|mardi|mercredi|jeudi|autre (fois|jour|soir)|demain|semaine prochaine|week-end = C'est gentil, mais… On peut… ?
 L: Je ne peux pas, je dois travailler. = Não posso, tenho que trabalhar.
 @c5-5|Bienvenue chez nous|Missão do bloco 5|receber uma visita e apresentar as pessoas|missao
 I: Claire e Paul recebem você para jantar.
@@ -397,8 +397,8 @@ M: Le train part ___ cinq minutes. = dans / en / à / depuis = Daqui a: dans.
 X: Je te [présente] mon ami Luc. = présenter = Te antes do verbo.
 O: Obrigado pelo convite. = merci pour l'invitation = Merci pour + coisa.
 C: c'est délicieux = O x não soa.
-P: Agradeça o convite, cumprimente Julie e diga o que quer beber. = Merci pour l'invitation ! Enchanté, Julie. Je voudrais un verre d'eau. = Agradeceu:merci ; Cumprimentou Julie:enchante|ravi|bonsoir ; Pediu a bebida:je voudrais|je veux|un verre|du vin|de l'eau = Merci pour… Enchanté… Je voudrais…
-P: Ofereceram mais comida, e você está satisfeito. Recuse e elogie. = Merci, c'est délicieux, mais j'ai très bien mangé. = Recusou com educação:merci ; Elogiou:delicieux|tres bon|excellent|bien mange = Merci, c'est délicieux, mais…
+P: Agradeça o convite, cumprimente Julie e diga o que quer beber. = Merci pour l'invitation ! Enchanté, Julie. Je voudrais un verre d'eau. = Agradeceu:merci ; Cumprimentou Julie:enchante|ravi|bonsoir ; Pediu a bebida:je voudrais|j'aimerais|je veux|je prends|je vais prendre|boire|un verre|du vin|de l'eau|un jus|un cafe|un the = Merci pour… Enchanté… Je voudrais…
+P: Ofereceram mais comida, e você está satisfeito. Recuse e elogie. = Merci, c'est délicieux, mais j'ai très bien mangé. = Recusou com educação:merci|desole ; Elogiou:delicieux|\bbon\b|\bbonne\b|excellent|bien mange|super|parfait|exquis = Merci, c'est délicieux, mais…
 L: Je te présente mon ami. = Apresento meu amigo.
 @c6-1|J'ai une réservation|Hospedagem|fazer o check-in e resolver um detalhe do quarto
 I: Thomas chega a um hotel.
@@ -415,7 +415,7 @@ T: Compris quer dizer incluído: petit-déjeuner compris, taxes comprises. Conco
 T: De… à marca o intervalo: de sept heures à dix heures, du lundi au vendredi.
 R: No hotel|quarto:la chambre|chave:la clé|andar:l'étage|elevador:l'ascenseur|térreo:le rez-de-chaussée
 N: Quarto de casa ou hotel é la chambre. La pièce é qualquer cômodo, e la salle é uma sala grande.
-V: la chambre = o quarto = la xãbr = Une chambre double. = Não é câmara.
+V: la chambre = o quarto = la xãbr = Une chambre double. = É o quarto de dormir, em casa ou no hotel.
 V: la clé = a chave = la clê = J'ai perdu ma clé. = Também se escreve clef.
 V: l'étage = o andar = letaj = Au deuxième étage. = O térreo não conta.
 V: compris = incluído, entendido = comprí = Le service est compris. = Do verbo comprendre.
@@ -426,8 +426,8 @@ X: J'ai une réservation au [nom] de Martin. = uma palavra = Au nom de.
 X: Trois nuits ? Non, deux [seulement]. = só, somente = Seulement vem depois.
 S: Chambre deux cent deux. / Chambre deux cent douze. / Chambre deux cent dix. = Deux no fim, sem z.
 O: O café da manhã está incluído? = le petit-déjeuner est compris = Na fala, basta subir a voz.
-C: voici la clé = Voici la clé.
-P: Faça o check-in: diga que tem reserva, por quantas noites, e pergunte algo sobre o hotel. = Bonsoir, j'ai une réservation au nom de Silva, pour deux nuits. Il y a un ascenseur ? = Falou da reserva:reservation ; Disse as noites:nuits? ; Fez uma pergunta:il y a|est compris|quelle heure|ou est = J'ai une réservation au nom de…
+C: voici la clé = Voici soa vuací. Clé leva acento agudo.
+P: Faça o check-in: diga que tem reserva, por quantas noites, e pergunte algo sobre o hotel. = Bonsoir, j'ai une réservation au nom de Silva, pour deux nuits. Il y a un ascenseur ? = Falou da reserva:reservation ; Disse as noites:nuits? ; Fez uma pergunta:il y a|y a-t-il|comprise?|quelle heure|ou est|vous avez|est-ce que|combien = J'ai une réservation au nom de…
 L: J'ai une réservation pour deux nuits. = Tenho uma reserva para duas noites.
 @c6-2|Je peux l'essayer ?|Comprar roupa|pedir tamanho, experimentar e decidir
 I: Inès procura uma calça numa loja.
@@ -457,7 +457,7 @@ X: Je peux [essayer] cette veste ? = experimentar = Depois de peux, infinitivo.
 S: Je les prends. / Je le prends. / Je l'ai pris. = Les soa lê.
 O: Posso experimentar esta camisa? = je peux essayer cette chemise = Cette, porque chemise é feminino.
 C: c'est trop petit = O t final de petit não soa.
-P: Na loja, diga o que procura, o tamanho, e peça para experimentar. = Je cherche une chemise blanche, taille quarante. Je peux l'essayer ? = Disse o que procura:je cherche|je voudrais ; Disse o tamanho:taille|en \w+ ; Pediu para experimentar:essayer = Je cherche… taille… Je peux… ?
+P: Na loja, diga o que procura, o tamanho, e peça para experimentar. = Je cherche une chemise blanche, taille quarante. Je peux l'essayer ? = Disse o que procura:je cherche|je voudrais|j'aimerais|vous avez|besoin ; Disse o tamanho:taille|je fais du|en \w+ ; Pediu para experimentar:essayer = Je cherche… taille… Je peux… ?
 L: Je peux l'essayer ? = Posso experimentar?
 @c6-3|J'ai mal à la tête|Pedir ajuda na farmácia|explicar um mal-estar e entender uma orientação
 I: Marc entra numa farmácia.
@@ -486,7 +486,7 @@ X: J'ai de la [fièvre]. = febre = La fièvre.
 S: J'ai mal au dos. / J'ai mal aux dents. / J'ai mal au cou. = Dos soa dô.
 O: Estou com dor de garganta há dois dias. = j'ai mal à la gorge depuis deux jours = Depuis com presente.
 C: vous avez de la fièvre = Vous avez liga com z.
-P: Na farmácia, diga o que sente, desde quando, e que não tem febre. = J'ai mal à la gorge depuis hier. Je n'ai pas de fièvre. = Disse onde dói:j'ai mal a ; Disse desde quando:depuis ; Falou da febre:fievre = J'ai mal… depuis…
+P: Na farmácia, diga o que sente, desde quando, e que não tem febre. = J'ai mal à la gorge depuis hier. Je n'ai pas de fièvre. = Disse onde dói:j'ai (tres |un peu |encore )?mal a|fait mal ; Disse desde quando:depuis ; Falou da febre:fievre = J'ai mal… depuis…
 L: J'ai mal à la tête depuis hier. = Estou com dor de cabeça desde ontem.
 @c6-4|On va faire autrement|Mudar de planos com futur proche|avisar uma mudança e combinar outra coisa
 I: Emma liga para Luc por causa da chuva.
@@ -502,7 +502,7 @@ G: Futur proche
 T: Aller no presente + infinitivo fala do que vai acontecer: je vais acheter, il va pleuvoir. É igual ao português, sem preposição.
 T: Na negação, ne e pas abraçam aller: on ne va pas sortir. Lembre que on é o nosso a gente e usa a forma do il.
 R: aller + verbo|je:vais partir|tu:vas partir|il, elle, on:va partir|nous:allons partir|vous:allez partir|ils, elles:vont partir
-N: O tempo usa il: il pleut, il neige, il fait beau, il fait froid. Nunca est froid para clima.
+N: O tempo usa il: il pleut, il neige, il fait beau, il fait froid. Para clima, nunca il est froid.
 V: la météo = a previsão do tempo = la mêtêô = Regarde la météo. = Tempo de relógio é l'heure.
 V: pleuvoir = chover = plevuar = Il pleut. = Só na forma il.
 V: prévenir = avisar = prevenir = Je vais te prévenir. = Também evitar.
@@ -514,8 +514,8 @@ X: Je [vais] acheter du pain. = aller = Aller com je: vais.
 X: Il va [pleuvoir] demain. = chover = Depois de va, infinitivo.
 S: Il va pleuvoir. / Il pleut. / Il a plu. = Va anuncia o futuro.
 O: A gente não vai sair hoje à noite. = on ne va pas sortir ce soir = Ne e pas em volta de va.
-C: on va partir demain = On va partir demain.
-P: Você tinha combinado praia, mas vai chover. Avise e proponha outra coisa. = Il va pleuvoir demain, alors on ne va pas aller à la plage. On peut aller au cinéma à la place ? = Deu o motivo:pleuvoir|pleut|froid|mauvais ; Propôs outra coisa:on peut|on va|a la place = Il va… On peut… à la place ?
+C: on va partir demain = On e demain terminam em som nasal. O r final de partir soa.
+P: Você tinha combinado praia, mas vai chover. Avise e proponha outra coisa. = Il va pleuvoir demain, alors on ne va pas aller à la plage. On peut aller au cinéma à la place ? = Deu o motivo:pleuvoir|pleut|pluie|froid|mauvais|meteo|orage ; Propôs outra coisa:on peut|on va (?!pas)|a la place|je propose|tu veux|on pourrait|ca te dit = Il va… On peut… à la place ?
 L: Je vais prévenir les autres. = Vou avisar os outros.
 @c6-5|Changement de réservation|Missão do bloco 6|resolver uma alteração de reserva por mensagem e conversa|missao
 I: O hotel deixou um recado sobre a sua reserva de amanhã.
@@ -540,6 +540,6 @@ M: Cette chambre est ___ que l'autre. = meilleure / plus bonne / mieux bon / plu
 X: C'est le [même] prix. = mesmo = Le même.
 O: O outro quarto é maior. = l'autre chambre est plus grande = Plus antes do adjetivo.
 C: à partir de seize heures = Seize heures liga com z.
-P: Responda ao hotel: aceite o quarto, confirme o andar e diga a que horas chega. = Bonjour, j'accepte la chambre au quatrième étage. Je vais arriver vers dix-sept heures. = Aceitou:j'accepte|d'accord|ca me va|je prends ; Confirmou o quarto:quatrieme|etage|plus grande ; Disse o horário:heures?|\d+h = J'accepte… Je vais arriver…
-P: No balcão, dizem que o preço aumentou. Lembre o que foi combinado, com calma. = Excusez-moi, mais au téléphone, vous avez dit le même prix. = Foi educado:excusez|pardon|desole ; Lembrou o combinado:meme prix = Vous avez dit… quer dizer o senhor disse.
+P: Responda ao hotel: aceite o quarto, confirme o andar e diga a que horas chega. = Bonjour, j'accepte la chambre au quatrième étage. Je vais arriver vers dix-sept heures. = Aceitou:j'accepte|d'accord|ca me va|je prends|oui|parfait|tres bien|ca marche|me convient ; Confirmou o quarto:quatrieme|etage|plus grande ; Disse o horário:heures?|\d+h = J'accepte… Je vais arriver…
+P: No balcão, dizem que o preço aumentou. Lembre o que foi combinado, com calma. = Excusez-moi, mais au téléphone, vous avez dit le même prix. = Foi educado:excusez|pardon|desole ; Lembrou o combinado:meme (prix|tarif)|avez dit|aviez dit|sans supplement = Vous avez dit… quer dizer o senhor disse.
 L: Je voudrais annuler ma réservation. = Queria cancelar minha reserva.

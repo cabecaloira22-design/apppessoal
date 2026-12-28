@@ -255,11 +255,12 @@
     {
      "t": "txt",
      "q": "Plus ___, s'il vous plaît.",
-     "d": "uma palavra",
+     "d": "devagar, uma palavra",
      "r": [
-      "lentement"
+      "lentement",
+      "doucement"
      ],
-     "ex": "Mais devagar: plus lentement.",
+     "ex": "Mais devagar: plus lentement. Plus doucement também serve.",
      "a": "a19",
      "id": "p1-repeter/3.3"
     },
@@ -300,7 +301,7 @@
      "r": [
       "vous pouvez répéter"
      ],
-     "ex": "Vous pouvez répéter ? Os três é soam como ê.",
+     "ex": "Vous pouvez répéter ? Os dois é e o er final soam como ê.",
      "a": "a22",
      "id": "p1-repeter/3.6"
     }
@@ -344,18 +345,22 @@
      "m": "Pardon, je n'ai pas compris. Vous pouvez répéter plus lentement, s'il vous plaît ?",
      "crit": [
       {
-       "n": "Pediu para repetir ou falar devagar",
+       "n": "Pediu para repetir, falar devagar ou ajudar",
        "re": [
         "repeter",
-        "lentement"
+        "lentement",
+        "doucement",
+        "moins vite",
+        "aider"
        ]
       },
       {
        "n": "Foi educado",
        "re": [
         "pardon",
-        "excusez",
-        "s'il vous plait"
+        "excuse",
+        "desole",
+        "s'il (vous|te) plait"
        ]
       }
      ],

@@ -273,7 +273,7 @@
       "Tu es libre jeudi ?"
      ],
      "c": 0,
-     "ex": "Mardi tem duas sílabas.",
+     "ex": "Só o começo muda: mardi tem a, mercredi tem é, samedi começa com s, e jeudi, com j.",
      "a": "a20",
      "id": "p2-jours/3.4"
     },
@@ -349,13 +349,15 @@
       {
        "n": "Disse um dia livre",
        "re": [
-        "libre"
+        "libre",
+        "je peux",
+        "disponible"
        ]
       },
       {
        "n": "Citou dois dias",
        "re": [
-        "(di|dimanche).*(di\\b|dimanche)"
+        "(di|dimanche|week-?end|demain).*(di\\b|dimanche|week-?end|demain)"
        ]
       }
      ],

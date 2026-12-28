@@ -60,8 +60,8 @@ D2: Inès: Dans ma famille, tout le monde parle français. = Na minha família, 
 Q2: Quem já fala um pouco de português? = Emma / Luc / Inès / Ninguém = Emma diz: un peu portugais.
 Q2: Onde Luc mora? = Na Espanha / No Canadá / Na Alemanha / Na Bélgica = J'habite à Madrid.
 Q2: De onde vem Inès? = Do Senegal / Da Bélgica / Da França / Do Canadá = Je viens du Sénégal. Na Bélgica ela trabalha.
-P: Apresente-se à turma: sua nacionalidade, de que cidade você vem, onde mora e que línguas fala. = Bonjour, je m'appelle Léo. Je suis brésilien, je viens de Belo Horizonte. J'habite au Brésil. Je parle portugais et un peu français. = Disse de onde vem:je viens d|je suis bresilien ; Disse onde mora:j'habite (a|en|au|aux)\b ; Disse uma língua:parle.*(portugais|francais|anglais|espagnol) = Je viens de… J'habite à… Je parle…
-P: Apresente um amigo ou uma amiga de outro país: de onde vem e onde mora agora. = Mon ami Karim est marocain. Il vient du Maroc, mais il habite en France. = Disse de onde a pessoa vem:vient d ; Disse onde mora:habite (a|en|au|aux)\b = Il vient du…, mais il habite en…
+P: Apresente-se à turma: sua nacionalidade, de que cidade você vem, onde mora e que línguas fala. = Bonjour, je m'appelle Léo. Je suis brésilien, je viens de Belo Horizonte. J'habite au Brésil. Je parle portugais et un peu français. = Disse de onde vem:je viens d|je suis bresilien ; Disse onde mora:\b(habite|vis)\b.*\b(a|en|au|aux)\b ; Disse uma língua:parle.*(portugais|francais|anglais|espagnol) = Je viens de… J'habite à… Je parle…
+P: Apresente um amigo ou uma amiga de outro país: de onde vem e onde mora agora. = Mon ami Karim est marocain. Il vient du Maroc, mais il habite en France. = Disse de onde a pessoa vem:vient d ; Disse onde mora:\b(habite|habitent|vit|vivent)\b.*\b(a|en|au|aux)\b = Il vient du…, mais il habite en…
 L: Tu viens d'où ? = De onde você é?
 L: Je viens du Brésil, mais j'habite en France. = Sou do Brasil, mas moro na França.
 L: Dans ma famille, tout le monde parle portugais. = Na minha família, todo mundo fala português.
@@ -126,8 +126,8 @@ D2: Directrice: Le secrétariat est ouvert en juillet, mais il est fermé en ao�
 Q2: Quando as aulas recomeçam? = 6 de janeiro / 10 de janeiro / 20 de dezembro / 13 de janeiro = Le lundi six janvier.
 Q2: Quando é o espetáculo? = 13 de junho / 3 de junho / 16 de junho / 13 de julho = Le vendredi treize juin.
 Q2: Em que mês a secretaria não abre? = Agosto / Julho / Abril / Junho = Il est fermé en août.
-P: Diga quando é seu aniversário, em que estação ele cai no Brasil e o que você faz nesse dia. = Mon anniversaire est le douze mai. Au Brésil, c'est en automne. Je dîne avec ma famille. = Deu a data:\ble .*(janvier|fevrier|mars|avril|mai|juin|juillet|aout|septembre|octobre|novembre|decembre) ; Disse a estação:printemps|\bete\b|automne|hiver ; Disse o que faz:\b(je|on) (ne )?(fais|fait|dine|mange|vais|va|fete|invite|sors|sort|reste|travaille) = Mon anniversaire est le… C'est en…
-P: Escreva um convite curto para uma festa: data completa, hora e lugar. = Salut ! Je fête mon anniversaire le samedi douze mai, à vingt heures, chez moi. Tu es libre ? = Deu a data:\ble .*(janvier|fevrier|mars|avril|mai|juin|juillet|aout|septembre|octobre|novembre|decembre) ; Deu a hora:heures?|\d+h|midi ; Disse o lugar:chez|a la|a l'|au\b|dans = Je fête… le samedi…, à… heures, chez moi.
+P: Diga quando é seu aniversário, em que estação ele cai no Brasil e o que você faz nesse dia. = Mon anniversaire est le douze mai. Au Brésil, c'est en automne. Je dîne avec ma famille. = Deu a data:\ble .*(janvier|fevrier|mars|avril|mai|juin|juillet|aout|septembre|octobre|novembre|decembre) ; Disse a estação:printemps|\bete\b|automne|hiver ; Disse o que faz:\b(je|on|nous) (ne |me |le )?(fais|fait|faisons|dine|mange|dejeune|vais|va|allons|fete|invite|sors|sort|reste|travaille|prends|bois|danse|regarde|joue|pars|vois|prepare|organise|passe|repose|dors)|\bj'(invite|organise|achete|appelle|aime) = Mon anniversaire est le… C'est en…
+P: Escreva um convite curto para uma festa: data completa, hora e lugar. = Salut ! Je fête mon anniversaire le samedi douze mai, à vingt heures, chez moi. Tu es libre ? = Deu a data:(\ble |\d ).*(janvier|fevrier|mars|avril|mai|juin|juillet|aout|septembre|octobre|novembre|decembre) ; Deu a hora:heures?|\d+h|midi ; Disse o lugar:chez|a la|a l'|au\b|dans = Je fête… le samedi…, à… heures, chez moi.
 L: C'est quand, ton anniversaire ? = Quando é seu aniversário?
 L: Je suis né le premier avril, au printemps. = Nasci no dia primeiro de abril, na primavera.
 L: En août, tout le monde est en vacances. = Em agosto, todo mundo está de férias.
@@ -147,7 +147,7 @@ Q: O que Claire quer da farmácia? = Pasta de dente / Um remédio / Uma escova d
 Q: Por que ele não vai ao açougueiro? = Está fechado às segundas / Fica longe / É caro demais / Claire não come carne = Le boucher est fermé le lundi.
 Q: O que Claire tem no correio? = Um pacote / Uma carta / Selos / Um documento = J'ai aussi un paquet à la poste.
 G: À para lugares, chez para pessoas
-T: Com lugar, use à: à la pharmacie, à l'hôpital, au supermarché. Na rua a gente diz vou na farmácia, mas em francês esse em não existe com aller: é sempre à.
+T: Com lugar, use à: à la pharmacie, à l'hôpital, au supermarché. Na rua a gente diz vou na farmácia, mas com aller e uma loja ou serviço o francês usa à, nunca dans nem en.
 T: Com pessoa ou profissional, use chez: chez Paul, chez le boucher. Por isso existem dois jeitos de comprar carne: à la boucherie (a loja) e chez le boucher (a pessoa).
 T: Para dizer com que objetivo, ponha pour + infinitivo: je vais à la poste pour envoyer un paquet.
 R: aller|je:vais|tu:vas|il, elle, on:va|nous:allons|vous:allez|ils, elles:vont
@@ -192,8 +192,8 @@ D2: Nadia: Merci mille fois ! = Mil vezes obrigada!
 Q2: Aonde Luc deve ir primeiro para não achar a porta fechada? = Ao correio / À loja de roupas / À livraria / Ao dentista = La poste ferme à cinq heures, antes da loja, que fecha às seis.
 Q2: Para quem é o livro? = Para a mãe de Nadia / Para Nadia / Para Luc / Para o dentista = Le livre de ma mère.
 Q2: Onde os dois se encontram às oito? = Na casa de Nadia / Na casa de Luc / No dentista / Na livraria = On se retrouve chez moi.
-P: Conte aonde você vai hoje: dois lugares, com o motivo de um deles. = Ce matin, je vais à la poste pour envoyer une lettre. Après, je vais chez le coiffeur. = Disse que vai:je vais ; Disse dois lugares:(a la|a l'|au|aux|chez)\b.*\b(a la|a l'|au|aux|chez)\b ; Disse para quê:\bpour \w+ = Je vais à la… pour… Après, je vais…
-P: Peça a alguém de casa que passe numa loja e diga o que trazer. = Tu peux aller à la boulangerie, s'il te plaît ? Prends deux baguettes et un gâteau. = Fez o pedido:tu peux|vous pouvez|\bva\b|\ballez\b ; Disse o lugar:(a la|a l'|au|chez)\b ; Disse o que trazer:prends|prenez|achete|je voudrais|il faut|rapporte = Tu peux aller… ? Prends…
+P: Conte aonde você vai hoje: dois lugares, com o motivo de um deles. = Ce matin, je vais à la poste pour envoyer une lettre. Après, je vais chez le coiffeur. = Disse que vai:je vais|on va|nous allons|je passe ; Disse dois lugares:(a la|a l'|au|aux|chez)\b.*\b(a la|a l'|au|aux|chez)\b ; Disse para quê:\bpour \w+|parce qu|\b(acheter|chercher|envoyer|prendre|voir)\b = Je vais à la… pour… Après, je vais…
+P: Peça a alguém de casa que passe numa loja e diga o que trazer. = Tu peux aller à la boulangerie, s'il te plaît ? Prends deux baguettes et un gâteau. = Fez o pedido:tu peux|vous pouvez|peux-tu|pouvez-vous|tu pourrais|passe|\bva\b|\ballez\b ; Disse o lugar:(a la|a l'|au|chez)\b ; Disse o que trazer:prends|prenez|achete|je voudrais|il faut|rapporte|apporte|ramene|on a besoin|pour \w+ = Tu peux aller… ? Prends…
 L: Je vais chez le boucher, puis à la poste. = Vou ao açougueiro e depois ao correio.
 L: Attends, je reviens dans dix minutes ! = Espere, volto em dez minutos!
 L: Tu peux aller à la pharmacie, s'il te plaît ? = Pode ir à farmácia, por favor?
@@ -260,7 +260,7 @@ D2: Inès: Non, le matin, je bois une tisane et je dors ! = Não, de manhã tomo
 Q2: Quando Inès toma o café da manhã? = Às seis da tarde / Às seis da manhã / À meia-noite / Ao meio-dia = À six heures du soir.
 Q2: O que ela não come à meia-noite? = Carne / Arroz / Legumes / Sopa = Mais sans viande.
 Q2: O que ela faz de manhã? = Toma um chá e dorme / Janta com a família / Toma um café grande / Almoça e trabalha = Je bois une tisane et je dors.
-P: Conte o que você come e bebe em duas refeições do dia. = Au petit-déjeuner, je mange du pain avec du beurre et je bois un café sans sucre. Le soir, je mange de la soupe. = Disse a refeição:dejeuner|diner|gouter|midi|matin|soir ; Disse o que come:je mange|je prends ; Disse o que bebe:je bois = Au petit-déjeuner, je mange du… et je bois…
+P: Conte o que você come e bebe em duas refeições do dia. = Au petit-déjeuner, je mange du pain avec du beurre et je bois un café sans sucre. Le soir, je mange de la soupe. = Disse a refeição:dejeuner|diner|gouter|midi|matin|soir ; Disse o que come:je mange|je prends|on mange|nous mangeons ; Disse o que bebe:\bbois\b|\bboit\b|buvons|prends.*(cafe|\bthe\b|jus|eau|lait) = Au petit-déjeuner, je mange du… et je bois…
 P: Um amigo vem jantar. Proponha um prato, diga com ou sem quê, e pergunte o que ele quer beber. = On mange des pâtes avec des champignons, mais sans oignons ? Et qu'est-ce que tu veux boire ? = Propôs um prato:on mange|on fait|je fais|je prepare|tu veux ; Disse com ou sem quê:\b(avec|sans)\b ; Perguntou da bebida:boire|\bbois\b|\bboit\b|buvez = On mange… avec… sans… ?
 L: On mange quoi ce soir ? = O que a gente vai comer hoje?
 L: Des pâtes avec de la sauce, mais sans oignons. = Macarrão com molho, mas sem cebola.
@@ -392,7 +392,7 @@ Q2: O que Emma acabou de fazer? = Comprar os ingressos / Vender os ingressos / C
 Q2: A que horas é a consulta? = Às 10h / Às 11h / Às 7h / Às 12h = À dix heures, pas à onze heures.
 Q2: O que a mãe de Thomas quer? = Que ele passe na casa dela / Que ele compre um bolo / Que ele ligue para o médico / Que ele chegue depois das sete = Passe à la maison avant sept heures.
 P: Deixe um recado de voz para um amigo: diga quem é, o que acabou de acontecer e peça que ligue de volta. = Salut Paul, c'est Léo. Je viens d'arriver à la gare et je n'ai plus de batterie. Rappelle-moi sur ce numéro, s'il te plaît. = Disse quem é:c'est|\bici\b|je m'appelle|je suis ; Contou o que acabou de acontecer:(viens|vient|venons|viennent) d ; Pediu para ligar:rappel|appelle = C'est… Je viens de… Rappelle-moi…
-P: Você atende o telefone, mas a pessoa procurada não está. Explique e ofereça anotar um recado. = Bonjour ! Je suis désolé, elle vient de sortir. Vous voulez laisser un message ? = Explicou a ausência:vient de|n'est pas|en reunion|occupee? ; Ofereceu o recado:message|\bmot\b|rappeler = Je suis désolé, elle vient de… Vous voulez… ?
+P: Você atende o telefone, mas a pessoa procurada não está. Explique e ofereça anotar um recado. = Bonjour ! Je suis désolé, elle vient de sortir. Vous voulez laisser un message ? = Explicou a ausência:vient de|n'est pas|n'est plus|en reunion|occupee?|absente?|sortie?|partie?|pas la ; Ofereceu o recado:message|\bmot\b|rappel|noter = Je suis désolé, elle vient de… Vous voulez… ?
 L: Je voudrais parler à Nadia, s'il vous plaît. = Eu queria falar com a Nadia, por favor.
 L: Elle vient de sortir. Vous voulez laisser un message ? = Ela acabou de sair. Quer deixar um recado?
 L: Je suis occupé, je te rappelle tout de suite. = Estou ocupado, já te ligo de volta.

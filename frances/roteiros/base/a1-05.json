@@ -24,7 +24,7 @@
     {
      "t": "txt",
      "q": "Je mange ___ pain.",
-     "d": "uma palavra",
+     "d": "quantidade indefinida, uma palavra",
      "r": [
       "du"
      ],
@@ -502,9 +502,12 @@
      "m": "Hier, j'ai travaillé et je suis allé au cinéma.",
      "crit": [
       {
-       "n": "Usou o passado com avoir",
+       "n": "Usou o passado com avoir ou être",
        "re": [
-        "j'ai \\w+"
+        "j'ai \\w+",
+        "je n'ai pas \\w+",
+        "je suis \\w+e\\b",
+        "on (a|est) \\w+"
        ]
       },
       {

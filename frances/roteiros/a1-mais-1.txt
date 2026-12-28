@@ -63,11 +63,11 @@ V: en un seul mot = tudo junto, numa palavra só = ã nã sél mô = Beaulieu s'
 V: ça se prononce comment ? = como se pronuncia? = sa se prononss comã = Votre nom, ça se prononce comment ? = Boa pergunta quando a escrita engana.
 M: Lyon commence par une ___. = majuscule / minuscule / arobase / cédille = Nome de cidade leva maiúscula, como em português.
 M: Anne-Marie s'écrit avec un ___. = tiret / point / accent / mot = O traço que une os dois nomes é le tiret.
-X: Votre [adresse] mail, s'il vous plaît ? = endereço = Compare com o português: adresse tem um d só e ss no fim.
+X: Votre [adresse] mail, s'il vous plaît ? = endereço = Cuidado com o inglês address: adresse tem um d só e termina em sse.
 X: Zoé s'écrit avec un [accent] sur le e. = acento = Com esse sinal, o e soa ê: é o accent aigu.
 X: Merci est un [mot] français. = palavra = Le mot, com t mudo.
 S: Ça s'écrit avec un C. / Ça s'écrit avec un S. / Ça s'écrit avec un G. = C se diz cê, S se diz éss e G se diz jê.
-O: Meu nome se escreve com dois S. = mon nom s'écrit avec deux S = Avec deux anuncia a letra dobrada.
+O: Meu sobrenome se escreve com dois S. = mon nom s'écrit avec deux S = Avec deux anuncia a letra dobrada.
 I2: Na secretaria de um curso, Sophie anota os dados de um aluno.
 D2: Sophie: Votre nom, ça finit par un D ou par un T ? = Seu sobrenome termina com D ou com T?
 D2: Hugo: Par un T : Dupont. Et mon prénom, c'est Hugo, avec un H. = Com T: Dupont. E meu nome é Hugo, com H.
@@ -126,7 +126,7 @@ M: Voici Claire. C'est une ___ de Paul. = amie / ami / amis / amies = Claire é 
 M: Bonsoir, madame. Vous ___ où ? = habitez / habites / habite / habiter = Com vous, a terminação é -ez.
 X: Je ne travaille pas cette semaine. Je suis en [vacances]. = férias = Em francês, férias também é plural: les vacances.
 X: Salut ! Tu [parles] français ? = parler = É o verbo falar. Com tu, a terminação é -es.
-X: [Voici|Voilà] Nadia, une collègue. = uma palavra que apresenta alguém = Voici apresenta: esta é a Nadia.
+X: [Voici|Voilà|C'est] Nadia, une collègue. = uma palavra que apresenta alguém = Voici apresenta: esta é a Nadia.
 S: Tu habites où ? / Tu travailles où ? / Vous habitez où ? = Habites começa por som de vogal: tu abit.
 O: Eu trabalho com um amigo de Léa. = je travaille avec un ami de Léa = Avec é com, e de liga o amigo a Léa.
 I2: Na mesma festa, Paul apresenta alguém a Inès.
@@ -258,7 +258,7 @@ V: pile = em ponto = pil = À huit heures pile ! = Vem depois da hora. É inform
 V: changer d'avis = mudar de ideia = xanjê daví = Paul change d'avis tous les jours. = Avis é opinião. O s não soa.
 M: Le cours est à midi. J'arrive à midi moins le quart : je suis en ___. = avance / retard / heure / quart = Chegar antes é être en avance.
 M: Le cours de lundi est ___ à mardi. = repoussé / avancé / confirmé / commencé = De segunda para terça, o curso foi adiado: repoussé.
-X: Je ne peux pas venir, j'ai un [empêchement|contretemps]. = imprevisto = Empêchement vem de empêcher, impedir.
+X: Je ne peux pas venir, j'ai un [empêchement|imprévu|contretemps]. = imprevisto = Empêchement vem de empêcher, impedir. Un imprévu também serve.
 X: Le bus part à quatre heures [et] quart. = 16h15 = Et quart soma quinze minutos.
 X: Je [confirme] le rendez-vous de vendredi. = confirmer = Com je, a terminação é -e.
 S: On se retrouve à cinq heures et quart. / On se retrouve à cinq heures moins le quart. / On se retrouve à cinq heures et demie. = Sem moins, o quarto de hora se soma.

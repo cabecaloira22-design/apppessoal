@@ -77,7 +77,7 @@ M: Je vais à Lyon ___ train. = en / à / dans / sur = Transporte fechado, sem a
 X: Vous [prenez] le métro ou le bus ? = prendre = Prendre com vous: prenez, com um n só.
 X: Le train ne part pas : il est en [panne]. = quebrado, com defeito = En panne, em bloco.
 X: Vite, je vais [rater|manquer|louper] mon train ! = perder = Perder transporte é rater ou manquer, nunca perdre.
-S: Il faut changer ici. / Il faut chercher ici. / Il va changer ici. = Faut soa fô, e changer começa com som nasal.
+S: Il faut changer ici. / Il faut chercher ici. / Il va changer ici. = Il faut soa il fô, e il va, il vá. Em changer, o an é nasal. Em chercher, soa o r.
 O: É preciso validar a passagem? = il faut valider le billet = Na fala, a pergunta só sobe a voz.
 O: Onde fica a saída do metrô? = où est la sortie du métro = De + le vira du.
 C: le trajet est direct = O t de trajet não soa, mas o de direct soa.
@@ -135,7 +135,7 @@ V: sonner = tocar a campainha = sonê = Sonnez à la porte. = O telefone também
 V: la porte = a porta = la port = La porte est fermée le soir. = Também é o portão de embarque.
 V: au bout de = no fim de = ô bu de = L'hôtel est au bout de la rue. = Com le: au bout du couloir.
 V: le chauffeur = o motorista = le xofér = Le chauffeur du bus est sympa. = De táxi, ônibus ou caminhão.
-M: Le bus arrive ___ gare à huit heures. = à la / au / en / dans = Gare é feminino: à la gare.
+M: Le bus arrive ___ gare à huit heures. = à la / au / à / dans = Gare é feminino: à la gare.
 M: L'accueil est au bout ___ couloir. = du / de la / de / au = Couloir é masculino: au bout du couloir.
 M: Pardon, je me trompe ___ chambre. = de / la / à la / en = Se tromper de + coisa, sem artigo.
 M: C'est mon arrêt. Je ___ du bus. = descends / descend / descendre / descendez = Descendre com je: descends.

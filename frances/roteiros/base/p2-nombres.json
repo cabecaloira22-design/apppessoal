@@ -289,7 +289,7 @@
       "Il a onze ans."
      ],
      "c": 1,
-     "ex": "Douze termina em z.",
+     "ex": "Todos ligam com ans com som de z. Ouça a vogal: douze tem som de u, como em português.",
      "a": "a25",
      "id": "p2-nombres/3.2"
     },
@@ -400,13 +400,13 @@
       {
        "n": "Usou avoir com a pessoa",
        "re": [
-        "\\ba\\b.*\\bans\\b"
+        "\\ba\\b.*\\bans?\\b"
        ]
       },
       {
        "n": "Disse ans",
        "re": [
-        "\\bans\\b"
+        "\\bans?\\b"
        ]
       }
      ],

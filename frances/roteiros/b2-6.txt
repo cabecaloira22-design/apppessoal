@@ -36,11 +36,11 @@ V: laisser de marbre = deixar indiferente = = Ce drame m'a laissé de marbre. = 
 M: Elle travaille dans ___ : aujourd'hui, c'est une bibliothèque, mais on y fabriquait du pain. = une ancienne boulangerie / une boulangerie ancienne / une boulangerie propre / une propre boulangerie = Avant le nom, ancien signifie ex-.
 M: Je l'ai vu de ___, personne ne me l'a raconté. = mes propres yeux / mes yeux propres / mes seuls yeux propres / yeux propres = Avant le nom, propre insiste sur la possession.
 M: ___ ! Il a perdu son chien et sa clé le même jour. = Le pauvre homme / L'homme pauvre / Un homme pauvre / Homme pauvre = On le plaint : pauvre se place avant.
-M: Ce film ne m'a rien fait, il m'a laissé de ___. = marbre / pierre / glace / bois = L'expression fixée avec laisser est de marbre.
+M: Ce film ne m'a rien fait, il m'a laissé de ___. = marbre / pierre / métal / sable = Laisser de marbre : ne provoquer aucune émotion. On dit aussi laisser de glace.
 M: Il fait dix minutes de film, mais tout le monde ne parle que de lui : il ___ l'écran. = crève / casse / coupe / tombe = Crever l'écran : s'imposer par sa présence.
 X: Le film est encore à l'[affiche] : on peut y aller ce soir. = un mot = Être à l'affiche : être projeté en ce moment.
 X: Cette explication est tirée par les [cheveux]. = un mot = L'image évoque quelque chose de forcé.
-X: Elle préfère [de] longs silences aux grands discours. = un mot = Des devient de avant un adjectif pluriel placé devant le nom.
+X: Dans ce film, il y a [de] longs silences. = un mot de deux lettres = Des devient de avant un adjectif pluriel placé devant le nom.
 X: Dans la salle vide, j'étais la [seule] spectatrice. = seul, à la forme qui convient = Avant le nom : unique.
 X: La réalisatrice a [tourné] son film en vingt jours. = tourner = On tourne un film.
 O: Ele é um grande ator, mas não um ator grande. = c'est un grand acteur mais pas un acteur grand = Avant : le talent. Après : la taille.
@@ -103,7 +103,7 @@ V: une esquisse = um esboço = = On conserve trois esquisses du portrait. = Au f
 V: évoquer = lembrar, mencionar = = Ces tons évoquent l'automne. = Une image évoque une idée. Une personne évoque un sujet.
 M: Regarde les nuages : on les voit ___ vers nous. = avancer / avancent / avançant qui / avancés = Verbe de perception + infinitif.
 M: ___ une photographie, et pourtant c'est de l'huile. = On dirait / On dit / On disait / On a dit = On dirait + nom : cela ressemble à.
-M: Le brouillard est épais : on ___ à peine le clocher. = devine / imagine / raconte / ignore = Deviner, c'est distinguer vaguement.
+M: Le brouillard est épais : on ___ à peine le clocher. = devine / invente / raconte / ignore = Deviner, c'est distinguer vaguement.
 M: J'entends les voisins rire. Je ___. = les entends rire / entends les rire / leur entends rire / entends rire-les = Le pronom se place devant le verbe de perception.
 M: Il a peint la ville ___ elle était avant la guerre. = telle qu' / tel qu' / tels qu' / telle = Tel s'accorde avec ville, au féminin.
 X: On a vu un homme [apparaître|apparaitre] sous la peinture. = apparaître = Voir + nom + infinitif.
@@ -168,7 +168,7 @@ V: la quatrième de couverture = a contracapa = = Lis d'abord la quatrième de c
 V: un personnage = um personagem = = Le personnage principal s'appelle Mathilde. = Toujours masculin, même pour une femme.
 V: à voix basse = em voz baixa = = Ils parlaient à voix basse. = Le contraire : à voix haute. Attention, la préposition est à.
 M: Il ___ à la fenêtre depuis une heure quand la porte s'ouvrit. = attendait / attendit / a attendu / attend = Action en cours, interrompue : imparfait.
-M: Soudain, un cri ___ le silence. = brisa / brisait / brise / brisera = Événement soudain dans un récit au passé : passé simple. Le verbe s'ouvrit ou brisa fait avancer l'action.
+M: Tout dormait. Soudain, un cri ___ le silence, et l'homme se leva. = brisa / brisait / brise / brisera = Événement soudain dans un récit au passé : passé simple, comme se leva.
 M: « Ils vinrent trop tard » signifie qu'ils ___ trop tard. = sont venus / ont vu / ont vaincu / ont vécu = Vinrent est le passé simple de venir.
 M: « Il fut médecin » : le verbe est ___. = être / faire / fuir / falloir = Il fut : être. Il fit : faire.
 M: Ce roman nous tient en ___ du début à la fin. = haleine / souffle / respiration / air = L'expression est figée : tenir en haleine.
@@ -201,7 +201,7 @@ L: Quelqu'un tira le rideau, et la lumière s'éteignit. = Alguém fechou a cort
 @B2-6-4|Rire de tout ?|Humor e limites: trop… pour que, assez… pour que|debater os limites do humor sem caricaturar o outro lado
 I: Dans une émission culturelle, une humoriste, Chloé, rencontre Paul, un spectateur qui avait quitté la salle en plein spectacle.
 D: Journaliste: Chloé, vous êtes humoriste. Paul, vous êtes parti au bout de vingt minutes, puis vous lui avez écrit. Que s'est-il passé ? = Chloé, você é humorista. Paul, o senhor foi embora depois de vinte minutos e depois escreveu para ela. O que aconteceu?
-D: Paul: Elle jouait un sketch sur un enterrement. J'avais perdu ma femme au printemps. La salle riait aux éclats, et moi, j'étouffais. = Ela fazia um esquete sobre um enterro. Eu tinha perdido minha mulher na primavera. A plateia ria às gargalhadas, e eu, sufocava.
+D: Paul: Elle jouait un sketch sur un enterrement. J'avais perdu ma femme au printemps. La salle riait aux éclats, et moi, j'étouffais. = Ela fazia um esquete sobre um enterro. Eu tinha perdido minha mulher na primavera. A plateia ria às gargalhadas, e eu sufocava.
 D: Chloé: Sa lettre m'a secouée. Il ne me demandait pas de couper la scène, il me demandait si j'avais déjà enterré quelqu'un. = A carta dele mexeu comigo. Ele não pedia que eu cortasse a cena, perguntava se eu já tinha enterrado alguém.
 D: Journaliste: Et que lui avez-vous répondu ? = E o que você respondeu?
 D: Chloé: Mon père. Ce sketch, je l'ai écrit la semaine de ses obsèques, pour ne pas m'écrouler. Mais je ne le disais nulle part, et le public ne pouvait pas le deviner. = Meu pai. Escrevi esse esquete na semana do funeral dele, para não desmoronar. Mas eu não dizia isso em lugar nenhum, e o público não podia adivinhar.
@@ -242,7 +242,7 @@ M: Ne te fâche pas, c'était du second ___. = degré / sens / rang / niveau = L
 M: La situation est absurde, il vaut mieux ___ rire. = en / y / le / lui = Rire de quelque chose donne en rire.
 X: C'est trop beau pour que ce [soit] vrai. = être = Pour que + subjonctif.
 X: Le texte est assez simple pour qu'un enfant le [comprenne]. = comprendre = Pour que + subjonctif : comprenne.
-X: Il est [trop] tard pour l'appeler : elle dort depuis longtemps. = un mot = La limite est dépassée.
+X: Il est [trop] tard pour l'appeler : elle dort depuis longtemps. = un mot : plus qu'il ne faut = La limite est dépassée.
 X: Sa blague est mal [passée], personne n'a ri. = passer = Avec être, accord avec blague.
 X: Là, tu dépasses les [bornes], arrête tout de suite ! = un mot = Dépasser les bornes : aller trop loin.
 O: É bom demais para ser verdade. = c'est trop beau pour être vrai = Le français dit beau et vrai, avec deux adjectifs.

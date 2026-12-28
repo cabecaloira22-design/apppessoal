@@ -17,7 +17,7 @@ Q: O que aconteceu de fato com a cafeteira? = Hugo a tirou da tomada / Uma peça
 Q: Pourquoi le samedi matin convient-il à Hugo ? = C'est son seul moment libre / L'atelier est moins cher ce jour-là / Léa peut l'accompagner / Il travaille tout près = Je n'ai que le samedi matin de libre.
 G: Só: ne… que, seulement, seul
 T: Ne… que quer dizer só, e não nega nada: je ne bois que du thé, só bebo chá. Por isso o artigo não muda para de, como mudaria depois de pas: je ne bois pas de thé.
-T: O que vem logo antes da palavra restringida, e a posição muda o sentido. Je n'achète des fruits que le samedi: só no sábado. Le samedi, je n'achète que des fruits: só frutas.
+T: A palavra que fica logo antes do termo restringido, e a posição muda o sentido. Je n'achète des fruits que le samedi: só no sábado. Le samedi, je n'achète que des fruits: só frutas.
 T: Seulement diz o mesmo sem mexer no verbo e é comum na fala. Para restringir o sujeito, use seul no começo: seule Léa a compris, ou il n'y a que Léa qui a compris.
 T: Au lieu de + infinitivo ou substantivo propõe a troca: au lieu de jeter, répare.
 R: Restringir|a quantidade:je n'ai que dix euros|o dia:je ne viens que le lundi|a ação:il ne fait que dormir|o sujeito:seule ma sœur est venue|sem ne:j'ai seulement dix euros
@@ -36,7 +36,7 @@ V: se décoller = descolar = = La semelle s'est décollée. = O avião que decol
 V: une prise = uma tomada = = La prise est derrière le canapé. = De prendre: pris, prise.
 M: Je suis végétarien, je ne mange ___ des légumes, des œufs et du fromage. = que / pas / plus / jamais = Restrição: ne… que, e o artigo des fica.
 M: ___ jeter ce pantalon, donne-le. = Au lieu de / Sans / Malgré / Au lieu = Troca de uma ação por outra: au lieu de.
-M: Il ne reste ___ une place dans le train. = qu' / pas / seulement / de = Só resta um lugar: il ne reste qu'une place.
+M: Il ne reste ___ une place dans le train. = qu' / seulement / de / qui = Só resta um lugar: il ne reste qu'une place.
 M: ___ Nadia connaît la réponse, les autres l'ignorent. = Seule / Seulement que / Seul / Que = Restringe o sujeito e concorda com Nadia.
 M: Je fais ___ mes chaussures chez le cordonnier du coin. = réparer / réparé / réparées / à réparer = Faire + infinitivo: mandar consertar.
 X: Désolé, je n'ai [que] cinq minutes. = só = Ne… que.
@@ -105,7 +105,7 @@ M: Ce serait bien que vous ___ à la réunion. = alliez / allez / irez / aillez 
 M: Je doute que ça ___ la peine d'attendre. = vaille / vaut / vaudra / valoir = Valoir la peine: que ça vaille.
 M: Il faudra que quelqu'un ___ bien nous aider. = veuille / veut / voudra / voulait = Vouloir bien: aceitar. Subjuntivo: veuille.
 X: Il faudrait que tout le monde [sache] la vérité. = savoir = Que tout le monde sache, no singular.
-X: Je ne crois pas qu'il [pleuve] demain. = pleuvoir = Que + il: pleuve.
+X: Le jardin est sec, il faudrait qu'il [pleuve] un peu. = pleuvoir = Il faudrait que + subjuntivo: qu'il pleuve.
 X: J'aimerais que les bus [soient] plus nombreux. = être = Que les bus soient.
 X: Il faudrait que la mairie [fasse] quelque chose. = faire = Que la mairie fasse.
 X: Tu peux partir, je m'[occupe] de tout. = s'occuper = Je m'occupe de.
@@ -137,7 +137,7 @@ D: Sophie: Depuis que le passage piéton a été supprimé, en janvier, il est d
 D: Sophie: Les voitures y roulent très vite. En mars, deux enfants ont failli être renversés. = Os carros passam muito rápido ali. Em março, duas crianças quase foram atropeladas.
 D: Sophie: Nous avons signalé ce problème à vos services à trois reprises, sans obtenir de réponse. = Comunicamos esse problema aos seus serviços três vezes, sem obter resposta.
 D: Sophie: C'est pourquoi nous demandons que le passage soit rétabli avant la rentrée et que la vitesse soit limitée à trente kilomètres à l'heure. = Por isso pedimos que a faixa seja refeita antes da volta às aulas e que a velocidade seja limitada a trinta quilômetros por hora.
-D: Sophie: Vous trouverez ci-joint une pétition signée par cent quarante riverains, que nous serions heureux de vous présenter. = Segue em anexo um abaixo-assinado com cento e quarenta moradores da rua, que teríamos prazer em lhe apresentar.
+D: Sophie: Vous trouverez ci-joint une pétition signée par cent quarante riverains, que nous serions heureux de vous présenter. = Segue em anexo um abaixo-assinado com as assinaturas de cento e quarenta moradores da rua, que teríamos prazer em lhe apresentar.
 D: Sophie: Dans l'attente de votre réponse, je vous prie d'agréer, Monsieur le Maire, l'expression de ma considération distinguée. = No aguardo de sua resposta, queira aceitar, Senhor Prefeito, a expressão da minha distinta consideração.
 Q: O que aconteceu em março? = Duas crianças quase foram atropeladas / Duas crianças ficaram feridas / A faixa foi retirada / A prefeitura recusou o pedido = Deux enfants ont failli être renversés. Faillir indica que não chegou a acontecer.
 Q: O que os moradores pedem? = Faixa de volta e velocidade menor / Um semáforo e uma lombada / O fim dos carros na rua / Um guarda em frente à escola = Que le passage soit rétabli… et que la vitesse soit limitée.
@@ -145,7 +145,7 @@ Q: Quelle phrase contient un reproche discret ? = Celle qui dit que personne n'a
 G: A carta que pede e convence
 T: A ordem ajuda o leitor: quem escreve, o problema, as provas, o pedido e o fecho. Um pedido claro cabe numa frase com c'est pourquoi: c'est pourquoi nous demandons que…
 T: Demander que pede subjuntivo, como em português: nous demandons que la rue soit fermée. Se o pedido é para a própria pessoa, demander à + infinitivo: je demande à être reçu.
-T: Faillir + infinitivo conta o que quase aconteceu: j'ai failli tomber, quase caí. Só se usa no passado, com avoir, e não leva preposição.
+T: Faillir + infinitivo conta o que quase aconteceu: j'ai failli tomber, quase caí. Usa-se quase só no passado, com avoir, e não leva preposição.
 R: Partes da carta|apresentar-se:je me permets de vous écrire au nom de|problema:depuis janvier, il est devenu dangereux de|provar:nous avons signalé ce problème à trois reprises|pedir:c'est pourquoi nous demandons que|anexar:vous trouverez ci-joint
 R: Quase|quase caí:j'ai failli tomber|quase perdeu o trem:elle a failli rater le train|quase desistimos:nous avons failli abandonner
 N: No fecho, repete-se o tratamento da abertura: se você começou com Monsieur le Maire, use-o de novo. Para uma mulher, Madame la Maire é hoje muito usado, ao lado de Madame le Maire.
@@ -162,7 +162,7 @@ V: la rentrée = a volta às aulas = = On se revoit à la rentrée. = Na França
 V: en ce qui concerne = no que diz respeito a = = En ce qui concerne le prix, on verra. = Seguido direto do nome, sem preposição.
 V: par écrit = por escrito = = Confirmez-le-moi par écrit. = Oralmente: à l'oral, de vive voix.
 M: Nous demandons que la rue ___ fermée le dimanche. = soit / est / sera / serait = Demander que pede subjuntivo.
-M: Ouf ! J'ai ___ tomber dans l'escalier. = failli / presque / failli de / manqué = Faillir + infinitivo, sem preposição. Presque pediria j'ai presque tombé, que não se diz.
+M: Ouf ! J'ai ___ tomber dans l'escalier. = failli / presque / failli de / quasi = Faillir + infinitivo, sem preposição. Presque acompanha o particípio: je suis presque tombé.
 M: Je me permets ___ vous contacter au sujet de mon dossier. = de / à / pour / que = Se permettre de + infinitivo.
 M: Vous trouverez ___ une copie de ma demande. = ci-joint / en joint / joindre / ci-jointes = Fórmula fixa, invariável antes do nome.
 M: En ce qui ___ la date, rien n'est décidé. = concerne / concernent / concerner / regarde à = En ce qui concerne: fórmula fixa no singular.
@@ -369,7 +369,7 @@ M: Il faut que nous ___ une décision ce soir. = prenions / prenons / prendrons 
 M: Voilà le collègue ___ je t'ai parlé hier. = dont / que / qui / lequel = Parler de: dont.
 M: Bien qu'il ___ malade, il est venu travailler. = soit / est / était / serait = Bien que pede subjuntivo.
 M: Tu as téléphoné à tes parents ? Oui, je ___ ai téléphoné hier. = leur / les / lui / y = Téléphoner à + pessoas: leur.
-M: Dès que j'___ fini, je t'appellerai. = aurai / ai / avais / aie = Ação futura anterior a outra: aurai fini.
+M: Dès que j'___ fini, je t'appellerai. = aurai / aurais / avais / aie = Ação futura anterior a outra: aurai fini.
 M: Elle m'a demandé ___ je faisais ce week-end. = ce que / qu'est-ce que / que / quoi = Pergunta indireta: ce que.
 X: Les photos que j'ai [prises] hier sont superbes. = prendre = O objeto photos vem antes de avoir: prises.
 X: Si tu m'avais prévenu, j'[aurais] pu t'aider. = avoir = Si + plus-que-parfait, condicional passado.

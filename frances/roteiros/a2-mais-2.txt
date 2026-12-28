@@ -85,7 +85,7 @@ V: faire la sieste = tirar um cochilo = = Le dimanche, je fais la sieste. = Com 
 V: se retrouver = encontrar-se, com hora marcada = = On se retrouve à midi ? = Por acaso, diga tomber sur quelqu'un.
 V: s'habiller = vestir-se = = Je m'habille en cinq minutes. = O h é mudo: je m'habille.
 V: le sourire = o sorriso = = Elle a un beau sourire. = Masculino. O verbo sorrir também é sourire.
-M: Nous ___ retrouvons devant la gare. = nous / se / vous / on = O pronome acompanha o sujeito: nous nous retrouvons.
+M: Nous ___ retrouvons devant la gare. = nous / se / leur / on = O pronome acompanha o sujeito: nous nous retrouvons.
 M: ___-toi, le bus arrive ! = Dépêche / Dépêches / Dépêcher / Dépêchez = Imperativo com tu de verbo em -er: sem s.
 M: Vous ___ à quelle heure ? = vous réveillez / se réveillez / vous réveiller / êtes réveiller = Com vous, o pronome é vous: vous vous réveillez.
 X: Je ne [me] sens pas bien. = uma palavra = Se sentir com je: je me sens.

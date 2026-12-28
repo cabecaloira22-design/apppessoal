@@ -29,7 +29,7 @@
       "de la",
       "du",
       "de",
-      "la"
+      "des"
      ],
      "c": 2,
      "ex": "Depois da negação, du, de la e des viram de. A quantidade é zero.",
@@ -303,7 +303,7 @@
      "q": "Je n'ai pas ___ voiture.",
      "op": [
       "une",
-      "la",
+      "du",
       "de",
       "des"
      ],
@@ -452,7 +452,7 @@
       "Nous parlons français ?"
      ],
      "c": 0,
-     "ex": "Parlez termina em som de ê.",
+     "ex": "Parlez termina em som de ê. Em parliez, há um som de i antes do ê.",
      "a": "e13",
      "id": "piloto/3.12"
     }
@@ -523,8 +523,8 @@
       {
        "n": "Disse o que faz",
        "re": [
-        "\\bje \\w+e\\b",
-        "j'\\w+"
+        "\\bje (?!ne\\b|n')\\w+",
+        "j'(?!ai pas)\\w+"
        ]
       },
       {
