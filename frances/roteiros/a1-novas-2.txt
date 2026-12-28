@@ -1,0 +1,400 @@
+@A1-7-1|Qu'est-ce que tu fais dans la vie ?|Profissões e onde se trabalha: dans, chez, comme|dizer o que você faz da vida e perguntar o trabalho dos outros
+I: Élise e Marc não se conhecem e estão na mesma mesa numa festa de casamento.
+D: Élise: Et vous, qu'est-ce que vous faites dans la vie ? = E você, o que faz da vida?
+D: Marc: Je travaille dans un hôpital, à Nantes. = Trabalho num hospital, em Nantes.
+D: Élise: Ah, vous êtes médecin ? = Ah, você é médico?
+D: Marc: Non, je suis cuisinier. Je prépare six cents repas par jour ! = Não, sou cozinheiro. Preparo seiscentas refeições por dia!
+D: Élise: Six cents ? C'est énorme ! Et vous aimez votre métier ? = Seiscentas? É muita coisa! E você gosta da sua profissão?
+D: Marc: Oui, mais je commence à cinq heures du matin. Et vous ? = Gosto, mas começo às cinco da manhã. E você?
+D: Élise: Moi, je suis avocate, mais le samedi, je suis chanteuse. = Eu sou advogada, mas aos sábados sou cantora.
+D: Marc: Alors, la musique de ce soir, c'est vous ? = Então a música de hoje é com você?
+D: Élise: Oui, et je chante dans dix minutes ! = É, e eu canto daqui a dez minutos!
+Q: Qual é a profissão de Marc? = Cozinheiro / Médico / Enfermeiro / Garçom = Non, je suis cuisinier. O hospital é o lugar onde ele cozinha.
+Q: Quantas refeições ele prepara por dia? = 600 / 60 / 610 / 700 = Six cents repas par jour.
+Q: O que pesa no trabalho de Marc? = O horário em que começa / O salário / O chefe / A distância = Oui, mais je commence à cinq heures du matin.
+Q: O que Élise vai fazer daqui a pouco? = Cantar na festa / Ir para casa / Atender um cliente / Preparar o jantar = Je chante dans dix minutes.
+G: Dizer a profissão
+T: Depois de être, a profissão vem sem artigo, como em português: je suis cuisinier. Com adjetivo, use c'est un: c'est un bon cuisinier.
+T: O feminino segue famílias: cuisinier vira cuisinière, vendeur vira vendeuse, acteur vira actrice, musicien vira musicienne. Dentiste e journaliste não mudam.
+T: Três palavras resolvem o resto da frase. Dans indica o lugar ou o setor: dans une usine. Chez indica a pessoa ou a empresa: chez un architecte. Comme indica a função, sem artigo: comme serveur.
+R: Masculino e feminino|cozinheiro, cozinheira:cuisinier, cuisinière|vendedor, vendedora:vendeur, vendeuse|ator, atriz:acteur, actrice|advogado, advogada:avocat, avocate|músico, música:musicien, musicienne
+R: Onde e como|lugar:je travaille dans un restaurant|setor:je travaille dans la santé|pessoa ou empresa:je travaille chez un architecte|função:je travaille comme serveur
+N: A pergunta natural é qu'est-ce que vous faites dans la vie ? Já quelle est votre profession ? soa a formulário. Perguntar quanto a pessoa ganha é indiscreto na França, mesmo entre conhecidos.
+V: le métier = a profissão, o ofício = le metiê = J'aime mon métier. = Travail é o trabalho em geral.
+V: le cuisinier = o cozinheiro = le cuiziniê = Le cuisinier prépare le poisson. = Chef é só quem comanda a cozinha.
+V: l'avocat = o advogado = lavocá = Mon avocat travaille à Lille. = É também a palavra para abacate.
+V: l'infirmier = o enfermeiro = lãfirmiê = Mon frère est infirmier. = No feminino, infirmière, o r soa.
+V: l'ingénieur = o engenheiro = lãjeniér = Elle est ingénieure à Toulouse. = No feminino, hoje se escreve ingénieure, com o mesmo som.
+V: le vendeur = o vendedor = le vãdér = Le vendeur est très gentil. = No feminino, la vendeuse.
+V: l'entreprise = a empresa = lãtreprizz = C'est une petite entreprise. = Feminino. Na conversa, também la boîte.
+V: l'usine = a fábrica = lüzin = Mon oncle travaille dans une usine. = Falso amigo: usina de energia é une centrale.
+V: le repas = a refeição = le repá = Le repas est prêt. = Descanso é le repos, com som de ô.
+V: le salaire = o salário = le salér = Le salaire n'est pas mal. = Salário bruto é le salaire brut, e líquido, net.
+V: à mi-temps = em meio período = a mi tã = Je travaille à mi-temps. = Em período integral: à plein temps.
+V: être au chômage = estar desempregado = étr ô xomaj = Il est au chômage depuis mars. = Le chômage é o desemprego.
+M: Ma mère est ___ dans une école. = infirmière / infirmier / une infirmier / infirmières = Feminino singular, sem artigo depois de être.
+M: Le week-end, Paul travaille ___ serveur. = comme / chez / dans / à = Função: comme, sem artigo.
+M: Elle travaille ___ un architecte. = chez / dans / en / sur = Com pessoa ou profissional, chez.
+M: Nadia chante très bien, c'est une grande ___. = chanteuse / chanteur / chantrice / chanteurs = Chanteur vira chanteuse, como vendeur e vendeuse.
+M: Je travaille ___ un hôpital. = dans / chez / comme / sur = Lugar: dans.
+X: Elle est [vendeuse] dans un magasin de vêtements. = vendeur, no feminino = Vendeur vira vendeuse.
+X: En été, mon frère travaille [comme] guide. = uma palavra, função = Comme + função, sem artigo.
+X: Tu travailles [dans] un bureau ? = uma palavra, lugar = Lugar: dans un bureau.
+X: Léa est [actrice] au théâtre. = acteur, no feminino = Acteur vira actrice.
+X: Qu'est-ce que vous [faites] dans la vie ? = faire = Faire com vous é irregular: vous faites.
+S: Elle est infirmière. / Il est infirmier. / Elle est cuisinière. = No feminino, o r final soa: infirmière.
+S: Je travaille comme dentiste. / Je travaille chez un dentiste. / Je travaille avec un dentiste. = Comme dentiste diz a profissão, sem artigo.
+O: Minha irmã trabalha numa fábrica. = ma sœur travaille dans une usine = Lugar: dans.
+O: O que você faz da vida? = qu'est-ce que tu fais dans la vie ? = Em francês, é dans la vie, na vida.
+O: Ele trabalha como garçom no fim de semana. = il travaille comme serveur le week-end = Comme + função, sem artigo.
+C: elle travaille dans un hôpital = O chapéu fica no o: hôpital.
+C: mon père est cuisinier = O r final de cuisinier não soa.
+I2: Num jogo de rádio, uma jornalista tenta adivinhar a profissão de Sophie.
+D2: Journaliste: Sophie, vous travaillez dans un bureau ? = Sophie, você trabalha num escritório?
+D2: Sophie: Non, je travaille dehors, le matin et l'après-midi. = Não, trabalho ao ar livre, de manhã e à tarde.
+D2: Journaliste: Vous portez un uniforme ? = Você usa uniforme?
+D2: Sophie: Je porte une veste jaune, et tout le monde me voit bien ! = Uso uma jaqueta amarela, e todo mundo me vê bem!
+D2: Journaliste: Vous travaillez avec des enfants ? = Você trabalha com crianças?
+D2: Sophie: Oui, devant l'école. J'arrête les voitures, et les enfants traversent. = Sim, em frente à escola. Eu paro os carros, e as crianças atravessam.
+D2: Journaliste: Ah, j'ai trouvé ! = Ah, descobri!
+Q2: O que Sophie faz? = Ajuda as crianças a atravessar a rua / Dirige o ônibus escolar / Dá aulas de educação física / Vende roupas infantis = J'arrête les voitures, et les enfants traversent.
+Q2: Onde ela trabalha? = Na rua, em frente à escola / Dentro da escola / Num escritório / Numa loja de roupas = Je travaille dehors, devant l'école.
+Q2: Por que ela é fácil de ver? = Usa uma roupa amarela / É muito alta / Usa um chapéu / Fica perto da janela = Je porte une veste jaune.
+P: Numa festa, perguntam o que você faz da vida. Diga o que faz, onde, e o que acha disso. = Je suis étudiant en médecine. Le matin, je travaille dans un hôpital. C'est difficile, mais j'aime mon futur métier. = Disse o que faz:je suis|je travaille|j'etudie ; Disse onde:\b(dans|chez|a la|a l'|au|a) \w+ ; Deu uma opinião:j'aime|j'adore|difficile|interessant|genial|super|fatigant|passionnant = Je suis… Je travaille dans…
+P: Fale do trabalho de duas pessoas da sua família. = Ma mère est professeure dans une école. Mon oncle est au chômage, mais il travaille parfois comme chauffeur. = Falou de duas pessoas:\b(mon|ma|mes)\b.*\b(mon|ma|mes)\b ; Disse o trabalho:\b(est|sont|travaille|travaillent)\b = Ma mère est… Mon père travaille…
+L: Qu'est-ce que vous faites dans la vie ? = O que você faz da vida?
+L: Je suis étudiant et je travaille à mi-temps. = Sou estudante e trabalho em meio período.
+L: Ma sœur est avocate dans une petite entreprise. = Minha irmã é advogada numa empresa pequena.
+@A1-7-2|Je sais nager|Savoir, connaître e pouvoir|dizer o que sabe fazer, o que conhece e o que pode fazer agora
+I: Chloé quer trabalhar num acampamento de férias, e Julien faz a entrevista.
+D: Julien: Bonjour Chloé. Vous savez nager ? = Bom dia, Chloé. Você sabe nadar?
+D: Chloé: Oui, et je sais aussi faire la cuisine. = Sei, e também sei cozinhar.
+D: Julien: Très bien. Vous connaissez la région ? = Muito bem. Conhece a região?
+D: Chloé: Pas vraiment, mais je connais bien les enfants. J'ai quatre petits frères ! = Não muito, mas conheço bem as crianças. Tenho quatro irmãos mais novos!
+D: Julien: Ah, parfait ! Et vous savez conduire ? = Ah, perfeito! E sabe dirigir?
+D: Chloé: Oui, mais je ne peux pas en ce moment : j'ai le bras cassé. = Sei, mas no momento não posso: estou com o braço quebrado.
+D: Julien: Le bras cassé ? Alors, vous ne pouvez pas nager non plus ! = O braço quebrado? Então também não pode nadar!
+D: Chloé: Pas aujourd'hui, mais en juillet, il n'y a plus de problème. = Hoje não, mas em julho não tem mais problema.
+D: Julien: D'accord. Le camp commence le cinq juillet. À bientôt ! = Certo. O acampamento começa no dia 5 de julho. Até breve!
+Q: O que Chloé conhece bem? = Crianças / A região / O acampamento / A família de Julien = Je connais bien les enfants. J'ai quatre petits frères.
+Q: Por que ela não pode dirigir agora? = Quebrou o braço / Não tem carteira / Nunca aprendeu / Está sem carro = J'ai le bras cassé.
+Q: O que preocupa Julien? = Ela não pode nadar agora / Ela não sabe cozinhar / Ela não gosta de crianças / Ela só está livre em agosto = Vous ne pouvez pas nager non plus !
+Q: Quando começa o acampamento? = 5 de julho / 15 de julho / 5 de junho / 7 de julho = Le cinq juillet.
+G: Saber, conhecer, poder
+T: Savoir + infinitivo é ter aprendido a fazer: je sais nager. Savoir também vale para uma informação: je sais où il habite.
+T: Connaître pede um substantivo: pessoa, lugar ou coisa. Je connais Paul, je connais Lyon. Nunca ponha um verbo depois de connaître.
+T: Pouvoir fala da situação de agora ou de permissão. Je sais conduire, mais je ne peux pas: aprendi, mas hoje algo impede. O português faz a mesma diferença entre sei e posso.
+R: savoir|je:sais|tu:sais|il, elle, on:sait|nous:savons|vous:savez|ils, elles:savent
+R: connaître|je:connais|tu:connais|il, elle, on:connaît|nous:connaissons|vous:connaissez|ils, elles:connaissent
+N: Na conversa rápida, je ne sais pas perde o ne e vira uma coisa só, parecida com xê pá. Reconheça quando ouvir, mas escreva a forma completa.
+V: savoir = saber = savuar = Je ne sais pas. = Mesma forma escrita com je e tu: sais.
+V: connaître = conhecer = conétr = Tu connais cette chanson ? = Conhecer alguém pela primeira vez é rencontrer.
+V: nager = nadar = najê = On nage dans le lac. = Nous nageons, com e. A natação é la natation.
+V: conduire = dirigir um veículo = cõduir = Elle conduit très bien. = Dirigir uma empresa é diriger.
+V: le permis = a carteira de motorista = le permí = Tu as le permis ? = Forma completa: le permis de conduire.
+V: le bras = o braço = le brá = J'ai mal au bras. = O s não soa.
+V: cassé = quebrado = cassê = Mon téléphone est cassé. = Aparelho que não funciona, mas está inteiro, é en panne.
+V: dessiner = desenhar = dessinê = Il sait bien dessiner. = O desenho é le dessin.
+V: réparer = consertar = reparê = Tu peux réparer mon vélo ? = Reparar em algo é remarquer.
+V: apprendre = aprender = aprãdr = J'apprends à conduire. = Conjuga como prendre. Com verbo, leva à.
+V: par cœur = de cor = par quér = Je sais cette chanson par cœur. = Ao pé da letra, pelo coração. É a mesma origem do nosso de cor.
+V: en ce moment = no momento, por estes dias = ã ce momã = En ce moment, je travaille beaucoup. = Na fala, soa quase ãs momã.
+M: Tu ___ faire une omelette ? = sais / connais / sait / savez = Antes de infinitivo, savoir.
+M: Je ___ un bon restaurant près d'ici. = connais / sais / connaît / sait = Coisa ou lugar: connaître.
+M: J'ai mal au genou, je ne ___ pas courir aujourd'hui. = peux / sais / connais / peut = Algo impede agora: pouvoir.
+M: Pardon, vous ___ où est la gare ? = savez / connaissez / sait / connaît = Informação com où: savoir.
+M: Nous ne ___ pas ce quartier. = connaissons / savons / connaissent / savez = Quartier é um lugar: connaître com nous.
+X: Il [sait] très bien nager. = savoir ou connaître? = Antes de infinitivo: savoir.
+X: Vous [connaissez] Bruxelles ? = savoir ou connaître? = Cidade: connaître.
+X: Mes enfants ne [savent] pas encore lire. = savoir ou connaître? = Ils savent, com v que soa.
+X: Tu [connais] ma cousine ? = savoir ou connaître? = Pessoa: connaître.
+X: Désolé, je ne [peux] pas venir ce soir. = pouvoir = Pouvoir com je: peux.
+S: Il sait nager. / Il aime nager. / Il va nager. = Sait soa sé.
+S: Ils connaissent Paul. / Il connaît Paul. / Tu connais Paul. = No plural, o som de ss aparece: connaissent.
+O: Eu não sei cozinhar. = je ne sais pas cuisiner = Savoir + infinitivo, sem preposição.
+O: Você conhece um bom dentista? = tu connais un bon dentiste ? = Pessoa: connaître.
+O: Ela sabe onde você mora. = elle sait où tu habites = Où com acento é onde.
+C: nous ne savons pas conduire = Dois verbos: savons conjugado, conduire no infinitivo.
+C: je connais bien cette ville = Ville soa vil. Não tem o som de iê de fille.
+I2: Inès e Luc dividem um apartamento, e hoje cedo surgiu um problema.
+D2: Inès: Luc, la douche ne marche plus ! Tu sais réparer ça ? = Luc, o chuveiro não funciona mais! Você sabe consertar isso?
+D2: Luc: Non, mais Karim sait tout faire. Je l'appelle. = Não, mas o Karim sabe fazer de tudo. Vou ligar para ele.
+D2: Inès: Il peut venir aujourd'hui ? = Ele pode vir hoje?
+D2: Luc: Non, il travaille. Il peut venir demain, à midi. = Não, ele trabalha. Pode vir amanhã, ao meio-dia.
+D2: Inès: Et ce soir, on fait comment ? = E hoje à noite, como a gente faz?
+D2: Luc: On connaît bien les voisins. Ils ont une douche, eux ! = A gente conhece bem os vizinhos. Eles têm chuveiro!
+D2: Inès: Ah non, je ne peux pas aller chez eux en pyjama ! = Ah, não, não posso ir à casa deles de pijama!
+Q2: Quem vai consertar o chuveiro? = Karim / Luc / Um vizinho / Inès = Karim sait tout faire.
+Q2: Quando o conserto vai acontecer? = Amanhã ao meio-dia / Hoje à noite / Hoje ao meio-dia / Amanhã à noite = Il peut venir demain, à midi.
+Q2: Qual é a ideia de Luc para hoje? = Tomar banho na casa dos vizinhos / Dormir na casa de Karim / Pedir ferramentas aos vizinhos / Ficar sem banho = On connaît bien les voisins. Ils ont une douche, eux !
+P: Diga duas coisas que você sabe fazer, uma que não sabe, e uma cidade que conhece bem. = Je sais nager et je sais jouer de la guitare, mais je ne sais pas dessiner. Je connais bien Belo Horizonte. = Disse o que sabe fazer:je sais \w+ ; Disse o que não sabe:sais pas ; Usou connaître:je connais = Je sais… Je ne sais pas… Je connais bien…
+P: Um amigo pede para você dirigir hoje. Você sabe, mas não pode. Explique. = Je sais conduire, mais je ne peux pas aujourd'hui : mon permis est à la maison. = Disse que sabe:je sais ; Disse que não pode:peux pas ; Deu um motivo:permis|parce qu|mal|casse|fatigue|malade|voiture|\bbu\b|vin = Je sais…, mais je ne peux pas…
+L: Je sais nager, mais je ne sais pas conduire. = Sei nadar, mas não sei dirigir.
+L: Vous connaissez un bon restaurant près d'ici ? = Você conhece um bom restaurante aqui perto?
+L: Je ne peux pas, j'ai le bras cassé. = Não posso, estou com o braço quebrado.
+@A1-7-3|Toujours en retard|Frequência: toujours, souvent, parfois, jamais|dizer com que frequência faz algo e justificar um atraso
+I: Claire, chefe de Hugo, espera por ele na porta do escritório.
+D: Claire: Hugo, il est neuf heures vingt. Vous êtes toujours en retard ! = Hugo, são nove e vinte. Você está sempre atrasado!
+D: Hugo: Pas toujours ! Je suis souvent en retard le lundi, c'est tout. = Sempre, não! Eu me atraso muito às segundas, só isso.
+D: Claire: Mais aujourd'hui, c'est mercredi, Hugo. = Mas hoje é quarta-feira, Hugo.
+D: Hugo: Ah... Mon bus n'est jamais à l'heure. = Ah... Meu ônibus nunca passa no horário.
+D: Claire: Vous ne prenez jamais le métro ? = Você nunca pega o metrô?
+D: Hugo: Si, parfois. Mais le matin, il est toujours plein. = Pego, às vezes. Mas de manhã ele está sempre cheio.
+D: Claire: Et votre réveil, il sonne à quelle heure, d'habitude ? = E seu despertador, a que horas toca, normalmente?
+D: Hugo: À huit heures et demie. J'habite loin... = Às oito e meia. Eu moro longe...
+D: Claire: Huit heures et demie ? Voilà le problème ! = Oito e meia? Está aí o problema!
+Q: Em que dia da semana eles conversam? = Quarta / Segunda / Sexta / Quinta = Aujourd'hui, c'est mercredi, Hugo.
+Q: Quem é o culpado, segundo Hugo? = O ônibus / O metrô / O despertador / O trânsito = Mon bus n'est jamais à l'heure.
+Q: Com que frequência Hugo pega o metrô? = Às vezes / Nunca / Todos os dias / Sempre às segundas = Si, parfois.
+Q: Para Claire, qual é o verdadeiro problema? = Ele acorda tarde demais / O ônibus passa cheio / Ele mora perto demais / O metrô é caro = Huit heures et demie ? Voilà le problème !
+G: De sempre a nunca
+T: O advérbio curto vem logo depois do verbo conjugado: je mange souvent ici. O português diz eu sempre como aqui, com o advérbio antes. Em francês, nada entra entre je e o verbo, fora ne e os pronomes.
+T: Jamais funciona com ne e toma o lugar de pas: il ne vient jamais. Não use os dois juntos. E, como em toda negação, o artigo vira de: je ne bois jamais de café.
+T: Expressões longas ficam no começo ou no fim: d'habitude, je dîne tôt. Je nage une fois par semaine.
+R: Frequência|sempre:il est toujours en retard|muitas vezes:il est souvent en retard|às vezes:il est parfois en retard|raramente:il est rarement en retard|nunca:il n'est jamais en retard
+R: Quantas vezes|uma vez por semana:une fois par semaine|duas vezes por mês:deux fois par mois|dia sim, dia não:un jour sur deux|aos sábados:le samedi
+N: Para dizer sim a uma pergunta negativa, o francês usa si, e não oui: vous ne prenez jamais le métro ? Si, parfois. Em português repetimos o verbo: pego, às vezes.
+V: toujours = sempre, ainda = tujur = Il est toujours au bureau. = Pelo contexto, também quer dizer que ele ainda está lá.
+V: souvent = muitas vezes, com frequência = suvã = Je vais souvent au cinéma. = O nt não soa.
+V: parfois = às vezes = parfuá = Parfois, je travaille le samedi. = Quelquefois quer dizer o mesmo.
+V: rarement = raramente = rarmã = Il mange rarement de la viande. = Vem depois do verbo, como souvent.
+V: ne… jamais = nunca = ne jamé = Je ne fume jamais. = Sozinho, também responde: Jamais !
+V: d'habitude = de costume, normalmente = dabitüd = D'habitude, je dîne à vingt heures. = O h não soa nem impede a ligação.
+V: en retard = atrasado = ã retar = Désolé, je suis en retard. = Diferente de tard: il est tard quer dizer que já é tarde.
+V: à l'heure = na hora, no horário = a lér = Le train est à l'heure. = Também serve para velocidade: cent kilomètres à l'heure.
+V: en avance = adiantado = ã navãs = Je suis en avance, le film commence dans une heure. = O n de en se liga: ã navãs.
+V: le réveil = o despertador = le revéi = Mon réveil sonne à six heures. = Também é o momento de acordar.
+V: une fois par semaine = uma vez por semana = ün fuá par semén = Je cours une fois par semaine. = Fois é vez que se conta. Termina em s até no singular.
+V: plein = cheio = plã = Le bus est plein. = No feminino, pleine soa plén.
+M: Je ___ au cinéma le dimanche. = vais souvent / souvent vais / souvent aller / aller souvent = O advérbio vem depois do verbo conjugado.
+M: Il ne fume ___. = jamais / toujours / souvent / parfois = Com ne sozinho, só jamais fecha a negação.
+M: Elle ___ mange jamais le matin. = ne / n' / pas / non = Jamais precisa de ne. Antes de consoante, a forma inteira.
+M: Je vois mes parents une ___ par mois. = fois / temps / heures / coup = Vez que se conta: une fois.
+M: Tu ne manges jamais de poisson ? ___, le vendredi. = Si / Oui / Non / Jamais = Sim a uma pergunta negativa: si.
+X: Le cours commence à neuf heures et j'arrive à neuf heures : je suis à l'[heure]. = uma palavra, na hora = À l'heure quer dizer pontual.
+X: Je dors mal, donc je ne bois [jamais] de café. = nunca = Ne… jamais, e depois de.
+X: [D'habitude], on dîne à vingt heures. = de costume, com d' = D'habitude abre bem a frase.
+X: Vite ! On est en [retard] ! = atraso = En retard: atrasado.
+X: Elle va à la piscine deux [fois] par semaine. = vezes = Fois não muda no plural.
+S: Il est toujours en retard. / Il n'est jamais en retard. / Il est tous les jours en retard. = Toujours é uma palavra só, com som de j no meio: tujur.
+S: Elle vient parfois. / Elle vient pour moi. / Elle vient avec moi. = Parfois soa parfuá.
+O: De manhã, eu sempre pego o ônibus. = le matin je prends toujours le bus = Toujours vem depois do verbo.
+O: Meu irmão nunca chega na hora. = mon frère n'arrive jamais à l'heure = N' e jamais em volta do verbo.
+O: A gente come peixe uma vez por semana. = on mange du poisson une fois par semaine = A expressão longa vai no fim.
+C: il ne vient jamais en avance = Avance se escreve com a, apesar do som nasal.
+C: je mange souvent au restaurant = O nt de souvent não soa.
+I2: Na rua, uma jornalista faz uma pesquisa sobre hábitos, e Paul responde.
+D2: Journaliste: Bonjour monsieur ! Vous faites souvent du sport ? = Bom dia, senhor! O senhor pratica esporte com frequência?
+D2: Paul: Oui, toujours ! Enfin... je marche une fois par semaine. = Sim, sempre! Quer dizer... eu caminho uma vez por semana.
+D2: Journaliste: Et où est-ce que vous marchez ? = E onde o senhor caminha?
+D2: Paul: Dans les magasins, avec ma femme. = Nas lojas, com minha mulher.
+D2: Journaliste: Vous mangez parfois des légumes ? = O senhor come legumes às vezes?
+D2: Paul: Tous les jours ! J'adore les frites. = Todos os dias! Adoro batata frita.
+D2: Journaliste: Et vous n'allez jamais chez le médecin ? = E nunca vai ao médico?
+D2: Paul: Si, demain matin, à huit heures. = Vou, amanhã de manhã, às oito.
+Q2: O que é o esporte de Paul? = Andar pelas lojas uma vez por semana / Correr no parque todos os dias / Caminhar sozinho todo dia / Nadar uma vez por semana = Je marche une fois par semaine. Dans les magasins, avec ma femme.
+Q2: Que legume ele come todos os dias? = Batata frita / Cenoura / Tomate / Salada = Tous les jours ! J'adore les frites.
+Q2: Quando ele vai ao médico? = Amanhã / Nunca / Uma vez por semana / Hoje às oito = Si, demain matin, à huit heures.
+P: Conte sua rotina: algo que faz sempre ou com frequência, algo que faz às vezes e algo que nunca faz. = Le matin, je suis souvent à l'hôpital. Je mange parfois à la fac. Je ne fume jamais. = Usou duas frequências:(toujours|souvent|parfois|rarement|habitude|fois par|tous les|jamais).*(toujours|souvent|parfois|rarement|habitude|fois par|tous les|jamais) ; Disse o que nunca faz:\bn(e |').*jamais = Je… souvent… Je… parfois… Je ne… jamais…
+P: Você chegou atrasado. Peça desculpa, explique e diga que não é seu costume. = Excusez-moi, je suis en retard. Mon bus est toujours plein le lundi. D'habitude, j'arrive en avance. = Pediu desculpa:desole|excuse|pardon ; Falou do atraso ou do motivo:en retard|bus|metro|train|reveil|voiture ; Falou do costume:habitude|jamais|toujours|souvent|rarement = Excusez-moi… Mon bus… D'habitude, je…
+L: D'habitude, je suis toujours à l'heure. = Normalmente, estou sempre na hora.
+L: Je ne prends jamais le bus, il est toujours plein. = Nunca pego o ônibus, ele está sempre cheio.
+L: On va parfois au cinéma, une fois par mois. = A gente vai ao cinema às vezes, uma vez por mês.
+@A1-7-4|À la fac|Matérias e horários: quel, finir, choisir|falar das suas matérias, dos horários e das provas
+I: Inès e Antoine, alunos novos, comparam os horários do semestre.
+D: Inès: Quelle langue est-ce que tu choisis ce semestre ? = Que língua você escolhe neste semestre?
+D: Antoine: L'allemand. Et toi, tu choisis l'espagnol, non ? = Alemão. E você, vai escolher espanhol, não?
+D: Inès: Oui, le mardi, à huit heures du matin. = Sim, às terças, às oito da manhã.
+D: Antoine: À huit heures ? Quelle horreur ! = Às oito? Que horror!
+D: Inès: Mais je finis à midi ! Et toi, tu finis à quelle heure ? = Mas eu termino ao meio-dia! E você, termina a que horas?
+D: Antoine: À dix-neuf heures. Le soir, j'ai biologie avec le professeur Blanc. = Às dezenove. No fim do dia, tenho biologia com o professor Blanc.
+D: Inès: Avec le professeur Blanc ? Tu ne regardes jamais les affiches ? = Com o professor Blanc? Você nunca olha os cartazes?
+D: Antoine: Non, pourquoi ? = Não, por quê?
+D: Inès: Il est malade, et son cours est annulé cette semaine ! = Ele está doente, e a aula dele está cancelada esta semana!
+Q: Que língua Antoine escolhe? = Alemão / Espanhol / Inglês / Português = L'allemand. O espanhol é a escolha de Inès.
+Q: A que horas Inès termina às terças? = Ao meio-dia / Às 8h / Às 19h / Às 10h = Mais je finis à midi !
+Q: Que notícia Antoine recebe? = A aula de biologia foi cancelada / O professor mudou de sala / A aula de alemão está cheia / A prova é amanhã = Son cours est annulé cette semaine.
+Q: Como ele poderia saber disso antes? = Olhando os cartazes / Lendo os e-mails / Ligando para o professor / Chegando mais cedo = Tu ne regardes jamais les affiches ?
+G: Quel, e os verbos do grupo de finir
+T: Quel é o nosso que ou qual antes de um substantivo, e concorda com ele: quel cours, quelle langue, quels livres, quelles matières. As quatro formas soam igual. Dizer que cours é o erro clássico do brasileiro.
+T: Com être, quel fica separado do substantivo e continua concordando: quelle est ta matière préférée ? E também serve para exclamar: quelle horreur !
+T: Finir e choisir seguem o mesmo modelo: no singular, -is, -is, -it. No plural entra -iss-: nous finissons, ils choisissent. Réussir também é assim. Partir e sortir não são deste grupo.
+R: finir|je:finis|tu:finis|il, elle, on:finit|nous:finissons|vous:finissez|ils, elles:finissent
+R: Quel|masculino:quel cours ?|feminino:quelle langue ?|masculino plural:quels livres ?|feminino plural:quelles matières ?
+N: Dois falsos amigos caros: passer un examen é fazer a prova, e não ser aprovado. Para dizer que você passou, use réussir. La fac é o jeito normal de falar da universidade.
+V: la matière = a matéria, a disciplina = la matiér = Ma matière préférée est l'histoire. = Matéria de jornal é un article.
+V: l'emploi du temps = a grade de horários = lãpluá dü tã = Tu as ton emploi du temps ? = Emploi sozinho é emprego.
+V: la salle = a sala = la sal = Le cours est dans la salle douze. = Sala de aula, de cinema, de reunião.
+V: choisir = escolher = xuazir = Je choisis le menu à quinze euros. = A escolha é le choix.
+V: réussir = passar, conseguir = reüssir = Elle réussit tous ses examens. = Com verbo, leva à: réussir à dormir.
+V: passer un examen = fazer uma prova = passê ã negzamã = Je passe un examen lundi. = Não diz se a pessoa foi bem ou mal.
+V: la note = a nota = la nót = J'ai une bonne note en biologie. = Na França, a nota costuma ir até vinte.
+V: réviser = revisar, estudar para a prova = revizê = Je révise à la bibliothèque. = Aprender o conteúdo pela primeira vez é apprendre.
+V: l'inscription = a matrícula, a inscrição = lãscripsiõ = L'inscription coûte cent euros. = Matricular-se é s'inscrire.
+V: la bibliothèque = a biblioteca = la bibliotéc = On se retrouve à la bibliothèque ? = Na conversa, os alunos dizem la bibli ou la BU.
+V: l'affiche = o cartaz = lafix = Regarde l'affiche devant la salle. = Feminino: une affiche.
+V: le droit = o direito = le druá = Mon frère étudie le droit. = É a faculdade de Direito e também o direito de fazer algo.
+M: ___ est ta matière préférée ? = Quelle / Quel / Que / Quelles = Matière é feminino singular: quelle.
+M: Vous ___ à quelle heure ? = finissez / finez / finissent / finit = Com vous entra -iss-: finissez.
+M: ___ livres est-ce que tu choisis ? = Quels / Quelles / Quel / Que = Livre é masculino, aqui no plural: quels.
+M: Les étudiants ___ leurs cours en septembre. = choisissent / choisent / choisit / choisissez = Com ils, choisissent.
+M: Demain matin, Léa ___ un examen de droit (vai fazer a prova). = passe / réussit / donne / fait passer = Fazer uma prova: passer un examen.
+X: Tu [finis] le travail à quelle heure ? = finir = Com tu, finis.
+X: Nous [choisissons] un film pour ce soir. = choisir = Com nous, entra -iss-.
+X: On est dans [quelle] salle ? = que, qual = Salle é feminino: quelle.
+X: Ils [réussissent] toujours leurs examens. = réussir = Mesmo modelo de finir: réussissent.
+X: [Quel] cours est annulé ? = que, qual = Cours é masculino. O s faz parte da palavra.
+S: Ils finissent à midi. / Il finit à midi. / Il a fini à midi. = No plural, o som de ss aparece: finissent.
+S: Je choisis l'anglais. / Je choisis l'allemand. / J'ai choisi l'anglais. = Anglais e allemand se separam pelo meio da palavra.
+O: Qual é a sua matéria preferida? = quelle est ta matière préférée ? = Quelle concorda com matière.
+O: Nós terminamos às seis da tarde. = nous finissons à six heures du soir = Depois das cinco ou seis, o francês diz du soir.
+O: Eu tenho que estudar para a prova. = je dois réviser pour l'examen = Estudar para a prova é réviser.
+C: les cours finissent à midi = Cours termina em s também no singular.
+C: quelle est ta note = Quelle no feminino, por causa de note.
+I2: Léa vai à secretaria da faculdade para resolver sua matrícula.
+D2: Agent: Bonjour, vous êtes en quelle année ? = Bom dia, você está em que ano?
+D2: Léa: En première année de droit. Je cherche mon emploi du temps. = No primeiro ano de Direito. Estou procurando minha grade de horários.
+D2: Agent: Le voilà. Vous avez cours du lundi au jeudi, jamais le vendredi. = Aqui está. Você tem aula de segunda a quinta, nunca às sextas.
+D2: Léa: Super ! Et quelle est la date du premier examen ? = Ótimo! E qual é a data da primeira prova?
+D2: Agent: Le quinze janvier, à neuf heures, dans la salle douze. = Dia 15 de janeiro, às nove, na sala 12.
+D2: Léa: Et si je ne réussis pas ? = E se eu não passar?
+D2: Agent: Il y a une deuxième chance en juin. Mais révisez bien, c'est plus simple ! = Tem uma segunda chance em junho. Mas estude bem, é mais simples!
+Q2: Em que dia Léa não tem aula? = Sexta / Segunda / Quinta / Quarta = Jamais le vendredi.
+Q2: Quando é a primeira prova? = 15 de janeiro / 12 de janeiro / 5 de janeiro / 15 de junho = Le quinze janvier. Doze é o número da sala.
+Q2: O que acontece se ela não passar? = Pode tentar de novo em junho / Perde o ano na hora / Paga uma nova matrícula / Muda de curso = Il y a une deuxième chance en juin.
+P: Apresente seus estudos: o que estuda, a matéria preferida e a que horas termina num dia da semana. = Je suis étudiant en médecine. Ma matière préférée est la cardiologie. Le lundi, je finis à dix-huit heures. = Disse o que estuda:etudiant|j'etudie|je suis en ; Disse a matéria preferida:preferee?|j'adore|j'aime ; Disse o horário:(finis|finit|finissent|termine).*(heures?|\d+h|midi) = Je suis étudiant en… Ma matière préférée est… Je finis à…
+P: Você conheceu um colega novo. Faça a ele três perguntas sobre os estudos, duas delas com quel ou quelle. = Tu es en quelle année ? Quelle est ta matière préférée ? Tu passes un examen cette semaine ? = Usou quel duas vezes:quel.*quel ; Falou dos estudos:annee|matiere|cours|langue|examen|salle|professeur|heure = Quelle est… ? Tu finis à quelle heure ?
+L: Quelle est ta matière préférée ? = Qual é a sua matéria preferida?
+L: Je passe un examen lundi, donc je révise ce week-end. = Faço uma prova na segunda, então vou estudar neste fim de semana.
+L: Les cours finissent à dix-neuf heures ? Quelle horreur ! = As aulas terminam às dezenove? Que horror!
+@A1-7-5|Un petit mail|Escrever e-mails simples: pour, parce que, mais, donc|escrever um e-mail curto com motivo, proposta e despedida|ler
+I: Claire escreve um e-mail ao amigo Karim.
+D: Article: Objet : dîner de vendredi = Assunto: jantar de sexta
+D: Article: Salut Karim, merci pour ton message ! = Oi, Karim, obrigada pela sua mensagem!
+D: Article: Je ne peux pas venir vendredi parce que je garde mes neveux. = Não posso ir na sexta porque vou cuidar dos meus sobrinhos.
+D: Article: Ils sont adorables, mais ils se couchent très tard ! = Eles são uns amores, mas dormem muito tarde!
+D: Article: Donc, je te propose une autre date : samedi soir, chez moi. = Então, proponho outra data: sábado à noite, na minha casa.
+D: Article: Je fais une quiche. Tu peux apporter le dessert ? = Vou fazer uma quiche. Você pode trazer a sobremesa?
+D: Article: Réponds-moi avant jeudi, pour les courses. = Responda antes de quinta, por causa das compras.
+D: Article: Bises, Claire = Beijos, Claire
+Q: Por que Claire não pode ir na sexta? = Vai cuidar dos sobrinhos / Vai trabalhar até tarde / Vai viajar / Está doente = Parce que je garde mes neveux.
+Q: O que ela propõe? = Jantar na casa dela no sábado / Jantar na casa de Karim no sábado / Ir a um restaurante na quinta / Desistir do jantar = Samedi soir, chez moi.
+Q: O que Karim deve levar? = A sobremesa / A quiche / Os sobrinhos / A bebida = Tu peux apporter le dessert ?
+Q: Por que ela quer a resposta antes de quinta? = Para fazer as compras / Para reservar a mesa / Para avisar os sobrinhos / Para comprar uma passagem = Réponds-moi avant jeudi, pour les courses.
+G: Ligar as ideias num e-mail
+T: Pourquoi pergunta, e parce que responde. Parce que são duas palavras, e antes de vogal vira parce qu': parce qu'il pleut.
+T: Pour + infinitivo dá o objetivo: je t'écris pour confirmer. Aqui o português também usa para. Já o nosso obrigado por vira merci pour.
+T: Mais mostra o contraste, e donc, a consequência: il pleut, donc on reste ici. Cuidado, porque mais em francês é mas. O nosso mais é plus.
+T: Um e-mail simples tem quatro passos: cumprimento, motivo, pedido ou proposta, despedida. O tom do começo e o do fim precisam combinar.
+R: Ligar frases|motivo:parce que je travaille|objetivo:pour réserver une table|contraste:mais je suis fatigué|consequência:donc je reste ici
+R: Abrir e fechar|amigo, começo:Salut Karim|amigo, fim:À bientôt|amigo próximo, fim:Bises|formal, começo:Bonjour Madame|formal, fim:Cordialement
+N: Bises é beijos, para família e amigos próximos. Para um colega, bonne journée ou à bientôt funcionam bem. No formal, Bonjour Madame pode ir sozinho, sem o nome.
+V: le mail = o e-mail = le mél = Je t'envoie un mail ce soir. = Também se escreve e-mail. O endereço é l'adresse mail.
+V: l'objet = o assunto do e-mail = lobjé = L'objet du mail est clair. = Também é objeto, coisa.
+V: la pièce jointe = o anexo = la piés juãt = Le document est en pièce jointe. = Fórmula pronta para e-mail de trabalho.
+V: parce que = porque = pars que = Je mange parce que j'ai faim. = Só para responder. A pergunta é pourquoi.
+V: garder = cuidar de, ficar com = gardê = Ma mère garde mes enfants. = Também é guardar: garde la monnaie, fique com o troco.
+V: le neveu = o sobrinho = le nevê = Mon neveu a huit ans. = Sobrinha é la nièce.
+V: proposer = propor, sugerir = propozê = Je propose une autre date. = Regular em -er.
+V: la réponse = a resposta = la repõs = J'attends ta réponse. = Vem de répondre.
+V: merci d'avance = desde já, obrigado = merci davãs = Merci d'avance pour votre réponse. = Boa frase antes da despedida.
+V: à bientôt = até breve = a biãtô = À bientôt, j'espère ! = Quando já há data marcada: à samedi.
+V: bises = beijos = bizz = Bises à toute la famille ! = Só na despedida informal.
+V: cordialement = atenciosamente = cordialmã = Cordialement, Léo = Falso amigo: é neutro e profissional, sem calor especial.
+M: Je reste à la maison ___ je suis malade. = parce que / pourquoi / pour / pour que = Motivo: parce que.
+M: Je t'écris ___ te donner mon adresse. = pour / par / parce que / donc = Objetivo antes de infinitivo: pour.
+M: Il pleut beaucoup, ___ on ne sort pas. = donc / parce qu' / pour / pourquoi = A chuva é a causa, e ficar em casa é a consequência: donc.
+M: ___ tu ne viens pas ? Parce que je travaille. = Pourquoi / Parce que / Pour / Porque = A pergunta usa pourquoi.
+M: J'aime bien ce restaurant, ___ il est un peu cher. = mais / parce qu' / pour / plus = Contraste: mais, que é o nosso mas.
+X: Je ne sors pas parce [que] je travaille. = uma palavra = Parce que são sempre duas palavras.
+X: J'ai une question [pour] toi. = uma palavra = Para você: pour toi.
+X: J'ai très faim, [mais] le frigo est vide. = uma palavra, contraste = Mais quer dizer mas.
+X: À [bientôt], Karim ! = até breve = À bientôt, com chapéu no o.
+X: Le document est en pièce [jointe]. = anexo, segunda palavra = Pièce é feminino: jointe.
+S: Pourquoi tu travailles ? / Pour qui tu travailles ? / Où est-ce que tu travailles ? = Pourquoi soa purcuá. Pour qui soa pur quí.
+S: Il pleut, donc je reste. / Il pleut, mais je reste. / Il pleut, alors je reste. = O c de donc soa aqui.
+O: Escrevo para confirmar o nosso jantar. = je t'écris pour confirmer notre dîner = Pour + infinitivo.
+O: Ela não vem porque está trabalhando. = elle ne vient pas parce qu'elle travaille = Parce qu' antes de vogal.
+O: Estou cansado, mas contente. = je suis fatigué mais content = Mais é o nosso mas.
+C: je reste ici parce qu'il pleut = Parce qu'il soa parquil.
+C: merci pour ton message = Obrigado por é merci pour.
+I2: Karim responde a Claire com uma mensagem de voz.
+D2: Karim: Salut Claire, c'est Karim. Je viens de lire ton mail. = Oi, Claire, é o Karim. Acabei de ler seu e-mail.
+D2: Karim: Samedi, c'est parfait, mais je travaille jusqu'à vingt heures. = Sábado está perfeito, mas trabalho até as oito da noite.
+D2: Karim: Donc, j'arrive vers vingt et une heures. = Então chego lá pelas nove.
+D2: Karim: Pour le dessert, pas de problème : ma sœur fait une tarte aux poires. = Quanto à sobremesa, sem problema: minha irmã vai fazer uma torta de pera.
+D2: Karim: Et j'ai une petite question : elle peut venir avec moi ? = E tenho uma perguntinha: ela pode ir comigo?
+D2: Karim: Elle est seule ce week-end, et elle adore la quiche ! = Ela está sozinha neste fim de semana e adora quiche!
+Q2: Por que Karim vai chegar às nove? = Trabalha até as oito / Precisa buscar a torta / Mora longe / Vai cuidar dos sobrinhos = Je travaille jusqu'à vingt heures.
+Q2: Quem vai fazer a sobremesa? = A irmã de Karim / Karim / Claire / A mãe de Karim = Ma sœur fait une tarte aux poires.
+Q2: O que ele pede a Claire? = Para levar a irmã / Para mudar a data / Para jantar mais cedo / Para fazer outro prato = Elle peut venir avec moi ?
+P: Um amigo, Paul, convidou você para sábado. Escreva um e-mail curto: agradeça, recuse com um motivo e proponha outro dia. = Salut Paul, merci pour l'invitation ! Je ne peux pas venir samedi parce que je travaille. On peut dîner ensemble dimanche ? À bientôt, Léo = Cumprimentou:salut|bonjour|cher|coucou ; Deu o motivo:parce qu ; Propôs outra coisa:on peut|je te propose|tu es libre|on (dine|mange|va) ; Despediu-se:a bientot|bises|a plus|bonne (journee|soiree)|a (dimanche|lundi|mardi|mercredi|jeudi|vendredi) = Salut Paul, merci pour… Je ne peux pas… parce que… On peut… ?
+P: Escreva a uma escola de línguas, em tom formal: diga por que escreve, faça um pedido e agradeça. = Bonjour Madame, je vous écris pour demander les horaires du cours de français. Je travaille le matin, donc je préfère les cours du soir. Merci d'avance pour votre réponse. Cordialement, Léo = Abriu em tom formal:bonjour|madame|monsieur ; Disse o objetivo:\bpour \w+ ; Agradeceu:merci ; Fechou em tom formal:cordialement|bonne journee = Bonjour Madame, je vous écris pour…
+L: Je ne peux pas venir parce que je garde mes neveux. = Não posso ir porque vou cuidar dos meus sobrinhos.
+L: Je travaille samedi, donc je te propose dimanche. = Trabalho no sábado, então proponho domingo.
+L: Merci d'avance pour votre réponse. = Desde já, obrigado pela sua resposta.
+@A1-7-6|Premier jour de stage|Missão do bloco 7|chegar a um estágio, entender as regras e se apresentar à equipe|missao
+I: É seu primeiro dia de estágio numa rádio local. A diretora e Thomas, um técnico, recebem você.
+D: Directrice: Bienvenue à la radio ! Je suis Madame Roche, la directrice. = Bem-vindo à rádio! Sou a senhora Roche, a diretora.
+D: Directrice: Vous travaillez avec Thomas. Il connaît tout le monde ici. = Você vai trabalhar com o Thomas. Ele conhece todo mundo aqui.
+D: Thomas: Salut ! Ici, on se tutoie. Ton bureau est là, sous l'affiche rouge. = Oi! Aqui a gente se trata por tu. Sua mesa é ali, embaixo do cartaz vermelho.
+D: Directrice: D'habitude, l'équipe commence à neuf heures. = Normalmente, a equipe começa às nove.
+D: Thomas: Sauf le vendredi ! Le vendredi, on commence à huit heures. = Menos na sexta! Na sexta, a gente começa às oito.
+D: Directrice: Vous savez utiliser un micro ? = Você sabe usar um microfone?
+D: Thomas: Pas de panique, je peux te montrer cet après-midi. = Calma, posso mostrar hoje à tarde.
+D: Directrice: Et à midi, on mange ensemble pour fêter votre arrivée. = E ao meio-dia vamos comer juntos para comemorar sua chegada.
+Q: Onde fica sua mesa? = Embaixo do cartaz vermelho / Ao lado da janela / Em frente à mesa da diretora / Atrás da porta vermelha = Ton bureau est là, sous l'affiche rouge.
+Q: A que horas você começa na sexta? = Às 8h / Às 9h / Às 10h / Ao meio-dia = Le vendredi, on commence à huit heures.
+Q: Quem vai ensinar você a usar o microfone? = Thomas / A diretora / Outro estagiário / Ninguém = Thomas: je peux te montrer cet après-midi.
+Q: O que acontece ao meio-dia? = Um almoço com a equipe / Uma reunião com a diretora / O fim do expediente / Uma aula de microfone = On mange ensemble pour fêter votre arrivée.
+G: Sobreviver ao primeiro dia
+T: Comece com vous e espere o convite. Quando alguém diz on se tutoie, você passa ao tu com essa pessoa. Aqui, Thomas usa tu, e a diretora continua com vous.
+T: Ninguém espera que você saiba tudo. Diga o que não sabe e peça ajuda na mesma frase: je ne sais pas utiliser ça, vous pouvez me montrer ?
+T: Segure as informações que têm número ou exceção: o horário normal e o dia diferente. Sauf avisa que vem uma exceção.
+R: Frases do primeiro dia|apresentar-se:je suis le nouveau stagiaire|pedir ajuda:vous pouvez me montrer ?|perguntar o horário:on commence à quelle heure ?|confirmar:donc, vendredi, à huit heures ?|agradecer:merci pour votre accueil
+N: Un stage é um estágio, e não um palco, que é la scène. Na França, é na pausa do café que se conhece a equipe. Se convidarem, vá, mesmo sem tomar café.
+V: le stage = o estágio = le staj = Mon stage dure deux mois. = Estar em estágio: être en stage.
+V: le stagiaire = o estagiário = le stajiér = Le stagiaire arrive lundi. = Mulher: la stagiaire, com a mesma forma.
+V: l'équipe = a equipe = lequip = Toute l'équipe est sympa. = Time de futebol também é une équipe.
+V: utiliser = usar, utilizar = ütilizê = Tu peux utiliser mon stylo. = Usar roupa é porter.
+V: montrer = mostrar = mõtrê = Tu peux me montrer la salle ? = Ensinar com explicação longa é expliquer ou apprendre.
+V: ensemble = juntos = ãsãbl = On mange ensemble ? = Não tem plural nem feminino.
+V: se tutoyer = tratar-se por tu = se tütuaiê = On peut se tutoyer ? = Tratar-se por vous é se vouvoyer.
+V: s'occuper de = cuidar de, encarregar-se de = socüpê de = Je m'occupe des mails. = Resposta útil quando perguntam sua função.
+V: le badge = o crachá = le badj = N'oublie pas ton badge. = Abre a porta em muitos prédios.
+V: la pause = o intervalo = la pôz = On fait une pause à dix heures. = Fazer uma pausa: faire une pause.
+V: l'ordinateur = o computador = lordinatér = L'ordinateur est en panne. = O notebook é l'ordinateur portable.
+V: le mot de passe = a senha = le mô de pas = J'ai oublié mon mot de passe. = Senha de cartão é le code.
+M: Je suis ___ dans un hôpital. = stagiaire / un stage / en stagiaire / stage = Pessoa, sem artigo depois de être. O período é le stage.
+M: D'habitude, on ne commence ___ avant neuf heures. = jamais / toujours / souvent / parfois = Com ne sozinho, jamais.
+M: Vous pouvez me ___ la salle ? = montrer / montrez / montre / montré = Depois de pouvoir, infinitivo.
+M: Je ne ___ pas encore utiliser ce micro. = sais / connais / sait / connaît = Antes de infinitivo, savoir.
+M: ___ est le mot de passe ? = Quel / Quelle / Que / Quels = Mot é masculino: quel.
+X: À midi, toute l'équipe mange [ensemble]. = juntos = Ensemble não muda.
+X: Vous [connaissez] déjà Thomas ? = savoir ou connaître? = Pessoa: connaître com vous.
+X: Je pars tôt [parce] que j'ai un cours. = uma palavra = Motivo: parce que.
+X: Nous [finissons] la réunion à midi. = finir = Com nous, -iss-: finissons.
+X: Je travaille [comme] stagiaire dans une radio. = uma palavra, função = Comme + função, sem artigo.
+S: On se tutoie ? / On se retrouve ? / On s'appelle ? = Tutoyer soa tütuaiê, e tutoie, tütuá.
+S: Vous connaissez Paul ? / Vous commencez, Paul ? / Vous cherchez Paul ? = Connaissez tem som de né no meio.
+O: Eu sou o novo estagiário. = je suis le nouveau stagiaire = Nouveau vem antes do substantivo.
+O: Posso usar este computador? = je peux utiliser cet ordinateur ? = Cet antes de vogal.
+O: Hoje, a gente almoça junto. = aujourd'hui on déjeune ensemble = Com on, o verbo fica no singular.
+C: c'est mon premier jour de stage = O r final de premier não soa.
+C: quel est ton mot de passe = Quel no masculino, por causa de mot. O t de mot não soa.
+I2: No fim do dia, Thomas deixa uma mensagem de voz para você.
+D2: Thomas: Salut, c'est Thomas ! Bravo pour ton premier jour. = Oi, é o Thomas! Parabéns pelo primeiro dia.
+D2: Thomas: Demain, je ne suis pas là parce que j'ai un examen. = Amanhã não estou aí porque tenho uma prova.
+D2: Thomas: Donc, tu travailles avec Emma. Elle est journaliste et elle sait tout faire. = Então você vai trabalhar com a Emma. Ela é jornalista e sabe fazer de tudo.
+D2: Thomas: Ton badge est prêt, il est à l'accueil. = Seu crachá está pronto, está na recepção.
+D2: Thomas: Pour l'ordinateur, ton mot de passe est soleil. = Para o computador, sua senha é soleil.
+D2: Thomas: Et attention : Emma n'est jamais en retard ! = E atenção: a Emma nunca se atrasa!
+Q2: Por que Thomas não vai amanhã? = Tem uma prova / Está doente / Está de férias / Vai trabalhar com Emma = Parce que j'ai un examen.
+Q2: O que você deve pegar na recepção? = O crachá / A senha / O computador / O microfone = Ton badge est prêt, il est à l'accueil.
+Q2: O que Thomas quer dizer com a última frase? = Chegue na hora / Emma vai chegar tarde / Emma não vem amanhã / Você pode chegar mais tarde = Emma n'est jamais en retard: é um aviso para ser pontual.
+P: Apresente-se à equipe: quem você é, o que estuda e algo que sabe fazer. = Bonjour à tous ! Je m'appelle Léo, je suis le nouveau stagiaire. J'étudie la médecine et je sais utiliser un micro. = Apresentou-se:je m'appelle|je suis|moi c'est ; Disse o que estuda ou faz:j'etudie|etudiant|je travaille ; Disse o que sabe fazer:je sais \w+ = Je suis le nouveau… Je sais…
+P: Você não sabe entrar no computador. Explique a Emma o problema e peça ajuda com educação. = Excuse-moi, Emma, je ne sais pas utiliser cet ordinateur. Tu peux me montrer, s'il te plaît ? = Foi educado:excuse|pardon|s'il (te|vous) plait|bonjour|desole ; Explicou o problema:sais pas|marche pas|connais pas|oublie|probleme ; Pediu ajuda:(peux|pouvez)|aide = Je ne sais pas… Tu peux… ?
+P: Escreva um e-mail curto à diretora: agradeça o acolhimento, avise que chega às dez na quinta e diga por quê. = Bonjour Madame, merci pour votre accueil. Jeudi, j'arrive à dix heures parce que j'ai un cours à la fac. Cordialement, Léo = Abriu com o tom certo:bonjour|madame ; Agradeceu:merci ; Avisou o horário:dix heures|10h ; Deu o motivo:parce qu|\bcar\b ; Despediu-se:cordialement|a jeudi|a demain|a bientot|bonne (journee|soiree) = Bonjour Madame, merci pour… Jeudi, j'arrive… parce que…
+L: Bonjour à tous, je suis le nouveau stagiaire. = Bom dia a todos, sou o novo estagiário.
+L: Je ne sais pas utiliser ce micro, tu peux me montrer ? = Não sei usar este microfone, você pode me mostrar?
+L: Le vendredi, on commence toujours à huit heures. = Na sexta, a gente sempre começa às oito.

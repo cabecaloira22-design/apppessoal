@@ -1,0 +1,402 @@
+# B2, bloco 2: Relatar com precisão
+
+@B2-2-1|Il a prétendu que…|Discurso indireto no passado e verbos que mostram a intenção|contar o que alguém disse sem trair nem o tempo nem a intenção
+I: Marc a prêté sa voiture à son cousin Paul pour le week-end. Le lundi, il raconte la suite à Inès.
+D: Marc: Paul m'a rendu la voiture hier soir. Il m'a affirmé qu'il ne s'était rien passé et qu'il avait même fait le plein. = O Paul me devolveu o carro ontem à noite. Me garantiu que não tinha acontecido nada e que tinha até enchido o tanque.
+D: Inès: C'est gentil. Où est le problème ? = Que gentil. E qual é o problema?
+D: Marc: Ce matin, j'ai découvert une énorme rayure sur la portière, et le réservoir était à moitié vide. = Hoje de manhã descobri um risco enorme na porta, e o tanque estava pela metade.
+D: Inès: Tu l'as appelé, j'imagine. = Você ligou para ele, imagino.
+D: Marc: Tout de suite. Il a d'abord nié, puis il a prétendu que la rayure était déjà là quand il était venu chercher la voiture. = Na hora. Primeiro ele negou, depois alegou que o risco já estava lá quando foi buscar o carro.
+D: Inès: Et c'était vrai ? = E era verdade?
+D: Marc: Bien sûr que non ! Je lui ai demandé où il s'était garé. Il m'a répondu qu'il ne s'en souvenait plus et qu'il me rappellerait le lendemain. = Claro que não! Perguntei onde ele tinha estacionado. Ele respondeu que não se lembrava mais e que me ligaria no dia seguinte.
+D: Inès: Ça sent l'excuse à plein nez. Il n'a rien avoué ? = Isso está com muita cara de desculpa. Ele não confessou nada?
+D: Marc: Si, à la fin. Il a reconnu qu'il avait passé les clés à Chloé, ma propre sœur, pour qu'elle transporte un canapé. Elle lui avait fait promettre de ne rien dire. = Confessou, no fim. Reconheceu que tinha passado as chaves para a Chloé, minha própria irmã, para ela transportar um sofá. Ela tinha feito o Paul prometer que não ia contar nada.
+D: Inès: Un canapé ? Dans ta petite voiture ? = Um sofá? No seu carrinho?
+D: Marc: Attends, le meilleur arrive. Je lui ai reproché d'avoir abîmé ma voiture, et elle m'a annoncé que le canapé était pour moi. Mon anniversaire est vendredi. = Espera que o melhor vem agora. Dei uma bronca nela por ter estragado meu carro, e ela me contou que o sofá era para mim. Meu aniversário é na sexta.
+D: Inès: Aïe. Et moi qui t'avais juré que personne ne préparait rien… = Ai. E eu, que tinha jurado para você que ninguém estava preparando nada…
+Q: Quelle a été la première version de Paul ? = Il n'y avait eu aucun incident / La rayure était ancienne / Chloé avait conduit la voiture / Il avait oublié de faire le plein = Il m'a affirmé qu'il ne s'était rien passé.
+Q: Pourquoi Paul a-t-il menti ? = Il avait donné sa parole à Chloé / Il craignait de payer la réparation / Il avait perdu les clés / Il voulait garder la voiture = Elle lui avait fait promettre de ne rien dire.
+Q: Quel était le vrai motif du transport ? = Un cadeau destiné à Marc / Le déménagement de Paul / La vente d'un vieux meuble / Une fête chez Inès = Elle m'a annoncé que le canapé était pour moi.
+Q: Que révèle la dernière réplique d'Inès ? = Elle était dans le secret / Elle a rayé la voiture / Elle a oublié la date / Elle n'aime pas Chloé = Elle avait juré que personne ne préparait rien, et c'était faux.
+G: Rapporter des paroles au passé
+T: Quand le verbe introducteur est au passé, les temps reculent. Le présent devient imparfait, le passé composé devient plus-que-parfait, le futur devient conditionnel présent. L'imparfait et le conditionnel, eux, ne bougent pas.
+T: Les repères de temps changent aussi, car on ne parle plus depuis le même jour : hier devient la veille, demain le lendemain, aujourd'hui ce jour-là, la semaine prochaine la semaine suivante.
+T: Un ordre se rapporte avec de + infinitif : « Pars ! » devient il m'a dit de partir. Une question totale prend si : il m'a demandé si je venais. Pas d'inversion ni d'est-ce que dans la phrase rapportée.
+T: Le verbe choisi juge les paroles. Dire est neutre. Prétendre suggère que c'est faux. Avouer et reconnaître supposent une faute ou un fait gênant. Prétendre n'a pas le sens portugais de pretender, qui se dit avoir l'intention de.
+R: Les temps reculent|je suis prêt:il a dit qu'il était prêt|j'ai fini:il a dit qu'il avait fini|je viendrai:il a dit qu'il viendrait|viens !:il m'a dit de venir|tu viens ?:il m'a demandé si je venais
+R: Le verbe et l'intention|neutre:il a déclaré que|avec force:il a affirmé que|on en doute:il a prétendu que|une faute admise:il a avoué que|un refus d'admettre:il a nié avoir menti|un blâme:il m'a reproché d'avoir menti
+N: Si le fait reste vrai aujourd'hui, l'usage courant garde souvent le présent : il m'a dit qu'il est médecin. La concordance stricte, il m'a dit qu'il était médecin, reste la plus sûre à l'écrit et à l'examen.
+V: affirmer que = afirmar que, garantir que = = Elle affirme qu'elle n'était pas là. = Avec un sujet identique, on peut dire : elle affirme ne pas être venue.
+V: prétendre que = alegar que = = Il prétend que j'ai tort. = Faux ami : pretendo sair se dit j'ai l'intention de sortir.
+V: nier = negar = = Il a nié avoir pris l'argent. = Nier un fait, mais refuser une demande : on ne nie pas un service.
+V: avouer = confessar = = J'avoue que je n'ai pas lu le livre. = Aussi utilisé légèrement, pour un petit aveu : j'avoue, c'était bon.
+V: reprocher à quelqu'un de = criticar alguém por = = Elle me reproche d'être toujours en retard. = La personne est introduite par à, la faute par de.
+V: jurer = jurar = = Je te jure que je n'ai rien touché. = Jurer veut aussi dire « dizer palavrões ».
+V: faire le plein = encher o tanque = = On fait le plein avant l'autoroute. = On fait aussi le plein de courses, au sens figuré.
+V: une rayure = um risco, um arranhão = = Il y a une rayure sur l'écran. = Une chemise à rayures est une chemise listrada.
+V: à plein nez = com muita cara de = = Cette offre sent l'arnaque à plein nez. = Familier, avec le verbe sentir.
+V: abîmer = estragar, danificar = = La pluie a abîmé mes chaussures. = Pour un aliment, on dit plutôt gâter ou pourrir.
+V: une excuse = uma desculpa = = Il trouve toujours une bonne excuse. = Au pluriel, présenter ses excuses, c'est demander pardon.
+V: donner sa parole = dar a sua palavra = = Je t'ai donné ma parole, je serai là. = Tenir parole, c'est faire ce qu'on a promis.
+M: Il m'a dit qu'il ___ le lendemain. = viendrait / viendra / vienne / est venu = Futur dans le passé : conditionnel présent.
+M: Elle a affirmé qu'elle ___ le dossier la veille. = avait envoyé / a envoyé / enverrait / envoie = Action antérieure au verbe introducteur : plus-que-parfait.
+M: Il m'a demandé ___ je connaissais la réponse. = si / que / est-ce que / ce que = Question à laquelle on répond par oui ou non : si.
+M: Le directeur nous a dit ___ à neuf heures. = de venir / venir / que venir / venez = Un ordre rapporté prend de + infinitif.
+M: Il n'a pas menti, il s'est trompé. Je lui ai demandé ___ avait noté. = ce qu'il / qu'est-ce qu'il / qu'il / quoi il = Qu'est-ce que devient ce que dans la question rapportée.
+M: Il a ___ que la voiture était neuve, mais je n'en crois pas un mot. = prétendu / avoué / reconnu / nié = Prétendre marque la distance de celui qui rapporte les paroles.
+X: « Je suis malade. » Il a dit qu'il [était] malade ce jour-là. = être = Présent devenu imparfait.
+X: « Nous partirons lundi. » Ils ont annoncé qu'ils [partiraient] le lundi suivant. = partir = Futur devenu conditionnel présent.
+X: « J'ai perdu mes clés. » Elle a avoué qu'elle [avait] perdu ses clés. = auxiliaire avoir = Passé composé devenu plus-que-parfait.
+X: « Attends-moi ! » Elle m'a demandé [de] l'attendre. = un mot = Demander à quelqu'un de + infinitif.
+X: Il a promis de rappeler demain. La semaine dernière, il avait promis de rappeler le [lendemain]. = un mot, équivalent de demain dans le passé = Demain devient le lendemain.
+O: Ela me perguntou onde eu morava. = elle m'a demandé où j'habitais = Pas d'inversion dans la question rapportée.
+O: Ele negou ter recebido a carta. = il a nié avoir reçu la lettre = Nier + infinitif passé, sans de.
+O: Eles prometeram que voltariam no ano seguinte. = ils ont promis qu'ils reviendraient l'année suivante = Année est féminin : suivante.
+C: Il a avoué qu'il avait menti. = Avoué est le participe, avait l'imparfait de l'auxiliaire.
+C: Elle m'a dit qu'elle viendrait. = Viendrait se termine par -ait, qu'on n'entend pas : c'est le conditionnel.
+I2: Chloé donne sa version des faits dans un message vocal.
+D2: Chloé: Marc, c'est moi. Avant que tu te fâches avec toute la famille, écoute ma version, parce que Paul raconte n'importe quoi. = Marc, sou eu. Antes que você brigue com a família inteira, escuta a minha versão, porque o Paul está falando qualquer coisa.
+D2: Chloé: Je ne lui ai jamais demandé de mentir ! Je lui ai seulement dit de ne pas te parler du canapé. Ce n'est pas pareil. = Eu nunca pedi para ele mentir! Só disse para ele não falar do sofá com você. Não é a mesma coisa.
+D2: Chloé: Ensuite, le vendeur m'avait assuré que le canapé se démontait en cinq minutes. J'y ai passé deux heures, sur le parking, sous la pluie. = Depois, o vendedor tinha me garantido que o sofá se desmontava em cinco minutos. Levei duas horas, no estacionamento, na chuva.
+D2: Chloé: Quant à la rayure, j'ai laissé un mot sous l'essuie-glace, avec mon numéro. Je t'y proposais de payer la réparation. Il a dû s'envoler. = Quanto ao risco, deixei um bilhete no limpador de para-brisa, com o meu número. Nele eu me oferecia para pagar o conserto. Deve ter voado.
+D2: Chloé: Bref, je te présente mes excuses. Et fais semblant d'être surpris vendredi, sinon maman va m'en vouloir jusqu'à Noël. = Enfim, eu peço desculpas. E finja surpresa na sexta, senão a mamãe vai ficar com raiva de mim até o Natal.
+Q2: Sur quel point Chloé corrige-t-elle Paul ? = Elle ne lui a pas demandé de mentir / Elle n'a jamais pris la voiture / Le canapé était pour elle / La rayure existait déjà = Je lui ai seulement dit de ne pas te parler du canapé.
+Q2: Qu'avait promis le vendeur ? = Que le canapé se démonterait vite / Que la livraison serait gratuite / Que le canapé entrerait dans la voiture / Que la réparation serait remboursée = Il m'avait assuré que le canapé se démontait en cinq minutes.
+Q2: Que demande Chloé pour vendredi ? = Que Marc joue la surprise / Que Marc vienne la chercher / Que Marc parle à leur mère / Que Marc invite Paul = Fais semblant d'être surpris vendredi.
+P: Racontez à un ami, en quatre ou cinq phrases, l'histoire de la voiture : ce que Paul a affirmé, ce qu'il a fini par avouer et ce que Chloé a répondu. = Paul a d'abord affirmé qu'il ne s'était rien passé. Ensuite, il a prétendu que la rayure était déjà là. Il a fini par avouer qu'il avait prêté la voiture à Chloé. Elle a répondu qu'elle avait laissé un mot et qu'elle paierait la réparation. = Rapporter avec précision:affirme|assure|jure|declare|soutenu|pretendu|dit qu ; Montrer l'aveu:avou|reconnu|admis|confesse ; Employer un temps du passé après que:qu(e |')?(il |elle |la |le |rien |c')?.*(avait|etait|avaient|etaient) ; Parler de Chloé:chloe|sa soeur|elle a (dit|repondu|explique|precise|assure) = Il a affirmé que… puis il a prétendu que… Il a fini par avouer que…
+P: Votre colocataire vous avait promis quelque chose et ne l'a pas fait. Rapportez ses paroles et réagissez en trois phrases. = Mon colocataire m'avait promis qu'il ferait les courses avant dimanche. Hier, il m'a dit qu'il n'avait pas eu le temps. Je lui ai répondu que la prochaine fois, je mangerais au restaurant et qu'il paierait. = Rapporter une promesse:promis|jure|assure|dit qu|affirme ; Employer un conditionnel ou un passé:\w+rait\b|\w+rais\b|avait|etait|n'avait ; Réagir:je lui ai|j'ai repondu|je suis|j'etais|la prochaine fois|je trouve|ca m = Il m'avait promis qu'il + conditionnel. Je lui ai répondu que…
+L: Il a prétendu que la rayure était déjà là. = Ele alegou que o risco já estava lá.
+L: Elle m'a demandé si je pouvais l'aider le lendemain. = Ela me perguntou se eu podia ajudá-la no dia seguinte.
+L: Je lui ai reproché de ne rien m'avoir dit. = Eu reclamei com ele por não ter me contado nada.
+
+@B2-2-2|Selon nos sources|Condicional jornalístico e fontes|dar uma informação ainda não confirmada sem assumi-la como certa
+I: Un journal de radio s'ouvre sur une information surprenante.
+D: Journaliste: Il est sept heures. Un grand félin serait en liberté dans la forêt de Brannes. L'animal aurait été aperçu hier soir par deux promeneurs, au bord de l'étang. = São sete horas. Um grande felino estaria solto na floresta de Brannes. O animal teria sido visto ontem à noite por duas pessoas que passeavam à beira da lagoa.
+D: Journaliste: D'après leur témoignage, il s'agirait d'une panthère noire. Aucun zoo de la région n'a pourtant signalé de disparition. = Segundo o relato delas, seria uma pantera-negra. No entanto, nenhum zoológico da região comunicou um desaparecimento.
+D: Journaliste: Thomas, vous faites partie des témoins. Qu'avez-vous vu exactement ? = Thomas, o senhor é uma das testemunhas. O que viu exatamente?
+D: Thomas: Une grosse masse sombre, à cinquante mètres. Elle buvait. Quand mon téléphone a sonné, elle a levé la tête, et ses yeux ont brillé. Je n'ai pas pris le temps de discuter. = Um vulto grande e escuro, a cinquenta metros. Estava bebendo. Quando meu telefone tocou, ele levantou a cabeça, e os olhos brilharam. Não fiquei lá para conversar.
+D: Journaliste: Avez-vous une photo ? = O senhor tem uma foto?
+D: Thomas: J'en ai une, oui. On y voit surtout mon pouce. = Tenho uma, sim. Dá para ver principalmente o meu polegar.
+D: Journaliste: Selon une source proche de la mairie, des traces auraient été relevées ce matin près du sentier. L'école voisine pourrait rester fermée toute la journée. = Segundo uma fonte próxima da prefeitura, pegadas teriam sido encontradas hoje de manhã perto da trilha. A escola vizinha poderá ficar fechada o dia todo.
+D: Agent: Je tiens à rassurer la population. À l'heure où je vous parle, rien ne confirme la présence d'un animal dangereux. Nous vérifions. = Quero tranquilizar a população. Até este momento, nada confirma a presença de um animal perigoso. Estamos verificando.
+D: Journaliste: Démentez-vous l'existence de ces traces ? = O senhor desmente a existência dessas pegadas?
+D: Agent: Je ne démens rien. Il y a des traces, en effet. Elles mesurent quatre centimètres, ce qui, pour une panthère, serait plutôt modeste. = Não desminto nada. Há pegadas, sim. Medem quatro centímetros, o que, para uma pantera, seria bem modesto.
+D: Journaliste: En attendant d'en savoir plus, les habitants sont invités à la prudence, et à rentrer leurs poules. La suite de l'enquête à midi. = Enquanto não se sabe mais, recomenda-se aos moradores prudência, e que recolham as galinhas. A continuação da apuração, ao meio-dia.
+Q: Qu'est-ce qui est établi avec certitude ? = Des traces ont été trouvées / Une panthère s'est échappée / L'école est fermée / Les promeneurs ont été blessés = L'agent le confirme : il y a des traces, en effet.
+Q: Que vaut la photo de Thomas comme preuve ? = Presque rien / Elle montre bien les yeux / Elle permet de mesurer l'animal / Elle a convaincu l'agent = On y voit surtout mon pouce.
+Q: Que suggère l'agent avec sa dernière remarque ? = L'animal est sans doute petit / La panthère est encore jeune / Les traces sont anciennes / Les traces ont été dessinées = Quatre centimètres, pour une panthère, ce serait plutôt modeste.
+Q: Comment la fermeture de l'école est-elle présentée ? = Comme une possibilité / Comme une décision prise / Comme une rumeur démentie / Comme une demande des parents = Elle pourrait rester fermée toute la journée.
+G: Informer sans garantir
+T: Le conditionnel de presse signale une information non vérifiée. L'animal serait en liberté veut dire « on le dit, nous ne le garantissons pas ». Le portugais fait la même chose avec estaria et teria sido.
+T: Pour un fait présent ou futur, on emploie le conditionnel présent : il serait blessé. Pour un fait passé, le conditionnel passé : il aurait quitté le pays.
+T: On nomme la source avec selon, d'après, de source proche de. Quand la source est donnée, l'indicatif reste possible : selon la police, deux personnes ont été blessées. Le conditionnel ajoute de la prudence.
+T: Une fois le fait établi, on revient à l'indicatif. Un journaliste qui écrit aurait à propos d'un fait confirmé affaiblit son article, et celui qui l'oublie avec une rumeur devient responsable de ce qu'il affirme.
+R: De la rumeur au fait|rumeur, présent:il serait malade|rumeur, passé:il aurait démissionné|rumeur, passif:il aurait été arrêté|source citée:selon ses proches, il va bien|fait confirmé:il a démissionné
+N: Le portugais segundo se traduit par selon devant un nom : selon le témoin. Second, comme deuxième, ne sert qu'à classer. Avec un pronom, on emploie la forme tonique : selon moi, selon lui, d'après eux.
+V: être en liberté = estar solto = = Un chien en liberté a traversé la route. = Contraire, pour un animal : être en cage ou attaché.
+V: un témoin = uma testemunha = = Le témoin a tout raconté à la police. = Toujours masculin, même pour une femme : elle est le seul témoin.
+V: un témoignage = um depoimento, um relato = = Son témoignage a changé l'enquête. = À la fois le récit d'un témoin et une marque d'amitié : un témoignage d'affection.
+V: signaler = comunicar, avisar = = Il a signalé la panne au gardien. = Pour un problème ou un danger ; pas pour une bonne nouvelle.
+V: relever des traces = encontrar e registrar pegadas = = On a relevé des traces de pas dans la neige. = Relever, ici, c'est noter ou recueillir pour un examen.
+V: démentir = desmentir = = Le ministre a démenti la rumeur. = Il dément, ils démentent. Nom : un démenti.
+V: rassurer = tranquilizar = = Rassure-toi, ce n'est pas grave. = Assurer que, c'est affirmer ; rassurer quelqu'un, c'est le calmer.
+V: tenir à = fazer questão de = = Je tiens à vous remercier. = Tenir à quelqu'un, c'est aussi lui être attaché.
+V: une source proche de = uma fonte ligada a = = Selon une source proche du dossier, l'accord est signé. = Formule de presse qui protège l'identité de l'informateur.
+V: d'après = de acordo com = = D'après elle, tout va bien. = Même sens que selon, un peu plus courant à l'oral.
+V: un sentier = uma trilha = = Le sentier monte jusqu'au lac. = Plus étroit qu'un chemin.
+V: une rumeur = um boato = = La rumeur a couru toute la journée. = On dit que la rumeur court ou circule.
+M: Selon des témoins, le conducteur ___ avant l'arrivée de la police. = se serait enfui / s'aurait enfui / se soit enfui / s'enfuira = Fait passé non confirmé : conditionnel passé de s'enfuir.
+M: On parle d'une rumeur : l'actrice ___ enceinte. = serait / soit / fût / aurait = Fait présent non confirmé : conditionnel présent.
+M: C'est confirmé par les médecins : le blessé ___ de l'hôpital hier. = est sorti / serait sorti / sortirait / soit sorti = Le fait est établi, on revient à l'indicatif.
+M: ___ le voisin, le bruit venait de la cave. = D'après / Second / Suivant que / Après = D'après introduit une source.
+M: Le maire a ___ la rumeur : il ne quittera pas son poste. = démenti / menti / signalé / rassuré = Démentir une rumeur, c'est dire qu'elle est fausse.
+X: Rien n'est confirmé, mais deux tableaux [auraient] été volés cette nuit. = auxiliaire avoir = Conditionnel passé au passif : auraient été volés.
+X: Selon la presse, le chanteur [vivrait] en ce moment au Portugal sous un autre nom ; ce n'est pas vérifié. = vivre = Fait présent non confirmé : conditionnel présent.
+X: D'après nos informations, la ministre se [serait] rendue sur place hier. = auxiliaire être = Se rendre se conjugue avec être : se serait rendue.
+X: Je tiens [à] rassurer les parents. = préposition = Tenir à + infinitif.
+X: Elle est le seul [témoin] de l'accident. = personne qui a vu = Nom masculin, même pour une femme.
+O: Segundo a rádio, o voo teria sido cancelado. = selon la radio le vol aurait été annulé = Aurait été annulé : conditionnel passé au passif.
+O: Quero agradecer a todas as testemunhas. = je tiens à remercier tous les témoins = Remercier est direct en français : remercier quelqu'un.
+O: O suspeito estaria escondido no exterior. = le suspect serait caché à l'étranger = À l'étranger veut dire « no exterior ».
+C: L'animal aurait été aperçu hier soir. = Aperçu avec un seul p et une cédille ; il est ici participe.
+C: Selon elle, il n'y aurait aucun danger. = Aurait se termine par -ait ; aucun suffit, sans pas.
+I2: LER La mise au point publiée le lendemain par le journal local.
+D2: Article: Il n'y a jamais eu de panthère à Brannes. L'animal qui a fait trembler la commune pendant une journée s'appelle Réglisse, et il pèse neuf kilos. = Nunca houve pantera em Brannes. O animal que fez a cidade tremer por um dia se chama Réglisse e pesa nove quilos.
+D2: Article: Ce chat noir de race norvégienne avait quitté son domicile dimanche par une fenêtre de la cuisine. Sa propriétaire l'a reconnu en écoutant la radio, à la description de ses yeux. = Esse gato preto da raça norueguesa tinha saído de casa no domingo por uma janela da cozinha. A dona o reconheceu ouvindo o rádio, pela descrição dos olhos.
+D2: Article: Le témoin estimait la distance à cinquante mètres. Les agents, qui ont refait le trajet avec lui, l'ont mesurée : douze. = A testemunha calculava a distância em cinquenta metros. Os agentes, que refizeram o trajeto com ele, mediram: doze.
+D2: Article: Notre rédaction reconnaît avoir publié l'information trop vite sur son site. Nous avions employé le conditionnel ; nous aurions dû employer aussi le téléphone. = Nossa redação reconhece ter publicado a informação rápido demais no site. Tínhamos usado o condicional; deveríamos ter usado também o telefone.
+D2: Article: Réglisse a regagné son panier hier à midi. Sa propriétaire assure qu'il aurait minci. Cette information n'a pas été vérifiée. = Réglisse voltou para sua caminha ontem ao meio-dia. A dona garante que ele teria emagrecido. Essa informação não foi verificada.
+Q2: Comment l'animal a-t-il été identifié ? = Sa propriétaire a entendu les nouvelles / Un vétérinaire a comparé les traces / Le zoo a reconnu la photo / Un promeneur l'a ramené chez lui = Sa propriétaire l'a reconnu en écoutant la radio.
+Q2: Quelle erreur le témoin avait-il commise ? = Il avait mal évalué la distance / Il s'était trompé de forêt / Il avait menti sur l'heure / Il avait inventé les yeux brillants = Il disait cinquante mètres ; les agents en ont mesuré douze.
+Q2: Que se reproche le journal ? = De ne pas avoir vérifié avant de publier / D'avoir donné le nom du témoin / D'avoir caché l'erreur / D'avoir oublié le conditionnel = Nous aurions dû employer aussi le téléphone.
+P: Rédigez une brève de quatre phrases sur un événement non confirmé, inventé par vous : un vol, une disparition ou une apparition. Citez une source et employez le conditionnel. = Une statue de bronze aurait disparu cette nuit du jardin municipal. Selon un gardien, deux hommes seraient entrés par la porte nord vers trois heures. Ils auraient utilisé un camion de livraison. La mairie n'a pas encore confirmé l'information. = Employer le conditionnel:serai(t|ent)|aurai(t|ent)|pourrai(t|ent)|\w+rai(t|ent)\b ; Citer une source:selon|d'apres|source|temoin|temoignage ; Dire ce qui n'est pas établi:confirm|verifi|dementi|enquete|on ignore|on ne sait pas = Ce qui est dit prend le conditionnel ; ce qui est sûr prend l'indicatif.
+P: Un ami partage la rumeur de la panthère. Répondez-lui en trois phrases : ce qu'on dit, ce qu'on sait, ce qu'il devrait faire. = On dit qu'une panthère serait en liberté, mais rien n'est confirmé. Les seules traces retrouvées mesurent quatre centimètres. Avant de partager, vérifie la source, sinon tu risques de faire peur à tout le monde. = Présenter la rumeur:serait|aurait|on dit|il parait|selon|d'apres ; Donner un fait établi:trace|centimetre|confirm|zoo|chat|agent|photo ; Conseiller:verifi|attends|avant de|tu (devrais|risques|ferais)|evite|ne partage = On dit que… mais… Avant de partager…
+L: Selon nos sources, il aurait quitté le pays. = Segundo nossas fontes, ele teria deixado o país.
+L: Rien ne confirme la présence d'un animal dangereux. = Nada confirma a presença de um animal perigoso.
+L: Je tiens à rassurer les habitants. = Quero tranquilizar os moradores.
+
+@B2-2-3|C'est là que tout a basculé|Destacar um elemento: c'est… que, ce qui… c'est|contar um momento decisivo pondo em relevo o que importa
+I: Emma reçoit dans son émission un cuisinier dont la vie a changé en une nuit.
+D: Emma: Thomas, vous étiez chef dans un grand restaurant. Et puis un matin de janvier, vous vous réveillez, et le café ne sent plus rien. = Thomas, o senhor era chef num grande restaurante. Aí, numa manhã de janeiro, o senhor acorda, e o café não tem cheiro de nada.
+D: Thomas: C'est mon café qui m'a prévenu, oui. J'ai cru que le paquet était trop vieux. J'ai ouvert les épices, une par une. Rien. C'est là que j'ai compris. = Foi o café que me avisou, sim. Achei que o pacote estivesse velho demais. Abri os temperos, um por um. Nada. Foi aí que eu entendi.
+D: Emma: Pour un cuisinier, perdre l'odorat, c'est perdre son métier ? = Para um cozinheiro, perder o olfato é perder a profissão?
+D: Thomas: C'est ce que tout le monde m'a dit. Mon patron, lui, m'a proposé de m'occuper des factures. Les factures ! Ce dont j'avais le plus peur, c'était ça : devenir inutile dans ma propre cuisine. = Foi o que todo mundo me disse. Já o meu patrão me propôs cuidar das notas fiscais. Das notas! O que mais me dava medo era isso: virar um inútil na minha própria cozinha.
+D: Emma: Qu'est-ce qui vous a fait tenir ? = O que fez o senhor aguentar firme?
+D: Thomas: Ce qui m'a sauvé, c'est ma fille. Elle avait neuf ans. Un soir, elle a goûté ma soupe et elle m'a dit : elle est bonne, mais elle ne fait pas de bruit. = O que me salvou foi a minha filha. Ela tinha nove anos. Uma noite, provou a minha sopa e me disse: está gostosa, mas não faz barulho.
+D: Emma: Pas de bruit ? = Não faz barulho?
+D: Thomas: Oui ! Ce qu'elle aimait, elle, c'était le craquant. Je n'y avais jamais vraiment pensé. C'est à partir de cette phrase que j'ai commencé à cuisiner avec les oreilles et les doigts. = É! Do que ela gostava mesmo era do crocante. Eu nunca tinha pensado direito nisso. Foi a partir dessa frase que comecei a cozinhar com os ouvidos e com os dedos.
+D: Emma: Et l'odorat, il est revenu ? = E o olfato, voltou?
+D: Thomas: En partie, au bout d'un an. Mais ma carte, je ne l'ai pas changée. Ce n'est pas pour le parfum que les gens reviennent, c'est pour le bruit. = Em parte, depois de um ano. Mas o meu cardápio, esse eu não mudei. Não é pelo aroma que as pessoas voltam, é pelo barulho.
+Q: Comment Thomas a-t-il découvert son problème ? = En se levant, avec son café / En goûtant une soupe / En lisant une critique / En parlant à son médecin = C'est mon café qui m'a prévenu.
+Q: Comment Thomas a-t-il vécu la proposition de son patron ? = Comme une humiliation / Comme une promotion / Comme un soulagement / Comme une plaisanterie = Les factures ! Il avait peur de devenir inutile dans sa propre cuisine.
+Q: Qu'a changé la remarque de sa fille ? = Il s'est intéressé à la texture / Il a retrouvé l'odorat / Il a arrêté les soupes / Il a ouvert une école = Ce qu'elle aimait, c'était le craquant ; il cuisine depuis avec les oreilles et les doigts.
+Q: Qu'a-t-il fait après sa guérison partielle ? = Il a gardé la même carte / Il est revenu à ses anciens plats / Il a quitté la cuisine / Il a embauché sa fille = Ma carte, je ne l'ai pas changée.
+G: Mettre un élément en relief
+T: C'est… qui met en valeur le sujet ; c'est… que, tout le reste : un objet, un lieu, un moment, une cause. C'est ma fille qui m'a sauvé. C'est là que j'ai compris. C'est pour elle que je travaille.
+T: Avec qui, le verbe s'accorde avec la personne mise en relief : c'est moi qui ai raison, c'est vous qui avez choisi. Le portugais hésite entre fui eu que fiz et fui eu quem fez ; le français accorde toujours : c'est moi qui ai fait.
+T: Ce qui, ce que, ce dont + verbe, puis c'est : on fait attendre l'information. Ce qui m'a sauvé, c'est ma fille. Ce dont j'ai peur, c'est du silence. N'oubliez pas cette reprise par c'est, que le portugais remplace par foi ou era.
+T: À l'oral, on détache aussi un élément et on le reprend par un pronom : ma carte, je ne l'ai pas changée. Mon patron, lui, est resté.
+R: Mettre en relief|le sujet:c'est Paul qui a appelé|l'objet:c'est ce livre que je cherche|le lieu:c'est ici qu'il est né|le moment:c'est ce jour-là que tout a changé|avec attente, sujet:ce qui me plaît, c'est le calme|avec attente, objet:ce que je veux, c'est dormir|avec de:ce dont j'ai besoin, c'est de temps
+N: Dites c'est là que, jamais « c'est là où » dans une phrase soignée. L'idée du lieu est déjà dans là, et que suffit. Même règle pour le temps : c'est à ce moment-là que.
+V: basculer = virar, mudar de vez = = Sa vie a basculé en une nuit. = Au sens propre, un objet bascule quand il perd l'équilibre.
+V: l'odorat = o olfato = = Le chien a un odorat très fin. = L'odeur est ce qu'on sent ; l'odorat est le sens.
+V: sentir quelque chose = cheirar a, ter cheiro de = = Ça sent le pain chaud. = Sans préposition : ça sent la vanille, « cheira a baunilha ».
+V: s'occuper de = cuidar de = = Je m'occupe des réservations. = Pour une tâche comme pour une personne.
+V: tenir = aguentar firme = = On a tenu jusqu'au bout. = Tenir bon ou tenir le coup sont des variantes courantes.
+V: craquant = crocante = = Un biscuit craquant fait du bruit. = Croquant et croustillant sont proches. Familier, pour une personne : adorable.
+V: une facture = uma fatura, uma conta = = La facture d'électricité est arrivée. = Au restaurant, on demande l'addition.
+V: la carte = o cardápio = = Le chef a changé la carte. = Le menu est souvent une formule à prix fixe ; la carte liste tous les plats.
+V: au bout de = depois de, ao fim de = = Au bout d'une heure, il est parti. = Pour une durée écoulée ; dans l'espace, au bout de la rue.
+V: une épice = um tempero, uma especiaria = = Ajoute une épice douce. = Féminin en français. L'épicerie, à l'origine, vendait des épices.
+V: goûter = provar = = Goûte la sauce avant de saler. = Avec un accent circonflexe. Le goûter est aussi le lanche da tarde des enfants.
+V: prévenir quelqu'un = avisar alguém = = Préviens-moi si tu es en retard. = On prévient quelqu'un, sans à. Prévenir un risque, c'est l'éviter.
+M: C'est moi qui ___ préparé la surprise. = ai / a / est / suis = Avec c'est moi qui, le verbe est à la première personne.
+M: C'est dans ce village ___ elle a grandi. = qu' / où / dont / qui = Après c'est + lieu avec sa préposition, on emploie que.
+M: ___ j'ai besoin, c'est d'une bonne nuit de sommeil. = Ce dont / Ce que / Ce qui / Dont = Avoir besoin de : ce dont.
+M: ___ me gêne, c'est le ton de sa lettre. = Ce qui / Ce que / Ce dont / Qui = Ce qui est sujet du verbe gêner.
+M: C'est vous qui ___ le dernier mot. = avez / a / ont / avait = L'accord se fait avec vous.
+M: Ce ___ je me souviens, c'est de son rire. = dont / que / qui / où = On dit se souvenir de : ce dont je me souviens.
+X: Ce [que] j'aime dans ce film, c'est la fin. = un mot = Ce que est objet direct du verbe aimer.
+X: C'est nous qui [avons] gagné le match. = auxiliaire avoir = Accord avec nous.
+X: Ce [qui] compte, c'est la santé. = un mot = Ce qui est sujet du verbe compter.
+X: C'est à ce moment-là [que] j'ai tout compris. = un mot = C'est… que met en relief le moment.
+X: Mon voisin, je [le] connais depuis dix ans. = pronom = Le nom détaché en tête est repris par le pronom objet.
+O: Foi ela que encontrou a solução. = c'est elle qui a trouvé la solution = C'est peut rester au présent même pour un fait passé.
+O: O que me surpreende é o silêncio dele. = ce qui me surprend c'est son silence = Il faut reprendre par c'est après ce qui.
+O: Foi por você que eu voltei. = c'est pour toi que je suis revenu = On garde la préposition entre c'est et que.
+C: C'est là que tout a basculé. = Là, avec accent, indique un lieu ou un moment.
+C: Ce dont j'ai peur, c'est du silence. = Ce dont, à cause de avoir peur de ; ce s'écrit c-e et non s-e.
+I2: Luc raconte à la radio une nuit passée en montagne.
+D2: Luc: Ce qui nous a perdus, ce n'est pas le brouillard, c'est mon orgueil. J'avais dit à tout le monde que je connaissais le chemin par cœur. = O que nos fez errar não foi a neblina, foi o meu orgulho. Eu tinha dito a todo mundo que conhecia o caminho de cor.
+D2: Luc: À six heures, on aurait dû voir le refuge. Ce qu'on a vu, c'est une vache. La même que deux heures plus tôt, avec sa tache blanche sur l'œil. = Às seis, a gente deveria ter avistado o abrigo. O que a gente viu foi uma vaca. A mesma de duas horas antes, com a mancha branca no olho.
+D2: Luc: C'est à ce moment-là que ma femme a pris la carte. Elle n'a rien dit, et c'est ce silence qui m'a fait le plus mal. = Foi nesse momento que minha mulher pegou o mapa. Ela não disse nada, e foi esse silêncio que mais me doeu.
+D2: Luc: On a dormi dans une cabane de berger, à quatre sous une couverture qui sentait le fromage. Curieusement, c'est de cette nuit que mes enfants me parlent encore. = Dormimos numa cabana de pastor, os quatro debaixo de um cobertor que cheirava a queijo. Curiosamente, é dessa noite que meus filhos ainda me falam.
+D2: Luc: Les hôtels, les plages, ils ont tout oublié. La vache, jamais. = Dos hotéis, das praias, eles esqueceram tudo. Da vaca, nunca.
+Q2: Selon Luc, quelle est la vraie cause de l'erreur ? = Son excès de confiance / Le mauvais temps / Une carte trop ancienne / La fatigue des enfants = Ce qui nous a perdus, c'est mon orgueil.
+Q2: Comment la famille a-t-elle compris qu'elle tournait en rond ? = En revoyant le même animal / En retrouvant ses propres traces / En regardant sa montre / En appelant le refuge = La même vache que deux heures plus tôt.
+Q2: Que retiennent les enfants de ces années de vacances ? = La nuit imprévue / Le confort des hôtels / La colère de leur mère / Les longues plages = C'est de cette nuit que mes enfants me parlent encore.
+P: Racontez un moment qui a changé quelque chose dans votre vie. Cinq phrases, avec c'est… que, c'est… qui et ce qui ou ce que. = J'avais dix-sept ans et je voulais être ingénieur. Un jour, j'ai accompagné mon grand-père à l'hôpital. C'est là que j'ai vu un médecin s'asseoir au bord du lit pour l'écouter. Ce qui m'a frappé, c'est son calme. C'est ce geste qui m'a donné envie de faire médecine. = Mettre en relief avec que:c'est .* (que|qu') ?|c'est .* qu'(il|elle|on) ; Mettre en relief avec qui:c'est .* qui|ce qui ; Faire attendre l'information:ce (qui|que|dont)|ce qu' ; Raconter au passé:(j'ai|je suis|a|est|avais|etais|avait|etait) = Un cadre, un événement, puis : c'est là que… Ce qui m'a frappé, c'est…
+P: Un collègue s'attribue votre idée devant tout le monde. Rétablissez les faits en deux ou trois phrases, avec calme. = Excusez-moi, mais c'est moi qui ai proposé cette idée la semaine dernière. Ce que Marc a fait, c'est le calcul du budget, et il l'a très bien fait. = Rétablir le fait:c'est moi qui ai|c'est a moi que|c'est mon idee|ce que j'ai ; Reconnaître la part de l'autre:il a|elle a|marc|mon collegue|ce que .* a fait|merci|aide ; Rester poli:excus|pardon|permett|je (voudrais|tiens|precise|rappelle)|simplement|tres bien = C'est moi qui ai… Attention à l'accord : jamais « c'est moi qui a ».
+L: C'est là que tout a basculé. = Foi aí que tudo mudou.
+L: Ce qui m'a sauvé, c'est ma fille. = O que me salvou foi a minha filha.
+L: Mon patron, lui, n'a rien compris. = Já o meu patrão não entendeu nada.
+
+@B2-2-4|Je le leur ai dit|Dois pronomes na mesma frase|responder sem repetir nem a coisa nem a pessoa
+I: Au bureau, on prépare en secret le cadeau de départ de Sophie.
+D: Élise: Antoine, l'enveloppe pour le cadeau de Sophie, c'est toujours toi qui l'as ? = Antoine, o envelope do presente da Sophie ainda está com você?
+D: Antoine: Non, je l'ai passée aux comptables. Je la leur ai donnée hier soir, avec la carte. = Não, passei para o pessoal da contabilidade. Entreguei a eles ontem à noite, junto com o cartão.
+D: Élise: C'est bizarre. Je leur en ai parlé tout à l'heure, et ils m'ont dit qu'ils ne l'avaient jamais vue. = Que estranho. Falei disso com eles agora há pouco, e me disseram que nunca viram o envelope.
+D: Antoine: Impossible ! Je la leur ai laissée bien en évidence, sur le grand bureau du fond, à côté de la plante. = Impossível! Deixei para eles bem à vista, na mesa grande do fundo, ao lado da planta.
+D: Élise: Antoine… Les comptables ont changé d'étage lundi. Le grand bureau du fond, on l'a donné à Sophie. = Antoine… A contabilidade mudou de andar na segunda. A mesa grande do fundo foi dada para a Sophie.
+D: Antoine: Personne ne me l'a dit ! = Ninguém me falou!
+D: Élise: On te l'a dit trois fois en réunion. Bon, va vite la reprendre, cette enveloppe, pendant qu'elle est au téléphone. = A gente falou três vezes, em reunião. Bom, vai logo pegar esse envelope de volta enquanto ela está no telefone.
+D: Antoine: Et si elle me surprend ? Je lui dis quoi ? Rends-la-moi, c'est ton cadeau ? = E se ela me pegar no flagra? Falo o quê? Me devolve, é o seu presente?
+D: Sophie: Dites, tous les deux, quelqu'un a oublié une enveloppe sur mon bureau, avec cent quarante euros et une carte vide. J'ai cru que c'était pour l'anniversaire de Karim. = Escutem, vocês dois, alguém esqueceu um envelope na minha mesa, com cento e quarenta euros e um cartão em branco. Achei que fosse para o aniversário do Karim.
+D: Élise: Et… tu l'as toujours ? = E… ainda está com você?
+D: Sophie: Non, j'y ai ajouté dix euros, j'ai signé la carte, et je suis montée la porter aux comptables. J'ai bien fait ? = Não, coloquei mais dez euros, assinei o cartão e subi para levar para o pessoal da contabilidade. Fiz bem?
+D: Antoine: Tu as très bien fait. Surtout, n'en parle à personne. = Fez muito bem. Só não comenta com ninguém.
+Q: Pourquoi l'enveloppe n'est-elle pas arrivée chez les comptables ? = Ils avaient changé de bureau / Antoine l'avait gardée chez lui / Élise l'avait rangée / La carte n'était pas prête = Les comptables ont changé d'étage lundi.
+Q: Que reproche Élise à Antoine ? = De ne pas avoir écouté en réunion / D'avoir prévenu Sophie / De ne pas avoir participé au cadeau / D'avoir perdu l'argent = On te l'a dit trois fois en réunion.
+Q: Qu'est-ce que Sophie n'a pas compris ? = Que l'argent lui était destiné / Que Karim changeait de service / Que la carte était déjà signée / Que les comptables la cherchaient = Elle a cru que c'était pour l'anniversaire de Karim.
+Q: Combien contient l'enveloppe à la fin ? = Cent cinquante euros / Cent quarante euros / Cent trente euros / Dix euros = Cent quarante euros, plus les dix que Sophie a ajoutés.
+G: L'ordre des doubles pronoms
+T: Devant le verbe, l'ordre est fixe. D'abord me, te, se, nous, vous ; ensuite le, la, les ; ensuite lui, leur ; puis y ; enfin en. Il me le donne, mais je le lui donne.
+T: Le truc à retenir : avec deux pronoms en l, l'ordre est alphabétique. La avant leur, le avant lui, les avant leur.
+T: Au passé composé, les pronoms restent devant l'auxiliaire, et le participe s'accorde avec le, la, les : la lettre, je la leur ai envoyée. Avec en et avec lui ou leur seuls, pas d'accord.
+T: À l'impératif affirmatif, tout passe après le verbe, avec des traits d'union, et la chose précède la personne : donne-le-moi, dis-le-leur. À la forme négative, on retrouve l'ordre normal : ne me le donne pas.
+R: Devant le verbe|le livre, à moi:il me le prête|la clé, à lui:je la lui rends|les photos, à eux:je les leur montre|du café, à vous:je vous en sers|mes amis, à la gare:je les y conduis
+R: À l'impératif|le livre, à moi:prête-le-moi|la vérité, à eux:dis-la-leur|du pain, à moi:donne-m'en|forme négative:ne le lui dis pas
+N: À l'oral rapide, beaucoup de Français avalent un pronom : je lui ai dit pour je le lui ai dit, dis-moi pour dis-le-moi. Comprenez-le, mais gardez les deux pronoms à l'écrit.
+V: un cadeau de départ = um presente de despedida = = On lui a offert un cadeau de départ. = Un pot de départ est la petite fête organisée au bureau.
+V: une enveloppe = um envelope = = Glisse la carte dans l'enveloppe. = Féminin, avec deux p. Au figuré, une somme prévue pour un projet.
+V: un comptable = um contador = = Le comptable vérifie les factures. = Celui qui raconte est un conteur. Un compteur mesure l'eau ou l'électricité.
+V: en évidence = bem à vista = = Laisse le mot en évidence sur la table. = Mettre en évidence, c'est aussi démontrer clairement.
+V: tout à l'heure = agora há pouco, daqui a pouco = = Je l'ai vu tout à l'heure. = Passé ou futur, selon le verbe : à tout à l'heure, « até daqui a pouco ».
+V: changer d'étage = mudar de andar = = Le service a changé d'étage. = Changer de + nom sans article : changer de train, changer d'avis.
+V: surprendre quelqu'un = pegar alguém no flagra = = Je l'ai surpris en train de lire mes messages. = Aussi étonner. Participe : surpris.
+V: emprunter à = pegar emprestado de = = J'ai emprunté ce livre à Marc. = On emprunte à quelqu'un, on prête à quelqu'un : deux sens opposés, même préposition.
+V: avoir bien fait de = ter feito bem em = = Tu as bien fait de m'appeler. = Contraire : avoir eu tort de.
+V: garder un secret = guardar um segredo = = Il ne sait pas garder un secret. = Confier un secret à quelqu'un, c'est le lui raconter.
+V: changer d'avis = mudar de ideia = = Elle a changé d'avis au dernier moment. = Et non « changer d'idée », plus rare en France.
+V: surtout = principalmente, acima de tudo = = Surtout, ferme bien la porte. = Devant un impératif, il renforce le conseil : « não vá esquecer ».
+M: Tu as rendu les clés aux voisins ? Oui, je ___ ai rendues. = les leur / leur les / les lui / leur en = Les avant leur ; la chose précède la personne.
+M: Cette photo est superbe. Tu ___ envoies ? = me l' / la m' / me la / me lui = Me précède toujours le, la, les devant le verbe.
+M: Il veut du gâteau. Donne-___. = lui-en / en-lui / le-lui / lui-le = Du gâteau : en, toujours en dernière position.
+M: La vérité, je ___ ai déjà dite. = la lui / lui la / lui en / le lui = Deux pronoms en l : ordre alphabétique, la puis lui.
+M: Mon adresse ? Ne ___ donne pas ! = la leur / leur la / leur en / les leur = À la forme négative, l'ordre normal revient devant le verbe.
+M: Je ne peux pas te prêter la voiture : on ___ a besoin ce soir. = en / l' / y / lui = Avoir besoin de quelque chose : en.
+X: Tu as montré le contrat à Paul ? Oui, je le [lui] ai montré. = pronom = À Paul : lui, après le.
+X: Tu as mon stylo ? Rends-le-[moi], s'il te plaît. = pronom = À l'impératif affirmatif, me devient moi.
+X: Elle a parlé du voyage à ses parents ? Oui, elle leur [en] a parlé. = pronom = Parler de quelque chose : en, après leur.
+X: Tu emmènes les enfants à la piscine ? Oui, je les [y] emmène. = pronom = À la piscine : y, après les.
+X: Les lettres, je les leur ai [envoyées]. = envoyer = Accord avec les, qui reprend les lettres : féminin pluriel.
+O: O livro? Eu o emprestei a ela ontem. = le livre je le lui ai prêté hier = Le puis lui, devant l'auxiliaire.
+O: Diga isso a eles antes de sexta-feira. = dites-le-leur avant vendredi = Impératif : verbe, chose, personne, reliés par des traits d'union.
+O: Ninguém falou disso comigo. = personne ne m'en a parlé = Me devient m' devant en ; personne prend ne, sans pas.
+C: Je la leur ai donnée hier. = Donnée s'accorde avec la ; leur, pronom, ne prend jamais de s.
+C: Ne me le demande plus. = Trois petits mots en e : ne, me, le. À l'oral, l'un d'eux tombe souvent.
+I2: Nadia part en voyage et laisse des consignes à Hugo, qui garde son appartement.
+D2: Nadia: Salut Hugo. Le double des clés, je l'ai laissé aux voisins du dessous. Demande-le-leur avant vingt heures, après ils n'ouvrent plus. = Oi, Hugo. A cópia das chaves eu deixei com os vizinhos de baixo. Peça a eles antes das oito da noite, depois disso eles não abrem mais.
+D2: Nadia: Pour le chat, une boîte le matin et une le soir. S'il en réclame une troisième, ne la lui donne surtout pas. C'est un excellent comédien. = Para o gato, uma lata de manhã e uma à noite. Se ele pedir uma terceira, não dê de jeito nenhum. Ele é um ótimo ator.
+D2: Nadia: Ses médicaments sont dans le frigo. Tu les lui caches dans du thon, sinon il les recrache derrière le canapé. = Os remédios dele estão na geladeira. Esconda no atum, senão ele cospe atrás do sofá.
+D2: Nadia: Les plantes, je te les confie sans grand espoir. La dernière fois, tu me les as rendues sèches comme du carton. = As plantas eu deixo com você sem muita esperança. Da última vez, você me devolveu tudo seco como papelão.
+D2: Nadia: Et si ma mère appelle, elle te demandera où je suis. Ne le lui dis pas. Elle croit que je révise mes examens. = E se minha mãe ligar, ela vai perguntar onde eu estou. Não conte. Ela acha que estou estudando para as provas.
+Q2: Où sont les clés ? = Chez les voisins / Sous le tapis / Chez la mère de Nadia / Dans le frigo = Je l'ai laissé aux voisins du dessous ; demande-le-leur.
+Q2: Que doit faire Hugo si le chat demande encore à manger ? = Refuser / Lui donner du thon / Ouvrir une troisième boîte / Appeler Nadia = Ne la lui donne surtout pas.
+Q2: Que doit-il cacher à la mère de Nadia ? = Le voyage de sa fille / La maladie du chat / La mort des plantes / La perte des clés = Elle croit que je révise mes examens ; ne le lui dis pas.
+P: Vous prêtez votre appartement à un ami. Laissez-lui des consignes en quatre phrases, avec au moins deux paires de pronoms. = Les clés sont chez la gardienne, demande-les-lui en arrivant. Si le voisin te réclame son échelle, rends-la-lui, elle est dans l'entrée. Le code du wifi, je te l'ai envoyé hier. Et si tu casses quelque chose, dis-le-moi, je ne me fâcherai pas. = Première paire de pronoms:\b(me|te|nous|vous) (le|la|les)\b|\b(me|te) l'|\b(le|la|les) (lui|leur)\b|-(le|la|les)-(moi|lui|leur|nous)|(lui|leur|t'|m'|vous|nous) ?-?en\b ; Donner une consigne:demande|rends|donne|laisse|ferme|pense|n'oublie|dis|ne |appelle|mets|arrose ; Parler de l'appartement:cle|wifi|code|voisin|gardien|plante|chat|porte|fenetre|entree|poubelle = Demande-les-lui, rends-la-lui, dis-le-moi : la chose, puis la personne.
+P: Votre collègue demande : « Tu as envoyé le rapport aux clients ? Et tu en as parlé à la directrice ? » Répondez en deux ou trois phrases sans répéter les noms. = Oui, je le leur ai envoyé ce matin. Par contre, je ne lui en ai pas encore parlé, parce qu'elle était en réunion. Je lui en parlerai cet après-midi. = Remplacer rapport et clients:le leur ; Remplacer la directrice et le sujet:lui en ; Donner une précision:matin|hier|apres-midi|demain|reunion|parce qu|car|encore|soir|deja|midi = Je le leur ai… Je lui en ai… ou je ne lui en ai pas…
+L: Je le leur ai dit trois fois. = Eu disse isso a eles três vezes.
+L: Rends-la-moi, s'il te plaît. = Devolva para mim, por favor.
+L: Personne ne m'en a parlé. = Ninguém falou disso comigo.
+
+@B2-2-5|Lui ayant répondu…|Particípio presente e particípio composto|entender e escrever uma narrativa formal e condensada|ler
+I: LER Un journal raconte le voyage d'un appareil photo oublié.
+D: Article: Montant dans un taxi un soir de pluie, Inès, étudiante en histoire, s'est assise sur un appareil photo. Le chauffeur, n'ayant rien remarqué, ignorait à qui il appartenait. = Ao entrar num táxi numa noite de chuva, Inès, estudante de história, sentou-se em cima de uma câmera fotográfica. O motorista, que não tinha notado nada, não sabia de quem era.
+D: Article: L'appareil contenant une pellicule à moitié utilisée, elle a décidé de la faire développer. Il en est sorti douze photos de la même table de cuisine. = Como a câmera continha um filme usado pela metade, ela resolveu mandar revelar. Saíram doze fotos da mesma mesa de cozinha.
+D: Article: Sur chacune, une assiette, un verre, une date écrite au crayon. Intriguée, l'étudiante a publié l'une des images, espérant que quelqu'un reconnaîtrait la nappe à carreaux. = Em cada uma, um prato, um copo, uma data escrita a lápis. Intrigada, a estudante publicou uma das imagens, na esperança de que alguém reconhecesse a toalha xadrez.
+D: Article: Trois semaines plus tard, une femme lui a écrit. Ayant grandi avec cette nappe, elle savait que l'appareil ne pouvait être qu'à son père, Lucien, quatre-vingt-un ans. = Três semanas depois, uma mulher escreveu para ela. Tendo crescido com aquela toalha, sabia que a câmera só podia ser do pai, Lucien, oitenta e um anos.
+D: Article: Devenu veuf l'année précédente, Lucien photographiait chaque dimanche le repas qu'il avait appris à préparer seul. Ne sachant pas envoyer de messages, il montrait les photos à sa fille quand elle venait. = Tendo ficado viúvo no ano anterior, Lucien fotografava todo domingo a refeição que tinha aprendido a preparar sozinho. Como não sabia mandar mensagens, mostrava as fotos à filha quando ela o visitava.
+D: Article: Lui ayant répondu le jour même, Inès a rapporté l'appareil en personne. Elle pensait rester cinq minutes. = Tendo respondido a ela no mesmo dia, Inès levou a câmera pessoalmente. Pensava em ficar cinco minutos.
+D: Article: Sur la treizième photo, prise ce dimanche-là, il y a trois assiettes. Le gâteau, étant tombé pendant le service, n'apparaît pas sur l'image. = Na décima terceira foto, tirada naquele domingo, há três pratos. O bolo, que caiu na hora de servir, não aparece na imagem.
+D: Article: Les personnes souhaitant voir la série peuvent se rendre à la bibliothèque du quartier, où elle est exposée jusqu'en juin. = Quem quiser ver a série pode ir à biblioteca do bairro, onde ela fica exposta até junho.
+Q: Comment la fille de Lucien a-t-elle identifié l'appareil ? = Grâce à un objet de la maison / Grâce à l'écriture de son père / Grâce au chauffeur du taxi / Grâce au visage de Lucien = Ayant grandi avec cette nappe, elle savait à qui était l'appareil.
+Q: Pourquoi Lucien photographiait-il ses repas ? = Pour montrer à sa fille ce qu'il cuisinait / Pour préparer un livre de recettes / Pour suivre un régime / Pour participer à un concours = Il montrait les photos à sa fille quand elle venait.
+Q: Que signifient les trois assiettes de la dernière photo ? = Inès est restée manger / Lucien a cuisiné pour ses voisins / Le repas a été servi trois fois / Le chauffeur a été invité = Elle pensait rester cinq minutes ; il y a trois assiettes ce dimanche-là.
+Q: Que peut-on faire jusqu'en juin ? = Regarder les photos exposées / Apprendre à développer une pellicule / Rencontrer Lucien chaque dimanche / Acheter les images = La série est exposée à la bibliothèque du quartier.
+G: Le participe présent, simple et composé
+T: On le forme sur nous au présent : nous buvons donne buvant. Trois exceptions : étant, ayant, sachant. Il est invariable et appartient surtout à l'écrit ; à l'oral, on dit comme ou qui.
+T: Il peut remplacer une cause (ne sachant pas conduire, il marche) ou une relative (les personnes souhaitant voir la série). Ne le confondez pas avec le gérondif : en marchant dit comment ou quand.
+T: Il ne sert pas à décrire une action en cours : estou lendo se dit je lis ou je suis en train de lire, jamais « je suis lisant ».
+T: La forme composée, ayant ou étant + participe, marque une action terminée avant l'autre : ayant fini, il est parti. Avec un verbe pronominal : s'étant trompé de rue, elle est arrivée en retard. Son sujet est normalement celui du verbe principal ; sinon, il faut le nommer : le train ayant pris du retard, nous avons dîné à la gare.
+R: Former le participe présent|nous prenons:prenant|nous choisissons:choisissant|être:étant|avoir:ayant|savoir:sachant
+R: La forme composée|avec avoir:ayant lu la lettre|avec être:étant partie à l'aube|pronominal:s'étant levés tard|négation:n'ayant rien compris
+N: Participe ou adjectif ? L'adjectif s'accorde et change parfois d'orthographe. Une journée fatigante, mais un bruit fatiguant les voisins. Un argument convaincant, mais un discours convainquant la salle.
+V: appartenir à = pertencer a = = Ce sac appartient à ma sœur. = Synonyme courant : être à. Ce sac est à elle.
+V: une pellicule = um filme fotográfico = = Il reste trois photos sur la pellicule. = Au pluriel, les pellicules sont aussi la caspa.
+V: développer une photo = revelar uma foto = = On développe les photos en noir et blanc. = Révéler s'emploie pour un secret, rarement pour une photo.
+V: à carreaux = xadrez = = Il porte une chemise à carreaux. = Le jeu de xadrez, lui, s'appelle les échecs.
+V: ignorer = desconhecer, não saber = = J'ignore son adresse. = Ignorer quelqu'un existe aussi, au sens de faire comme s'il n'était pas là.
+V: veuf = viúvo = = Mon oncle est veuf depuis dix ans. = Au féminin : veuve.
+V: en personne = pessoalmente = = Le maire est venu en personne. = Ne dites pas « personnellement » dans ce sens ; ce mot veut surtout dire « de minha parte ».
+V: le jour même = no mesmo dia = = J'ai reçu la réponse le jour même. = Même après le nom insiste ; avant le nom, il marque l'identité : le même jour.
+V: se rendre à = ir a, dirigir-se a = = Il s'est rendu à la préfecture. = Plus formel que aller à.
+V: à l'aube = ao amanhecer = = Nous sommes partis à l'aube. = Contraire : au crépuscule, au coucher du soleil.
+V: intrigué = intrigado = = Intriguée par le bruit, elle a ouvert la porte. = Le bruit est intrigant ; la personne est intriguée.
+V: une nappe = uma toalha de mesa = = La nappe est tachée. = Pour le corps, on dit une serviette.
+M: ___ pas la ville, il a demandé son chemin. = Ne connaissant / Ne connaissait / Ne connaissante / Ne connu = Participe présent à valeur de cause : comme il ne connaissait pas la ville.
+M: ___ son travail, elle est rentrée chez elle. = Ayant fini / Étant fini / Avoir fini / Finie = Finir quelque chose se conjugue avec avoir.
+M: ___ à l'aube, les randonneurs sont arrivés avant midi. = Étant partis / Ayant partis / Ayant parti / Étant parti = Partir prend être, et le participe s'accorde avec les randonneurs.
+M: C'est un travail intéressant, mais très ___. = fatigant / fatiguant / fatigué / fatigante = L'adjectif s'écrit sans u ; le participe présent, avec u.
+M: On cherche des bénévoles ___ parler espagnol. = sachant / savant / savants / en sachant = Participe présent de savoir : sachant, invariable. Savant est un adjectif ou un nom.
+M: Le directeur ___ absent, la réunion a été annulée. = étant / ayant / en étant / être = Le participe a ici son propre sujet, le directeur.
+X: N'[ayant] pas reçu de réponse, je vous écris de nouveau. = avoir = Participe composé de recevoir : n'ayant pas reçu.
+X: Les voyageurs [souhaitant] changer de place doivent voir le contrôleur. = souhaiter, participe présent = Équivaut à « qui souhaitent » ; forme invariable.
+X: S'[étant] trompée de bus, elle est arrivée très en retard. = être = Se tromper, pronominal, prend être.
+X: Ne [sachant] pas quoi dire, il a souri. = savoir, participe présent = Participe irrégulier de savoir.
+X: [Ayant] déjà vu ce film, nous avons choisi une autre séance. = avoir = Action terminée avant le choix.
+O: Não sabendo nadar, ele ficou na praia. = ne sachant pas nager il est resté sur la plage = Sachant est irrégulier ; ne et pas l'encadrent.
+O: Tendo perdido as chaves, ela dormiu na casa da irmã. = ayant perdu ses clés elle a dormi chez sa sœur = Dormir chez quelqu'un, avec chez.
+O: As pessoas que moram aqui não pagam nada. = les personnes habitant ici ne paient rien = Habitant remplace « qui habitent » et reste invariable.
+C: N'ayant rien compris, il a relu la page. = Ayant s'écrit avec y ; compris garde un s muet.
+C: S'étant levée tard, elle a raté le début. = Levée s'accorde avec elle ; s'étant se prononce comme c'étant.
+I2: Dans un entretien, Inès raconte la même histoire avec ses mots à elle.
+D2: Journaliste: Inès, pourquoi ne pas avoir simplement laissé l'appareil au chauffeur ? = Inès, por que não ter simplesmente deixado a câmera com o motorista?
+D2: Inès: C'est ce que j'ai fait, au début ! Je le lui ai tendu, et il m'a dit : gardez-le, j'ai déjà onze parapluies dans le coffre. = Foi o que eu fiz, no começo! Estendi a câmera para ele, e ele me disse: fique com ela, já tenho onze guarda-chuvas no porta-malas.
+D2: Journaliste: Vous vous attendiez à quoi, en développant les photos ? = O que esperava ao revelar as fotos?
+D2: Inès: À des vacances, des visages. Du coup, quand j'ai vu cette table vide de gens, ça m'a serré le cœur. J'ai cru que c'était triste. = Férias, rostos. Aí, quando vi aquela mesa sem ninguém, me deu um aperto no coração. Achei que fosse triste.
+D2: Journaliste: Et ça ne l'était pas ? = E não era?
+D2: Inès: Lucien m'a expliqué que non. La première photo, c'est un œuf brûlé. La douzième, un poulet aux olives. Moi, j'avais vu la solitude ; lui, il voyait ses progrès. = Lucien me explicou que não. A primeira foto é um ovo queimado. A décima segunda, um frango com azeitonas. Eu tinha visto solidão; ele via o progresso dele.
+Q2: Pourquoi Inès a-t-elle gardé l'appareil ? = Le chauffeur n'en a pas voulu / Elle l'a trouvé très beau / Elle a oublié de le rendre / Le chauffeur le lui a vendu = Il m'a dit : gardez-le.
+Q2: Que pouvait-on lire dans la série, selon Lucien ? = Ses progrès en cuisine / Sa solitude / Le passage des saisons / L'absence de sa fille = Moi, j'avais vu la solitude ; lui, il voyait ses progrès.
+P: Réécrivez cette histoire dans un style soutenu, en trois ou quatre phrases, avec au moins deux participes présents ou composés : Hugo ne connaissait pas le quartier. Il s'est perdu. Il a demandé son chemin à une dame. Elle avait habité là vingt ans, et elle l'a accompagné. = Ne connaissant pas le quartier, Hugo s'est perdu. Il a alors demandé son chemin à une dame. Ayant habité là pendant vingt ans, elle a proposé de l'accompagner jusqu'à la gare. = Employer un participe présent:(ne |n'|se |s')?(connaissant|ignorant|sachant|cherchant|voulant|etant|s'etant) ; Employer un participe composé:(ayant|etant) (pas |deja |longtemps )?\w+ ; Garder les faits:perdu|egare ; Raconter la fin:accompagn = Ne connaissant pas… Ayant habité…
+P: Écrivez une annonce de trois phrases pour retrouver le propriétaire d'un objet, avec un participe présent. = Ayant trouvé un carnet vert dans le bus numéro douze, je cherche son propriétaire. Toute personne reconnaissant ce carnet peut m'écrire. Il faudra me dire ce qui est dessiné sur la première page. = Employer un participe présent:\w+ant\b ; Décrire l'objet:carnet|sac|cle|appareil|telephone|parapluie|livre|montre|portefeuille|objet|veste ; Indiquer comment répondre:ecri|appel|contact|telephon|message|joindre|adresser = Ayant trouvé… Toute personne reconnaissant ou souhaitant…
+L: N'ayant pas reçu de réponse, je vous écris de nouveau. = Não tendo recebido resposta, escrevo-lhe novamente.
+L: Le train ayant pris du retard, nous avons dîné à la gare. = Como o trem atrasou, jantamos na estação.
+L: Ne sachant pas quoi dire, il a souri. = Sem saber o que dizer, ele sorriu.
+
+@B2-2-6|L'horloge de la gare|Missão: apurar e escrever uma notícia|cruzar depoimentos e escrever uma notícia fiel aos fatos|missao
+I: Une journaliste enquête sur un mystère à la gare de Montclair et interroge trois personnes.
+D: Journaliste: Depuis lundi, la grande horloge de la gare avance de dix minutes. Selon la direction, il s'agirait d'une panne. Certains voyageurs, eux, parlent d'un acte volontaire. = Desde segunda-feira, o grande relógio da estação está dez minutos adiantado. Segundo a direção, seria uma pane. Já alguns passageiros falam em ato intencional.
+D: Directrice: Je le répète, rien ne prouve que quelqu'un y ait touché. Cette horloge a quatre-vingts ans. Un technicien passera vendredi. = Repito: nada prova que alguém tenha mexido nele. Esse relógio tem oitenta anos. Um técnico virá na sexta.
+D: Journaliste: Pourtant, l'accès au mécanisme est fermé à clé. Qui la possède, cette clé ? = No entanto, o acesso ao mecanismo fica trancado. Quem tem essa chave?
+D: Directrice: Il en existe deux. La première est dans mon bureau. La seconde, on l'avait confiée à l'ancien chef de gare. Il nous l'a rendue à son départ, enfin, il me semble. = Existem duas. A primeira está na minha sala. A segunda tinha sido confiada ao antigo chefe da estação. Ele nos devolveu quando saiu, quer dizer, acho que sim.
+D: Karim: Moi, je tiens le kiosque. Dimanche soir, en fermant, j'ai vu de la lumière là-haut. J'en ai parlé à l'agent de sécurité, et il m'a répondu que je lisais trop de romans policiers. = Eu cuido da banca. No domingo à noite, ao fechar, vi luz lá em cima. Comentei com o segurança, e ele me respondeu que eu lia romance policial demais.
+D: Journaliste: Avez-vous reconnu quelqu'un ? = O senhor reconheceu alguém?
+D: Karim: Reconnu, non. Mais la personne sifflait. Un vieil air, toujours le même. Ici, tout le monde le connaît, demandez autour de vous. = Reconhecer, não. Mas a pessoa assobiava. Uma melodia antiga, sempre a mesma. Aqui todo mundo conhece, pergunte por aí.
+D: Claire: Ce que je peux vous dire, c'est que depuis lundi, je n'ai pas raté un seul train. D'habitude, j'en rate deux par semaine. Alors, si c'est une panne, qu'on ne la répare surtout pas ! = O que eu posso dizer é que, desde segunda, não perdi um único trem. Normalmente, perco dois por semana. Então, se for uma pane, que não consertem de jeito nenhum!
+D: Journaliste: Interrogé par téléphone, l'ancien chef de gare a nié toute participation. Puis il a raccroché, en sifflant. = Entrevistado por telefone, o antigo chefe da estação negou qualquer participação. Depois desligou, assobiando.
+Q: Quelle est la version officielle ? = Le mécanisme serait en panne / Un voyageur aurait volé la clé / Le technicien se serait trompé / L'heure aurait été changée exprès = Selon la direction, il s'agirait d'une panne.
+Q: Quel point la directrice n'est-elle pas capable de garantir ? = Le retour de la deuxième clé / L'âge de l'horloge / La venue du technicien / La présence d'une clé dans son bureau = Il nous l'a rendue, enfin, il me semble.
+Q: Comment l'agent de sécurité a-t-il réagi au récit de Karim ? = Il ne l'a pas pris au sérieux / Il est monté vérifier / Il a prévenu la directrice / Il a reconnu le suspect = Il m'a répondu que je lisais trop de romans policiers.
+Q: Quel détail rend l'ancien chef de gare suspect ? = Il sifflait au téléphone / Il a changé de version / Il habite au-dessus de la gare / Il a rappelé la journaliste = Karim a entendu siffler dimanche soir ; l'ancien chef de gare a raccroché en sifflant.
+G: Écrire un article de presse : du fait vérifié à l'hypothèse
+T: Commencez par l'essentiel : qui, quoi, où, quand. Les détails viennent ensuite, du plus important au moins important. Un lecteur pressé doit pouvoir s'arrêter après deux phrases.
+T: Séparez trois niveaux. Le fait établi prend l'indicatif : l'horloge avance. L'hypothèse prend le conditionnel : quelqu'un aurait touché au mécanisme. La parole d'autrui a un auteur : la directrice affirme que.
+T: Choisissez le verbe introducteur avec justice. Écrire il prétend au lieu de il affirme, c'est déjà accuser.
+T: Variez les reprises pour ne pas répéter : l'horloge, le mécanisme, l'appareil, cette panne supposée. Les doubles pronoms aident aussi : la clé, il la leur aurait rendue.
+R: Trois niveaux de certitude|fait:l'horloge avance de dix minutes|parole:la directrice assure qu'il s'agit d'une panne|hypothèse:un ancien employé serait monté dimanche|preuve absente:rien ne confirme cette version
+N: En français, une montre avance ou retarde, et la phrase se construit avec de : elle avance de dix minutes. En portugais, le relógio está adiantado. Une personne, elle, est en avance ou en retard.
+V: une horloge = um relógio grande, de parede ou de torre = = L'horloge de la mairie s'est arrêtée. = Au poignet, on porte une montre ; pour se lever, on règle un réveil.
+V: avancer de = estar adiantado em = = Ma montre avance de cinq minutes. = Contraire : retarder de.
+V: volontaire = intencional = = C'était un oubli, pas un geste volontaire. = Comme nom, un volontaire est un voluntário.
+V: fermer à clé = trancar = = As-tu fermé la porte à clé ? = On écrit clé ou clef, même prononciation.
+V: confier quelque chose à = confiar algo a = = Je lui ai confié mes dossiers. = Se confier à, c'est raconter ses secrets.
+V: siffler = assobiar = = Il siffle toujours le même air. = L'arbitre siffle aussi, avec un sifflet.
+V: raccrocher = desligar o telefone = = Ne raccroche pas, j'ai presque fini. = Vient des vieux téléphones qu'on accrochait au mur. Éteindre se dit pour l'appareil.
+V: prendre au sérieux = levar a sério = = Personne ne l'a pris au sérieux. = Prendre à la légère est le contraire.
+V: un roman policier = um romance policial = = J'ai fini ce roman policier en une nuit. = Familier : un polar. Un roman n'est pas forcément une histoire d'amour.
+V: exprès = de propósito = = Pardon, je ne l'ai pas fait exprès. = On prononce exprè, sans s final.
+V: un acte = um ato = = C'est un acte de courage. = Un acte de naissance est la certidão de nascimento.
+V: autrui = outrem, os outros = = Il faut respecter le bien d'autrui. = Mot soutenu, toujours après une préposition ou comme complément.
+M: La directrice a déclaré qu'un technicien ___ le vendredi suivant. = passerait / passera / passe / soit passé = Futur dans le passé : conditionnel présent.
+M: Selon une rumeur, un ancien employé ___ la clé pendant des années. = aurait gardé / ait gardé / serait gardé / aura gardé = Fait passé non confirmé : conditionnel passé.
+M: La clé ? Il ne ___ a jamais rendue. = la leur / leur la / les leur / leur en = La puis leur devant l'auxiliaire.
+M: ___ la lumière, Karim a prévenu l'agent. = Ayant vu / Étant vu / En vu / Ayant vue = Voir se conjugue avec avoir ; pas d'accord, car la lumière suit le verbe.
+M: ___ intrigue les voyageurs, c'est le silence de la direction. = Ce qui / Ce que / Ce dont / Qu'est-ce qui = Ce qui est sujet du verbe intriguer.
+M: Ma montre avance ___ cinq minutes. = de / en / par / pour = Avancer de + durée.
+X: L'horloge aurait [été] réparée hier soir, mais rien n'est sûr. = un mot = Conditionnel passé au passif : aurait été réparée.
+X: C'est moi qui [ai] entendu siffler, dit Karim. = auxiliaire avoir = Le verbe s'accorde avec moi.
+X: L'agent lui a conseillé [de] lire autre chose. = préposition = Conseiller à quelqu'un de + infinitif.
+X: On a demandé à Claire si elle [avait] raté son train la semaine précédente. = auxiliaire avoir = Fait antérieur dans une question rapportée : plus-que-parfait.
+X: Excuse-moi, je ne l'ai pas fait [exprès]. = un mot, volontairement = Faire exprès : agir volontairement.
+O: Ninguém o levou a sério naquela noite. = personne ne l'a pris au sérieux ce soir-là = Ce soir-là remplace ce soir dans un récit au passé.
+O: Foi ele que nos devolveu a chave. = c'est lui qui nous a rendu la clé = Le verbe s'accorde avec lui.
+O: O relógio estaria adiantado desde domingo. = l'horloge avancerait depuis dimanche = Conditionnel de prudence : ce n'est pas confirmé.
+C: Il a nié toute participation. = Nié : un seul n et un accent aigu ; toute s'accorde avec participation.
+C: Il a raccroché en sifflant. = Deux c dans raccroché, deux f dans sifflant.
+I2: LER La lettre anonyme reçue deux jours plus tard par la journaliste.
+D2: Article: Madame, ayant lu votre article avec plaisir, je me permets d'y apporter quelques précisions. Il n'y a jamais eu de panne. = Senhora, tendo lido sua reportagem com prazer, tomo a liberdade de acrescentar alguns esclarecimentos. Nunca houve pane.
+D2: Article: Pendant trente-quatre ans, j'ai vu des gens courir sur ce quai. J'ai vu des valises s'ouvrir, des adieux interrompus, des chaussures perdues. = Durante trinta e quatro anos, vi gente correndo por essa plataforma. Vi malas se abrirem, despedidas interrompidas, sapatos perdidos.
+D2: Article: Alors, en secret, je réglais l'horloge avec un peu d'avance. Une minute, pas plus. Mon remplaçant, ne le sachant pas, l'a remise à l'heure exacte. = Então, em segredo, eu acertava o relógio com um pouco de adiantamento. Um minuto, não mais que isso. Meu substituto, sem saber disso, acertou o relógio pela hora exata.
+D2: Article: Depuis, m'a-t-on dit, on court de nouveau. J'ai voulu rattraper le temps perdu ; j'ai eu la main un peu lourde. = Desde então, pelo que me contaram, as pessoas voltaram a correr. Quis recuperar o tempo perdido; pesei um pouco a mão.
+D2: Article: Je vous joins la clé. Dites à la directrice que je la lui rends, et qu'elle garde au moins deux minutes. = Envio a chave junto. Diga à diretora que a devolvo a ela, e que mantenha pelo menos dois minutos.
+Q2: Quel était le but de l'auteur de la lettre ? = Éviter aux voyageurs de courir / Se venger de la direction / Prouver que l'horloge était trop vieille / Attirer la presse à la gare = J'ai vu des gens courir sur ce quai ; je réglais l'horloge avec un peu d'avance.
+Q2: Qu'est-ce qui a changé après son départ ? = L'horloge a donné l'heure juste / L'horloge a été remplacée / Les trains ont pris du retard / Le quai a été fermé = Mon remplaçant l'a remise à l'heure exacte.
+Q2: Que reconnaît-il dans cette lettre ? = Il a exagéré l'avance / Il a perdu la clé / Il a menti sur son âge / Il a cassé l'aiguille = J'ai eu la main un peu lourde.
+P: Rédigez l'article tel qu'il serait paru avant l'arrivée de la lettre : un titre, puis cinq phrases. Distinguez le fait, la parole de la directrice et l'hypothèse. = Mystère à la gare de Montclair. Depuis lundi, la grande horloge de la gare avance de dix minutes. La directrice affirme qu'il s'agit d'une panne et qu'un technicien passera vendredi. Cependant, selon un commerçant, quelqu'un serait monté dans la tour dimanche soir. L'ancien chef de gare, interrogé par téléphone, a nié toute participation. Aucune preuve ne permet pour l'instant de confirmer l'une ou l'autre version. = Donner le fait:horloge.*(avance|dix minutes)|avance de ; Rapporter la direction:directrice|direction|selon la gare ; Présenter l'hypothèse:serait|aurait|pourrait|selon|d'apres ; Marquer la limite:preuve|confirm|verifi|pour l'instant|mystere|enquete|on ignore = Qui, quoi, où, quand dans la première phrase ; ensuite, une source par affirmation.
+P: La lettre est arrivée. Écrivez la suite en quatre phrases, avec une mise en relief et un participe composé. = C'est l'ancien chef de gare qui avait avancé l'horloge. Ayant vu courir les voyageurs pendant trente-quatre ans, il voulait leur faire gagner du temps. Dans sa lettre, il reconnaît avoir exagéré. Il a rendu la clé à la directrice, en lui demandant de garder deux minutes d'avance. = Mettre en relief:c'est .* (qui|que|qu')|ce (qui|que|dont) ; Employer un participe composé:(ayant|etant) \w+ ; Rapporter ses paroles:reconnai|avou|explique|affirme|ecrit|demand|dit|precise ; Parler de la clé ou de l'horloge:cle|clef|horloge|aiguille = C'est… qui… Ayant travaillé… il reconnaît que…
+P: Vous étiez à la gare dimanche soir. Répondez à la journaliste en trois phrases, sans affirmer ce que vous n'avez pas vu. = Je sortais du dernier train quand j'ai remarqué une lumière dans la tour. J'ai entendu quelqu'un siffler, mais je n'ai pas vu son visage. Il est possible que ce soit un employé, je ne peux pas l'affirmer. = Situer la scène:train|gare|quai|soir|lumiere|tour ; Dire ce que vous avez perçu:j'ai (vu|entendu|remarque|apercu)|je l'ai (vu|entendu) ; Marquer votre limite:pas vu|pas sur|je ne (peux|sais|crois|suis)|il (est possible|se peut)|peut-etre|il me semble = J'ai vu… mais je n'ai pas vu… Il est possible que + subjonctif.
+L: Il nous l'a rendue, enfin, il me semble. = Ele nos devolveu, quer dizer, acho que sim.
+L: Ce que je peux vous dire, c'est que je n'ai rien entendu. = O que posso lhe dizer é que não ouvi nada.
+L: Rien ne prouve que quelqu'un y ait touché. = Nada prova que alguém tenha mexido nele.

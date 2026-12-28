@@ -1,0 +1,401 @@
+# B2, bloco 1: Argumentar
+
+@B2-1-1|Certes, mais…|Conceder antes de contestar: bien que, quoique, certes, avoir beau|admitir um argumento do outro sem abandonar o seu
+I: Karim rêve d'acheter une maison à la campagne avec des amis et montre l'annonce à Nadia.
+D: Karim: Regarde-moi ces photos ! Une maison en pierre, un verger, une rivière au bout du chemin, et tout ça pour le prix d'un garage à Lyon. = Olha só estas fotos! Uma casa de pedra, um pomar, um rio no fim do caminho, e tudo isso pelo preço de uma garagem em Lyon.
+D: Nadia: Certes, elle a du charme, mais tu as vu l'état de la toiture ? On dirait qu'elle va s'envoler au premier orage. = Ela tem charme, é verdade, mas você viu o estado do telhado? Parece que vai sair voando no primeiro temporal.
+D: Karim: Le toit a beau être ancien, un couvreur l'a examiné la semaine dernière : d'après lui, il tiendra encore dix ans. = O telhado pode até ser antigo, mas um telhadista examinou na semana passada: segundo ele, aguenta mais dez anos.
+D: Nadia: Admettons. Bien que le prix soit tentant, il faudra quand même refaire l'électricité, l'isolation, la salle de bains… La facture va vite grimper. = Digamos que sim. Embora o preço seja tentador, vai ser preciso refazer a parte elétrica, o isolamento, o banheiro… A conta vai subir rápido.
+D: Karim: À six, ça reste raisonnable. Et puis, quoique je ne sois pas très bricoleur, j'apprends vite. J'ai monté une étagère tout seul, je te rappelle. = Dividindo por seis, continua razoável. E outra, eu não levo muito jeito para consertos, mas aprendo rápido. Montei uma estante sozinho, só para lembrar.
+D: Nadia: Elle est tombée le lendemain, ton étagère ! Sérieusement, tu connais des gens qui ont acheté à plusieurs sans se fâcher ? = A sua estante caiu no dia seguinte! Falando sério, você conhece alguém que comprou em grupo sem brigar?
+D: Karim: Oui, les parents de Luc. Ils partagent une ferme depuis quinze ans. Ils se disputent pour la vaisselle, jamais pour l'argent, parce que tout a été écrit chez le notaire. = Conheço, os pais do Luc. Eles dividem um sítio há quinze anos. Brigam por causa da louça, nunca por dinheiro, porque tudo foi posto no papel em cartório.
+D: Nadia: Bon, là, je reconnais que c'est malin. Malgré tout, j'aimerais voir la maison sous la pluie avant de m'engager. Au soleil, toutes les maisons sont belles. = Tá, nisso eu reconheço que eles foram espertos. Mesmo assim, eu queria ver a casa com chuva antes de me comprometer. Com sol, toda casa é bonita.
+D: Karim: Ça tombe bien : on annonce de l'orage samedi, et j'ai réservé deux places dans le train. = Que coincidência boa: a previsão é de temporal no sábado, e eu reservei dois lugares no trem.
+D: Nadia: Deux places ? Tu étais donc si sûr de me convaincre ? = Dois lugares? Então você tinha tanta certeza de que ia me convencer?
+D: Karim: Pas du tout. J'avais beau me répéter que tu dirais non, j'espérais quand même. = Nem um pouco. Por mais que eu repetisse para mim mesmo que você diria não, eu ainda tinha esperança.
+Q: Quelle est la première réserve de Nadia ? = L'état du toit / La distance de Lyon / Le nombre d'acheteurs / Le bruit de la rivière = Tu as vu l'état de la toiture ?
+Q: Pourquoi les parents de Luc ne se disputent-ils pas pour l'argent ? = Leurs accords ont été mis par écrit / Ils ont tous le même salaire / Leur ferme n'a presque rien coûté / Ils vivent chacun de leur côté = Tout a été écrit chez le notaire.
+Q: Que veut faire Nadia avant de décider ? = Visiter la maison par mauvais temps / Consulter un deuxième couvreur / Faire baisser le prix / Rencontrer les autres acheteurs = J'aimerais voir la maison sous la pluie avant de m'engager.
+Q: Qu'apprend-on à la fin ? = Karim avait déjà prévu la visite / Karim a déjà signé la vente / Nadia avait acheté les billets / La visite est annulée à cause de l'orage = J'ai réservé deux places dans le train.
+G: La concession : reconnaître un fait, maintenir sa position
+T: Concéder, c'est admettre un fait qui devrait empêcher un résultat, puis montrer qu'il ne l'empêche pas. L'argument gagne en force, car on prouve qu'on a entendu l'autre.
+T: Bien que et quoique demandent le subjonctif, même quand le fait est certain : bien que le prix soit tentant. Même si reste à l'indicatif : même si le prix est tentant. Attention au réflexe portugais : mesmo que + subjonctif se traduit souvent par même si + indicatif.
+T: Avoir beau + infinitif se place toujours en tête et se passe de mais : il a beau pleuvoir, on sort. L'idée est « malgré tous mes efforts » ou « même si c'est vrai ».
+T: Certes annonce presque toujours un mais. Sans la deuxième partie, l'interlocuteur attend la suite.
+R: Exprimer la concession|avec un verbe au subjonctif:bien qu'il soit tard|registre soutenu:quoiqu'il soit tard|avec un verbe à l'indicatif:même s'il est tard|avec un infinitif:il a beau être tard|avec un nom:malgré l'heure tardive|en deux temps:certes, il est tard, mais je reste
+N: Quoique en un mot veut dire « bien que ». Quoi que en deux mots veut dire « quelle que soit la chose que » : quoi que tu dises, je pars. À l'oral, un quoique… en suspens signale qu'on hésite : c'est trop cher ; quoique…
+V: certes = é verdade que, de fato = = Certes, c'est loin, mais le trajet est magnifique. = Appartient surtout à l'écrit et au débat ; à l'oral courant, on dit c'est vrai que.
+V: avoir beau faire = por mais que se faça = = J'ai beau relire ce contrat, je n'y comprends rien. = Beau reste invariable : elle a beau insister.
+V: tentant = tentador = = C'est tentant, mais je préfère réfléchir. = Du verbe tenter, qui signifie aussi « essayer ».
+V: grimper = subir rápido, disparar = = Les loyers ont grimpé en deux ans. = Au sens propre, on grimpe à un arbre.
+V: être bricoleur = levar jeito para consertos = = Mon père est bricoleur, il répare tout. = Au féminin : bricoleuse. L'activité s'appelle le bricolage.
+V: se fâcher avec = brigar com, romper com = = Il s'est fâché avec son associé. = Se fâcher contre quelqu'un, c'est se mettre en colère ; avec, c'est rompre la relation.
+V: malin = esperto, sagaz = = Elle est maligne, elle a tout prévu. = Au masculin : malin, au féminin : maligne. Dit avec ironie, « c'est malin ! » reproche une bêtise.
+V: s'engager = comprometer-se = = Avant de s'engager, il a lu chaque page. = S'engager à + infinitif : je m'engage à payer.
+V: ça tombe bien = vem a calhar = = Tu es libre ? Ça tombe bien, j'ai deux billets. = Le contraire : ça tombe mal.
+V: admettons = digamos que sim, vá lá = = Admettons. Et qui va payer les travaux ? = On accepte l'idée pour l'instant, sans être convaincu.
+V: acheter à plusieurs = comprar em grupo = = Ils ont acheté un bateau à plusieurs. = À + nombre indique la taille du groupe : vivre à deux, partir à six.
+V: malgré tout = apesar de tudo = = Il a échoué, mais il garde confiance malgré tout. = Synonyme courant : quand même.
+M: Bien que ce quartier ___ bruyant, je m'y plais. = soit / est / serait / sera = Bien que est suivi du subjonctif.
+M: Elle a beau ___ tôt, elle arrive toujours en retard. = se lever / se lève / s'être levée / en se levant = Avoir beau est suivi de l'infinitif ; ici, il s'agit d'une habitude, donc de l'infinitif présent.
+M: ___ ses nombreux défauts, ce logiciel me rend service. = Malgré / Bien que / Même si / Pourtant = Seul malgré se construit directement avec un nom.
+M: Même si tu ___ raison, ce n'est pas une façon de parler. = as / aies / aurais / auras = Même si est suivi de l'indicatif, comme si.
+M: ___ que tu décides, préviens-moi avant ce soir. = Quoi / Quoique / Bien / Malgré = Quoi que, en deux mots : quelle que soit ta décision.
+M: Certes, le trajet est long, ___ on peut lire dans le train. = mais / donc / car / puisque = Certes prépare une opposition.
+X: Bien qu'elle [soit] fatiguée ce soir, elle nous accompagne. = être = Subjonctif présent de être.
+X: On a [beau] lui expliquer, il ne veut rien entendre. = un mot, exprime un effort inutile = Avoir beau + infinitif.
+X: Même s'il [pleut] demain, le concert aura lieu. = pleuvoir = Après si, le futur est impossible : on emploie le présent.
+X: Quoique nous [ayons] peu d'argent, nous sortons souvent. = avoir = Quoique + subjonctif présent.
+X: [Certes], ce n'est pas parfait, mais ça fonctionne. = adverbe de concession, commence par c = Certes… mais : on concède, puis on oppose.
+O: Por mais que eu procure, não encontro nada. = j'ai beau chercher je ne trouve rien = Aucun mais entre les deux parties de la phrase.
+O: Embora seja caro, este hotel está lotado. = bien qu'il soit cher cet hôtel est complet = Le sujet peut être annoncé par il avant d'être nommé.
+O: Apesar do barulho, dormi muito bem. = malgré le bruit j'ai très bien dormi = Malgré est suivi d'un nom, sans préposition ; pas de « malgré de ».
+C: Bien qu'il ait plu, le sol est sec. = Ait et est se ressemblent à l'oreille : le premier est un subjonctif, le second un indicatif.
+C: Il a beau crier, personne ne l'entend. = Beau ne s'accorde pas ; entend se termine par un d muet.
+I2: LER Le courrier des lecteurs d'un journal local, à propos des caisses automatiques.
+D2: Article: Je lis dans vos pages que les caisses automatiques nous feraient gagner du temps. Certes, quand j'achète une baguette et trois pommes, je passe plus vite. = Li no jornal de vocês que os caixas de autoatendimento nos fariam ganhar tempo. É verdade que, quando compro uma baguete e três maçãs, passo mais rápido.
+D2: Article: Mais avec un chariot plein, la machine a beau me parler gentiment, elle se bloque toutes les deux minutes. Il faut alors attendre un employé, qui surveille à lui seul huit écrans. = Mas, com o carrinho cheio, a máquina pode falar comigo com toda a gentileza: trava a cada dois minutos. Aí é preciso esperar um funcionário, que toma conta de oito telas sozinho.
+D2: Article: On me répondra que ces postes de caissière étaient pénibles. Je le sais mieux que personne : je les ai occupés pendant vingt-deux ans. = Vão me responder que esses empregos de caixa eram desgastantes. Sei disso melhor do que ninguém: trabalhei neles por vinte e dois anos.
+D2: Article: Quoique le travail ait été fatigant, il y avait monsieur Robert, qui venait chaque matin acheter une seule tomate. Il n'aimait pas les tomates. Il voulait parler à quelqu'un. = Embora o trabalho fosse cansativo, havia o seu Robert, que vinha toda manhã comprar um único tomate. Ele não gostava de tomate. Queria falar com alguém.
+D2: Article: Que l'on garde des machines pour les gens pressés, soit. Mais qu'on laisse au moins une caisse à ceux qui ont besoin d'un bonjour. = Que mantenham máquinas para quem tem pressa, tudo bem. Mas que deixem pelo menos um caixa para quem precisa de um bom-dia.
+Q2: Quel est l'ancien métier de l'auteure ? = Caissière / Journaliste / Technicienne / Directrice de magasin = Je les ai occupés pendant vingt-deux ans : il s'agit des postes de caissière.
+Q2: Pourquoi monsieur Robert venait-il chaque matin ? = Il cherchait de la compagnie / Il raffolait des tomates / Il surveillait les prix / Il habitait au-dessus du magasin = Il voulait parler à quelqu'un.
+Q2: Que demande l'auteure ? = De conserver une caisse avec du personnel / De retirer toutes les machines / D'embaucher des techniciens / De réserver les machines aux personnes âgées = Qu'on laisse au moins une caisse à ceux qui ont besoin d'un bonjour.
+P: Un ami veut quitter la ville pour vivre à la campagne. Donnez votre avis en quatre phrases : concédez un point avec bien que ou avoir beau, puis défendez votre position. = Certes, la vie à la campagne est plus calme et moins chère. Mais bien que l'idée soit séduisante, je ne suis pas convaincu : tu auras besoin d'une voiture pour tout. Tu as beau aimer la nature, tu t'ennuieras l'hiver. À mon avis, tu devrais d'abord louer pendant six mois. = Concéder:certes|c'est vrai|je reconnais|j'admets|il est vrai ; Employer la concession:bien qu|quoiqu|(as|a|ai|avons|avez|ont) beau|malgre|meme s ; Prendre position:a mon avis|je pense|je crois|selon moi|convaincu|je trouve|tu devrais|je te conseille = Commencez par ce que votre ami a de juste, puis basculez avec mais ou cependant.
+P: Répondez en trois phrases au courrier de l'ancienne caissière : reconnaissez ce qu'elle dit et ajoutez une réserve. = Madame, votre lettre m'a touché, et vous avez raison de rappeler que l'on vient aussi au magasin pour parler. Cependant, même si une caisse reste ouverte, il faudra que l'employé ait le temps de discuter. Le vrai problème, c'est la vitesse qu'on nous impose. = Reconnaître:vous avez raison|je comprends|certes|c'est vrai|il est vrai|je partage|d'accord avec vous ; Ajouter une réserve:cependant|mais|toutefois|pourtant|neanmoins|en revanche ; Parler du sujet:caisse|magasin|machine|employe|client = Vous avez raison de… Cependant…
+L: Il a beau faire froid, je sors sans manteau. = Pode fazer o frio que for, eu saio sem casaco.
+L: Certes, le prix est tentant, mais je préfère réfléchir. = O preço é tentador, é verdade, mas prefiro pensar.
+L: Bien que je ne sois pas bricoleur, j'ai tout réparé. = Embora eu não leve jeito para isso, consertei tudo.
+
+@B2-1-2|Douter, affirmer, nuancer|Indicativo ou subjuntivo: medir o grau de certeza|dizer com precisão até que ponto você tem certeza
+I: Claire apporte à un expert un tableau découvert dans la maison de sa tante.
+D: Claire: Je l'ai trouvé au grenier, derrière une armoire, en vidant la maison de ma tante. Mon frère est persuadé que c'est un tableau de maître. = Encontrei no sótão, atrás de um armário, quando esvaziava a casa da minha tia. Meu irmão está convencido de que é um quadro de um grande mestre.
+D: Antoine: Votre frère est optimiste. À première vue, je dirais plutôt une copie, mais il est trop tôt pour trancher. = Seu irmão é otimista. À primeira vista, eu diria que é mais uma cópia, mas é cedo demais para bater o martelo.
+D: Claire: Pourtant, il y a une signature, là, en bas à droite. Ça ne prouve rien ? = Mas tem uma assinatura aqui, embaixo, à direita. Isso não prova nada?
+D: Antoine: Rien n'est plus facile à imiter. Je ne dis pas qu'elle soit fausse, je dis qu'elle ne suffit pas. = Nada é mais fácil de imitar. Não estou dizendo que ela seja falsa, estou dizendo que ela não basta.
+D: Claire: Et la toile ? Il me semble qu'elle est très ancienne, non ? = E a tela? Tenho a impressão de que é muito antiga, não?
+D: Antoine: La toile, oui. Il est probable qu'elle date du dix-huitième siècle. En revanche, je doute que la peinture ait le même âge : ce bleu me paraît bien trop vif. = A tela, sim. É provável que seja do século dezoito. Já da pintura, duvido que tenha a mesma idade: esse azul me parece vivo demais.
+D: Claire: Attendez, il se peut donc que quelqu'un ait peint par-dessus une œuvre plus ancienne ? = Espere aí, então pode ser que alguém tenha pintado por cima de uma obra mais antiga?
+D: Antoine: C'est une hypothèse sérieuse. Il arrivait que des peintres sans le sou réutilisent de vieilles toiles. Seule une radiographie nous le dira. = É uma hipótese séria. Acontecia de pintores sem um tostão reaproveitarem telas velhas. Só uma radiografia vai nos dizer.
+D: Claire: Et si mon frère décide de le vendre tout de suite ? Il a déjà un acheteur. = E se meu irmão resolver vender já? Ele até tem um comprador.
+D: Antoine: Je serais étonné qu'un acheteur sérieux se contente d'une photo. Dites à votre frère de patienter trois semaines. = Eu me surpreenderia se um comprador sério se contentasse com uma foto. Diga ao seu irmão para esperar três semanas.
+D: Claire: Il va être déçu. = Ele vai ficar decepcionado.
+D: Antoine: Pas forcément. Je suis certain que le cadre, lui, est authentique, et je connais des collectionneurs qui le paieraient très cher. = Não necessariamente. Tenho certeza de que a moldura, essa sim, é autêntica, e conheço colecionadores que pagariam muito caro por ela.
+Q: Que pense l'expert de la signature ? = Elle ne permet pas de conclure / Elle est sûrement fausse / Elle prouve l'âge du tableau / Elle a été ajoutée par la tante = Je dis qu'elle ne suffit pas.
+Q: Pourquoi l'expert se méfie-t-il de la peinture ? = À cause d'une couleur / À cause d'une odeur / À cause d'une déchirure / À cause de son format = Ce bleu me paraît bien trop vif.
+Q: Comment pourra-t-on vérifier l'hypothèse de Claire ? = En radiographiant le tableau / En enlevant le cadre / En interrogeant l'acheteur / En comparant les signatures = Seule une radiographie nous le dira.
+Q: De quoi l'expert est-il sûr ? = De la valeur du cadre / De l'identité du peintre / De l'honnêteté de l'acheteur / De la fausseté du tableau = Je suis certain que le cadre est authentique, et des collectionneurs le paieraient très cher.
+G: Choisir le mode selon le degré de certitude
+T: L'indicatif présente un fait comme acquis ou très vraisemblable : je suis sûr que, il est probable que, il me semble que. Le subjonctif le présente comme incertain, contesté ou simplement possible : je doute que, il est possible que, il se peut que.
+T: Deux pièges pour les lusophones. Il est probable que prend l'indicatif, alors que é provável que demande le subjonctif. Et peut-être que est suivi de l'indicatif : peut-être qu'il viendra, et non le subjonctif de talvez ele venha.
+T: Une phrase négative fait souvent basculer le verbe : je crois qu'il ment, mais je ne crois pas qu'il mente. Avec je ne dis pas que, le subjonctif laisse la question ouverte.
+T: Un petit pronom suffit à changer le mode : il me semble que c'est ancien (c'est mon impression) ; il semble que ce soit ancien (l'apparence reste à vérifier).
+R: De la certitude au doute|certain:je suis sûr que c'est vrai|vraisemblable:il est probable que c'est vrai|impression personnelle:il me semble que c'est vrai|possible:il se peut que ce soit vrai|douteux:je doute que ce soit vrai|exclu:il est impossible que ce soit vrai
+R: Le subjonctif passé|avoir:je doute qu'il ait compris|être:je doute qu'elle soit venue|pronominal:il se peut qu'ils se soient trompés
+N: Se douter que n'est pas douter que. Je me doute qu'il est là veut dire « je le suppose, j'en suis presque sûr » et prend l'indicatif. Je doute qu'il soit là veut dire « je n'y crois guère ».
+V: être persuadé que = estar convencido de que = = Elle est persuadée que tu mens. = À la forme affirmative, avec l'indicatif.
+V: trancher = decidir de vez, bater o martelo = = Le directeur devra trancher avant lundi. = Au sens propre, trancher, c'est couper.
+V: à première vue = à primeira vista = = À première vue, tout est en ordre. = Laisse entendre qu'un examen plus attentif est nécessaire.
+V: il se peut que = pode ser que = = Il se peut qu'elle ait oublié. = Toujours suivi du subjonctif ; plus soutenu que peut-être que.
+V: se méfier de = desconfiar de = = Je me méfie des offres trop belles. = Attention : desconfiar que se dit soupçonner que ou se douter que.
+V: se contenter de = contentar-se com = = Il s'est contenté d'un simple oui. = Préposition de, et non avec.
+V: patienter = aguardar com calma = = Merci de patienter quelques minutes. = Formule fréquente au téléphone et dans les salles d'attente.
+V: être sans le sou = estar sem um tostão = = À vingt ans, il était sans le sou. = Le sou était une ancienne pièce de monnaie de faible valeur.
+V: vraisemblable = plausível, verossímil = = Son explication est vraisemblable. = Le contraire : invraisemblable, « inacreditável ».
+V: se douter de = imaginar, já supor = = Je me doutais de sa réponse. = À ne pas confondre avec douter de, « duvidar de ».
+V: un collectionneur = um colecionador = = Un collectionneur a acheté le cadre. = Au féminin : une collectionneuse. Le verbe est collectionner.
+V: vider = esvaziar = = On a vidé le grenier en deux jours. = Vider une maison, c'est en retirer tous les objets.
+M: Il est possible que le train ___ du retard. = ait / a / aura / avait = Il est possible que : simple possibilité, donc subjonctif.
+M: Il me semble que tu ___ tort. = as / aies / ayez / avoir = Il me semble que exprime une opinion personnelle : indicatif.
+M: Je me doute bien que tu ___ occupé en ce moment. = es / sois / serais / fusses = Se douter que signifie « supposer » : indicatif.
+M: Je ne pense pas qu'elle ___ hier soir. = soit rentrée / est rentrée / rentre / rentrera = Opinion négative et fait passé : subjonctif passé.
+M: Peut-être qu'il ___ demain. = viendra / vienne / soit venu / venir = Peut-être que est suivi de l'indicatif, contrairement à talvez.
+M: Je suis certain qu'ils ___ l'accord la semaine dernière. = ont signé / aient signé / signent / signeraient = Certitude et fait passé : passé composé de l'indicatif.
+X: Je doute que cette histoire [soit] vraie. = être = Douter que entraîne le subjonctif.
+X: Il se peut que nous [fassions] fausse route. = faire = Il se peut que est toujours suivi du subjonctif ; faire fausse route, c'est se tromper.
+X: Je suis sûr que tu [as] raison sur ce point. = avoir, présent = Certitude affirmée : indicatif.
+X: Je serais étonné qu'il [sache] déjà la nouvelle. = savoir = Un sentiment comme l'étonnement demande le subjonctif : que je sache.
+X: Je ne crois pas qu'ils [aient] compris la question. = auxiliaire avoir = Subjonctif passé après une opinion négative.
+O: Duvido que ele possa vir amanhã. = je doute qu'il puisse venir demain = Puisse est le subjonctif de pouvoir.
+O: Talvez eles tenham perdido o trem. = peut-être qu'ils ont raté le train = Peut-être que est suivi de l'indicatif : ils ont raté.
+O: Tenho a impressão de que ela está mentindo. = il me semble qu'elle ment = Le présent simple suffit pour l'action en cours.
+C: Il se peut qu'elle ait menti. = Ait est un subjonctif ; menti est invariable avec avoir.
+C: Je me doute qu'il est déçu. = Se douter que : indicatif, donc est et non soit. Cédille à déçu.
+I2: Trois semaines plus tard, l'expert laisse un message à Claire.
+D2: Antoine: Bonjour, c'est Antoine, de la galerie. J'ai reçu les résultats ce matin, et je préfère vous en parler avant que votre frère ne fasse une bêtise. = Bom dia, é o Antoine, da galeria. Recebi os resultados hoje de manhã e prefiro falar com a senhora antes que seu irmão faça uma besteira.
+D2: Antoine: Comme je m'en doutais, le paysage que vous voyez a été peint vers mille neuf cent trente. Le bleu ne laisse aucun doute. = Como eu já imaginava, a paisagem que a senhora vê foi pintada por volta de mil novecentos e trinta. O azul não deixa nenhuma dúvida.
+D2: Antoine: Seulement, il y a bien quelque chose dessous : le portrait d'une femme assise, une lettre à la main. = Só que há mesmo alguma coisa por baixo: o retrato de uma mulher sentada, com uma carta na mão.
+D2: Antoine: Ne vous emballez pas. Rien ne prouve que ce soit l'œuvre d'un peintre connu, et il est peu probable qu'on retrouve un jour son nom. = Não se empolgue. Nada prova que seja obra de um pintor conhecido, e é pouco provável que um dia se descubra o nome dele.
+D2: Antoine: Mais sur la lettre, on distingue deux mots. Et je crois que ça va vous intéresser, parce que c'est votre nom de famille. = Mas na carta dá para distinguir duas palavras. E acho que isso vai interessar à senhora, porque é o seu sobrenome.
+D2: Antoine: Rappelez-moi. À votre place, je ne vendrais rien pour l'instant. = Ligue para mim. No seu lugar, eu não venderia nada por enquanto.
+Q2: Qu'a révélé l'examen ? = Un portrait sous le paysage / Une deuxième signature / Une déchirure ancienne / Un cadre plus récent que la toile = Il y a bien quelque chose dessous : le portrait d'une femme assise.
+Q2: Pourquoi la découverte concerne-t-elle Claire ? = Le nom de sa famille y figure / Le modèle ressemble à sa tante / Le peintre était son grand-père / La lettre lui est adressée = On distingue deux mots : c'est votre nom de famille.
+Q2: Que lui conseille l'expert ? = De garder le tableau pour le moment / De vendre avant que le prix baisse / De prévenir les journaux / De faire enlever le paysage = Je ne vendrais rien pour l'instant.
+P: Un ami vous envoie une information étonnante : « Un village offre une maison à toute personne qui s'y installe. » Réagissez en quatre phrases, en graduant votre certitude. = À première vue, je me méfie. Il est possible que la mairie cherche des habitants, mais je doute que la maison soit vraiment gratuite. Il est probable qu'il y a des conditions, par exemple des travaux à faire. Je ne crois pas qu'on puisse décider sans appeler la mairie. = Exprimer un doute:je doute|je ne (crois|pense) pas|ca m'etonnerait|je serais (etonne|surpris)|je me mefie ; Exprimer une possibilité:il est possible|il se peut|peut-etre|il est probable|probablement|sans doute ; Donner une raison ou une condition:condition|travaux|parce qu|car|verifier|appeler|mairie|payer = Allez du plus sûr au moins sûr : je suis sûr que, il est probable que, il se peut que, je doute que.
+P: Laissez un message au frère de Claire pour le convaincre de ne pas vendre tout de suite. Trois phrases. = Bonjour, je sais que vous avez déjà un acheteur, mais je ne suis pas sûr que son offre soit honnête. L'expert est certain que le cadre a de la valeur et il se peut que le portrait intéresse un musée. Attendez encore quelques semaines avant de décider. = Nuancer:il se peut|il est possible|je doute|pas sur|pas certain|peut-etre|je ne (crois|pense) pas ; Citer un fait:cadre|portrait|expert|radiographie|lettre|toile ; Demander d'attendre:atten|patient|ne (le |la |les )?vend|pas (le |tout )?(vendre|de suite)|avant de (vendre|decider)|garde = Attendez, patientez, ne vendez pas : choisissez l'impératif ou je vous conseille de.
+L: Je ne dis pas que ce soit faux, je dis qu'il faut vérifier. = Não estou dizendo que seja falso, estou dizendo que é preciso verificar.
+L: Il se peut que nous ayons tous raison. = Pode ser que todos nós tenhamos razão.
+L: Je me doute qu'elle est fatiguée, mais je doute qu'elle parte. = Imagino que ela esteja cansada, mas duvido que vá embora.
+
+@B2-1-3|Si on avait su|Hipóteses mistas e condicional passado|imaginar como a vida seria se o passado tivesse sido outro
+I: Deux anciens camarades d'école se croisent par hasard à la gare de Bruxelles.
+D: Julien: Sophie ? Ce n'est pas vrai ! Qu'est-ce que tu fais à Bruxelles ? = Sophie? Não acredito! O que você está fazendo em Bruxelas?
+D: Sophie: J'y habite ! Enfin, par accident. Si je n'avais pas raté mon train il y a six ans, je serais sans doute comptable à Dijon. = Eu moro aqui! Quer dizer, por acaso. Se eu não tivesse perdido o trem seis anos atrás, provavelmente seria contadora em Dijon.
+D: Julien: Attends, raconte-moi ça depuis le début. = Espera, me conta isso desde o começo.
+D: Sophie: J'étais de passage chez une cousine, et j'avais un entretien le lendemain. Le train est parti sous mon nez. De rage, je suis entrée dans un café, et la patronne cherchait quelqu'un pour le soir même. = Eu estava de passagem, na casa de uma prima, e tinha uma entrevista no dia seguinte. O trem saiu bem na minha cara. De raiva, entrei num café, e a dona estava procurando alguém para aquela mesma noite.
+D: Julien: Et tu es restée ? = E você ficou?
+D: Sophie: Je devais la dépanner une semaine. Si on m'avait dit que je rachèterais ce café un jour, j'aurais éclaté de rire. = Era para eu quebrar o galho dela por uma semana. Se tivessem me dito que um dia eu compraria aquele café, eu teria caído na gargalhada.
+D: Julien: Moi, c'est l'inverse. J'ai accepté le poste dont tout le monde rêvait. Si j'avais été moins sage, j'aurais ouvert mon atelier de guitares, et je ne passerais pas mes journées en réunion. = Comigo foi o contrário. Aceitei o cargo com que todo mundo sonhava. Se eu tivesse sido menos certinho, teria aberto minha oficina de violões e não passaria meus dias em reunião.
+D: Sophie: Rien ne t'empêche de t'y mettre maintenant. = Nada impede você de começar agora.
+D: Julien: Avec deux enfants et un crédit sur le dos ? Si j'étais plus courageux, je l'aurais déjà fait. = Com dois filhos e um financiamento nas costas? Se eu fosse mais corajoso, já teria feito isso.
+D: Sophie: Tu te souviens de la guitare que tu m'avais fabriquée ? Elle est accrochée au-dessus du bar. Les clients me demandent sans arrêt d'où elle vient. = Lembra do violão que você fez para mim? Está pendurado em cima do balcão. Os clientes vivem me perguntando de onde ele veio.
+D: Julien: Tu plaisantes ? = Está brincando?
+D: Sophie: Pas du tout. Si j'avais eu ton numéro, je t'aurais déjà envoyé dix commandes. Alors donne-le-moi, et viens prendre un verre. = De jeito nenhum. Se eu tivesse o seu número, já teria mandado dez encomendas para você. Então me passa o número e vem tomar alguma coisa.
+Q: Pourquoi Sophie vit-elle à Bruxelles ? = À la suite d'un train manqué / Pour rejoindre sa cousine / Pour un poste de comptable / Après une mutation = Si je n'avais pas raté mon train, je serais comptable à Dijon.
+Q: Que devait faire Sophie au café, au départ ? = Donner un coup de main pour peu de temps / Remplacer la patronne pendant un an / Tenir la comptabilité / Jouer de la guitare le soir = Je devais la dépanner une semaine.
+Q: Qu'est-ce que Julien regrette ? = D'avoir choisi la sécurité / D'avoir vendu sa guitare / D'avoir quitté son atelier / D'avoir eu des enfants = Si j'avais été moins sage, j'aurais ouvert mon atelier de guitares.
+Q: Pourquoi Sophie n'a-t-elle rien commandé à Julien ? = Elle n'avait pas ses coordonnées / Elle trouvait ses prix trop élevés / Ses clients n'aimaient pas la guitare / Elle le croyait trop occupé = Si j'avais eu ton numéro, je t'aurais déjà envoyé dix commandes.
+G: Croiser les temps de l'hypothèse
+T: Quand la condition et son résultat sont tous deux passés : si + plus-que-parfait, conditionnel passé. Si j'avais su, je serais venu. Le conditionnel passé se forme avec l'auxiliaire au conditionnel et le participe.
+T: Quand une cause passée a un effet aujourd'hui : si + plus-que-parfait, conditionnel présent. Si j'avais raté l'examen, je ne serais pas ici. Un mot comme aujourd'hui ou maintenant aide à choisir.
+T: Quand une qualité durable explique un fait passé : si + imparfait, conditionnel passé. Si j'étais plus courageux, je l'aurais déjà fait. Je ne suis toujours pas courageux, d'où l'imparfait.
+T: Le conditionnel ne suit jamais si dans ces phrases. Comme le portugais dit se eu tivesse sabido, on est tenté par le subjonctif : en français, c'est si j'avais su.
+R: Trois combinaisons|passé vers passé:si j'avais su, je serais venu|passé vers présent:si j'avais étudié, je serais médecin|présent vers passé:si j'étais patient, j'aurais attendu
+R: Conditionnel passé avec être|je:serais parti|tu:serais parti|il, elle, on:serait parti|nous:serions partis|vous:seriez partis|ils, elles:seraient partis
+N: Avec des si, on mettrait Paris en bouteille : ce proverbe se moque des gens qui refont le monde à coups d'hypothèses. On le lance avec le sourire à quelqu'un qui regrette trop longtemps.
+V: par accident = por acaso, sem querer = = J'ai découvert ce métier par accident. = Aucun rapport obligatoire avec un choc ou une blessure.
+V: sous mon nez = bem na minha cara = = Le bus est parti sous mon nez. = Le possessif change : sous ton nez, sous son nez.
+V: dépanner quelqu'un = quebrar um galho para alguém = = Tu peux me dépanner de dix euros ? = Au sens propre, un dépanneur répare une voiture en panne.
+V: éclater de rire = cair na gargalhada = = Elle a éclaté de rire en lisant la carte. = On dit aussi éclater en sanglots pour les larmes.
+V: être sage = ser comportado, ajuizado = = Il a toujours été trop sage pour prendre des risques. = Faux ami partiel : pour un enfant, sage veut dire obéissant, pas savant.
+V: s'y mettre = pôr mãos à obra = = Il est tard, il faut s'y mettre. = Y remplace l'activité : se mettre au travail, s'y mettre.
+V: rien ne t'empêche de = nada impede você de = = Rien ne t'empêche de rappeler demain. = Empêcher quelqu'un de + infinitif.
+V: être de passage = estar de passagem = = Je suis de passage à Lyon jusqu'à mardi. = S'emploie sans article, comme en portugais.
+V: c'est l'inverse = é o contrário = = Il ne parle pas trop, c'est l'inverse. = Synonyme : c'est le contraire. L'adverbe est inversement.
+V: accrocher = pendurar = = J'ai accroché la photo dans l'entrée. = Le contraire : décrocher, aussi pour le téléphone.
+V: une commande = uma encomenda, um pedido = = Le restaurant a reçu trente commandes. = Passer une commande, c'est commander.
+V: sans arrêt = o tempo todo, sem parar = = Il me pose sans arrêt la même question. = Synonyme familier : tout le temps.
+M: Si tu m'avais appelé, je ___ te chercher à la gare. = serais venu / serai venu / étais venu / sois venu = Condition et résultat passés : conditionnel passé, avec être.
+M: Si nous avions pris l'autre route, nous ___ déjà arrivés à cette heure-ci. = serions / serons / étions / soyons = Résultat qui serait déjà accompli : conditionnel passé, formé avec serions.
+M: Si elle ___ plus prudente de nature, elle n'aurait pas signé hier. = était / serait / soit / sera = Trait de caractère durable après si : imparfait.
+M: Si j'___ ton message plus tôt, j'aurais répondu. = avais lu / aurais lu / aie lu / ai lu = Après si, on emploie le plus-que-parfait et jamais le conditionnel passé.
+M: Heureusement que tu m'as réveillé : sans toi, je ___ l'avion. = aurais raté / aurai raté / avais raté / raterai = Sans toi équivaut à « si tu n'avais pas été là ».
+X: Si j'avais su, je [serais] resté chez moi. = auxiliaire du verbe rester = Rester se conjugue avec être ; auxiliaire au conditionnel.
+X: S'il n'avait pas plu hier, le terrain [serait] sec aujourd'hui. = être, un seul mot = Cause passée, effet présent : conditionnel présent.
+X: Si vous [aviez] réservé en mars, vous auriez payé moins cher. = auxiliaire avoir = Plus-que-parfait après si.
+X: Si on m'avait prévenu, je n'aurais jamais [accepté] ce rendez-vous. = accepter = Participe passé du conditionnel passé.
+X: Si tu [parlais] mieux allemand, tu aurais eu le poste le mois dernier. = parler, compétence durable = Une situation générale, encore vraie aujourd'hui : imparfait.
+O: Se eu tivesse sabido, não teria vindo. = si j'avais su je ne serais pas venu = Venir se conjugue avec être : je ne serais pas venu.
+O: Sem você, eu ainda estaria no aeroporto. = sans toi je serais encore à l'aéroport = Encore suit le verbe conjugué.
+O: Eles teriam se perdido sem o mapa. = ils se seraient perdus sans la carte = Se perdre prend être, et le participe s'accorde.
+C: Si j'avais su, je serais parti plus tôt. = Serais avec s à la première personne ; parti au masculin singulier.
+C: Nous aurions dû refuser cette offre. = Aurions dû : dû porte un accent circonflexe au masculin singulier.
+I2: LER Une chronique du dimanche consacrée à un jeu de société bien particulier.
+D2: Article: Dans ma famille, on ne joue pas aux cartes après le repas. On joue aux vies parallèles. La règle tient en une phrase : et si, ce jour-là, tu avais dit oui ? = Na minha família, ninguém joga baralho depois do almoço. A gente joga vidas paralelas. A regra cabe numa frase: e se, naquele dia, você tivesse dito sim?
+D2: Article: Mon oncle commence toujours. S'il avait épousé la pianiste, il vivrait à Vienne et saurait lire une partition. Ma tante, qui n'est pas pianiste, lève les yeux au ciel. = Meu tio sempre começa. Se tivesse se casado com a pianista, moraria em Viena e saberia ler partitura. Minha tia, que não é pianista, revira os olhos.
+D2: Article: Mon père, lui, aurait pu devenir marin. Il a le mal de mer dans une baignoire, mais personne n'ose le lui rappeler. = Já meu pai poderia ter sido marinheiro. Ele enjoa até em banheira, mas ninguém tem coragem de lembrar isso a ele.
+D2: Article: L'an dernier, ma grand-mère a joué pour la première fois. Elle a réfléchi longtemps, puis elle a dit : si je n'avais pas ouvert la porte à votre grand-père, il serait resté sous la pluie. = No ano passado, minha avó jogou pela primeira vez. Pensou bastante e depois disse: se eu não tivesse aberto a porta para o avô de vocês, ele teria ficado na chuva.
+D2: Article: Nous attendions la suite, la grande vie qu'elle avait manquée. Il n'y en avait pas. Elle a simplement ajouté qu'elle ouvrirait encore. = Ficamos esperando o resto, a grande vida que ela tinha deixado passar. Não havia. Ela só acrescentou que abriria de novo.
+Q2: Quelle est la règle du jeu ? = Imaginer ce qu'aurait changé un autre choix / Deviner les secrets de la famille / Inventer un métier pour chacun / Raconter le jour de son mariage = Et si, ce jour-là, tu avais dit oui ?
+Q2: Pourquoi le rêve du père fait-il sourire ? = Il ne supporte pas l'eau / Il ne sait pas nager / Il a peur des ports / Il déteste voyager = Il a le mal de mer dans une baignoire.
+Q2: Que révèle la réponse de la grand-mère ? = Elle ne regrette pas son choix / Elle aurait voulu une autre vie / Elle n'a pas compris le jeu / Elle a oublié sa rencontre = Elle a ajouté qu'elle ouvrirait encore.
+P: Racontez une décision qui a changé votre vie, puis imaginez l'autre chemin. Quatre phrases, avec un effet présent et un effet passé. = À dix-huit ans, j'ai choisi la médecine alors que je voulais aussi étudier l'histoire. Si j'avais choisi l'histoire, je passerais mes journées dans les archives. Je n'aurais pas rencontré mes meilleurs amis à la faculté. Finalement, je ne regrette rien, même quand je suis de garde. = Poser l'hypothèse au passé:s(i |')(je |j'|tu |on |il |elle |nous |mes |mon |ma )?(n'|ne |m'|me |t'|l')?.*(avais|etais|avait|etait|avions|etions) ; Imaginer un effet présent:\b\w+(rais|rait|rions|raient)\b ; Imaginer un effet passé:(aurais|serais|aurait|serait|aurions|serions) (pas |jamais |peut-etre |sans doute |deja )?\w+(e|es|i|is|u|us|t|ee|ees)\b = Commencez par si j'avais ou si je n'avais pas, puis demandez-vous : et aujourd'hui ? et à l'époque ?
+P: Julien hésite à ouvrir son atelier. Envoyez-lui un message de trois phrases pour l'encourager, avec au moins une hypothèse. = Salut Julien, si Sophie n'avait pas osé, son café n'existerait pas aujourd'hui. Tu devrais commencer le week-end, sans quitter ton poste. Rien ne t'empêche d'essayer pendant six mois. = Faire une hypothèse:\b(si|s'il|s'ils)\b ; Conseiller ou encourager:tu (devrais|pourrais|peux)|rien ne t'empeche|lance-toi|vas-y|essa(ie|ye)|a ta place|courage ; Rester concret:atelier|guitare|week-end|poste|mois|commande|client = Un exemple réel, une hypothèse, puis un conseil simple.
+L: Si j'avais su, je serais venu plus tôt. = Se eu tivesse sabido, teria vindo mais cedo.
+L: Sans ce train raté, je n'habiterais pas ici. = Se não fosse aquele trem perdido, eu não moraria aqui.
+L: Rien ne t'empêche de t'y mettre maintenant. = Nada impede você de começar agora.
+
+@B2-1-4|La hausse des prix|Nominalização: transformar verbos em substantivos|condensar informações como num jornal|ler
+I: LER Un article de la presse régionale sur un petit plaisir quotidien.
+D: Article: Le petit noir au comptoir va-t-il devenir un luxe ? À Valmont, l'augmentation du prix du café fait beaucoup parler depuis la rentrée. = O cafezinho no balcão vai virar um luxo? Em Valmont, o aumento do preço do café está dando o que falar desde setembro.
+D: Article: En un an, la tasse est passée d'un euro trente à un euro quatre-vingts dans la plupart des établissements du centre. Une progression jamais vue, selon les habitués. = Em um ano, a xícara passou de um euro e trinta para um euro e oitenta na maioria dos estabelecimentos do centro. Uma alta nunca vista, segundo os clientes de sempre.
+D: Article: Les patrons de bar invoquent d'abord la flambée du cours du café, due à de mauvaises récoltes. Mais le grain ne représente qu'une petite part de l'addition. = Os donos de bar alegam primeiro a disparada da cotação do café, causada por colheitas ruins. Mas o grão representa só uma pequena parte da conta.
+D: Article: Il faut y ajouter la hausse des loyers, le renchérissement de l'électricité et les difficultés de recrutement, qui poussent les salaires vers le haut. = É preciso somar a alta dos aluguéis, o encarecimento da energia e as dificuldades de contratação, que empurram os salários para cima.
+D: Article: Conséquence immédiate : une baisse de la fréquentation le matin, et la fermeture de deux cafés historiques avant l'été. = Consequência imediata: uma queda no movimento da manhã e o fechamento de dois cafés históricos antes do verão.
+D: Article: Face à la disparition de ces lieux de rencontre, la mairie a annoncé le lancement d'une aide destinée aux derniers cafés de quartier. = Diante do desaparecimento desses pontos de encontro, a prefeitura anunciou o lançamento de uma ajuda para os últimos cafés de bairro.
+D: Article: Une mesure accueillie avec prudence par les commerçants, qui réclament surtout le gel des loyers pendant deux ans. = Uma medida recebida com cautela pelos comerciantes, que reivindicam sobretudo o congelamento dos aluguéis por dois anos.
+D: Article: Au Bar des Amis, la patronne a trouvé une autre solution : un tarif réduit pour ceux qui laissent leur téléphone dans un panier à l'entrée. Résultat, assure-t-elle, un retour des conversations, et des clients. = No Bar des Amis, a dona encontrou outra solução: um preço reduzido para quem deixa o celular numa cesta na entrada. Resultado, garante ela: a volta das conversas, e dos clientes.
+Q: Selon l'article, quel facteur ne pèse que peu dans le prix de la tasse ? = Le prix du café lui-même / Le loyer / Les salaires / L'électricité = Le grain ne représente qu'une petite part de l'addition.
+Q: Quelle conséquence a déjà été constatée ? = Des établissements ont fermé / La mairie a bloqué les loyers / Les salaires ont baissé / Les récoltes se sont améliorées = La fermeture de deux cafés historiques avant l'été.
+Q: Comment les commerçants jugent-ils la mesure de la mairie ? = Elle est loin de répondre à leur principale demande / Elle arrive juste au bon moment / Elle coûte trop cher à la ville / Elle favorise les grandes chaînes = Accueillie avec prudence : ils réclament surtout le gel des loyers.
+Q: Qui peut payer son café moins cher au Bar des Amis ? = Ceux qui se séparent de leur téléphone / Ceux qui viennent avant midi / Ceux qui restent debout au comptoir / Ceux qui amènent un ami = Un tarif réduit pour ceux qui laissent leur téléphone dans un panier.
+G: La nominalisation : dire plus en moins de mots
+T: Nominaliser, c'est transformer un verbe ou un adjectif en nom : les prix augmentent devient l'augmentation des prix. La phrase libère sa place de verbe pour une information nouvelle : l'augmentation des prix inquiète les clients.
+T: Le suffixe donne souvent le genre. Les noms en -tion, -sion et -ure sont féminins : la fermeture. Les noms d'action en -ment et -age sont masculins : le lancement, le blocage. Méfiez-vous du portugais : a viagem, mais le voyage ; a mensagem, mais le message.
+T: D'autres noms se forment sans suffixe, et il faut les apprendre : baisser donne la baisse, reporter donne le report, geler donne le gel, partir donne le départ.
+T: Une nominalisation bien placée relie deux phrases. Deux cafés ont fermé. Cette fermeture attriste les habitants. Le lecteur suit le fil sans répétition.
+R: Du verbe au nom|augmenter:l'augmentation|fermer:la fermeture|lancer:le lancement|disparaître:la disparition|recruter:le recrutement|baisser:la baisse|geler:le gel
+R: De l'adjectif au nom|rare:la rareté|lent:la lenteur|cher:la cherté|inquiet:l'inquiétude|faible:la faiblesse
+N: Au comptoir, un petit noir est un expresso. Dans beaucoup de cafés français, le prix diffère selon l'endroit où l'on boit : debout au comptoir, c'est souvent moins cher qu'en salle ou en terrasse.
+V: une hausse = uma alta, um aumento = = On attend une hausse des températures. = Le h est aspiré : la hausse, sans élision.
+V: une flambée = uma disparada = = La flambée des prix inquiète les familles. = Vient de flamber, brûler vite : image d'un feu soudain.
+V: le renchérissement = o encarecimento = = Le renchérissement du blé touche les boulangers. = Verbe : renchérir. Mot de presse, rare en conversation.
+V: un habitué = um cliente assíduo = = Les habitués ont leur table près de la fenêtre. = Au féminin : une habituée.
+V: la fréquentation = o movimento, o público = = La fréquentation du musée a doublé. = Se dit d'un lieu public, d'un site ou d'une ligne de bus.
+V: invoquer une raison = alegar um motivo = = Il a invoqué des raisons de santé. = Le verbe suggère que la raison peut être discutée.
+V: une récolte = uma colheita = = La sécheresse a ruiné la récolte. = Verbe : récolter, aussi au figuré.
+V: réclamer = reivindicar, exigir = = Les salariés réclament une pause plus longue. = Construction directe : réclamer quelque chose. Pour reclamar de, on dit se plaindre de.
+V: le gel = o congelamento = = Le gel des salaires a duré un an. = Au sens propre, c'est la température sous zéro.
+V: le lancement = o lançamento = = Le lancement du site est prévu en mai. = Pour une fusée, un produit ou un projet.
+V: représenter une part de = representar uma parcela de = = Le loyer représente une part énorme de mon budget. = Une part, « porção », et non une partie d'un jeu.
+V: face à = diante de = = Face à la crise, ils se sont unis. = Pas de de : face à, et non « face de ».
+M: La ___ de l'usine a surpris toute la ville. = fermeture / fermation / fermage / fermement = Fermer donne la fermeture. Fermement est un adverbe, et le fermage est un contrat agricole.
+M: Le ___ du match a déçu les supporters. = report / reportage / reporter / rapport = Reporter un match donne le report. Le reportage appartient au journalisme.
+M: Les loyers augmentent. ___ hausse pousse les étudiants vers la banlieue. = Cette / Cet / Ce / Ces = Hausse est féminin et commence par un h aspiré : cette hausse.
+M: ___ lancement du produit a été retardé. = Le / La / L' / Les = Les noms d'action en -ment sont masculins.
+M: On déplore la ___ de nombreuses espèces d'oiseaux. = disparition / disparaissance / disparue / disparité = Disparaître donne la disparition ; la disparité est une inégalité.
+M: L'inquiétude des habitants ___ depuis l'annonce. = grandit / grandissent / grandir / grandissant = Le noyau du sujet est inquiétude, au singulier.
+X: Le directeur est parti hier. Son [départ] a surpris l'équipe. = nom formé sur partir = Partir donne le départ.
+X: Les prix baissent. Cette [baisse] profite aux clients. = nom formé sur baisser = Baisser donne la baisse, sans suffixe.
+X: La mairie va construire un pont. La [construction] durera deux ans. = nom formé sur construire = Construire donne la construction.
+X: Il est lent. Sa [lenteur] agace tout le monde. = nom formé sur lent = Adjectif lent, nom féminin la lenteur.
+X: Le vol a été supprimé. La [suppression] du vol a provoqué la colère des passagers. = nom formé sur supprimer = Supprimer donne la suppression, avec deux p et deux s.
+O: O aumento dos aluguéis preocupa os estudantes. = la hausse des loyers inquiète les étudiants = Le verbe s'accorde avec la hausse, au singulier.
+O: A prefeitura anunciou o fechamento da ponte. = la mairie a annoncé la fermeture du pont = Pont est masculin en français.
+O: A chegada dos turistas mudou o vilarejo. = l'arrivée des touristes a changé le village = Arriver donne l'arrivée, nom féminin.
+C: La hausse des loyers inquiète les habitués. = Pas de liaison avant le h aspiré de hausse ; liaison dans les habitués.
+C: Le lancement du projet est reporté. = Lancement avec c devant e ; reporté au masculin singulier.
+I2: Une journaliste interroge un boulanger de Valmont sur le même sujet.
+D2: Journaliste: Marc, vous tenez une boulangerie depuis vingt ans. Vos prix ont-ils suivi ceux des cafés ? = Marc, o senhor tem uma padaria há vinte anos. Seus preços acompanharam os dos cafés?
+D2: Marc: J'ai augmenté les gâteaux, oui, mais la baguette n'a pas bougé. C'est un symbole. Si vous touchez à la baguette, les gens le prennent personnellement. = Aumentei os doces, sim, mas a baguete não mudou. É um símbolo. Se você mexe na baguete, as pessoas levam para o lado pessoal.
+D2: Journaliste: Vous vendez donc à perte ? = Então o senhor vende no prejuízo?
+D2: Marc: Pas tout à fait. Je ne gagne presque rien dessus, c'est le reste qui paie la farine et le four. Alors j'ai réduit le nombre de gâteaux : dix sortes au lieu de vingt-cinq. = Não exatamente. Não ganho quase nada com ela, é o resto que paga a farinha e o forno. Então reduzi o número de doces: dez tipos em vez de vinte e cinco.
+D2: Journaliste: Et la réaction des clients ? = E a reação dos clientes?
+D2: Marc: Au début, des soupirs. Et puis, curieusement, les ventes ont progressé. Avec moins de choix, ils se décident plus vite, et la file avance. = No começo, suspiros. Depois, curiosamente, as vendas cresceram. Com menos opções, eles se decidem mais rápido, e a fila anda.
+Q2: Pourquoi Marc n'a-t-il pas augmenté la baguette ? = Les clients y sont trop attachés / La farine coûte moins cher / La mairie le lui interdit / Il en vend très peu = C'est un symbole, les gens le prennent personnellement.
+Q2: Quel a été l'effet de la réduction du choix ? = Une hausse des ventes / Une perte de clients / Un allongement de la file / Une baisse de la qualité = Curieusement, les ventes ont progressé.
+P: Transformez ces notes en un article court de quatre phrases, avec au moins trois noms d'action : le cinéma ferme en juin ; les spectateurs sont moins nombreux ; les habitants protestent ; la mairie va ouvrir une salle. = La fermeture du cinéma, prévue en juin, provoque la colère du quartier. Elle s'explique par la baisse du nombre de spectateurs. Face aux protestations des habitants, la mairie a annoncé l'ouverture d'une nouvelle salle. Le lancement des travaux aura lieu cet été. = Nommer la fermeture:fermeture|disparition ; Nommer la diminution:baisse|diminution|recul|chute|reduction ; Nommer la réaction:protestation|colere|mobilisation|reaction|mecontentement|manifestation ; Nommer l'ouverture:ouverture|creation|inauguration|lancement = Cherchez le nom caché dans chaque verbe : fermer, protester, ouvrir.
+P: Quel prix a le plus augmenté dans votre vie quotidienne ? Expliquez la cause et la conséquence en trois phrases. = Dans ma ville, c'est la hausse des loyers qui me touche le plus. Elle est due à l'arrivée de nombreux étudiants et au manque de logements. Conséquence : je vis en colocation et je sors moins souvent. = Nommer la hausse:hausse|augmentation|flambee|rencherissement|progression ; Donner la cause:due? a|a cause d|en raison d|s'explique|parce qu|car|provoque ; Donner la conséquence:consequence|resultat|du coup|donc|c'est pourquoi|par consequent|alors = La hausse de… est due à… Conséquence…
+L: La hausse des prix inquiète les habitués du quartier. = A alta dos preços preocupa a freguesia de sempre do bairro.
+L: Face à la fermeture du café, les voisins se mobilisent. = Diante do fechamento do café, os vizinhos se mobilizam.
+L: Cette mesure a été accueillie avec prudence. = Essa medida foi recebida com cautela.
+
+@B2-1-5|D'une part, d'autre part|Articular um texto: conectores e progressão|construir um parágrafo em que cada frase puxa a seguinte|ler
+I: LER Un article d'opinion sur un village dépassé par son succès.
+D: Article: Faut-il faire payer l'entrée des villages trop visités ? Saint-Aubin, trois cents habitants, reçoit jusqu'à cinq mille personnes par jour en août. La question n'a donc rien de théorique. = É preciso cobrar entrada em vilarejos visitados demais? Saint-Aubin, trezentos habitantes, recebe até cinco mil pessoas por dia em agosto. A questão, portanto, não tem nada de teórica.
+D: Article: D'une part, l'afflux de visiteurs a un coût bien réel. Les poubelles débordent, les ruelles se dégradent, et c'est la commune qui paie, c'est-à-dire ses trois cents habitants. = Por um lado, o afluxo de visitantes tem um custo bem real. As lixeiras transbordam, as ruelas se deterioram, e quem paga é o município, ou seja, seus trezentos habitantes.
+D: Article: D'autre part, la vie locale en souffre. L'épicerie vend désormais des aimants pour réfrigérateur ; quant au boulanger, il a cédé son magasin à un marchand de glaces. = Por outro lado, a vida local sofre com isso. A mercearia agora vende ímãs de geladeira; quanto ao padeiro, passou o ponto para um sorveteiro.
+D: Article: Un droit d'entrée de trois euros paraît dès lors raisonnable. Il financerait l'entretien des chemins et, surtout, il inciterait les visiteurs à venir hors saison. = Uma taxa de entrada de três euros parece, assim, razoável. Ela financiaria a manutenção dos caminhos e, principalmente, incentivaria os visitantes a vir fora da temporada.
+D: Article: Reste une objection de taille : un village n'est pas un musée. En posant une barrière, on transforme les habitants en figurants et leur linge aux fenêtres en décor. = Resta uma objeção de peso: um vilarejo não é um museu. Ao colocar uma barreira, transformamos os moradores em figurantes e a roupa nas janelas em cenário.
+D: Article: En outre, rien ne garantit l'efficacité du dispositif. Quelqu'un qui a fait trois heures de route ne fera pas demi-tour pour trois euros. = Além disso, nada garante a eficácia do sistema. Quem dirigiu três horas não vai dar meia-volta por causa de três euros.
+D: Article: Plutôt que de taxer les promeneurs, mieux vaudrait par conséquent limiter le nombre de voitures. Le parking, lui, a toujours été payant, et personne ne s'en plaint. = Em vez de cobrar de quem passeia, seria melhor, portanto, limitar o número de carros. Já o estacionamento sempre foi pago, e ninguém reclama.
+D: Article: En définitive, la bonne question n'est pas de savoir combien vaut Saint-Aubin, mais combien de visiteurs il peut accueillir sans cesser d'être un village. = No fim das contas, a boa pergunta não é quanto vale Saint-Aubin, mas quantos visitantes ele pode receber sem deixar de ser um vilarejo.
+Q: Quels sont les deux premiers arguments avancés ? = Le coût pour la commune et le recul de la vie locale / Le bruit et la pollution de l'air / Le manque d'hôtels et de parkings / Le danger des ruelles et la hausse des loyers = D'une part, un coût bien réel ; d'autre part, la vie locale en souffre.
+Q: Que reproche l'auteur à une barrière payante ? = Elle ferait du village un spectacle / Elle découragerait les habitants de sortir / Elle coûterait plus qu'elle ne rapporte / Elle avantagerait les villages voisins = On transforme les habitants en figurants et leur linge en décor.
+Q: Pourquoi le tarif risque-t-il d'être inefficace ? = La somme est trop faible après un long trajet / Les visiteurs entreraient par les champs / Les habitants refuseraient de contrôler / Les touristes ne viennent qu'en hiver = Quelqu'un qui a fait trois heures de route ne fera pas demi-tour pour trois euros.
+Q: Quelle solution l'auteur défend-il finalement ? = Réduire l'accès des voitures / Augmenter le droit d'entrée / Fermer le village en août / Ouvrir un musée = Mieux vaudrait limiter le nombre de voitures.
+G: Faire avancer un raisonnement
+T: Un connecteur ne décore pas, il annonce une relation. En outre ajoute, en revanche oppose, par conséquent conclut. Si vous pouvez en changer sans que le sens change, c'est qu'il ne sert à rien.
+T: D'une part appelle d'autre part, et les deux idées doivent être du même niveau : deux causes, deux effets, deux avantages. D'un côté… de l'autre convient mieux à deux idées opposées.
+T: La place compte. Donc et par conséquent se glissent volontiers après le verbe : il faut donc choisir. En effet confirme ou explique ce qui précède ; il ne traduit pas na verdade, qui se dit en fait ou en réalité.
+T: On relie aussi sans connecteur, en reprenant l'idée par un nom : les poubelles débordent, les ruelles se dégradent. Cette situation épuise la commune.
+R: Les articulations du texte|ouvrir une série:d'une part|la fermer:d'autre part|ajouter:en outre, de plus|changer de sujet:quant à|expliquer:en effet|objecter:cependant, toutefois|tirer la conséquence:par conséquent|conclure:en définitive
+N: Quant à s'écrit avec un t et se prononce avec la liaison : quant à moi. Ne le confondez pas avec quand. Il sert à passer à un nouvel élément d'une liste, et il se place le plus souvent en tête : quant au prix, nous verrons.
+V: un afflux = um afluxo = = L'afflux de clients a surpris les vendeurs. = Deux f ; le x final est muet.
+V: déborder = transbordar = = Je suis débordé de travail. = Être débordé, au figuré, c'est avoir trop à faire.
+V: désormais = de agora em diante = = Le musée est désormais gratuit. = Marque un changement durable à partir d'un moment.
+V: quant à = quanto a = = Quant à moi, je préfère rentrer. = Plus écrit que pour ce qui est de.
+V: dès lors = a partir daí, sendo assim = = Il a menti ; dès lors, je n'ai plus confiance. = Peut marquer le temps ou la conséquence.
+V: inciter à = incentivar a = = Ce tarif incite les gens à prendre le train. = Inciter quelqu'un à + infinitif.
+V: de taille = de peso, considerável = = C'est un problème de taille. = S'emploie après un nom : un défi de taille, une erreur de taille.
+V: faire demi-tour = dar meia-volta = = Il a oublié ses clés et a fait demi-tour. = Pour une voiture comme pour un piéton.
+V: en outre = além disso = = Il est en outre très patient. = Registre écrit ; à l'oral, on dit en plus.
+V: en définitive = no fim das contas = = En définitive, tout dépend du budget. = Se place dans la conclusion ; synonyme : finalement.
+V: mieux vaut = é melhor = = Mieux vaut partir avant midi. = Suivi de l'infinitif, sans de. Le conditionnel adoucit : mieux vaudrait.
+V: l'entretien = a manutenção, a conservação = = L'entretien du jardin prend du temps. = Le même mot désigne une entrevue : un entretien d'embauche.
+M: Le projet coûte cher. ___, il ne plaît à personne. = En outre / En revanche / En effet / Pourtant = On ajoute un deuxième défaut : en outre.
+M: Les hôtels sont pleins ; ___ aux campings, ils ont fermé. = quant / quand / tant / autant = Quant à introduit un nouvel élément.
+M: D'une part, ce métier paie mal ; ___, il est épuisant. = d'autre part / par contre / au contraire / en effet = D'une part appelle d'autre part.
+M: Il n'a pas répondu à temps. Sa demande a ___ été refusée. = par conséquent / en revanche / cependant / néanmoins = Le refus découle du retard : conséquence.
+M: Le village attire du monde ; ___, on a compté cinq mille visiteurs hier. = en effet / toutefois / en revanche / au contraire = Le chiffre confirme ce qui précède : en effet, et non une opposition.
+M: ___ de se plaindre, il a proposé une solution. = Au lieu / Plutôt / En outre / Quant = Au lieu de + infinitif. Avec plutôt, il faudrait plutôt que de.
+X: [Quant] à mes voisins, ils n'ont rien vu. = un mot, change de sujet = Quant à, avec un t final.
+X: Mieux [vaut] arriver en avance qu'en retard. = valoir, présent = Mieux vaut + infinitif ; on dit aussi il vaut mieux + infinitif.
+X: Cette mesure incite les habitants [à] trier leurs déchets. = préposition = Inciter quelqu'un à faire quelque chose.
+X: D'un côté, c'est pratique ; de l'[autre], c'est très cher. = un mot = D'un côté… de l'autre oppose deux aspects.
+X: Au bout de deux heures, ils ont fait [demi-tour]. = deux mots reliés, revenir en arrière = Faire demi-tour, avec un trait d'union.
+O: Quanto ao preço, veremos mais tarde. = quant au prix nous verrons plus tard = Quant à + le devient quant au.
+O: É melhor chegar cedo do que esperar lá fora. = mieux vaut arriver tôt que d'attendre dehors = Après la comparaison, on dit que de + infinitif.
+O: O museu agora está aberto à noite. = le musée est désormais ouvert le soir = Désormais suit le verbe conjugué.
+C: Quant à lui, il a fait demi-tour. = Quant avec t, car c'est quant à ; demi reste invariable devant tour.
+C: En outre, les poubelles débordent. = Outre se termine par un e muet ; débordent garde -ent, qu'on n'entend pas.
+I2: Un professeur commente par message vocal la rédaction de son étudiant.
+D2: Professeur: Bonjour Hugo. J'ai lu votre texte sur les villages touristiques. Les idées sont là, et le sujet vous passionne, ça se sent. = Bom dia, Hugo. Li seu texto sobre os vilarejos turísticos. As ideias estão ali, e o assunto apaixona você, dá para sentir.
+D2: Professeur: Mais vous avez employé en effet neuf fois. Neuf ! Et dans six cas, vous vouliez dire le contraire : il fallait en réalité, ou tout simplement mais. = Mas você usou en effet nove vezes. Nove! E em seis casos queria dizer o contrário: era preciso pôr en réalité, ou simplesmente mais.
+D2: Professeur: Ensuite, votre deuxième paragraphe commence par d'une part, et j'attends toujours d'autre part. J'ai cherché jusqu'à la dernière ligne. = Depois, seu segundo parágrafo começa com d'une part, e até agora estou esperando o d'autre part. Procurei até a última linha.
+D2: Professeur: Faites un essai : supprimez tous vos connecteurs, puis relisez. Si la phrase reste claire, laissez-la tranquille. Sinon, remettez le mot qui manque, et lui seul. = Faça um teste: corte todos os conectores e releia. Se a frase continuar clara, deixe-a em paz. Se não, ponha de volta a palavra que falta, e só ela.
+D2: Professeur: Dernière chose : votre conclusion est excellente. Dommage qu'elle se trouve dans l'introduction. Renvoyez-moi ça vendredi. = Uma última coisa: sua conclusão está excelente. Pena que esteja na introdução. Mande de volta na sexta.
+Q2: Quel est le principal défaut signalé avec en effet ? = Il est souvent employé à contresens / Il est mal orthographié / Il manque dans l'introduction / Il est trop familier = Dans six cas, vous vouliez dire le contraire.
+Q2: Quel exercice le professeur propose-t-il ? = Retirer les connecteurs et vérifier la clarté / Remplacer chaque connecteur par un synonyme / Réécrire le texte sans consulter ses notes / Ajouter un connecteur par phrase = Supprimez tous vos connecteurs, puis relisez.
+Q2: Que doit faire Hugo de sa conclusion ? = La déplacer / La raccourcir / La supprimer / La développer = Elle est excellente, dommage qu'elle se trouve dans l'introduction.
+P: Rédigez un paragraphe de cinq phrases : faut-il interdire les voitures dans le centre de votre ville ? Employez d'une part, d'autre part, un connecteur d'objection et une conclusion. = Interdire les voitures au centre me semble une bonne idée. D'une part, l'air serait plus propre ; d'autre part, les commerçants profiteraient d'une rue plus agréable. Cependant, certaines personnes âgées ne peuvent pas marcher longtemps. Il faudrait donc prévoir de petits bus gratuits. En définitive, la mesure n'est juste que si personne n'est oublié. = Ouvrir la série:d'une part|d'un cote ; Fermer la série:d'autre part|de l'autre ; Objecter:cependant|toutefois|mais|neanmoins|pourtant|en revanche ; Conclure:en definitive|donc|par consequent|en conclusion|finalement|ainsi = Deux idées de même niveau, une objection, puis une conséquence.
+P: Un ami vous demande s'il doit passer ses vacances dans un lieu très touristique. Répondez en trois phrases, avec quant à ou mieux vaut. = Le lieu est magnifique, mais en août il est noir de monde. Mieux vaut y aller en septembre. Quant à l'hôtel, réserve dès maintenant. = Employer une formule de la leçon:quant (a|au|aux)|mieux vau ; Nuancer:mais|cependant|en revanche|meme si|toutefois ; Donner un conseil:reserve|va|pars|choisis|evite|aller|partir|tu devrais = Mieux vaut + infinitif ; quant à + le sujet suivant.
+L: D'une part, c'est cher ; d'autre part, c'est loin. = Por um lado, é caro; por outro, é longe.
+L: Quant à moi, je préfère venir hors saison. = Quanto a mim, prefiro vir fora da temporada.
+L: Mieux vaudrait limiter le nombre de voitures. = Seria melhor limitar o número de carros.
+
+@B2-1-6|Faut-il tout noter ?|Missão: escrever um ensaio argumentativo|escrever um ensaio com introdução, argumentos e conclusão|missao,ler
+I: LER Un essai publié dans un magazine étudiant, avant d'écrire le vôtre.
+D: Article: Hier, mon coiffeur m'a tendu une tablette : de une à cinq étoiles, comment avais-je trouvé le shampoing ? J'ai mis cinq. Il me regardait dans le miroir. = Ontem, meu cabeleireiro me estendeu um tablet: de uma a cinco estrelas, o que eu tinha achado da lavagem? Dei cinco. Ele estava me olhando pelo espelho.
+D: Article: L'anecdote est banale, et c'est bien le problème. Livreurs, médecins, restaurants, tout se note. Faut-il se réjouir de ce pouvoir donné aux clients ou s'en inquiéter ? = O episódio é banal, e o problema é justamente esse. Entregadores, médicos, restaurantes, tudo recebe nota. Devemos comemorar esse poder dado aos clientes ou nos preocupar com ele?
+D: Article: Certes, les avis en ligne ont rendu service. Avant eux, le voyageur choisissait son hôtel les yeux fermés, et les mauvaises adresses prospéraient en toute tranquillité. = É verdade que as avaliações na internet prestaram um serviço. Antes delas, o viajante escolhia o hotel no escuro, e os maus estabelecimentos prosperavam com toda a tranquilidade.
+D: Article: Toutefois, une note écrase tout ce qu'elle mesure. Le serveur maladroit parce qu'il débute et celui qui méprise ses clients reçoivent les mêmes deux étoiles. = No entanto, uma nota achata tudo o que mede. O garçom desajeitado porque está começando e aquele que despreza os clientes recebem as mesmas duas estrelas.
+D: Article: Par ailleurs, la notation change les comportements. Bien qu'aucune règle ne l'y oblige, un chauffeur bavard finit par se taire, et un chauffeur discret se force à bavarder. = Além disso, a avaliação muda os comportamentos. Embora nenhuma regra o obrigue, um motorista falante acaba se calando, e um motorista reservado se força a puxar conversa.
+D: Article: Enfin, il est peu probable que la généralisation des étoiles améliore les services les plus délicats. Un médecin qui refuse un antibiotique inutile fait bien son travail ; il risque pourtant de perdre des points. = Por fim, é pouco provável que a generalização das estrelas melhore os serviços mais delicados. Um médico que recusa um antibiótico desnecessário faz bem o seu trabalho; mesmo assim, corre o risco de perder pontos.
+D: Article: Faut-il pour autant tout supprimer ? Non. Gardons les commentaires, qui racontent, et renonçons aux étoiles, qui condamnent sans expliquer. = Por isso devemos acabar com tudo? Não. Fiquemos com os comentários, que contam, e abramos mão das estrelas, que condenam sem explicar.
+D: Article: Quant à mon coiffeur, la prochaine fois, je lui dirai simplement que l'eau était trop chaude. = Quanto ao meu cabeleireiro, da próxima vez vou dizer simplesmente que a água estava quente demais.
+Q: Que laisse entendre l'auteur sur sa note de cinq étoiles ? = Elle n'était pas sincère / Elle était bien méritée / Elle a été donnée par erreur / Elle a fait plaisir au patron = Il me regardait dans le miroir, et l'eau était trop chaude.
+Q: Quel mérite l'auteur reconnaît-il aux avis en ligne ? = Ils aident à éviter les mauvaises adresses / Ils font baisser les prix / Ils encouragent les débutants / Ils rendent les clients plus polis = Avant eux, les mauvaises adresses prospéraient en toute tranquillité.
+Q: À quoi sert l'exemple du médecin ? = À montrer qu'un bon travail peut déplaire / À prouver que les patients sont compétents / À critiquer les antibiotiques / À défendre la notation des soins = Il fait bien son travail ; il risque pourtant de perdre des points.
+Q: Quelle position l'auteur défend-il ? = Garder les commentaires sans les étoiles / Garder les étoiles sans les commentaires / Supprimer tous les avis / Réserver les avis aux professionnels = Gardons les commentaires, renonçons aux étoiles.
+G: Bâtir un essai argumentatif
+T: L'introduction fait trois choses : elle amène le sujet par un fait ou une scène, elle pose la question, et elle laisse deviner le chemin. Évitez « de tout temps, les hommes ont… », ouverture usée que les correcteurs connaissent par cœur.
+T: Chaque paragraphe défend une seule idée : l'affirmation, l'explication, l'exemple. Une concession placée avant votre meilleur argument le rend plus solide.
+T: La conclusion répond clairement à la question, sans argument nouveau. Une dernière phrase peut revenir à la scène du début : le texte se referme.
+T: Pour nuancer sans se contredire, employez pour autant dans une question ou une négation : l'idée est utile ; elle n'est pas pour autant suffisante.
+R: Le squelette d'un essai|amener le sujet:hier, on m'a demandé de noter mon coiffeur|poser la question:faut-il s'en réjouir ou s'en inquiéter ?|concéder:certes, ces avis sont utiles|objecter:toutefois, une note écrase les nuances|ajouter:par ailleurs, elle change les comportements|conclure:mieux vaut donc commenter que noter
+N: Au DELF B2, l'épreuve écrite demande un texte argumenté d'environ deux cent cinquante mots. Compter ses mots, prévoir cinq minutes pour relire les accords et garder un ton poli font partie de l'exercice.
+V: se réjouir de = alegrar-se com = = Je me réjouis de cette nouvelle. = Avec que, il faut le subjonctif : je me réjouis que tu viennes.
+V: les yeux fermés = de olhos fechados, sem hesitar = = J'achèterais chez lui les yeux fermés. = Exprime la confiance totale ou, comme dans le texte, l'absence d'information.
+V: maladroit = desajeitado = = Une phrase maladroite a tout gâché. = Se dit aussi d'une parole. Le contraire : adroit ou habile.
+V: mépriser = desprezar = = Il méprise ceux qui débutent. = Nom : le mépris. À ne pas confondre avec se méprendre, « enganar-se ».
+V: par ailleurs = além do mais = = Le site est lent ; par ailleurs, il est mal traduit. = Ajoute un argument d'un autre ordre. Rien à voir avec ailleurs seul, « em outro lugar ».
+V: se taire = calar-se = = Il s'est tu quand elle est entrée. = Participe : tu. Impératif : tais-toi.
+V: pour autant = nem por isso = = Il est riche ; il n'est pas heureux pour autant. = Presque toujours avec une négation ou une question.
+V: renoncer à = abrir mão de, desistir de = = Elle a renoncé à son voyage. = Préposition à, et non de.
+V: rendre service à = prestar um favor a, ser útil a = = Cette carte m'a rendu service. = Le service rendu peut être une aide ou un avantage.
+V: usé = gasto, batido = = C'est une excuse usée. = Du verbe user, « gastar », faux ami de usar, qui se dit utiliser.
+V: écraser = esmagar = = Un argument écrase tous les autres. = Au sens propre, on écrase une boîte ou un insecte.
+V: par cœur = de cor = = Je connais cette chanson par cœur. = Avec les verbes savoir, connaître, apprendre et réciter.
+M: L'outil est pratique ; il n'est pas ___ indispensable. = pour autant / par ailleurs / en outre / quant à = Avec une négation, pour autant signifie « nem por isso ».
+M: Bien que les avis ___ utiles, ils ne disent pas tout. = soient / sont / seraient / étaient = Bien que est suivi du subjonctif.
+M: Il a renoncé ___ noter ses professeurs. = à / de / pour / en = Renoncer à + infinitif.
+M: Je me réjouis que vous ___ accepté notre invitation. = ayez / avez / aurez / aviez = Un sentiment avec que demande le subjonctif, ici passé.
+M: La ___ des étoiles inquiète les restaurateurs. = généralisation / généralité / générale / généralement = On cherche le nom d'action de se généraliser.
+M: Si ce commentaire n'avait pas existé, nous ___ dans cet hôtel horrible. = aurions dormi / avions dormi / aurons dormi / ayons dormi = Hypothèse sur le passé : conditionnel passé.
+X: J'ai [beau] lire les avis, je n'arrive pas à choisir. = un mot, effort sans résultat = Avoir beau + infinitif.
+X: Je doute qu'une note [puisse] résumer une personne. = pouvoir = Douter que + subjonctif : puisse.
+X: Un site a supprimé les étoiles. Cette [suppression] a surpris les clients. = nom formé sur supprimer = La nominalisation reprend la phrase précédente.
+X: Il est probable que la mode [passera] vite, dans un an ou deux. = passer, futur = Il est probable que + indicatif, ici futur.
+X: Devant un client furieux, mieux vaut se [taire]. = ne rien dire, infinitif = Mieux vaut + infinitif ; se taire.
+O: É útil, mas nem por isso é justo. = c'est utile mais ce n'est pas juste pour autant = Pour autant se place volontiers à la fin de la phrase négative.
+O: Além do mais, ninguém lê esses comentários. = par ailleurs personne ne lit ces commentaires = Personne sujet demande ne devant le verbe, sans pas.
+O: Ela abriu mão de publicar a avaliação dela. = elle a renoncé à publier son avis = Avis est masculin : son avis.
+C: Faut-il pour autant tout supprimer ? = Trait d'union de l'inversion ; deux p dans supprimer.
+C: Il s'est tu dès son arrivée. = Tu est ici le participe de se taire ; arrivée se termine par -ée.
+I2: La radio locale donne la parole à un restaurateur très bien noté.
+D2: Journaliste: Karim, votre restaurant affiche quatre étoiles et demie sur cinq. Vous êtes donc un défenseur des avis en ligne ? = Karim, seu restaurante exibe quatro estrelas e meia de cinco. Então o senhor é um defensor das avaliações na internet?
+D2: Karim: Détrompez-vous. J'ai demandé au site de retirer ma page il y a deux ans. J'attends encore la réponse. = Engano seu. Pedi ao site que retirasse a minha página há dois anos. Ainda estou esperando a resposta.
+D2: Journaliste: Pourtant, ces étoiles vous amènent du monde ! = Mas essas estrelas trazem gente para o senhor!
+D2: Karim: Elles m'amènent des gens qui commandent le plat vu en photo, et rien d'autre. Si j'avais écouté les commentaires, je ne cuisinerais plus que des lasagnes. = Elas trazem gente que pede o prato que viu na foto, e nada mais. Se eu tivesse dado ouvidos aos comentários, hoje só faria lasanha.
+D2: Journaliste: Comment savoir alors si vos clients sont contents ? = Como saber, então, se os clientes do senhor estão contentes?
+D2: Karim: Je regarde les assiettes qui reviennent en cuisine. Une assiette vide, ça ne ment pas. Et puis les gens me parlent, à condition que je sorte de ma cuisine. = Olho os pratos que voltam para a cozinha. Prato vazio não mente. E as pessoas falam comigo, desde que eu saia da cozinha.
+Q2: Quelle est la position de Karim sur les avis en ligne ? = Il aimerait ne plus y figurer / Il en est satisfait / Il y répond chaque soir / Il paie pour les améliorer = J'ai demandé au site de retirer ma page.
+Q2: Quel effet reproche-t-il aux photos ? = Elles limitent la curiosité des clients / Elles donnent une fausse idée des prix / Elles copient ses recettes / Elles attirent trop d'enfants = Des gens qui commandent le plat vu en photo, et rien d'autre.
+Q2: À quoi Karim reconnaît-il un client satisfait ? = À ce qui reste dans l'assiette / À la note laissée en partant / Au pourboire / À la photo publiée = Une assiette vide, ça ne ment pas.
+P: Première étape de votre essai : « Faut-il noter ses professeurs ? » Écrivez l'introduction en trois ou quatre phrases : une scène ou un fait, puis la question. = À la fin du semestre, notre faculté nous a envoyé un questionnaire : dix questions, dix notes, un professeur. J'ai répondu en deux minutes, dans le bus. Ce geste paraît anodin, mais il peut peser sur une carrière. Faut-il donc noter ses professeurs, ou existe-t-il une meilleure façon de les évaluer ? = Amener le sujet:hier|jour|semestre|semaine|mois|annee|matin|cours|faculte|universite|ecole|lycee ; Poser la question:faut-il|doit-on|peut-on|est-il|est-ce|comment|pourquoi|existe-t-il ; Nommer les professeurs:prof|enseignant = Partez d'une scène vécue, puis posez une seule question.
+P: Deuxième étape : écrivez un paragraphe qui concède, puis objecte, avec un exemple. Quatre à six phrases. = Certes, les étudiants savent mieux que personne si un cours est clair. Bien que leur avis soit précieux, il dépend souvent de la difficulté de la matière. Par exemple, notre professeur d'anatomie est exigeant, et beaucoup lui en veulent avant l'examen. Pourtant, trois ans plus tard, c'est de lui que nous parlons avec reconnaissance. Une note donnée trop tôt risque donc d'être injuste. = Concéder:certes|bien qu|il est vrai|c'est vrai|quoiqu|meme si|on peut admettre ; Objecter:pourtant|mais|toutefois|cependant|neanmoins|en revanche ; Donner un exemple:par exemple|ainsi|notamment|comme|notre|mon ; Tirer une idée:donc|par consequent|risque|c'est pourquoi|des lors = Certes… Bien que… Par exemple… Pourtant… donc…
+P: Troisième étape : écrivez la conclusion en trois phrases, avec une réponse claire et sans argument nouveau. = En définitive, il est utile d'interroger les étudiants, mais une note ne suffit pas. Mieux vaudrait leur demander un commentaire précis, à la fin de l'année. La prochaine fois, j'attendrai d'être descendu du bus pour répondre. = Conclure:en definitive|en conclusion|finalement|pour conclure|en somme|au fond|donc ; Répondre à la question:il faut|il faudrait|mieux vau|utile|je (pense|crois|suis)|ne suffit pas|devrait|a mon avis|il est|preferable = En définitive… Mieux vaudrait…
+L: Faut-il pour autant tout supprimer ? = Por isso devemos acabar com tudo?
+L: Bien que leur avis soit précieux, il ne suffit pas. = Embora a opinião deles seja valiosa, ela não basta.
+L: Une assiette vide, ça ne ment pas. = Prato vazio não mente.

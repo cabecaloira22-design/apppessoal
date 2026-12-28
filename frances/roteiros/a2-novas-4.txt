@@ -1,0 +1,410 @@
+# A2, bloco 6: Viajar
+
+@A2-6-1|À l'agence|Escolher uma viagem: plutôt, n'importe où e o futuro nos planos|explicar preferências e combinar uma viagem com outra pessoa
+I: Emma e Thomas entram numa agência de viagens, mas cada um quer uma coisa.
+D: Vendeuse: Bonjour ! Vous avez déjà une destination en tête ? = Bom dia! Vocês já têm um destino em mente?
+D: Thomas: Pas vraiment. Moi, j'irais n'importe où, mais au soleil ! = Na verdade, não. Eu iria para qualquer lugar, mas com sol!
+D: Emma: Et moi, je préfère la montagne à la plage. Je déteste la foule. = E eu prefiro a montanha à praia. Detesto multidão.
+D: Vendeuse: Vous cherchez plutôt un séjour tout compris ou un appartement ? = Vocês procuram mais uma estadia com tudo incluído ou um apartamento?
+D: Emma: Plutôt un appartement. On cuisinera, ça coûtera moins cher. = De preferência um apartamento. A gente cozinha, vai sair mais barato.
+D: Vendeuse: Alors, partez en septembre : les prix baisseront et il fera encore beau. = Então viajem em setembro: os preços vão cair e ainda vai fazer tempo bom.
+D: Thomas: Impossible, je commence un nouveau travail le premier septembre. = Impossível, começo num emprego novo no dia primeiro de setembro.
+D: Emma: Et fin juin ? Il n'y aura pas encore trop de monde. = E no fim de junho? Ainda não vai ter gente demais.
+D: Vendeuse: Justement, il me reste un petit appartement au bord d'un lac, en montagne. = Por sinal, ainda tenho um apartamentinho à beira de um lago, na montanha.
+D: Thomas: Un lac pour moi, la montagne pour elle. On le prend ! = Um lago para mim, a montanha para ela. Vamos ficar com ele!
+Q: Por que Emma não quer ir à praia? = Não gosta de lugar cheio / Não gosta de sol / Acha caro demais / Não sabe nadar = Je déteste la foule.
+Q: Por que eles escolhem um apartamento? = Para gastar menos / Para ter mais silêncio / Para ficar perto do lago / Para receber amigos = On cuisinera, ça coûtera moins cher.
+Q: O que impede a viagem em setembro? = O novo emprego de Thomas / O preço alto / O tempo ruim / As aulas de Emma = Je commence un nouveau travail le premier septembre.
+Q: Por que o lugar final agrada aos dois? = Tem lago e montanha / Tem praia e piscina / Fica no centro da cidade / Inclui as refeições = Un lac pour moi, la montagne pour elle.
+G: Dizer preferências
+T: N'importe seguido de uma palavra interrogativa dá a ideia de qualquer: n'importe où é em qualquer lugar, n'importe quand é a qualquer hora, n'importe qui é qualquer pessoa. Diante de um substantivo, use n'importe quel ou quelle: n'importe quel jour.
+T: Plutôt indica uma inclinação: plutôt un appartement, de preferência um apartamento. Plutôt que compara duas opções: le train plutôt que l'avion, o trem em vez do avião.
+T: Com préférer, a segunda opção vem com à, como no português cuidado: je préfère la montagne à la plage. Não use que aí, mesmo se na fala brasileira sai prefiro isso do que aquilo.
+R: Qualquer|em qualquer lugar:n'importe où|a qualquer hora:n'importe quand|qualquer pessoa:n'importe qui|qualquer coisa:n'importe quoi|qualquer data:n'importe quelle date
+R: Planos no futuro|vai fazer calor:il fera chaud|vai ter gente:il y aura du monde|vai custar menos:ça coûtera moins cher|a gente vai ver:on verra
+N: Dito sozinho, N'importe quoi ! é uma crítica: que bobagem. E plutôt soa igual a plus tôt, que é mais cedo. Na escrita, são duas coisas.
+V: la destination = o destino = = Quelle est votre destination ? = Só para lugar. Destino no sentido de sorte é le destin.
+V: en tête = em mente = = J'ai une idée en tête. = Avoir quelque chose en tête: ter algo em mente.
+V: n'importe où = em qualquer lugar = = Je peux dormir n'importe où. = O contrário é nulle part, em lugar nenhum.
+V: plutôt = de preferência, mais para = = Je suis plutôt du matin. = Uma palavra só, com acento circunflexo.
+V: le séjour = a estadia, a temporada = = Un séjour de dix jours. = Num apartamento, le séjour é a sala.
+V: tout compris = com tudo incluído = = C'est cent euros par jour, tout compris. = Compris também é entendido.
+V: la foule = a multidão = = Il y a une foule devant le stade. = Verbo no singular, como em português.
+V: il y a du monde = tem muita gente = = Il y a du monde ce soir. = Monde aqui é gente, e não mundo.
+V: au bord de = à beira de = = On a déjeuné au bord de l'eau. = Au bord de la mer: à beira-mar.
+V: hors saison = fora de temporada = = Partir hors saison coûte moins cher. = O h e o s de hors não soam.
+V: le vol direct = o voo direto = = Il y a un vol direct pour Nice. = Vol também é roubo.
+V: ça dépend de = depende de = = Ça dépend du prix. = Sozinho, ça dépend é a resposta clássica de quem hesita.
+M: Je peux partir ___ : je suis en vacances tout l'été. = n'importe quand / n'importe / quand = Qualquer momento: n'importe quand.
+M: Je préfère le train ___ l'avion. = à / que / do que / de = Préférer uma coisa à outra.
+M: Vous voulez une chambre sur la cour ou ___ sur la rue ? = plutôt / plus tôt / n'importe / préférer = Plutôt marca a preferência. Plus tôt é mais cedo.
+M: Choisis ___ jour, je suis toujours libre. = n'importe quel / n'importe quoi / n'importe qui / n'importe = Antes de substantivo: n'importe quel.
+M: En juillet, il y ___ trop de monde sur les plages. = aura / sera / fera / ira = Haver no futuro: il y aura.
+M: Prenons le bus ___ que la voiture. = plutôt / n'importe / mieux / au lieu = Em vez de: plutôt que.
+X: On partira en mars, et il [fera] encore froid. = faire, no futuro = O tempo usa il fait, e no futuro il fera.
+X: Ne parle pas à n'importe [qui] dans la rue. = uma palavra, para pessoas = Qualquer pessoa: n'importe qui.
+X: Moi, je préfère la mer [à] la montagne. = uma palavra = Préférer pede à.
+X: L'hôtel est au [bord] d'un lac. = uma palavra: à beira = Au bord de.
+X: En août, les billets [coûteront] plus cher. = coûter, no futuro = Futuro regular: infinitivo sem e, mais ont.
+S: On ira n'importe où. / On ira n'importe quand. / On dira n'importe quoi. = Où é um u fechado, quand é nasal e quoi soa kuá.
+S: Il fera beau demain. / Il fait beau ce matin. / Il faisait beau ce matin. = O r de fera marca o futuro.
+O: Eu prefiro o mar à montanha. = je préfère la mer à la montagne = Préférer uma coisa à outra. A preferida vem primeiro.
+O: Podemos comer em qualquer lugar. = on peut manger n'importe où = N'importe où vem depois do verbo.
+O: Vai ter gente demais. = il y aura trop de monde = Trop de, sem artigo.
+C: Il y aura du monde au bord du lac. = Au bord leva d final, que não soa.
+C: Je peux partir n'importe quand. = Apóstrofo em n'importe, e o t de peut só aparece com il, elle e on.
+I2: Um anúncio no rádio oferece um tipo diferente de viagem.
+D2: Annonce: Envie de partir, mais pas d'idée ? Notre agence a la solution. = Vontade de viajar, mas nenhuma ideia? Nossa agência tem a solução.
+D2: Annonce: Choisissez vos dates, et nous choisirons votre destination ! = Escolha suas datas, e nós escolheremos seu destino!
+D2: Annonce: Une semaine avant le départ, vous recevrez une enveloppe chez vous. = Uma semana antes da partida, você receberá um envelope em casa.
+D2: Annonce: Mais attention : vous l'ouvrirez seulement à l'aéroport. = Mas atenção: você só vai abri-lo no aeroporto.
+D2: Annonce: Le vol, l'hôtel et les petits déjeuners sont compris. = O voo, o hotel e os cafés da manhã estão incluídos.
+D2: Annonce: Réservez avant dimanche, et vous paierez vingt pour cent de moins. = Reserve antes de domingo e você pagará vinte por cento a menos.
+Q2: O que essa viagem tem de especial? = O cliente descobre o destino no aeroporto / O cliente escolhe o hotel no local / O cliente viaja sem data de volta / O cliente paga só na volta = Vous l'ouvrirez seulement à l'aéroport.
+Q2: O que não está incluído? = O jantar / O avião / O café da manhã / O hotel = Le vol, l'hôtel et les petits déjeuners sont compris.
+Q2: O que ganha quem reserva antes de domingo? = Um desconto / Um dia a mais / Um café da manhã / Um lugar melhor no avião = Vous paierez vingt pour cent de moins.
+P: Escreva a uma agência: diga que tipo de viagem prefere, em que época vai e faça uma pergunta. = Bonjour, je voudrais partir une semaine en juin. Je préfère la mer à la montagne et je cherche plutôt un petit hôtel au calme. Est-ce que les petits déjeuners sont compris ? Merci. Léo = Disse a preferência:prefere|plutot|aime mieux ; Disse quando:janvier|fevrier|mars|avril|mai|juin|juillet|aout|septembre|octobre|novembre|decembre|ete|hiver|printemps|automne|saison|semaine ; Fez uma pergunta:est-ce qu|combien|quel|avez-vous|pouvez-vous|y a-t-il|c'est possible = Je préfère… à… Je cherche plutôt… Est-ce que… ?
+P: Um amigo pergunta como serão suas próximas férias. Responda com três planos no futuro. = Cet été, j'irai au bord de la mer avec ma famille. On louera une petite maison et il y aura une piscine. Je ferai la sieste tous les jours ! = Usou o futuro:\b(j'irai|irai|ferai|louer|aura|sera|serai|partir|visiter|verr|prendr|dormir|\w+rai\b|\w+rons\b|\w+ra\b) ; Disse o lugar ou o período:\b(au|a|en|dans|chez|ete|juillet|janvier|decembre)\b = J'irai… On… Il y aura…
+L: Moi, j'irais n'importe où, mais au soleil ! = Eu iria para qualquer lugar, mas com sol!
+L: Je préfère la montagne à la plage. = Prefiro a montanha à praia.
+L: Il n'y aura pas encore trop de monde. = Ainda não vai ter gente demais.
+
+@A2-6-2|J'y suis, j'y reste|O pronome y para lugares, regiões e ilhas|dizer onde você mora, aonde vai e de onde volta sem repetir o lugar
+I: Inès liga para Karim, que foi passar um mês em La Réunion, uma ilha francesa no oceano Índico.
+D: Inès: Alors, tu rentres quand à Lyon ? On t'attend, nous ! = E aí, quando você volta para Lyon? Estamos te esperando!
+D: Karim: Justement… je ne rentre pas. J'y suis, j'y reste ! = Então… não vou voltar. Daqui não saio, daqui ninguém me tira!
+D: Inès: Quoi ? Tu restes à La Réunion ? Mais tu n'y connais personne ! = O quê? Vai ficar em La Réunion? Mas você não conhece ninguém aí!
+D: Karim: Maintenant, si. J'ai trouvé du travail dans un club de plongée. = Agora conheço. Arrumei trabalho num clube de mergulho.
+D: Inès: Et ton appartement à Lyon ? = E o seu apartamento em Lyon?
+D: Karim: Ma sœur y habite depuis lundi. Elle est très contente. = Minha irmã mora lá desde segunda. Está muito contente.
+D: Inès: Tu ne vas pas t'ennuyer, sur une île ? = Você não vai se entediar numa ilha?
+D: Karim: Mais non ! Il y a un volcan. J'y monte tous les dimanches. = Que nada! Tem um vulcão. Subo lá todo domingo.
+D: Inès: Quelle chance ! Ici, il fait trois degrés. = Que sorte! Aqui está fazendo três graus.
+D: Karim: Alors, viens en décembre. C'est l'été, et tu dormiras chez moi. = Então vem em dezembro. É verão, e você dorme na minha casa.
+Q: O que Karim conta a Inès? = Que vai ficar na ilha / Que perdeu o avião / Que volta em dezembro / Que mudou de clube = Je ne rentre pas. J'y suis, j'y reste !
+Q: Quem está morando no apartamento de Lyon? = A irmã de Karim / Inès / Um colega de trabalho / Ninguém = Ma sœur y habite depuis lundi.
+Q: O que ele faz aos domingos? = Sobe um vulcão / Mergulha / Trabalha no clube / Fica em casa = Il y a un volcan. J'y monte tous les dimanches.
+G: Y, para não repetir o lugar
+T: Y substitui um lugar que já apareceu, com à, en, dans, sur ou chez: tu vas à la gare ? Oui, j'y vais. Em português basta responder vou. Em francês, je vais fica incompleto: o y é obrigatório.
+T: Y vem antes do verbo: j'y habite, je n'y vais pas, j'y suis allé. Com dois verbos, vem antes do infinitivo: je veux y aller.
+T: Regiões seguem a lógica dos países: en com as femininas, como en Bretagne, e dans le com muitas masculinas, como dans le Jura. Para os pontos cardeais, dans le Sud, dans le Nord. As ilhas variam: en Corse, mas à La Réunion, à Cuba.
+R: Y na frase|presente:j'y vais|negação:je n'y vais pas|passado:j'y suis allé|dois verbos:je veux y aller|ordem:vas-y !
+R: Onde e de onde|cidade:je vis à Lyon, je viens de Lyon|região feminina:je vis en Bretagne, je viens de Bretagne|país masculino:je vis au Brésil, je viens du Brésil|região geográfica:je vis dans le Sud, je viens du Sud|casa de alguém:je vis chez ma sœur, je viens de chez ma sœur
+N: Com o futuro de aller não se usa y, porque dois sons de i se chocam: tu iras à Rome ? Oui, j'irai en mai. E Vas-y ! ganha um s que soa z, com o sentido de vai em frente.
+V: j'y suis, j'y reste = daqui não saio = = Ma place est bonne : j'y suis, j'y reste ! = Frase feita, dita em tom de brincadeira.
+V: l'île = a ilha = = Il vit sur une île. = Feminino. O circunflexo marca um s antigo, o mesmo de isla em espanhol.
+V: la plongée = o mergulho = = Je fais de la plongée. = Mergulhar é plonger. Um mergulho rápido no mar é se baigner.
+V: s'installer = instalar-se, ir morar = = Elle s'est installée à Nantes. = Também acomodar-se: installez-vous.
+V: la côte = o litoral, a costa = = On habite sur la côte. = Com acento. Sem acento, la cote é outra palavra.
+V: dans le coin = por aqui, na região = = Il y a une pharmacie dans le coin ? = Le coin é o canto. Muito comum na fala.
+V: la frontière = a fronteira = = La ville est près de la frontière. = Passer la frontière: cruzar a fronteira.
+V: s'habituer à = acostumar-se a = = Je m'habitue au froid. = Au vem de à + le.
+V: se sentir = sentir-se = = Je me sens bien ici. = Je me sens é só para sensações da pessoa. Je sens é sentir um cheiro.
+V: le mal du pays = a saudade de casa = = Parfois, j'ai le mal du pays. = Mal aqui não é doença.
+V: natal = natal, de nascimento = = C'est ma ville natale. = A festa é Noël.
+V: tenter sa chance = tentar a sorte = = Il est parti tenter sa chance à Montréal. = Tenter também é tentar alguém, seduzir.
+M: Tu vas au marché ? Oui, ___ tous les samedis. = j'y vais / je vais / je vais y / j'en vais = O y é obrigatório e vem antes do verbo.
+M: Nos cousins habitent ___ Bretagne. = en / au / à / dans = Região feminina: en.
+M: Il fait souvent beau ___ Sud. = dans le / en / à / sur = Ponto cardeal como região: dans le Sud.
+M: La Bretagne ? Je n'___ jamais allé. = y suis / en suis / suis y / ai = Je n'y suis jamais allé: y vem antes do auxiliar.
+M: Elle revient ___ Portugal ce soir. = du / de / de la / au = País masculino: de + le vira du.
+X: Tu es déjà allé à Rome ? Non, mais je veux [y] aller. = uma palavra = Y antes do infinitivo.
+X: Mes amis viennent [du] Brésil. = uma palavra = De + le Brésil vira du Brésil.
+X: On passe Noël [chez] mes parents. = uma palavra: na casa de = Casa de alguém: chez.
+X: La porte est ouverte. [Vas]-y ! = aller, ordem a um amigo = Vas-y leva s por causa do som.
+X: Je me [sens] bien dans cette ville. = sentir, no presente = Se sentir: je me sens, com s.
+S: J'y habite. / J'ai habité. / Il habite. = J'y soa ji, j'ai soa jé.
+S: On y va. / On va. / On a. = Escute o i de y entre on e va.
+O: Quero ir lá com você. = je veux y aller avec toi = Y fica entre os dois verbos.
+O: Eu nunca fui lá. = je n'y suis jamais allé = Ne se junta a y: n'y.
+O: Ela mora no sul da França. = elle habite dans le sud de la France = Parte de um país: dans le sud de.
+C: J'y vais tous les dimanches. = J'y se escreve com y. Os s de tous les não soam aqui.
+C: Il vit sur une île depuis un an. = Île leva circunflexo, e o t de vit não soa.
+I2: Entrevista no rádio com Élise, que trocou Paris por uma cidadezinha do litoral.
+D2: Journaliste: Élise, vous avez quitté Paris pour un petit port de Bretagne. Pourquoi ? = Élise, você deixou Paris por um pequeno porto da Bretanha. Por quê?
+D2: Élise: J'y passais mes vacances, enfant. J'ai toujours voulu y vivre. = Eu passava minhas férias lá quando criança. Sempre quis viver lá.
+D2: Journaliste: Et les débuts ont été faciles ? = E o começo foi fácil?
+D2: Élise: Pas du tout ! L'hiver a été long, et je ne connaissais personne. = Nem um pouco! O inverno foi longo, e eu não conhecia ninguém.
+D2: Élise: Puis j'ai repris la librairie du port. Tout le monde y passe ! = Depois assumi a livraria do porto. Todo mundo passa por lá!
+D2: Journaliste: Vous retournez parfois à Paris ? = Você volta às vezes a Paris?
+D2: Élise: J'y vais deux fois par an, pour voir mes amis. Jamais plus de trois jours ! = Vou duas vezes por ano, para ver meus amigos. Nunca mais de três dias!
+Q2: Por que ela escolheu aquele lugar? = Ia para lá nas férias quando era criança / Seus pais nasceram lá / Conseguiu um emprego lá / Seus amigos moram lá = J'y passais mes vacances, enfant.
+Q2: O que a ajudou a conhecer gente? = A livraria / O porto de pesca / Os amigos de Paris / As aulas = J'ai repris la librairie du port. Tout le monde y passe !
+Q2: Com que frequência ela vai a Paris? = Duas vezes por ano / A cada três dias / Três vezes por ano / Nunca = J'y vais deux fois par an.
+P: Fale de um lugar aonde você gosta de ir: onde fica, com que frequência vai e o que faz lá. Use y. = Mes parents habitent à la campagne, près de Valadares. J'y vais une fois par mois. J'y retrouve ma famille et je me repose. = Usou y:\b(j'y|n'y|y|vas-y)\b ; Disse a frequência:fois|tous les|toutes les|souvent|chaque|parfois|jamais|toujours|rarement ; Disse onde fica:\b(a|au|en|dans|pres|sur|chez|aux)\b = J'aime… C'est près de… J'y vais… J'y…
+P: Um amigo francês pergunta se você já foi à França e se quer morar lá. Responda. = Non, je n'y suis jamais allé, mais je veux y aller l'année prochaine. J'aimerais y habiter quelques mois pour apprendre la langue. = Falou da experiência com y:y suis|j'y (vais|etais|ai) ; Falou do desejo com y:y (aller|habiter|vivre|rester|travailler|etudier|passer|retourner) = Oui, j'y suis allé… Non, je n'y suis jamais… J'aimerais y…
+L: J'y suis, j'y reste ! = Daqui não saio, daqui ninguém me tira!
+L: Ma sœur y habite depuis lundi. = Minha irmã mora lá desde segunda.
+L: Je n'y suis jamais allé, mais je veux y aller. = Nunca fui, mas quero ir.
+
+@A2-6-3|Vol annulé|Resolver um voo cancelado: on m'a dit que, ça fait… que|reclamar com firmeza no aeroporto e repassar uma informação
+I: No aeroporto, Nadia chega ao balcão da companhia aérea.
+D: Nadia: Excusez-moi, on m'a dit que le vol pour Montréal est annulé. C'est vrai ? = Com licença, me disseram que o voo para Montreal está cancelado. É verdade?
+D: Agent: Oui, madame, à cause de la neige. Je suis désolé. = Sim, senhora, por causa da neve. Sinto muito.
+D: Nadia: Mais ça fait trois heures que j'attends, et personne ne nous a prévenus ! = Mas faz três horas que estou esperando, e ninguém nos avisou!
+D: Agent: Je comprends. Je peux vous mettre sur le vol de demain, à neuf heures. = Entendo. Posso colocar a senhora no voo de amanhã, às nove.
+D: Nadia: Ma sœur a regardé sur Internet. Elle dit qu'il y a un vol ce soir. = Minha irmã olhou na internet. Ela diz que tem um voo hoje à noite.
+D: Agent: Voyons… Oui, avec une correspondance à Londres. Il reste une place. = Vejamos… Sim, com uma conexão em Londres. Resta um lugar.
+D: Nadia: Une seule ? Mais je voyage avec mon fils ! = Só um? Mas eu estou viajando com meu filho!
+D: Agent: Alors, je vous conseille celui de demain. La compagnie paie l'hôtel et le dîner. = Então aconselho o de amanhã. A companhia paga o hotel e o jantar.
+D: Nadia: Bon, d'accord. Et on y va comment, à cet hôtel ? = Bom, está certo. E como se vai a esse hotel?
+D: Agent: Il y a une navette gratuite devant la porte six. = Tem um ônibus gratuito em frente ao portão seis.
+Q: Por que o voo foi cancelado? = Por causa da neve / Por causa de uma greve / Por falta de passageiros / Por um problema técnico = À cause de la neige.
+Q: Por que Nadia não pega o voo da noite? = Só tem um lugar / É caro demais / Sai muito tarde / Não tem conexão = Il reste une place. Mais je voyage avec mon fils !
+Q: O que a companhia oferece? = Hotel e jantar / O dinheiro de volta / Um táxi / Outra passagem para Londres = La compagnie paie l'hôtel et le dîner.
+Q: Como eles vão ao hotel? = De transporte gratuito / De táxi / A pé / De metrô = Il y a une navette gratuite devant la porte six.
+G: Repassar uma informação e reclamar
+T: On m'a dit que corresponde a me disseram que. O sujeito vago é on, e o verbo fica no singular. O que é obrigatório, e vira qu' antes de vogal: elle dit qu'il y a un vol.
+T: Para repassar uma ordem, use de + infinitivo: on m'a dit d'attendre ici. Em português, me disseram para esperar aqui. Nada de pour.
+T: Para reclamar da demora, ça fait + duração + que + presente: ça fait trois heures que j'attends. A espera continua, por isso o presente.
+R: Repassar|fato:on m'a dit que le vol est annulé|o que alguém afirma:elle dit qu'il y a une place|ordem:on m'a dit d'attendre|ordem negativa:on m'a dit de ne pas bouger
+R: Reclamar sem ofender|o tempo:ça fait deux heures que j'attends|o fato:personne ne nous a prévenus|o limite:ce n'est pas normal|o pedido:qu'est-ce que vous proposez ?
+N: No balcão, a queixa funciona melhor com bonjour antes e uma pergunta concreta depois: qu'est-ce que vous proposez ? Pular o bonjour soa grosseiro na França, até com razão.
+V: la compagnie aérienne = a companhia aérea = = La compagnie aérienne a changé l'horaire. = Une compagnie também é uma empresa de seguros ou de teatro.
+V: le comptoir = o balcão = = Allez au comptoir numéro cinq. = O p não soa: contoar.
+V: l'enregistrement = o check-in = = L'enregistrement ferme à midi. = Também é gravação.
+V: l'embarquement = o embarque = = L'embarquement commence dans dix minutes. = No painel, porte é o portão.
+V: la correspondance = a conexão = = J'ai raté ma correspondance. = No metrô, é a baldeação.
+V: faire la queue = fazer fila = = On a fait la queue une heure. = La queue também é o rabo do animal.
+V: décoller = decolar = = L'avion décolle à huit heures. = O contrário é atterrir, pousar.
+V: atterrir = pousar, aterrissar = = On a atterri sous la pluie. = Dois t e dois r.
+V: la navette = o ônibus de ligação = = La navette passe toutes les dix minutes. = Entre aeroporto, hotel e estação.
+V: avoir droit à = ter direito a = = Vous avez droit à un repas. = Avoir le droit de vem com verbo: ter permissão.
+V: le bagage à main = a bagagem de mão = = Je n'ai qu'un bagage à main. = Mala despachada: une valise en soute.
+V: se renseigner = informar-se = = Je vais me renseigner au guichet. = Pedir informação: demander un renseignement.
+M: On m'a dit ___ attendre ici. = d' / pour / que / à = Ordem repassada: dire de + infinitivo.
+M: Ça fait deux heures que nous ___ . = attendons / avons attendu / attendions / attendre = A espera continua: presente.
+M: L'agent dit ___ y a une place. = qu'il / que / s'il / il = O que não pode faltar, e vira qu' antes de il.
+M: Vous avez droit ___ un remboursement. = à / de / pour / en = Avoir droit à + substantivo.
+M: ___ m'a dit que le vol est complet. = On / Ils / Les gens / Je = Me disseram: on m'a dit. O verbo está no singular.
+X: On m'a dit [que] la porte a changé. = uma palavra = Fato repassado: dire que.
+X: On nous a dit [de] ne pas bouger. = uma palavra = Ordem negativa: de ne pas + infinitivo.
+X: Ça [fait] une heure que je fais la queue. = faire, no presente = Ça fait + duração + que.
+X: L'avion [atterrit] à midi et repart à deux heures. = atterrir, no presente = Verbo do segundo grupo, como finir.
+X: Vous avez [droit] à un repas gratuit. = uma palavra: direito = Avoir droit à, sem artigo.
+S: On m'a dit d'attendre. / On m'a dit que tu attends. / On va me dire d'attendre. = Compare d'attendre com que tu attends.
+S: Il reste une place. / Il reste deux places. / Il ne reste pas de place. = Une, deux ou a negação antes de place.
+O: Faz uma hora que estou esperando. = ça fait une heure que j'attends = Ça fait abre a frase, e o verbo fica no presente.
+O: Me disseram para voltar amanhã. = on m'a dit de revenir demain = Dire de + infinitivo.
+O: Ela diz que o avião está atrasado. = elle dit que l'avion a du retard = Avoir du retard vale para avião e trem.
+C: Personne ne nous a prévenus. = Prévenus com s, porque nous vem antes e é plural.
+C: La navette est devant la porte. = Dois t em navette. Devant é lugar, avant é tempo.
+I2: Recado de voz de Paul para Claire, que ia buscá-lo no aeroporto.
+D2: Paul: Salut Claire, c'est Paul. Ne viens pas me chercher à dix-huit heures ! = Oi, Claire, é o Paul. Não venha me buscar às dezoito horas!
+D2: Paul: Je suis toujours à Rome. L'avion a un problème technique. = Ainda estou em Roma. O avião está com um problema técnico.
+D2: Paul: D'abord, on nous a dit d'attendre une heure. Après, on nous a changés de porte. = Primeiro nos disseram para esperar uma hora. Depois nos mudaram de portão.
+D2: Paul: Maintenant, une dame dit que nous partirons vers vingt et une heures. = Agora uma senhora diz que vamos partir por volta das vinte e uma horas.
+D2: Paul: Ne m'attends pas pour dîner : je prendrai la navette, puis le métro. = Não me espere para jantar: vou pegar o ônibus do aeroporto e depois o metrô.
+D2: Paul: Je n'ai presque plus de batterie. Je t'écrirai à l'arrivée. Bises ! = Estou quase sem bateria. Escrevo quando chegar. Beijos!
+Q2: Onde Paul está? = Em Roma / No avião / No metrô / Na casa de Claire = Je suis toujours à Rome.
+Q2: O que ele pede a Claire? = Que não vá buscá-lo / Que espere para jantar / Que ligue para a companhia / Que o encontre no metrô = Ne viens pas me chercher à dix-huit heures !
+Q2: A que horas o avião deve sair agora? = Perto das 21 horas / Às 18 horas / Dali a uma hora / Só no dia seguinte = Nous partirons vers vingt et une heures.
+P: Seu voo foi cancelado. Escreva ao serviço ao cliente: conte o problema, diga há quanto tempo espera e peça uma solução. = Bonjour, mon vol pour Lisbonne est annulé et personne ne nous a prévenus. Ça fait quatre heures que j'attends à l'aéroport. Pouvez-vous me proposer un autre vol ce soir ? Merci. Léo = Contou o problema:annul|retard|supprim|rate|probleme ; Disse há quanto tempo:ca fait|depuis|il y a ; Pediu uma solução:pouvez|pourriez|voudrais|proposez|remboursement|rembourser = Mon vol… Ça fait… que… Pouvez-vous… ?
+P: Repasse a um amigo que viaja com você duas informações que lhe deram no balcão. = On m'a dit que l'avion partira à vingt heures. L'agent dit aussi que nous avons droit à un repas. On m'a dit d'attendre devant la porte six. = Repassou um fato:(dit|disent) (aussi )?qu ; Repassou outra informação:(dit|dire|disent).*(dit|dire|disent|demande) = On m'a dit que… L'agent dit que… On m'a dit de…
+L: Ça fait trois heures que j'attends ! = Faz três horas que estou esperando!
+L: On m'a dit que le vol est annulé. = Me disseram que o voo está cancelado.
+L: Qu'est-ce que vous proposez ? = O que vocês propõem?
+
+@A2-6-4|Le plus beau village|O superlativo e a descrição de paisagens|descrever um lugar e dizer o que ele tem de único
+I: Chloé e Hugo procuram de carro um vilarejo famoso.
+D: Hugo: Tu es sûre de toi ? C'est la route la plus étroite de la région ! = Tem certeza? É a estrada mais estreita da região!
+D: Chloé: Regarde la carte : c'est la plus courte. = Olha o mapa: é a mais curta.
+D: Hugo: La plus courte, peut-être. La plus rapide, sûrement pas ! = A mais curta, talvez. A mais rápida, com certeza não!
+D: Chloé: Oh, arrête-toi ! Regarde la vue sur la vallée ! = Ah, para! Olha a vista do vale!
+D: Hugo: Magnifique. C'est le plus beau paysage du voyage. = Magnífica. É a paisagem mais bonita da viagem.
+D: Chloé: Et là-haut, ce village en pierre, entouré d'arbres… C'est là ? = E lá em cima, aquele vilarejo de pedra, cercado de árvores… É lá?
+D: Hugo: Non, notre village est au bord d'une rivière. On s'est trompés de route. = Não, nosso vilarejo fica à beira de um rio. Erramos o caminho.
+D: Chloé: Tant pis ! Celui-là a l'air plus tranquille, et il n'y a pas un seul bus. = Paciência! Aquele parece mais tranquilo, e não tem nenhum ônibus.
+D: Hugo: D'accord. Mais le moins timide de nous deux demande où on peut manger. = Está bem. Mas o menos tímido de nós dois pergunta onde se pode comer.
+D: Chloé: Alors, c'est toi : moi, je suis beaucoup trop timide ! = Então é você: eu sou tímida demais!
+Q: O que eles percebem no caminho? = Que erraram a estrada / Que a gasolina acabou / Que o mapa é antigo / Que o vilarejo não existe = On s'est trompés de route.
+Q: Como é o vilarejo que eles veem? = De pedra, com árvores em volta / À beira de um rio / Cheio de ônibus / No fundo do vale = Là-haut, ce village en pierre, entouré d'arbres.
+Q: Por que Chloé quer parar ali? = Parece mais calmo / É mais famoso / Fica mais perto do hotel / Ela conhece o lugar = Celui-là a l'air plus tranquille.
+Q: O que Hugo vai ter que fazer? = Perguntar onde comer / Dirigir de volta / Olhar o mapa / Pagar o almoço = Le moins timide de nous deux demande où on peut manger.
+G: Le plus, le moins
+T: O lugar do adjetivo não muda no superlativo. Se ele vem antes do nome, como beau, petit, grand ou vieux, basta um artigo: le plus beau village. Se vem depois, o artigo aparece duas vezes: la route la plus étroite.
+T: O grupo de comparação vem com de, e não com em: le plus beau village de France, la plus haute tour du monde. Em português também dizemos do mundo, da região.
+T: Para soar menos categórico, use l'un des plus ou l'une des plus, com plural: c'est l'un des plus beaux villages du pays. É um dos mais bonitos.
+R: Antes ou depois do nome|adjetivo antes:le plus beau village|adjetivo antes, feminino:la plus petite rue|adjetivo depois:la route la plus étroite|menos:la rue la moins large|um dos mais:l'un des plus beaux lacs
+R: Descrever o lugar|no alto de:en haut de la colline|ao pé de:au pied de la montagne|cercado de:entouré de vignes|a dez minutos de:à dix minutes de la mer|com vista para:avec vue sur le lac
+N: O s de plus antes de adjetivo não soa em le plus grand, mas soa z antes de vogal: le plus ancien, plu-zancien. Em paysage, o ay soa pei-i: peizaj.
+V: étroit = estreito = = La rue est très étroite. = O t só soa no feminino. O contrário é large.
+V: large = largo = = Le fleuve est large. = Falso amigo do inglês large, grande.
+V: la vallée = o vale = = On voit toute la vallée. = Feminino em francês, com dois l e dois e.
+V: le paysage = a paisagem = = J'ai photographié le paysage. = Masculino, como a maioria das palavras em age.
+V: la vue = a vista = = De ma chambre, j'ai une vue magnifique. = Avec vue sur la mer: com vista para o mar.
+V: la pierre = a pedra = = Une maison en pierre. = Material vem com en: en pierre, en bois.
+V: entouré de = cercado de = = Le jardin est entouré de murs. = De, sem artigo quando é geral.
+V: la colline = a colina, o morro = = L'église est sur la colline. = Mais baixa que uma montagne.
+V: la falaise = o penhasco = = Ne t'approche pas de la falaise ! = Comum à beira-mar.
+V: le sentier = a trilha = = Suivez le sentier jusqu'au lac. = Para andar a pé. Le chemin é mais geral.
+V: le coucher du soleil = o pôr do sol = = On a attendu le coucher du soleil. = O nascer é le lever du soleil.
+V: valoir le détour = valer a visita = = Ce petit musée vaut le détour. = Un détour é um desvio. No presente: il vaut.
+M: C'est ___ de la région. = le plus beau lac / le lac plus beau / le mais beau lac / le plus beau du lac = Beau vem antes do nome, com um artigo só.
+M: C'est la plage ___ de la côte. = la plus calme / plus calme / le plus calme / de plus calme = Adjetivo depois do nome: o artigo se repete no feminino.
+M: C'est la plus haute montagne ___ pays. = du / au / dans le / en = O grupo vem com de: de + le vira du.
+M: C'est l'un des plus ___ de la ville. = vieux cafés / vieux café / vieil café / vieille cafés = Depois de l'un des, tudo no plural.
+M: Je cherche l'hôtel ___ cher, je n'ai pas beaucoup d'argent. = le moins / moins / le plus / la moins = O menos caro: le moins cher.
+X: C'est la rue la [plus] longue du village : elle fait deux kilomètres. = uma palavra = Superlativo de superioridade: la plus.
+X: Le lac est [entouré] de montagnes. = entourer, particípio = Cercado de: entouré de.
+X: C'est l'un des plus [beaux] paysages du monde. = beau, no plural = Depois de l'un des plus vem o plural: beaux.
+X: On a une belle [vue] sur la mer. = vista = Avec vue sur.
+X: C'est le meilleur restaurant [de] la ville. = uma palavra = O superlativo pede de, onde o português diz da.
+S: C'est le plus petit lac. / C'est un plus petit lac. / C'est le petit lac. = Le plus é superlativo. Un plus é só uma comparação.
+S: La rue la plus étroite. / La rue la plus droite. / La rue est plus étroite. = Étroite tem um é antes, droite não.
+O: É a praia mais bonita do país. = c'est la plus belle plage du pays = Belle vem antes do nome.
+O: É a rua mais estreita da cidade. = c'est la rue la plus étroite de la ville = Étroite vem depois, e o artigo se repete.
+O: O vilarejo fica no alto da colina. = le village est en haut de la colline = En haut de: no alto de.
+C: C'est le plus beau paysage du voyage. = Paysage e voyage terminam em age. O s de plus não soa.
+C: Une maison en pierre avec vue sur le lac. = Pierre com dois r, e vue com e final.
+I2: Uma guia começa a visita de um vilarejo muito procurado.
+D2: Guide: Bienvenue à Rochefleur, l'un des plus petits villages de la vallée. = Bem-vindos a Rochefleur, um dos menores vilarejos do vale.
+D2: Guide: Il y a quatre-vingts habitants ici, mais mille visiteurs par jour en été ! = Há oitenta moradores aqui, mas mil visitantes por dia no verão!
+D2: Guide: Devant vous, la maison la plus ancienne. Elle a cinq cents ans. = À frente de vocês, a casa mais antiga. Ela tem quinhentos anos.
+D2: Guide: À droite, la rue la moins large du village. On y passe un par un ! = À direita, a rua menos larga do vilarejo. Só se passa ali um de cada vez!
+D2: Guide: Pour monter à la falaise, prenez le sentier bleu. Le rouge est fermé aujourd'hui. = Para subir ao penhasco, peguem a trilha azul. A vermelha está fechada hoje.
+D2: Guide: Le meilleur moment pour les photos, c'est le coucher du soleil. = O melhor momento para fotos é o pôr do sol.
+D2: Guide: On se retrouve dans une heure devant la fontaine. = A gente se encontra em uma hora em frente à fonte.
+Q2: O que é dito sobre o verão? = Há muito mais visitantes que moradores / Os moradores vão embora / As visitas são gratuitas / A rua principal fecha = Quatre-vingts habitants, mais mille visiteurs par jour en été.
+Q2: Que trilha se pode usar hoje? = A azul / A vermelha / As duas / Nenhuma = Prenez le sentier bleu. Le rouge est fermé.
+Q2: Onde o grupo vai se encontrar? = Em frente à fonte / Em frente à casa antiga / No penhasco / Na rua estreita = Dans une heure devant la fontaine.
+P: Descreva para um turista o lugar mais bonito da sua região: onde fica, o que se vê e por que vale a visita. Use um superlativo. = Le plus beau lieu de ma région, c'est une grande montagne près de Valadares. De là-haut, on voit toute la vallée et la rivière. Le coucher du soleil y est magnifique, ça vaut le détour. = Usou um superlativo:\b(le|la|les|des) (plus|moins|meilleure?s?)\b ; Disse onde fica:pres|a cote|loin|minutes|kilometres|dans|au bord|en haut|au pied ; Descreveu:on voit|il y a|vue|c'est|entoure = Le plus beau… c'est… On y voit… Ça vaut le détour.
+P: Complete com sua opinião, em três frases: a melhor cidade, a rua mais barulhenta e o restaurante menos caro que você conhece. = La meilleure ville du Brésil, c'est Belo Horizonte. La rue la plus bruyante, c'est la mienne ! Le restaurant le moins cher est à côté de la fac. = Usou melhor:meilleure? ; Usou mais:\b(le|la) plus\b ; Usou menos:\b(le|la) moins\b = La meilleure ville… La rue la plus… Le restaurant le moins…
+L: C'est le plus beau paysage du voyage. = É a paisagem mais bonita da viagem.
+L: La route la plus étroite de la région. = A estrada mais estreita da região.
+L: Ça vaut le détour. = Vale a visita.
+
+@A2-6-5|Mon avis en ligne|Avaliar um hotel: c'était ou j'ai aimé|escrever uma avaliação clara, com pontos fortes e fracos|ler
+I: Avaliação que uma hóspede deixou num site de hotéis.
+D: Claire: Nous avons passé trois nuits dans cet hôtel en avril. = Passamos três noites neste hotel em abril.
+D: Claire: L'emplacement est idéal : à deux pas de la gare et du vieux port. = A localização é ideal: a dois passos da estação e do porto antigo.
+D: Claire: La chambre était propre et le lit confortable, mais la climatisation ne marchait pas. = O quarto estava limpo e a cama era confortável, mas o ar-condicionado não funcionava.
+D: Claire: Nous avons appelé la réception, et on nous a donné une autre chambre en dix minutes. = Ligamos para a recepção e nos deram outro quarto em dez minutos.
+D: Claire: Le personnel était très attentif. Le dernier soir, nous avons même trouvé des fleurs. = A equipe era muito atenciosa. Na última noite, até encontramos flores.
+D: Claire: Seul point négatif : le petit déjeuner. À neuf heures, il n'y avait plus de pain. = Único ponto negativo: o café da manhã. Às nove horas, não tinha mais pão.
+D: Claire: Mais c'était un très beau séjour. Je recommande cet hôtel… et la boulangerie d'en face ! = Mas foi uma estadia muito boa. Recomendo este hotel… e a padaria da frente!
+Q: Que problema foi resolvido rápido? = O do ar-condicionado / O do barulho / O do pão / O da cama = La climatisation ne marchait pas… on nous a donné une autre chambre en dix minutes.
+Q: O que Claire critica no fim? = O café da manhã / A localização / A equipe / A limpeza = Seul point négatif : le petit déjeuner.
+Q: Por que ela fala da padaria? = Porque faltava pão no hotel / Porque ela é cara / Porque o hotel fica em cima dela / Porque fecha às nove = À neuf heures, il n'y avait plus de pain.
+G: Avaliar uma experiência passada
+T: Para dar nota ao que você viveu, o português diz foi ótimo, foi caro. O francês diz c'était super, c'était cher, no imparfait. É a armadilha mais comum: a avaliação costuma ir para c'était, mesmo onde você pensa em foi.
+T: O estado das coisas também vai para o imparfait: la chambre était propre, il n'y avait plus de pain. O que aconteceu e se fechou vai para o passé composé: on a appelé, on a attendu une heure, mesmo quando durou bastante.
+T: Verbos de gosto e reação costumam ir para o passé composé: j'ai adoré, ça m'a plu, j'ai été déçu.
+R: Avaliar|foi ótimo:c'était super|estava limpo:c'était propre|não tinha:il n'y avait pas de savon|adorei:j'ai adoré|gostei:ça m'a plu|me decepcionei:j'ai été déçu
+R: Concluir|recomendo:je recommande cet hôtel|não recomendo:je déconseille ce restaurant|voltaremos:nous y retournerons|nunca mais:plus jamais
+N: Na França, uma avaliação equilibrada convence mais que uma lista de elogios. E pas mal, literalmente nada mal, costuma ser um elogio sincero.
+V: l'avis = a opinião, a avaliação = = J'ai lu tous les avis. = O s nunca soa, e a forma do plural é igual.
+V: l'emplacement = a localização = = L'emplacement est parfait. = De um hotel, uma loja, uma barraca de camping.
+V: à deux pas de = a dois passos de = = J'habite à deux pas du métro. = Um passo é un pas.
+V: propre = limpo = = Les draps étaient propres. = Falso amigo. Próprio também é propre, mas antes do nome: ma propre chambre.
+V: sale = sujo = = La douche était sale. = Não confunda com salé, salgado.
+V: la climatisation = o ar-condicionado = = La climatisation fait du bruit. = Na fala, la clim.
+V: le personnel = a equipe, os funcionários = = Le personnel est accueillant. = Sempre singular.
+V: déçu = decepcionado = = J'ai été déçu par le service. = Com cedilha. Feminino: déçue.
+V: décevant = decepcionante = = Un repas décevant. = Falso amigo do inglês deceiving, enganoso.
+V: recommander = recomendar = = Je vous recommande ce plat. = O contrário: déconseiller.
+V: le rapport qualité-prix = o custo-benefício = = Très bon rapport qualité-prix. = Expressão fixa das avaliações.
+V: laisser à désirer = deixar a desejar = = Le service laisse à désirer. = Crítica educada, igual ao português.
+M: Le concert ___ super, merci pour l'invitation ! = était / a / a eu / serait = Avaliação do que passou: imparfait.
+M: Hier soir, on ___ une heure avant de manger. = a attendu / attendait / attend / avait = Fato fechado, com duração: passé composé.
+M: Quand nous sommes entrés, la chambre ___ sale. = était / a été / est / serait = Estado encontrado: imparfait.
+M: L'hôtel est ___ de la plage. = à deux pas / en deux pas / aux deux pas / de deux pas = Expressão fixa: à deux pas de.
+M: Le serveur ___ deux fois de table. = s'est trompé / se trompait / s'a trompé / est trompé = Fato contado e fechado. Pronominal usa être.
+X: Le film [était] trop long, je me suis endormi. = être, no tempo da avaliação (imparfait) = Avaliação: imparfait.
+X: Le service laisse à [désirer]. = désirer = Laisser à + infinitivo.
+X: Il n'y [avait] plus d'eau chaude à sept heures du matin. = avoir, no passado = Il y avait: situação encontrada.
+X: Hier soir, nous [avons attendu] le plat quarante minutes. = attendre, no passado = Duração fechada: passé composé.
+X: J'ai été [déçu] par ce restaurant. = décevoir, particípio masculino = Déçu, com cedilha.
+S: C'était bon. / C'est bon. / C'est trop bon. = Était tem duas sílabas: é-tê.
+S: Le lit était sale. / Le riz était salé. / Le lit était là. = Sale termina em l, salé termina em é.
+O: O hotel fica a dois passos da estação. = l'hôtel est à deux pas de la gare = À deux pas de.
+O: Não tinha mais pão. = il n'y avait plus de pain = Ne… plus de, sem artigo.
+O: Eu me decepcionei com o serviço. = j'ai été déçu par le service = Déçu par, e não com avec.
+C: La chambre était propre et calme. = Propre: o e final não soa. Était termina em ait.
+C: Nous avons adoré cet hôtel. = Cet, e não ce, antes de hotel. Soa igual a cette.
+I2: Luc conta a Sophie como foi o jantar num restaurante que ela tinha visto na internet.
+D2: Sophie: Alors, ce restaurant ? Sur Internet, il avait cinq étoiles ! = E aí, o restaurante? Na internet, ele tinha cinco estrelas!
+D2: Luc: Moi, j'ai été un peu déçu. On a attendu une heure. = Eu me decepcionei um pouco. Esperamos uma hora.
+D2: Sophie: Une heure ? Il y avait beaucoup de monde ? = Uma hora? Tinha muita gente?
+D2: Luc: Non, on était six dans la salle ! Mais le serveur était tout seul. = Não, éramos seis no salão! Mas o garçom estava sozinho.
+D2: Sophie: Et c'était bon, au moins ? = E estava bom, pelo menos?
+D2: Luc: Ma viande était délicieuse, mais Emma n'a pas aimé son poisson. = Minha carne estava deliciosa, mas a Emma não gostou do peixe dela.
+D2: Sophie: Tu vas laisser un avis ? = Você vai deixar uma avaliação?
+D2: Luc: Oui, trois étoiles. Le patron nous a offert les desserts pour s'excuser. = Vou, três estrelas. O dono nos deu as sobremesas para se desculpar.
+Q2: Por que demorou tanto? = Só havia um garçom / O salão estava cheio / A cozinha tinha fechado / Emma chegou atrasada = Le serveur était tout seul.
+Q2: Quem não gostou do prato? = Emma / Luc / Sophie / Os dois = Emma n'a pas aimé son poisson.
+Q2: O que o dono fez? = Deu as sobremesas / Devolveu o dinheiro / Trocou o peixe / Pediu cinco estrelas = Le patron nous a offert les desserts pour s'excuser.
+P: Escreva uma avaliação de um hotel ou restaurante que você conhece: dois pontos bons, um ruim e a conclusão. = J'ai passé deux nuits dans cet hôtel en mai. La chambre était propre et le personnel était très gentil. Par contre, le petit déjeuner était décevant. Je recommande quand même cet hôtel pour son emplacement. = Descreveu com o imparfait:etait|etaient|avait ; Contou um fato no passado:\b(ai|a|avons|sommes|suis|est) (\w+ )?\w+(e|es|i|is|u|us|it|ert)\b ; Concluiu:recommande|conseille|retourner|reviendr|jamais|etoile|vaut = J'ai passé… La chambre était… Il n'y avait pas… Je recommande…
+P: Uma amiga pergunta: Alors, ton week-end ? Conte o que fez e diga como foi. = C'était génial ! Samedi, on est allés à la plage et on a mangé du poisson. Il y avait du monde, mais il faisait très beau. = Avaliou com c'était:c'etait|ce n'etait ; Contou um fato no passado:\b(ai|a|avons|sommes|suis|est) (\w+ )?\w+(e|es|i|is|u|us|it|ert)\b = C'était… On a… Il y avait…
+L: C'était un très beau séjour. = Foi uma estadia muito boa.
+L: La chambre était propre, mais il n'y avait plus de pain. = O quarto estava limpo, mas não tinha mais pão.
+L: J'ai été un peu déçu. = Eu me decepcionei um pouco.
+
+@A2-6-6|Le week-end à quatre|Missão do bloco 6: organizar uma viagem em grupo|negociar um fim de semana com amigos e confirmar tudo por escrito|missao
+I: Três amigos conversam por vídeo sobre uma viagem que se aproxima.
+D: Léa: Bon, on part dans dix jours et on n'a toujours rien réservé ! = Bom, a gente viaja em dez dias e ainda não reservou nada!
+D: Antoine: Moi, n'importe où me va, mais pas plus de cent euros. = Para mim qualquer lugar serve, mas não mais de cem euros.
+D: Julien: Et l'Ardèche ? J'y suis allé l'an dernier : la rivière est superbe. = E a Ardèche? Fui lá no ano passado: o rio é lindo.
+D: Léa: On m'a dit que l'auberge de jeunesse est déjà complète. = Me disseram que o albergue já está lotado.
+D: Julien: Oui, mais il reste un gîte pour quatre, à cent vingt euros les deux nuits. = Sim, mas sobrou uma casa para quatro, a cento e vinte euros as duas noites.
+D: Antoine: Ça fait trente euros chacun. Parfait ! Et pour y aller ? = Dá trinta euros para cada um. Perfeito! E para ir?
+D: Léa: Le train, c'est le moins fatigant, mais aussi le plus cher. = O trem é o menos cansativo, mas também o mais caro.
+D: Julien: Alors, on prend plutôt ma voiture, et on partage l'essence. = Então é melhor irmos no meu carro e dividirmos a gasolina.
+D: Antoine: Attendez… Samedi matin, je travaille jusqu'à midi ! = Esperem… No sábado de manhã eu trabalho até meio-dia!
+D: Julien: Pas grave. On passera te chercher à midi et quart, avec les sandwichs. = Não faz mal. A gente passa para te buscar ao meio-dia e quinze, com os sanduíches.
+Q: Por que eles não vão ficar no albergue? = Está lotado / É caro demais / Fica longe do rio / Está em obras = L'auberge de jeunesse est déjà complète.
+Q: Quanto cada um paga pela hospedagem? = 30 euros / 60 euros / 100 euros / 120 euros = Cent vingt euros, à quatre : ça fait trente euros chacun.
+Q: Por que escolhem o carro? = Sai mais barato / É menos cansativo / Não há estação / Antoine gosta de dirigir = Le train, c'est le moins fatigant, mais aussi le plus cher.
+Q: A que horas saem no sábado? = Depois do meio-dia / De manhã cedo / No fim da tarde / À noite = Je travaille jusqu'à midi… On passera te chercher à midi et quart.
+G: Negociar em grupo
+T: Uma boa negociação de viagem tem quatro tempos: propor (et l'Ardèche ? si on allait à la mer ?), apresentar um limite (pas plus de cent euros), comparar (le moins cher, c'est…) e fechar (alors, on prend…).
+T: Et + sugestão com entonação de pergunta é a forma mais simples de propor. Ça me va aceita, ça ne m'arrange pas recusa com educação, sem dizer não.
+R: Propor e reagir|propor:et l'Ardèche ?|propor uma ação:on pourrait partir samedi|aceitar:ça me va|recusar com tato:ça ne m'arrange pas|fechar:alors, c'est décidé
+R: O bloco numa mensagem|preferência:plutôt la voiture que le train|lugar já citado:j'y suis allé l'an dernier|informação recebida:on m'a dit que c'est complet|escolha:c'est le moins cher|avaliação:c'était superbe
+N: Un gîte é uma casa ou apartamento de férias, em geral no campo, alugado inteiro. A Ardèche é um departamento do sudeste da França, com um rio de mesmo nome muito procurado para canoagem.
+V: l'auberge de jeunesse = o albergue da juventude = = On a dormi dans une auberge de jeunesse. = Une auberge, sozinho, é uma pousada.
+V: le gîte = a casa de férias = = Le gîte a deux chambres. = Com circunflexo.
+V: complet = lotado, completo = = L'hôtel est complet. = Feminino: complète, e o t soa.
+V: partager les frais = dividir as despesas = = On est quatre, on partage les frais. = Partager é também compartilhar.
+V: l'essence = a gasolina = = Il faut mettre de l'essence. = Falso amigo. Le gasoil é diesel.
+V: passer chercher = passar para buscar = = Je passe te chercher à midi. = O pronome vem antes de chercher.
+V: se mettre d'accord = entrar em acordo = = On s'est mis d'accord sur la date. = Sur + assunto.
+V: prévoir = prever, planejar = = Prévoyez des chaussures de marche. = Em programas de viagem: levar, providenciar.
+V: la randonnée = a caminhada, a trilha = = On fait une randonnée dimanche. = Longa, na natureza. Passeio curto: une promenade.
+V: le pique-nique = o piquenique = = On prépare un pique-nique. = Plural: des pique-niques.
+V: tenir au courant = manter informado = = Je te tiens au courant. = Être au courant: estar sabendo.
+V: ça ne m'arrange pas = não fica bom para mim = = Lundi, ça ne m'arrange pas. = Recusa educada muito usada.
+M: L'hôtel de l'an dernier ? On ___ retourne cet été. = y / en / le / là = Lugar já citado: y.
+M: Le bus, c'est ___ cher, mais c'est le plus lent. = le moins / moins le / le mais / au moins = Superlativo de inferioridade.
+M: On m'a dit ___ réserver avant lundi. = de / que / pour / à = Conselho ou ordem: dire de + infinitivo.
+M: Il pleuvait, mais le week-end ___ génial. = était / a / avait / était été = Avaliação: imparfait de être.
+M: Samedi ou dimanche, ça m'est égal : je peux partir ___ . = n'importe quand / n'importe qui / n'importe quoi / n'importe quelle = Qualquer momento: n'importe quand.
+X: On prend [plutôt] le train que la voiture. = de preferência = Plutôt… que, uma palavra só.
+X: On passera te [chercher] à midi. = chercher = Passer + infinitivo: passar para buscar.
+X: Je te tiens au [courant] demain. = uma palavra = Tenir au courant: manter informado.
+X: On s'est [mis] d'accord sur le prix. = mettre, particípio = Se mettre d'accord: mis.
+X: L'auberge est [complète], il n'y a plus de lit. = complet, no feminino = Complète, com acento grave.
+S: On y passe deux nuits. / On passe deux nuits. / On y passe douze nuits. = O i de y, e deux contra douze.
+S: C'est le moins cher. / C'est moins cher. / C'est le plus cher. = Le moins é o menos de todos.
+O: Passo para te buscar às oito horas. = je passe te chercher à huit heures = Te vem antes de chercher.
+O: É a solução menos cara. = c'est la solution la moins chère = Adjetivo depois do nome: la… la moins.
+O: Entramos em acordo sobre a data. = on s'est mis d'accord sur la date = Pronominal com être.
+C: On m'a dit que c'est complet. = On m'a: o apóstrofo separa me e a. Complet termina em t mudo.
+C: On passera te chercher à midi. = Passera, no futuro, com a final.
+I2: LER Mensagem que Julien manda ao grupo na véspera da viagem.
+D2: Julien: Salut tout le monde ! Petit changement : on annonce de la pluie samedi après-midi. = Oi, pessoal! Uma pequena mudança: a previsão é de chuva no sábado à tarde.
+D2: Julien: On fera donc le canoë dimanche matin, et la grotte samedi. = Então vamos fazer a canoagem no domingo de manhã, e a gruta no sábado.
+D2: Julien: C'est la plus grande grotte de la région. Il y fait treize degrés : prévoyez un pull ! = É a maior gruta da região. Lá dentro faz treze graus, levem um agasalho!
+D2: Julien: La propriétaire du gîte m'a dit d'apporter des draps. Les serviettes sont fournies. = A dona da casa me disse para levar lençóis. As toalhas estão incluídas.
+D2: Julien: Il n'y a pas de supermarché au village. Léa, tu peux acheter le petit déjeuner ? = Não tem supermercado no vilarejo. Léa, você pode comprar o café da manhã?
+D2: Julien: Le rendez-vous ne change pas : midi et quart, devant le travail d'Antoine. = O encontro não muda: meio-dia e quinze, em frente ao trabalho do Antoine.
+D2: Julien: Répondez-moi avant ce soir, s'il vous plaît. À demain ! = Me respondam antes de hoje à noite, por favor. Até amanhã!
+Q2: Por que a canoagem mudou de dia? = Por causa da previsão de chuva / Por causa do trabalho de Antoine / Porque a gruta fecha domingo / Porque o rio está frio = On annonce de la pluie samedi après-midi.
+Q2: O que é preciso levar para a casa? = Lençóis / Toalhas / Panelas / Cobertores = La propriétaire m'a dit d'apporter des draps. Les serviettes sont fournies.
+Q2: Por que levar um agasalho? = Faz frio dentro da gruta / Faz frio na casa / Vai nevar / O barco é aberto = Il y fait treize degrés, prévoyez un pull !
+P: Responda a Julien: confirme a presença, diga o que vai levar e faça uma pergunta. = Salut Julien ! C'est parfait pour moi, je serai là à midi et quart. J'apporterai des draps et un gros pull. On rentre à quelle heure dimanche ? = Confirmou:parfait|d'accord|ca me va|ok|je serai|je viens|super|ca marche ; Disse o que leva:apport|prend|pull|draps|achet ; Fez uma pergunta:quelle|quand|combien|est-ce qu|\bou\b|tu (peux|as|veux)|qui|comment|faut = Ça me va… J'apporterai… On… à quelle heure ?
+P: Proponha a dois amigos um fim de semana: lugar, transporte e preço. Justifique com uma comparação. = Et si on allait à Ouro Preto ? J'y suis allé en mai et c'était magnifique. On pourrait prendre le bus, c'est le moins cher. L'hôtel coûte cent réais par personne, c'est le meilleur prix du centre. = Propôs:et si|on pourrait|je propose|on va|ca vous dit|vous voulez|et (la|le|l'|a) ; Falou do transporte:bus|train|voiture|avion|velo|a pied ; Comparou ou usou superlativo:plus|moins|meilleur|plutot = On pourrait… J'y suis allé… C'est le moins…
+P: A viagem acabou. Escreva uma avaliação curta da casa alugada: um ponto bom, um ruim e um conselho. = Nous avons passé deux nuits dans ce gîte. La maison était propre et la vue était superbe, mais il n'y avait pas de supermarché au village. Je recommande ce gîte ; faites vos courses avant ! = Descreveu no passado:etait|etaient|avait ; Marcou o contraste:mais|par contre|cependant|seul|dommage ; Aconselhou:recommande|conseille|faites|prenez|prevoyez|apportez|n'oubliez|allez|il faut = Nous avons passé… C'était… mais… Je recommande…
+L: On n'a toujours rien réservé ! = A gente ainda não reservou nada!
+L: On passera te chercher à midi et quart. = A gente passa para te buscar ao meio-dia e quinze.
+L: Je te tiens au courant. = Eu te mantenho informado.

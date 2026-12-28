@@ -1,0 +1,398 @@
+@A1-1-3|Tu viens d'où ?|Países e nacionalidades: en, au, aux, à, de|dizer de onde você vem, onde mora e entender a origem dos outros
+I: Karim e Chloé se conhecem no primeiro dia de um curso de português.
+D: Karim: Salut ! Toi aussi, tu es là pour le cours de portugais ? = Oi! Você também veio para o curso de português?
+D: Chloé: Oui ! Je m'appelle Chloé. Tu viens d'où ? = Sim! Meu nome é Chloé. De onde você é?
+D: Karim: Je viens du Maroc, mais j'habite en France, à Lyon. = Sou do Marrocos, mas moro na França, em Lyon.
+D: Chloé: Ah, Lyon ! Ma mère vient de Lyon. = Ah, Lyon! Minha mãe é de Lyon.
+D: Karim: Alors, tu es française ? = Então você é francesa?
+D: Chloé: Non, je suis suisse. Mon père vient de Genève. = Não, sou suíça. Meu pai é de Genebra.
+D: Karim: Et tu habites en Suisse ? = E você mora na Suíça?
+D: Chloé: Non, j'habite ici, au Portugal. Mon copain est portugais. = Não, moro aqui, em Portugal. Meu namorado é português.
+D: Karim: Ah, je comprends pourquoi tu es là ! = Ah, entendi por que você está aqui!
+Q: De que país vem Karim? = Marrocos / França / Portugal / Suíça = Je viens du Maroc. Na França ele só mora.
+Q: Em que cidade Karim mora? = Lyon / Genebra / Lisboa / Paris = J'habite en France, à Lyon.
+Q: Qual é a nacionalidade de Chloé? = Suíça / Francesa / Portuguesa / Marroquina = Non, je suis suisse.
+Q: Por que Chloé quer aprender português? = O namorado dela é português / A mãe dela é portuguesa / Ela estuda em Lyon / O pai dela mora em Portugal = Mon copain est portugais.
+G: País tem gênero, e a preposição depende dele
+T: Quase todo país leva artigo: la France, le Brésil, les États-Unis. País que termina em e costuma ser feminino (la Suisse, la Belgique), e os outros são masculinos (le Maroc, le Canada). Uma exceção útil: le Mexique.
+T: Para dizer onde você mora, use en com país feminino, au com masculino e aux com plural. Au é a soma de à + le, como o nosso ao. Cidade não tem artigo e pede à: à Lyon.
+T: País que começa por vogal também usa en, mesmo masculino: en Italie, en Angola. É só para a frase soar melhor.
+T: Para dizer de onde você vem, use de com país feminino ou cidade, du com masculino e des com plural. No feminino o artigo some: je viens de France.
+R: Morar e vir|país feminino:j'habite en France, je viens de France|país masculino:j'habite au Brésil, je viens du Brésil|plural:j'habite aux États-Unis, je viens des États-Unis|vogal:j'habite en Italie, je viens d'Italie|cidade:j'habite à Lyon, je viens de Lyon
+R: venir|je:viens|tu:viens|il, elle, on:vient|nous:venons|vous:venez|ils, elles:viennent
+N: A nacionalidade se escreve com minúscula quando é adjetivo: je suis brésilien. No feminino, a consoante final passa a soar: français termina em é aberto, e française, em som de z.
+V: venir de = vir de, ser de = venir de = Je viens du Brésil. = No presente, vale como o nosso sou de.
+V: le pays = o país = le peí = La Suisse est un petit pays. = Duas sílabas, pe e i. O s não soa.
+V: la capitale = a capital = la capital = Quelle est la capitale du Canada ? = O dinheiro investido é le capital, masculino.
+V: la langue = a língua = la lãg = Je parle deux langues. = Serve para o idioma e para a parte do corpo.
+V: à l'étranger = no exterior = a letrãjê = Ma sœur travaille à l'étranger. = Un étranger é um estrangeiro.
+V: allemand = alemão = almã = Mon professeur est allemand. = No feminino, allemande, o d soa.
+V: portugais = português = portughé = Mes voisins sont portugais. = Serve para a pessoa e para o idioma.
+V: mon copain = meu namorado, meu amigo = mõ copã = Mon copain s'appelle Hugo. = Com mon, costuma ser namorado. Un copain é um amigo. Feminino: ma copine.
+V: je comprends = eu entendo = je cõprã = Je comprends un peu le français. = O d e o s finais não soam.
+V: parler = falar = parlê = Tu parles anglais ? = Depois de parler, o idioma pode vir sem artigo.
+V: tout le monde = todo mundo = tu le mõd = Tout le monde est là. = O verbo fica no singular, como em português.
+V: les États-Unis = os Estados Unidos = lê zetá züní = Il habite aux États-Unis. = País plural: aux e des.
+M: J'habite ___ Portugal. = au / en / à / aux = Portugal é masculino: à + le vira au.
+M: Ma sœur travaille ___ Italie. = en / au / à / à l' = País feminino, e ainda começa por vogal: en.
+M: Je suis brésilien, je viens ___ Brésil. = du / de / de la / des = De + le vira du.
+M: Mes parents habitent ___ Genève. = à / en / au / aux = Cidade pede à.
+M: Elle vient de Lisbonne. Elle est ___. = portugaise / portugais / Portugal / portugaises = Feminino com e no fim. Adjetivo de nacionalidade fica com minúscula.
+X: Et toi, tu [viens] d'où ? = venir = Venir com tu: tu viens.
+X: Nous [venons] de Suisse. = venir = Com nous, volta o radical do infinitivo: venons.
+X: Elle est belge, elle vient [de] Belgique. = uma palavra = País feminino: só de, sem artigo.
+X: Ils habitent [au] Canada. = uma palavra = Canada é masculino: au.
+X: Mon oncle vit [aux] États-Unis. = uma palavra = País no plural: aux.
+S: Ils viennent de Suisse. / Il vient de Suisse. / Il vit en Suisse. = No plural, o n de viennent soa com força. No singular, vient termina em som nasal.
+S: Elle est française. / Il est français. / Elle est francophone. = O som de z no fim marca o feminino française.
+O: Eu sou do Brasil, mas moro em Lyon. = je viens du Brésil mais j'habite à Lyon = Du com país masculino, à com cidade.
+O: Ela trabalha nos Estados Unidos. = elle travaille aux États-Unis = Aux traduz o nosso nos.
+O: Meu pai é português e minha mãe é francesa. = mon père est portugais et ma mère est française = Cada adjetivo concorda com a sua pessoa.
+C: je viens du Brésil = O s de viens não soa. O s de Brésil tem som de z.
+C: elle habite en Belgique = Elle habite se liga e soa elabit.
+I2: Três alunos se apresentam num áudio para a turma.
+D2: Emma: Bonjour, je suis Emma. Je viens d'Allemagne, de Berlin. = Oi, sou a Emma. Venho da Alemanha, de Berlim.
+D2: Emma: Je parle allemand, anglais et un peu portugais. = Falo alemão, inglês e um pouco de português.
+D2: Luc: Salut, moi, c'est Luc. Je suis canadien, mais j'habite à Madrid. = Oi, eu sou o Luc. Sou canadense, mas moro em Madri.
+D2: Luc: Ma copine est espagnole. = Minha namorada é espanhola.
+D2: Inès: Bonjour à tous ! Je viens du Sénégal et je travaille en Belgique. = Oi, gente! Sou do Senegal e trabalho na Bélgica.
+D2: Inès: Dans ma famille, tout le monde parle français. = Na minha família, todo mundo fala francês.
+Q2: Quem já fala um pouco de português? = Emma / Luc / Inès / Ninguém = Emma diz: un peu portugais.
+Q2: Onde Luc mora? = Na Espanha / No Canadá / Na Alemanha / Na Bélgica = J'habite à Madrid.
+Q2: De onde vem Inès? = Do Senegal / Da Bélgica / Da França / Do Canadá = Je viens du Sénégal. Na Bélgica ela trabalha.
+P: Apresente-se à turma: sua nacionalidade, de que cidade você vem, onde mora e que línguas fala. = Bonjour, je m'appelle Léo. Je suis brésilien, je viens de Belo Horizonte. J'habite au Brésil. Je parle portugais et un peu français. = Disse de onde vem:je viens d|je suis bresilien ; Disse onde mora:j'habite (a|en|au|aux)\b ; Disse uma língua:parle.*(portugais|francais|anglais|espagnol) = Je viens de… J'habite à… Je parle…
+P: Apresente um amigo ou uma amiga de outro país: de onde vem e onde mora agora. = Mon ami Karim est marocain. Il vient du Maroc, mais il habite en France. = Disse de onde a pessoa vem:vient d ; Disse onde mora:habite (a|en|au|aux)\b = Il vient du…, mais il habite en…
+L: Tu viens d'où ? = De onde você é?
+L: Je viens du Brésil, mais j'habite en France. = Sou do Brasil, mas moro na França.
+L: Dans ma famille, tout le monde parle portugais. = Na minha família, todo mundo fala português.
+@A1-2-3|C'est quand, ton anniversaire ?|Meses, datas e estações: le, en, au|dizer uma data, marcar uma comemoração e falar das estações
+I: Sophie organiza o calendário de aniversários da turma e fala com Thomas.
+D: Sophie: Thomas, c'est quand, ton anniversaire ? C'est pour le calendrier de la classe. = Thomas, quando é seu aniversário? É para o calendário da turma.
+D: Thomas: C'est compliqué. Je suis né le vingt-neuf février. = É complicado. Nasci no dia 29 de fevereiro.
+D: Sophie: Alors, tu as un anniversaire tous les quatre ans ? = Então você faz aniversário de quatro em quatro anos?
+D: Thomas: Non ! En général, je fais une fête le premier mars. = Não! Em geral, faço uma festa no dia primeiro de março.
+D: Sophie: Et cette année, tu fais quoi ? = E este ano, o que vai fazer?
+D: Thomas: Un dîner chez moi, le samedi deux mars. Tu es libre ? = Um jantar em casa, no sábado, dia 2 de março. Você está livre?
+D: Sophie: Oui ! Moi, je suis née en été, le quatorze août. = Sim! Eu nasci no verão, no dia 14 de agosto.
+D: Thomas: En août ? Mais tout le monde est en vacances ! = Em agosto? Mas todo mundo está de férias!
+D: Sophie: Exactement. Donc, pas de fête et pas de cadeaux ! = Exatamente. Então, nada de festa e nada de presentes!
+Q: Em que dia Thomas nasceu? = 29 de fevereiro / 1º de março / 2 de março / 20 de fevereiro = Je suis né le vingt-neuf février.
+Q: Quando é o jantar deste ano? = 2 de março / 1º de março / 12 de março / 14 de agosto = Le samedi deux mars. No dia primeiro ele faz a festa em geral.
+Q: Em que estação Sophie nasceu? = No verão / No inverno / Na primavera / No outono = Je suis née en été.
+Q: Por que Sophie não ganha presentes? = Faz aniversário no mês das férias / Não conta a data a ninguém / Não gosta de festas / Faz aniversário de quatro em quatro anos = En août, tout le monde est en vacances.
+G: A data e as estações
+T: A data é le + número + mês, sem de: le quatorze août. Só o primeiro dia do mês é ordinal: le premier mars. Do dia 2 em diante vai o número comum: le deux mars.
+T: Com o dia da semana, um artigo só basta: le samedi deux mars. O francês não traduz a palavra dia do nosso no dia 2.
+T: Mês sozinho leva en: en mars. Três estações também, porque começam por vogal ou h mudo: en été, en automne, en hiver. Printemps começa por consoante e pede au: au printemps.
+R: Meses|janeiro:janvier|fevereiro:février|março:mars|abril:avril|maio:mai|junho:juin|julho:juillet|agosto:août|setembro:septembre|outubro:octobre|novembro:novembre|dezembro:décembre
+R: Estações|na primavera:au printemps|no verão:en été|no outono:en automne|no inverno:en hiver
+N: Na Europa, é inverno em dezembro e verão em julho. Agosto é o mês clássico das férias na França. A palavra août soa u ou ut, e o a não se pronuncia.
+V: l'anniversaire = o aniversário = laniversér = Joyeux anniversaire, Marc ! = Masculino: un anniversaire.
+V: je suis né = eu nasci = je süi nê = Je suis né en mai. = Mulher escreve je suis née, com o mesmo som.
+V: le mois = o mês = le muá = Le stage dure trois mois. = Já termina em s, então o plural é igual.
+V: l'année = o ano = lanê = Cette année, j'apprends le français. = Feliz ano novo é bonne année.
+V: la saison = a estação do ano = la sezõ = L'automne est ma saison préférée. = Estação de trem é la gare.
+V: fêter = comemorar = fetê = On fête mon anniversaire samedi. = O ê de fête é aberto, como em festa.
+V: les vacances = as férias = lê vacãs = Je suis en vacances. = Sempre no plural. De férias é en vacances.
+V: le cadeau = o presente = le cadô = C'est un cadeau pour toi. = Plural com x mudo: des cadeaux.
+V: premier = primeiro = premiê = Aujourd'hui, c'est le premier avril. = No feminino, première, o r soa.
+V: la date = a data = la dat = Quelle est la date de l'examen ? = Falso amigo do inglês: encontro é un rendez-vous.
+V: le calendrier = o calendário = le calãdriê = C'est noté dans le calendrier. = Agenda de compromissos é l'agenda, masculino.
+V: prochain = próximo, que vem = proxã = Le mois prochain, je pars à Lille. = Com tempo, vem depois: le mois prochain. No feminino: l'année prochaine.
+M: Je suis né ___ mars. = en / au / le / dans = Mês sozinho pede en.
+M: Le concert est ___ dix juin. = le / en / au / dans = Data com número: le dix juin.
+M: On va à Lisbonne ___ printemps. = au / en / dans / à = É a única estação com au.
+M: La fête, c'est le ___ mai (dia 1º). = premier / un / première / unième = Só o dia 1 usa o ordinal, sempre no masculino.
+M: Au Canada, il fait très froid ___ hiver. = en / au / à / à le = Hiver tem h mudo e age como vogal: en hiver.
+X: Joyeux [anniversaire], Léa ! = aniversário = Joyeux anniversaire é o nosso feliz aniversário.
+X: Ma mère est [née] en août. = nascida = Feminino com e: née.
+X: Nous sommes [en] automne. = uma palavra = En automne, com ligação do n.
+X: L'école commence le [premier] octobre. = dia 1º, por extenso = Primeiro dia do mês: le premier.
+X: C'est quand, tes [vacances] ? = férias = Sempre no plural: les vacances.
+S: C'est le deux juin. / C'est le douze juin. / C'est le dix juin. = Deux termina em som de vogal. Douze termina em z.
+S: Je suis né en mars. / Je suis né en mai. / Je suis né en juin. = Em mars, o r e o s soam.
+O: Meu aniversário é em julho. = mon anniversaire est en juillet = Mês sozinho pede en.
+O: Meu irmão nasceu no dia três de maio. = mon frère est né le trois mai = Le + número + mês, sem de.
+O: A gente vai à praia no verão. = on va à la plage en été = En été, com ligação.
+C: elle est née en décembre = Née com dois e, porque é ela.
+C: c'est le premier janvier = O r final de premier e de janvier não soa.
+I2: A diretora de uma escola grava um recado para as famílias.
+D2: Directrice: Bonjour à tous. Voici les dates importantes de l'année. = Bom dia a todos. Estas são as datas importantes do ano.
+D2: Directrice: L'école ferme le vendredi vingt décembre, à midi. = A escola fecha na sexta, 20 de dezembro, ao meio-dia.
+D2: Directrice: Les cours recommencent le lundi six janvier. = As aulas voltam na segunda, 6 de janeiro.
+D2: Directrice: Au printemps, il y a deux semaines de vacances, en avril. = Na primavera, há duas semanas de férias, em abril.
+D2: Directrice: Le spectacle de l'école est le vendredi treize juin. = O espetáculo da escola é na sexta, 13 de junho.
+D2: Directrice: Le secrétariat est ouvert en juillet, mais il est fermé en août. = A secretaria abre em julho, mas fecha em agosto.
+Q2: Quando as aulas recomeçam? = 6 de janeiro / 10 de janeiro / 20 de dezembro / 13 de janeiro = Le lundi six janvier.
+Q2: Quando é o espetáculo? = 13 de junho / 3 de junho / 16 de junho / 13 de julho = Le vendredi treize juin.
+Q2: Em que mês a secretaria não abre? = Agosto / Julho / Abril / Junho = Il est fermé en août.
+P: Diga quando é seu aniversário, em que estação ele cai no Brasil e o que você faz nesse dia. = Mon anniversaire est le douze mai. Au Brésil, c'est en automne. Je dîne avec ma famille. = Deu a data:\ble .*(janvier|fevrier|mars|avril|mai|juin|juillet|aout|septembre|octobre|novembre|decembre) ; Disse a estação:printemps|\bete\b|automne|hiver ; Disse o que faz:\b(je|on) (ne )?(fais|fait|dine|mange|vais|va|fete|invite|sors|sort|reste|travaille) = Mon anniversaire est le… C'est en…
+P: Escreva um convite curto para uma festa: data completa, hora e lugar. = Salut ! Je fête mon anniversaire le samedi douze mai, à vingt heures, chez moi. Tu es libre ? = Deu a data:\ble .*(janvier|fevrier|mars|avril|mai|juin|juillet|aout|septembre|octobre|novembre|decembre) ; Deu a hora:heures?|\d+h|midi ; Disse o lugar:chez|a la|a l'|au\b|dans = Je fête… le samedi…, à… heures, chez moi.
+L: C'est quand, ton anniversaire ? = Quando é seu aniversário?
+L: Je suis né le premier avril, au printemps. = Nasci no dia primeiro de abril, na primavera.
+L: En août, tout le monde est en vacances. = Em agosto, todo mundo está de férias.
+@A1-3-3|Je vais à la pharmacie|Ir a lojas e serviços: aller à, au, chez|dizer aonde vai, para quê, e pedir um favor na rua
+I: Julien está saindo de casa, e Claire aproveita para fazer uns pedidos.
+D: Julien: Je vais au café du coin. Je reviens dans dix minutes. = Vou ao café da esquina. Volto em dez minutos.
+D: Claire: Attends ! Tu peux aller à la pharmacie, s'il te plaît ? = Espere! Pode ir à farmácia, por favor?
+D: Julien: D'accord. Tu veux quoi ? = Está bem. O que você quer?
+D: Claire: Du dentifrice. Et après, va chez le boucher pour ce soir. = Pasta de dente. E depois vá ao açougueiro, para o jantar.
+D: Julien: Le boucher est fermé le lundi, non ? = O açougueiro fecha às segundas, não?
+D: Claire: Ah oui, c'est vrai. Alors, va au supermarché et prends un poulet. = Ah, é verdade. Então vá ao supermercado e pegue um frango.
+D: Julien: La pharmacie, le supermarché... C'est tout ? = Farmácia, supermercado... É só isso?
+D: Claire: Non, j'ai aussi un paquet à la poste. = Não, também tenho um pacote no correio.
+D: Julien: Et mon café, alors ? = E o meu café?
+Q: Aonde Julien queria ir no começo? = Ao café / À farmácia / Ao supermercado / Ao correio = Je vais au café du coin.
+Q: O que Claire quer da farmácia? = Pasta de dente / Um remédio / Uma escova de dentes / Sabonete = Du dentifrice.
+Q: Por que ele não vai ao açougueiro? = Está fechado às segundas / Fica longe / É caro demais / Claire não come carne = Le boucher est fermé le lundi.
+Q: O que Claire tem no correio? = Um pacote / Uma carta / Selos / Um documento = J'ai aussi un paquet à la poste.
+G: À para lugares, chez para pessoas
+T: Com lugar, use à: à la pharmacie, à l'hôpital, au supermarché. Na rua a gente diz vou na farmácia, mas em francês esse em não existe com aller: é sempre à.
+T: Com pessoa ou profissional, use chez: chez Paul, chez le boucher. Por isso existem dois jeitos de comprar carne: à la boucherie (a loja) e chez le boucher (a pessoa).
+T: Para dizer com que objetivo, ponha pour + infinitivo: je vais à la poste pour envoyer un paquet.
+R: aller|je:vais|tu:vas|il, elle, on:va|nous:allons|vous:allez|ils, elles:vont
+R: Aonde ir|pão:à la boulangerie|carne:à la boucherie|livros:à la librairie|selos:à la poste|cabelo:chez le coiffeur|dente:chez le dentiste
+N: Em muitas cidades pequenas da França, as lojas fecham na hora do almoço e às segundas. E cuidado com um falso amigo: la librairie vende livros. Quem empresta é la bibliothèque.
+V: faire les courses = fazer as compras de mercado = fér lê curs = Je fais les courses le samedi. = Comprar roupa por prazer é faire du shopping.
+V: la boucherie = o açougue = la buxerrí = La boucherie est à côté de la banque. = O açougueiro é le boucher.
+V: la librairie = a livraria = la librerrí = J'achète un livre à la librairie. = Biblioteca é la bibliothèque.
+V: le coiffeur = o cabeleireiro = le cuafér = Je vais chez le coiffeur jeudi. = No feminino, la coiffeuse.
+V: le dentifrice = a pasta de dente = le dãtifris = Il n'y a plus de dentifrice. = A escova é la brosse à dents.
+V: le paquet = o pacote = le paquê = Il y a un paquet pour vous. = O t final não soa.
+V: le timbre = o selo = le tãbr = Un timbre pour le Brésil, s'il vous plaît. = No correio é sempre o selo. Também se usa para o timbre da voz.
+V: envoyer = enviar, mandar = ãvuaiê = Je voudrais envoyer une lettre. = No presente, o y vira i: j'envoie.
+V: revenir = voltar = revenir = Je reviens tout à l'heure. = Conjuga como venir: je reviens.
+V: attendre = esperar = atãdr = J'attends le bus. = Sem preposição: attendre quelqu'un.
+V: au coin de la rue = na esquina = ô cuã de la rü = Il y a une banque au coin de la rue. = Le café du coin é o café aqui do bairro.
+V: le magasin = a loja = le magazã = Le magasin ouvre à dix heures. = Revista é le magazine, com som de zin no fim.
+M: Tu vas ___ poste ce matin ? = à la / au / en / chez la = La poste é um lugar feminino: à la.
+M: J'ai mal aux dents, je vais ___ dentiste. = chez le / à la / dans le / en = Dentista é uma pessoa: chez.
+M: Paul est malade, il va ___ hôpital. = à l' / au / à la / en = Antes de h mudo: à l'.
+M: Pour acheter un livre, on va à la ___. = librairie / bibliothèque / livrerie / boucherie = Quem vende livros é la librairie. Na bibliothèque se pega emprestado.
+M: Mes parents ___ au marché le dimanche. = vont / va / allent / allons = Aller com ils é irregular: vont.
+X: Je [vais] à la boulangerie. = aller = Aller com je: vais.
+X: Nous [allons] au cinéma ce soir. = aller = Com nous, volta o radical all-.
+X: Mon père va [chez] le coiffeur. = uma palavra = Pessoa ou profissional pede chez.
+X: Vous [allez] où ? = aller = Aller com vous: allez.
+X: Je vais à la poste [pour] envoyer un paquet. = uma palavra, objetivo = Pour + infinitivo diz para quê.
+S: Il va à la poste. / Ils vont à la poste. / Je vais à la poste. = Va tem a aberto. Vont é nasal, e vais soa vé.
+S: Elle va chez le boucher. / Elle va à la boucherie. / Elle va chez le boulanger. = Chez le indica a pessoa. Boucher tem som de x no meio.
+O: Eu vou à farmácia depois do trabalho. = je vais à la pharmacie après le travail = Com aller, o lugar pede à.
+O: Você vai ao supermercado comigo? = tu vas au supermarché avec moi ? = À + le vira au.
+O: Ela vai ao correio para comprar selos. = elle va à la poste pour acheter des timbres = Pour + infinitivo.
+C: je vais chez le coiffeur = O z de chez não soa aqui.
+C: nous allons à la librairie = O s de nous liga com allons e soa z.
+I2: Luc está na rua e recebe um recado de Nadia.
+D2: Nadia: Luc, c'est Nadia. Tu es encore en ville ? J'ai besoin de toi ! = Luc, é a Nadia. Ainda está na rua? Preciso de você!
+D2: Nadia: Va au magasin de vêtements, ma veste est prête. Il ferme à six heures. = Vá à loja de roupas, minha jaqueta está pronta. Ela fecha às seis.
+D2: Nadia: Après, va à la librairie pour le livre de ma mère. = Depois, vá à livraria pegar o livro da minha mãe.
+D2: Nadia: Et prends des timbres. Attention, la poste ferme à cinq heures ! = E pegue selos. Atenção, o correio fecha às cinco!
+D2: Nadia: Moi, je suis chez le dentiste. On se retrouve chez moi à huit heures. = Eu estou no dentista. A gente se encontra na minha casa às oito.
+D2: Nadia: Merci mille fois ! = Mil vezes obrigada!
+Q2: Aonde Luc deve ir primeiro para não achar a porta fechada? = Ao correio / À loja de roupas / À livraria / Ao dentista = La poste ferme à cinq heures, antes da loja, que fecha às seis.
+Q2: Para quem é o livro? = Para a mãe de Nadia / Para Nadia / Para Luc / Para o dentista = Le livre de ma mère.
+Q2: Onde os dois se encontram às oito? = Na casa de Nadia / Na casa de Luc / No dentista / Na livraria = On se retrouve chez moi.
+P: Conte aonde você vai hoje: dois lugares, com o motivo de um deles. = Ce matin, je vais à la poste pour envoyer une lettre. Après, je vais chez le coiffeur. = Disse que vai:je vais ; Disse dois lugares:(a la|a l'|au|aux|chez)\b.*\b(a la|a l'|au|aux|chez)\b ; Disse para quê:\bpour \w+ = Je vais à la… pour… Après, je vais…
+P: Peça a alguém de casa que passe numa loja e diga o que trazer. = Tu peux aller à la boulangerie, s'il te plaît ? Prends deux baguettes et un gâteau. = Fez o pedido:tu peux|vous pouvez|\bva\b|\ballez\b ; Disse o lugar:(a la|a l'|au|chez)\b ; Disse o que trazer:prends|prenez|achete|je voudrais|il faut|rapporte = Tu peux aller… ? Prends…
+L: Je vais chez le boucher, puis à la poste. = Vou ao açougueiro e depois ao correio.
+L: Attends, je reviens dans dix minutes ! = Espere, volto em dez minutos!
+L: Tu peux aller à la pharmacie, s'il te plaît ? = Pode ir à farmácia, por favor?
+@A1-4-4|On mange quoi ce soir ?|Refeições, boire e manger, avec e sans|combinar uma refeição e dizer o que come e bebe no dia a dia
+I: Léa e Hugo voltam do trabalho e abrem a geladeira.
+D: Léa: J'ai faim ! On mange quoi ce soir ? = Estou com fome! O que a gente vai comer hoje?
+D: Hugo: Dans le frigo, il y a des œufs et du fromage. = Na geladeira tem ovos e queijo.
+D: Léa: Encore une omelette ? On mange des œufs tous les soirs ! = Omelete de novo? A gente come ovo toda noite!
+D: Hugo: Alors, des pâtes avec de la sauce tomate ? = Então, macarrão com molho de tomate?
+D: Léa: Bonne idée ! Avec des champignons et sans oignons, s'il te plaît. = Boa ideia! Com cogumelos e sem cebola, por favor.
+D: Hugo: Sans oignons ? Mais c'est très bon avec des oignons ! = Sem cebola? Mas com cebola fica muito bom!
+D: Léa: Peut-être, mais demain matin, je vais chez le dentiste. = Pode ser, mas amanhã de manhã vou ao dentista.
+D: Hugo: Ah, d'accord, je comprends ! Et on boit quoi ? = Ah, está bem, entendi! E o que a gente vai beber?
+D: Léa: De l'eau. Il n'y a plus de jus d'orange. = Água. Não tem mais suco de laranja.
+Q: O que eles vão jantar? = Macarrão com molho de tomate / Omelete de queijo / Sopa de cebola / Pizza de cogumelos = Des pâtes avec de la sauce tomate ? Bonne idée !
+Q: Por que Léa não quer omelete? = Eles comem ovo toda noite / Ela é alérgica a ovo / Não tem mais ovos / O queijo acabou = On mange des œufs tous les soirs !
+Q: Por que ela não quer cebola? = Vai ao dentista no dia seguinte / Tem alergia / Hugo não gosta / Não tem cebola em casa = Demain matin, je vais chez le dentiste.
+Q: O que eles vão beber? = Água / Suco de laranja / Vinho / Chá = De l'eau. O suco acabou.
+G: O que se come e se bebe
+T: Boire é irregular: je bois, mas nous buvons e ils boivent. Manger é regular, só que nous mangeons guarda um e para o g continuar com som de j.
+T: Com avec, o artigo da quantidade continua: avec de la sauce, avec du sucre. Com sans, ele some: sans sauce, sans sucre. A lógica é a da negação: o que não existe perde o artigo.
+T: Para dizer em qual refeição, use au: au petit-déjeuner, je bois du thé. Déjeuner e dîner também são verbos: on déjeune à midi.
+R: boire|je:bois|tu:bois|il, elle, on:boit|nous:buvons|vous:buvez|ils, elles:boivent
+R: Refeições|de manhã:le petit-déjeuner|ao meio-dia:le déjeuner|lanche da tarde:le goûter|à noite:le dîner
+N: Isso vale para a França. Na Bélgica, na Suíça e no Québec, muita gente chama o café da manhã de le déjeuner e o almoço de le dîner. Se receber um convite por lá, confirme a hora.
+V: le frigo = a geladeira = le frigô = Le lait est dans le frigo. = Forma curta de réfrigérateur.
+V: les pâtes = a massa, o macarrão = lê pat = On mange des pâtes ce soir. = No plural é a comida. La pâte é a massa crua.
+V: l'oignon = a cebola = lonhõ = Une soupe à l'oignon. = Masculino, e o i não se pronuncia.
+V: le champignon = o cogumelo = le xãpinhõ = J'adore les champignons. = O gn soa como o nosso nh.
+V: le jus d'orange = o suco de laranja = le jü dorãj = Un jus d'orange, s'il vous plaît. = O s de jus não soa.
+V: la viande = a carne = la viãd = Je mange peu de viande. = Carne de comer. Peixe não entra em viande.
+V: déjeuner = almoçar = dejenê = On déjeune ensemble demain ? = Le déjeuner é o almoço.
+V: dîner = jantar = dinê = On dîne à vingt heures. = Verbo e substantivo têm a mesma forma.
+V: le goûter = o lanche da tarde = le gutê = Les enfants prennent le goûter à quatre heures. = Goûter também é provar um sabor.
+V: sans = sem = sã = Un thé sans sucre, merci. = Soa igual a cent, cem.
+V: le sucre = o açúcar = le sücr = Je ne mets pas de sucre dans mon café. = Doce, como adjetivo, é sucré. Salgado é salé.
+V: encore = ainda, de novo, mais = ãcor = Tu veux encore du pain ? = À mesa, encore oferece mais um pouco.
+M: Le matin, je bois ___ café. = du / de / de la / des = Quantidade não contada, masculino: du.
+M: Je n'aime pas le sucre, je bois mon thé ___. = sans sucre / avec du sucre / sans du sucre / sans de sucre = Depois de sans, o artigo some.
+M: Vous ___ du vin à table ? = buvez / boivez / boivent / bois = Boire com vous: buvez.
+M: Nous ___ à midi et demi. = mangeons / mangons / mangez / mange = O e mantém o som de j.
+M: ___ petit-déjeuner, je mange du pain. = Au / En / À / Dans = Com refeição, au.
+X: Qu'est-ce que tu [bois] le matin ? = boire = Boire com tu: bois.
+X: Les enfants [boivent] du lait. = boire = No plural, o v aparece e soa: boivent.
+X: Nous [buvons] de l'eau. = boire = Com nous, o radical muda: buvons.
+X: Un café [sans] sucre, s'il vous plaît. = o contrário de avec = Sans, e o substantivo sem artigo.
+X: On mange [quoi] ce soir ? = o quê = No fim da frase, que vira quoi.
+S: Avec du sucre. / Avec deux sucres. / Avec le sucre. = Du tem u francês, com a boca em bico. Deux é mais aberto.
+S: Ils boivent du thé. / Il boit du thé. / Il voit du thé. = O v no fim de boivent marca o plural.
+O: Eu tomo o café da manhã às sete horas. = je prends le petit-déjeuner à sept heures = Com a refeição, o verbo é prendre.
+O: Eu queria uma pizza sem cebola. = je voudrais une pizza sans oignons = Sans sem artigo.
+O: A gente não come carne à noite. = on ne mange pas de viande le soir = Na negação, de. À noite, como hábito, é le soir.
+C: nous buvons de l'eau = Eau soa ô.
+C: les pâtes sont dans le frigo = O chapéu de pâtes não muda o som para nós, mas é obrigatório.
+I2: Uma jornalista entrevista Inès, que é enfermeira.
+D2: Journaliste: Inès, vous travaillez la nuit. Vous mangez à quelle heure ? = Inès, você trabalha à noite. A que horas come?
+D2: Inès: Je prends mon petit-déjeuner à six heures du soir ! = Tomo meu café da manhã às seis da tarde!
+D2: Journaliste: Et qu'est-ce que vous mangez ? = E o que você come?
+D2: Inès: Du pain, du fromage et un fruit. Et je bois un grand café. = Pão, queijo e uma fruta. E tomo um café grande.
+D2: Journaliste: Alors, vous déjeunez à minuit ? = Então você almoça à meia-noite?
+D2: Inès: Oui, une soupe ou du riz avec des légumes, mais sans viande. = Sim, uma sopa ou arroz com legumes, mas sem carne.
+D2: Journaliste: Et le matin, vous dînez ? = E de manhã, você janta?
+D2: Inès: Non, le matin, je bois une tisane et je dors ! = Não, de manhã tomo um chá de ervas e durmo!
+Q2: Quando Inès toma o café da manhã? = Às seis da tarde / Às seis da manhã / À meia-noite / Ao meio-dia = À six heures du soir.
+Q2: O que ela não come à meia-noite? = Carne / Arroz / Legumes / Sopa = Mais sans viande.
+Q2: O que ela faz de manhã? = Toma um chá e dorme / Janta com a família / Toma um café grande / Almoça e trabalha = Je bois une tisane et je dors.
+P: Conte o que você come e bebe em duas refeições do dia. = Au petit-déjeuner, je mange du pain avec du beurre et je bois un café sans sucre. Le soir, je mange de la soupe. = Disse a refeição:dejeuner|diner|gouter|midi|matin|soir ; Disse o que come:je mange|je prends ; Disse o que bebe:je bois = Au petit-déjeuner, je mange du… et je bois…
+P: Um amigo vem jantar. Proponha um prato, diga com ou sem quê, e pergunte o que ele quer beber. = On mange des pâtes avec des champignons, mais sans oignons ? Et qu'est-ce que tu veux boire ? = Propôs um prato:on mange|on fait|je fais|je prepare|tu veux ; Disse com ou sem quê:\b(avec|sans)\b ; Perguntou da bebida:boire|\bbois\b|\bboit\b|buvez = On mange… avec… sans… ?
+L: On mange quoi ce soir ? = O que a gente vai comer hoje?
+L: Des pâtes avec de la sauce, mais sans oignons. = Macarrão com molho, mas sem cebola.
+L: Au petit-déjeuner, nous buvons du café. = No café da manhã, a gente toma café.
+@A1-5-3|Bienvenue chez moi|Casa e móveis: ce, cet, cette, ces e onde está|mostrar sua casa e dizer onde estão as coisas
+I: Emma mostra o apartamento novo a Marc por chamada de vídeo, mas falta alguém.
+D: Emma: Bienvenue chez moi ! Ici, c'est le salon. = Bem-vindo à minha casa! Aqui é a sala.
+D: Marc: J'adore ce canapé ! Et ton chat, il est où ? = Adorei esse sofá! E seu gato, cadê?
+D: Emma: Je ne sais pas. Il n'est pas sous la table. = Não sei. Não está embaixo da mesa.
+D: Marc: Regarde dans la chambre, sur le lit ! = Olhe no quarto, em cima da cama!
+D: Emma: Non. Et il n'est pas derrière les rideaux. = Não. E também não está atrás das cortinas.
+D: Marc: Et cette porte, à gauche, c'est quoi ? = E essa porta, à esquerda, é o quê?
+D: Emma: C'est la cuisine. Ah ! Il dort dans l'évier ! = É a cozinha. Ah! Ele está dormindo na pia!
+D: Marc: Dans l'évier ? Cet animal est fou ! = Na pia? Esse bicho é doido!
+Q: Do que Marc gosta na sala? = Do sofá / Da mesa / Das cortinas / Da porta = J'adore ce canapé !
+Q: Onde Emma olha primeiro? = Embaixo da mesa / Em cima da cama / Atrás das cortinas / Na cozinha = Il n'est pas sous la table.
+Q: Onde está o gato? = Na pia da cozinha / Na cama / No sofá / Atrás da porta = Il dort dans l'évier.
+G: Este e esse são a mesma palavra
+T: O francês não separa este de esse: ce serve para os dois. A forma muda com o substantivo: ce canapé (masculino), cette porte (feminino), ces rideaux (plural).
+T: Antes de vogal ou h mudo, o masculino vira cet: cet appartement, cet hôtel. O t evita o choque de vogais, e cet soa igual a cette.
+T: O nosso em precisa de escolha: dans é dentro, e sur é em cima, com contato. O gato no sofá é sur le canapé, e o leite na geladeira é dans le frigo.
+T: Treine o par sur e sous, porque eles são opostos. Em sur, os lábios fazem bico e a língua fica à frente. Sous soa su.
+R: Este, esse|masculino:ce canapé|masculino com vogal:cet appartement|feminino:cette chambre|plural:ces chaises
+R: Onde está|dentro:dans l'armoire|em cima:sur la table|embaixo:sous le lit|atrás:derrière la porte|na frente:devant la fenêtre
+N: Nos anúncios franceses, un deux-pièces tem sala e um quarto. Cozinha e banheiro não entram na conta. E é comum o vaso sanitário, les toilettes, ficar separado do banheiro.
+V: le salon = a sala de estar = le salõ = La télé est dans le salon. = Em casa. Sala de aula é la salle de classe.
+V: le canapé = o sofá = le canapê = Mon frère dort sur le canapé. = Também é o canapé de festa, como em português.
+V: le lit = a cama = le li = Le chat est sur le lit. = O t não soa.
+V: la cuisine = a cozinha = la cuizin = On mange dans la cuisine. = Também é a culinária: la cuisine italienne.
+V: la salle de bains = o banheiro = la sal de bã = La salle de bains est au fond. = Para pedir o banheiro num restaurante: les toilettes.
+V: l'armoire = o guarda-roupa, o armário = larmuar = Mon manteau est dans l'armoire. = Feminino: une armoire.
+V: le rideau = a cortina = le ridô = Ces rideaux sont trop longs. = Masculino. Plural com x: les rideaux.
+V: la fenêtre = a janela = la fenétr = Ouvre la fenêtre, il fait chaud. = Janela de avião é le hublot.
+V: la chaise = a cadeira = la xéz = Il y a quatre chaises. = Poltrona é le fauteuil.
+V: sous = embaixo de = su = Tes chaussures sont sous la chaise. = Não leva de: sous la chaise.
+V: derrière = atrás de = deriér = Le jardin est derrière la maison. = Também sem de. O contrário é devant.
+V: ranger = arrumar, guardar = rãjê = Je range ma chambre le dimanche. = Nous rangeons, com e, como mangeons.
+M: J'adore ___ appartement ! = cet / ce / cette / ces = Masculino que começa por vogal: cet.
+M: ___ cuisine est très petite. = Cette / Cet / Ce / Ces = Cuisine é feminino: cette.
+M: Combien coûtent ___ chaises ? = ces / cette / ce / cet = Plural: ces, para os dois gêneros.
+M: Assieds-toi ___ cette chaise. = sur / dans / sous / en = Em cima, com contato: sur.
+M: Le lait est bien froid, il est ___ le frigo. = dans / sur / sous / en = Dentro: dans.
+X: [Cette] maison a un grand jardin. = esta, essa = Maison é feminino: cette.
+X: [Cet] hôtel est trop cher. = este, esse = Hôtel é masculino com h mudo: cet.
+X: Tu connais [ces] gens ? = estas, essas = Plural: ces.
+X: Je ne trouve pas mes clés. Regarde [sous] le lit ! = embaixo de = Sous, sem de depois.
+X: Le jardin est [derrière] la maison. = atrás de = Derrière, sem de depois.
+S: Il est sous la table. / Il est sur la table. / Elle est sous la table. = Sous soa su. Em sur, o r soa e a vogal é de bico.
+S: Ces chambres sont petites. / Cette chambre est petite. / Sa chambre est petite. = Ces soa cê, e o verbo sont confirma o plural.
+O: O gato está dormindo no sofá. = le chat dort sur le canapé = Em cima do sofá: sur.
+O: Este apartamento tem dois quartos. = cet appartement a deux chambres = Cet antes de vogal.
+O: As chaves estão atrás da porta. = les clés sont derrière la porte = Derrière não leva de.
+C: cette cuisine est très claire = Cette com dois t, porque cuisine é feminino.
+C: les chaises sont sous la fenêtre = O s de sous não soa.
+I2: LER Anúncio de um apartamento para alugar.
+D2: Article: À louer : appartement calme, au troisième étage, sans ascenseur. = Aluga-se apartamento tranquilo, no terceiro andar, sem elevador.
+D2: Article: Le salon est clair, avec deux grandes fenêtres et un canapé. = A sala é clara, com duas janelas grandes e um sofá.
+D2: Article: La chambre est petite, mais il y a une grande armoire. = O quarto é pequeno, mas tem um guarda-roupa grande.
+D2: Article: Dans la cuisine, il y a un frigo, une table et deux chaises. = Na cozinha, há uma geladeira, uma mesa e duas cadeiras.
+D2: Article: La salle de bains est neuve. = O banheiro é novo.
+D2: Article: Attention : les animaux ne sont pas acceptés dans cet immeuble. = Atenção: não são aceitos animais neste prédio.
+Q2: Quem não pode alugar este apartamento? = Quem tem um gato / Quem tem filhos / Quem mora sozinho / Quem não tem móveis = Les animaux ne sont pas acceptés.
+Q2: O que complica a vida de quem chega com malas pesadas? = É no terceiro andar, sem elevador / O quarto não tem armário / A rua é barulhenta / O prédio não tem porteiro = Au troisième étage, sans ascenseur.
+Q2: Como é o quarto? = Pequeno, com um guarda-roupa grande / Grande, com duas janelas / Claro, com um sofá / Pequeno, com uma mesa = La chambre est petite, mais il y a une grande armoire.
+P: Descreva sua casa: os cômodos e onde fica um móvel. = Chez moi, il y a un salon, une cuisine et deux chambres. Le canapé est devant la fenêtre. = Citou cômodos:salon|cuisine|chambre|salle de bain ; Disse onde fica algo:\b(dans|sur|sous|devant|derriere|a cote|entre|en face)\b = Chez moi, il y a… Le canapé est devant…
+P: Um amigo está na sua casa e não acha as chaves. Diga dois lugares onde ele deve olhar. = Regarde sur la table de la cuisine ou dans cette armoire, derrière la porte. = Mandou olhar:regarde|cherche|elles sont ; Disse dois lugares:\b(dans|sur|sous|devant|derriere|a cote)\b.*\b(dans|sur|sous|devant|derriere|a cote)\b = Regarde sur… ou dans…
+L: Bienvenue chez moi ! Ici, c'est le salon. = Bem-vindo à minha casa! Aqui é a sala.
+L: Le chat n'est pas sur la table, il est sous la table. = O gato não está em cima da mesa, está embaixo da mesa.
+L: Cet appartement est petit, mais cette cuisine est très belle. = Este apartamento é pequeno, mas esta cozinha é muito bonita.
+@A1-6-3|Je te rappelle|Telefone, recados e venir de + infinitivo|ligar, deixar um recado e dizer o que acabou de acontecer
+I: Antoine liga para o trabalho de Nadia com uma notícia urgente.
+D: Claire: Agence Soleil, bonjour ! Claire à l'appareil. = Agência Soleil, bom dia! Aqui é a Claire.
+D: Antoine: Bonjour, je voudrais parler à Nadia, s'il vous plaît. = Bom dia, eu queria falar com a Nadia, por favor.
+D: Claire: Elle vient de sortir. C'est de la part de qui ? = Ela acabou de sair. Quem gostaria?
+D: Antoine: De la part d'Antoine, son frère. Son portable ne répond pas. = É o Antoine, irmão dela. O celular dela não atende.
+D: Claire: Normal, il est ici, sur son bureau ! Vous voulez laisser un message ? = Claro, está aqui, na mesa dela! Quer deixar um recado?
+D: Antoine: Oui, merci. Notre sœur vient d'avoir son bébé. C'est une fille ! = Quero, obrigado. Nossa irmã acabou de ter o bebê. É uma menina!
+D: Claire: Félicitations ! Je laisse un mot sur son bureau tout de suite. = Parabéns! Vou deixar um bilhete na mesa dela agora mesmo.
+D: Antoine: Merci beaucoup. Je rappelle dans une heure. = Muito obrigado. Ligo de novo daqui a uma hora.
+Q: Onde está Nadia? = Fora do escritório / Em reunião / No hospital / Em casa, doente = Elle vient de sortir.
+Q: Por que ela não atende o celular? = O aparelho ficou na mesa dela / A bateria acabou / Ela está ao telefone / Ela trocou de número = Il est ici, sur son bureau.
+Q: Qual é a novidade? = A irmã deles teve uma filha / Nadia teve um filho / Antoine vai ser pai / Claire está grávida = Notre sœur vient d'avoir son bébé. C'est une fille !
+Q: O que Antoine vai fazer? = Ligar daqui a uma hora / Passar no escritório / Escrever uma mensagem / Esperar Nadia ligar = Je rappelle dans une heure.
+G: Acabar de fazer: venir de
+T: Venir no presente + de + infinitivo conta o que acabou de acontecer: elle vient de sortir. Corresponde ao nosso acabar de. Antes de vogal, d': je viens d'arriver.
+T: Não traduza com finir. Je finis de manger quer dizer que ainda estou terminando de comer.
+T: Quem decide o sentido é a palavra seguinte. Je viens de Paris fala de origem, e je viens de manger fala do que acabei de fazer.
+T: Ao telefone, cuidado com a preposição: parler à Nadia e téléphoner à Nadia, mas appeler Nadia, sem nada.
+R: Acabar de chegar|je:viens d'arriver|tu:viens d'arriver|il, elle, on:vient d'arriver|nous:venons d'arriver|vous:venez d'arriver|ils, elles:viennent d'arriver
+R: Ao telefone|atender:allô ?|pedir alguém:je voudrais parler à Nadia|perguntar quem é:c'est de la part de qui ?|pedir para esperar:ne quittez pas|dizer que é engano:vous faites erreur
+N: Allô só serve ao telefone. Na rua, diga bonjour ou salut. E os números de telefone se dizem de dois em dois: zéro six, douze, vingt-cinq…
+V: le portable = o celular = le portabl = Mon portable est dans mon sac. = Também pode ser o notebook, pelo contexto.
+V: répondre = atender, responder = repõdr = Personne ne répond. = Responder a alguém: répondre à quelqu'un.
+V: laisser un message = deixar um recado = lessê ã messaj = Vous pouvez laisser un message. = Laisser é deixar em geral.
+V: ne quittez pas = aguarde na linha = ne quitê pá = Ne quittez pas, je cherche son numéro. = Ao pé da letra: não deixe a linha. Com tu: ne quitte pas.
+V: occupé = ocupado = ocüpê = Son numéro est toujours occupé. = Vale para a linha e para a pessoa.
+V: être en réunion = estar em reunião = étr ã reüniõ = Le directeur est en réunion. = Reunião de amigos é une soirée.
+V: un message vocal = uma mensagem de voz = ã messaj vocal = Je t'envoie un message vocal. = Na fala, muita gente diz só un vocal.
+V: sonner = tocar = sonê = Ton téléphone sonne ! = Para telefone, campainha e despertador. Instrumento é jouer.
+V: la batterie = a bateria = la baterrí = Je n'ai plus de batterie. = Vale para o celular e para o instrumento.
+V: de la part de = da parte de = de la par de = C'est de la part de Marc. = Na pergunta: c'est de la part de qui ?
+V: tout de suite = agora mesmo, já = tut suit = J'arrive tout de suite. = Na fala, de quase some: tut suit.
+V: félicitations = parabéns = felicitassiõ = Félicitations pour ton diplôme ! = Para conquistas. No aniversário, diga joyeux anniversaire.
+M: Paul n'est plus là, il ___ de partir. = vient / va / est / a = Acabou de sair: venir de + infinitivo.
+M: Je suis à la gare, je viens ___ arriver. = d' / de / à / pour = De perde o e antes de vogal: d'arriver.
+M: Je téléphone ___ ma mère tous les soirs. = à / de / en / par = Téléphoner à alguém. Já appeler vai direto: j'appelle ma mère.
+M: ___ pas, madame, je vous passe le docteur. = Ne quittez / Ne quitter / Ne quittes / Ne quitté = Pedido com vous, forma em -ez.
+M: Nous ___ de recevoir ton message. = venons / viennent / allons / avons = Venir com nous: venons.
+X: Non merci, je [viens] de manger. = venir = Acabei de comer: je viens de manger.
+X: Le film [vient] de commencer. = venir = Venir com il: vient.
+X: Ils viennent [d'appeler]. = appeler, com a preposição = De vira d' antes de vogal.
+X: Je suis occupé, je te [rappelle] ce soir. = rappeler = Com je, dois l: je rappelle.
+X: Je peux [laisser] un message ? = deixar = Depois de peux, infinitivo.
+S: Il vient de sortir. / Il va sortir. / Il veut sortir. = Vient de indica o que acabou de acontecer.
+S: Je t'appelle tout de suite. / Je t'appelle tous les soirs. / Je rappelle tout de suite. = Tout de suite soa tut suit.
+O: Eu acabei de chegar em casa. = je viens d'arriver à la maison = Venir de + infinitivo, com d' antes de vogal.
+O: Posso deixar um recado para ela? = je peux laisser un message pour elle ? = Pouvoir + infinitivo.
+O: Ela acabou de sair do escritório. = elle vient de sortir du bureau = Sair de um lugar masculino: sortir du.
+C: il vient de sortir = O t de vient não soa.
+C: je te rappelle ce soir = Rappelle com dois p e dois l.
+I2: Thomas ouve os recados de voz do dia.
+D2: Annonce: Vous avez trois nouveaux messages. = Você tem três novas mensagens.
+D2: Emma: Salut Thomas ! Je viens d'acheter les billets pour samedi. Rappelle-moi ! = Oi, Thomas! Acabei de comprar os ingressos para sábado. Me ligue!
+D2: Docteur: Bonjour, ici le docteur Blanc. Votre rendez-vous est à dix heures, pas à onze heures. = Bom dia, aqui é o doutor Blanc. Sua consulta é às dez, não às onze.
+D2: Sophie: Thomas, c'est maman. Ton téléphone est toujours occupé ! = Thomas, é a mamãe. Seu telefone está sempre ocupado!
+D2: Sophie: Je viens de faire un gâteau. Passe à la maison avant sept heures. = Acabei de fazer um bolo. Passe aqui em casa antes das sete.
+D2: Annonce: Vous n'avez plus de nouveaux messages. = Você não tem mais mensagens novas.
+Q2: O que Emma acabou de fazer? = Comprar os ingressos / Vender os ingressos / Chegar do cinema / Marcar uma consulta = Je viens d'acheter les billets.
+Q2: A que horas é a consulta? = Às 10h / Às 11h / Às 7h / Às 12h = À dix heures, pas à onze heures.
+Q2: O que a mãe de Thomas quer? = Que ele passe na casa dela / Que ele compre um bolo / Que ele ligue para o médico / Que ele chegue depois das sete = Passe à la maison avant sept heures.
+P: Deixe um recado de voz para um amigo: diga quem é, o que acabou de acontecer e peça que ligue de volta. = Salut Paul, c'est Léo. Je viens d'arriver à la gare et je n'ai plus de batterie. Rappelle-moi sur ce numéro, s'il te plaît. = Disse quem é:c'est|\bici\b|je m'appelle|je suis ; Contou o que acabou de acontecer:(viens|vient|venons|viennent) d ; Pediu para ligar:rappel|appelle = C'est… Je viens de… Rappelle-moi…
+P: Você atende o telefone, mas a pessoa procurada não está. Explique e ofereça anotar um recado. = Bonjour ! Je suis désolé, elle vient de sortir. Vous voulez laisser un message ? = Explicou a ausência:vient de|n'est pas|en reunion|occupee? ; Ofereceu o recado:message|\bmot\b|rappeler = Je suis désolé, elle vient de… Vous voulez… ?
+L: Je voudrais parler à Nadia, s'il vous plaît. = Eu queria falar com a Nadia, por favor.
+L: Elle vient de sortir. Vous voulez laisser un message ? = Ela acabou de sair. Quer deixar um recado?
+L: Je suis occupé, je te rappelle tout de suite. = Estou ocupado, já te ligo de volta.

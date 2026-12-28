@@ -1,7 +1,7 @@
 /* Só cuida desta pasta. Nunca guarda respostas do banco nem do login. */
-const V='3.0.1',CASCA='ademain-casca-'+V,MIDIA='ademain-midia-1';
+const V='4.0.0',CASCA='ademain-casca-'+V,MIDIA='ademain-midia-1';
 const ARQ=['./','index.html','estilo.css','config.js','motor.js','dados.js','sessao.js','telas.js','curso.json','verbos.json','cenas.json','manifest.json','icone-180.png','icone-192.png','lib/supabase.js','lib/icones.css','lib/icones.woff2',
- ...['p1-bonjour','a1-02','p1-epeler','p1-repeter','p1-missao','p2-nombres','p2-jours','a1-04','piloto','p2-horario','a1-03','a1-05'].map(a=>`aulas/${a}.json`)];
+ ...['A1','A2','B1','B2','C1'].map(n=>`pacotes/${n}.json`)];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CASCA).then(c=>c.addAll(ARQ.map(u=>new Request(u,{cache:'reload'}))))));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.startsWith('ademain-casca-')&&k!==CASCA).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('message',e=>{if(e.data==='atualizar')self.skipWaiting();});

@@ -1,0 +1,395 @@
+# B2, bloco 5: ciência e saúde
+
+@B2-5-1|Vulgariser|Explicar ciência com imagens: comme si, définir, reformuler|explicar um fenômeno complexo a um leigo sem deformá-lo
+I: Dans une émission de radio, une journaliste enrhumée par le pollen interroge un médecin spécialiste des allergies.
+D: Journaliste: Docteur, j'ai le nez qui coule depuis le mois de mars. Expliquez-moi l'allergie comme si j'avais dix ans. = Doutor, estou com o nariz escorrendo desde março. Me explique a alergia como se eu tivesse dez anos.
+D: Docteur: Volontiers. Imaginez un gardien d'immeuble un peu trop zélé. Un livreur de fleurs se présente, parfaitement inoffensif, et le gardien réagit comme si c'était un cambrioleur. = Com prazer. Imagine um porteiro de prédio um pouco zeloso demais. Chega um entregador de flores, totalmente inofensivo, e o porteiro reage como se fosse um ladrão.
+D: Journaliste: Le livreur, c'est le pollen ? = O entregador é o pólen?
+D: Docteur: Voilà. Et le gardien, c'est votre système immunitaire, autrement dit l'ensemble des défenses du corps. Il déclenche l'alarme et appelle du renfort : votre nez coule, vos yeux piquent. = Isso mesmo. E o porteiro é o seu sistema imunológico, ou seja, o conjunto das defesas do corpo. Ele dispara o alarme e chama reforço: seu nariz escorre, seus olhos ardem.
+D: Journaliste: Mais pourquoi moi, et pas mon frère ? = Mas por que eu, e não o meu irmão?
+D: Docteur: On ne le sait qu'en partie. L'hérédité compte, l'environnement aussi. Dès qu'on vulgarise, on est tenté d'effacer les zones d'ombre. Moi, je préfère les montrer. = Só sabemos em parte. A hereditariedade conta, o ambiente também. Quando fazemos divulgação, ficamos tentados a apagar os pontos obscuros. Eu prefiro mostrá-los.
+D: Journaliste: Et les médicaments, dans votre histoire ? = E os remédios, na sua história?
+D: Docteur: Les antihistaminiques baissent le son de l'alarme. Le gardien continue de s'agiter, mais vous ne l'entendez presque plus. = Os anti-histamínicos abaixam o volume do alarme. O porteiro continua agitado, mas você quase não o ouve mais.
+D: Journaliste: Et la désensibilisation ? = E a dessensibilização?
+D: Docteur: Là, on lui présente le livreur régulièrement, à doses contrôlées, jusqu'à ce qu'il cesse de s'affoler. Cela prend en général plusieurs années. = Aí o entregador é apresentado a ele com regularidade, em doses controladas, até que ele pare de se desesperar. Isso leva, em geral, vários anos.
+D: Journaliste: Votre image doit bien avoir ses limites. = Sua imagem deve ter seus limites.
+D: Docteur: Bien sûr ! Un de mes patients voulait affaiblir ses défenses, comme s'il suffisait de renvoyer le gardien. Une bonne image éclaire une idée, elle ne la remplace pas. = Claro! Um paciente meu queria enfraquecer as próprias defesas, como se bastasse demitir o porteiro. Uma boa imagem esclarece uma ideia, mas não a substitui.
+Q: Dans l'image du médecin, quelle est l'erreur du gardien ? = Il prend un visiteur sans danger pour une menace / Il laisse entrer n'importe qui / Il s'endort pendant son service / Il oublie d'appeler du renfort = Le livreur est inoffensif, mais il réagit comme si c'était un cambrioleur.
+Q: Que font les antihistaminiques, d'après lui ? = Ils atténuent les symptômes sans corriger la cause / Ils éliminent le pollen / Ils apprennent au corps à tolérer le pollen / Ils affaiblissent toutes les défenses = Ils baissent le son de l'alarme, mais le gardien continue de s'agiter.
+Q: Quelle attitude défend-il face à l'incertitude ? = Dire clairement ce qu'on ignore / Éviter les sujets mal connus / Simplifier pour rassurer / Renvoyer les gens vers des spécialistes = On est tenté d'effacer les zones d'ombre. Moi, je préfère les montrer.
+Q: Pourquoi parle-t-il de l'un de ses patients ? = Pour montrer qu'on peut prendre une image trop au sérieux / Pour vanter un nouveau traitement / Pour prouver que l'allergie se transmet / Pour critiquer la désensibilisation = Le patient voulait affaiblir ses défenses, comme s'il suffisait de renvoyer le gardien.
+G: Comme si : comparer avec une situation irréelle
+T: Après comme si, on emploie l'imparfait quand les deux faits se passent en même temps : il me parle comme si j'avais dix ans. On emploie le plus-que-parfait quand le fait imaginé est antérieur : elle est pâle comme si elle avait vu un fantôme.
+T: Jamais de subjonctif ici, même si le portugais dit como se fosse. Le français dit comme si c'était, exactement comme dans une phrase avec si.
+T: Pour bien vulgariser, on combine trois gestes : nommer (cela s'appelle…), définir (c'est-à-dire, autrement dit), comparer (c'est un peu comme si…). Puis on signale la limite de l'image.
+R: Comme si|en même temps:il réagit comme si c'était grave|avant:elle me regarde comme si j'avais menti|avec un infinitif:il tend la main comme pour l'arrêter
+R: Les outils du vulgarisateur|définir:il s'agit d'une réaction de défense|reformuler:autrement dit, le corps se trompe|comparer:c'est un peu comme si on criait au feu pour une bougie|donner un exemple:prenons le cas du pollen|poser une limite:l'image s'arrête là
+N: Vulgariser n'a rien de vulgaire : le mot vient du latin et signifie mettre à la portée de tous. Attention au sens brésilien : vulgarizar um termo peut vouloir dire le banaliser, alors que la vulgarisation scientifique est une activité estimée.
+V: vulgariser = divulgar em linguagem acessível = = Elle vulgarise la chimie dans des vidéos. = La personne s'appelle un vulgarisateur, une vulgarisatrice.
+V: zélé = zeloso demais = = Un employé trop zélé a tout vérifié trois fois. = Souvent ironique. Le nom est le zèle.
+V: inoffensif = inofensivo = = Cette araignée est inoffensive. = Au féminin : inoffensive.
+V: autrement dit = em outras palavras = = Il a refusé, autrement dit tout est à refaire. = Reformule et parfois résume.
+V: déclencher = disparar, desencadear = = Le bruit a déclenché une panique. = Se dit d'une alarme, d'une crise ou d'un rire.
+V: du renfort = reforço, ajuda extra = = On a appelé du renfort pour le week-end. = Au singulier avec du, ou au pluriel : des renforts.
+V: être tenté de = ficar tentado a = = Je suis tenté de tout recommencer. = Tenter de, sans être, signifie essayer de.
+V: une zone d'ombre = um ponto obscuro = = Il reste une zone d'ombre dans son récit. = Ce que l'on n'a pas encore éclairci.
+V: s'affoler = entrar em pânico = = Ne t'affole pas, on a le temps. = De fou. L'adjectif est affolant.
+V: éclairer = iluminar, esclarecer = = Votre exemple m'a éclairé. = Pour une lampe ou pour une idée.
+V: à la portée de = ao alcance de = = Un livre à la portée de tous. = On dit aussi hors de portée des enfants.
+V: un raccourci = uma simplificação, um atalho = = Dire cela, c'est prendre un raccourci. = Au sens propre, un chemin plus court.
+M: Il dépense comme s'il ___ riche. = était / soit / serait / est = Comme si, puis l'imparfait. Ni subjonctif ni conditionnel.
+M: Elle a l'air épuisée, comme si elle ___ toute la nuit. = avait couru / court / aurait couru / ait couru = Le fait imaginé est antérieur : plus-que-parfait.
+M: Le cœur est une pompe, ___ un organe qui fait circuler le sang. = c'est-à-dire / en revanche / d'ailleurs / pourtant = On explique le mot précédent.
+M: Cette plante est ___ : les enfants peuvent la toucher. = inoffensive / offensive / inoffensif / zélée = Plante est féminin : inoffensive.
+M: La fumée a ___ l'alarme en pleine nuit. = déclenché / débranché / décroché / débarqué = Déclencher, c'est faire démarrer un mécanisme.
+X: Il m'a regardé comme si j'[étais] un fantôme. = être = Comme si + imparfait.
+X: Tu parles comme si tu [avais] toujours raison. = avoir = Comme si + imparfait.
+X: Le sol est trempé, comme s'il avait [plu] à l'intérieur. = pleuvoir = Plus-que-parfait : avait plu.
+X: Le virus mute, autrement [dit] il change. = un mot = Autrement dit introduit une reformulation.
+X: Ce site met la physique à la [portée] de tous. = un mot = À la portée de : accessible à.
+O: Ele fala como se soubesse tudo. = il parle comme s'il savait tout = Savait, à l'imparfait, là où le portugais met soubesse.
+O: Seu exemplo esclareceu a questão. = votre exemple a éclairé la question = Éclairer se construit sans préposition.
+O: Não entre em pânico, é inofensivo. = ne t'affole pas c'est inoffensif = À l'impératif négatif, le pronom précède le verbe.
+C: comme s'il suffisait de fermer la porte = Si devient s' devant il. Suffisait a deux f.
+C: on est tenté d'effacer les zones d'ombre = Tenté se termine par un accent aigu : participe passé.
+I2: LER Thomas, étudiant, a écrit un article pour le journal de la fac. Claire, rédactrice en chef, lui répond.
+D2: Claire: Bonjour Thomas, j'ai lu ton article sur la mémoire avec plaisir. Le sujet est bien choisi et ton introduction donne envie de continuer. = Oi, Thomas, li seu artigo sobre a memória com prazer. O tema foi bem escolhido, e a introdução dá vontade de continuar.
+D2: Claire: Le deuxième paragraphe m'a perdue. En six lignes, tu emploies neuf termes techniques, comme si tes lecteurs avaient tous suivi ton cours. = No segundo parágrafo eu me perdi. Em seis linhas você usa nove termos técnicos, como se todos os seus leitores tivessem feito a mesma disciplina.
+D2: Claire: À l'inverse, comparer le cerveau à un disque dur me gêne. Un disque dur ne modifie pas un fichier chaque fois qu'on l'ouvre. Nos souvenirs, eux, se transforment quand on les raconte. = Por outro lado, comparar o cérebro com um disco rígido me incomoda. Um disco rígido não modifica um arquivo toda vez que o abrimos. Já as nossas lembranças se transformam quando as contamos.
+D2: Claire: Garde l'image si tu y tiens, mais dis où elle s'arrête. Ce sera même le passage le plus intéressant. = Mantenha a imagem, se faz questão, mas diga onde ela para de funcionar. Vai ser até a parte mais interessante.
+D2: Claire: Enfin, ton titre promet « le secret d'une mémoire parfaite », et l'article explique que ce secret n'existe pas. Il va falloir choisir. = Por fim, seu título promete "o segredo de uma memória perfeita", e o artigo explica que esse segredo não existe. Vai ser preciso escolher.
+D2: Claire: Peux-tu m'envoyer une nouvelle version pour jeudi ? Vise mille mots, pas un de plus. = Você consegue me mandar uma nova versão até quinta? Tente chegar a mil palavras, nem uma a mais.
+Q2: Que reproche Claire à l'image du disque dur ? = Elle laisse croire que les souvenirs restent intacts / Elle est trop technique / Elle a déjà été utilisée / Elle ne plaira pas aux étudiants = Un disque dur ne modifie pas ses fichiers, alors que nos souvenirs se transforment.
+Q2: Quel est le défaut du titre ? = Il contredit le contenu / Il est trop long / Il emploie un mot savant / Il ne parle pas de mémoire = Il promet un secret dont l'article dit qu'il n'existe pas.
+P: Expliquez en six phrases, à une personne qui n'a pas étudié la médecine, un phénomène que vous connaissez (la fièvre, la digestion, le sommeil…). Définissez-le, proposez une image avec comme si, puis dites où l'image s'arrête. = La fièvre est une hausse de la température du corps, c'est-à-dire une réaction de défense. Ce n'est donc pas une maladie, mais un signe. C'est un peu comme si le corps montait le chauffage pour gêner un invité indésirable. Beaucoup de microbes se multiplient moins bien quand il fait trop chaud. L'image a pourtant ses limites : une maison ne souffre pas de la chaleur, un corps, si. C'est pourquoi une forte fièvre doit être surveillée. = Définir:c'est-a-dire|autrement dit|il s'agit|c'est (un|une|le|la)|est (un|une|le|la)|s'appelle|on appelle ; Employer comme si:comme s(i|'il) ; Poser la limite:limite|s'arrete|cependant|pourtant|mais|en realite|n'est pas exact = La fièvre est…, c'est-à-dire… C'est un peu comme si… L'image a ses limites :…
+P: Un ami vous dit : « Mon médecin m'a parlé d'inflammation, je n'ai rien compris. » Répondez-lui en trois phrases, simplement et sans l'inquiéter. = Ne t'affole pas, l'inflammation est une réaction normale du corps. Quand tu te cognes le genou, il devient rouge, chaud et il gonfle : autrement dit, ton corps envoie du renfort pour réparer. Si ça dure ou si ça empire, retourne voir ton médecin. = Rassurer:ne t'affole|ne t'inquiete|pas grave|normal|rassur|pas de panique ; Expliquer par un exemple:quand|comme|par exemple|imagine|autrement dit|c'est-a-dire ; Conseiller:medecin|retourne|demande|consulte|si ca|surveille = Ne t'affole pas… Autrement dit… Si ça dure…
+L: Expliquez-moi ça comme si j'avais dix ans. = Me explique isso como se eu tivesse dez anos.
+L: Une bonne image éclaire une idée, elle ne la remplace pas. = Uma boa imagem esclarece uma ideia, mas não a substitui.
+L: Autrement dit, le corps se trompe d'ennemi. = Em outras palavras, o corpo se engana de inimigo.
+
+@B2-5-2|Des causes multiples|Causa e consequência: faute de, si bien que, d'où, sous prétexte que|reconstituir uma cadeia de causas sem apontar um culpado único|ler
+I: Le lycée des Tilleuls est fictif. Un journal résume le rapport d'enquête publié après une intoxication alimentaire.
+D: Article: Mardi dernier, trente-sept élèves du lycée des Tilleuls sont tombés malades quelques heures après un pique-nique. Tous vont bien aujourd'hui. Reste à comprendre comment une simple salade de riz a pu semer une telle pagaille. = Na terça passada, trinta e sete alunos do colégio des Tilleuls passaram mal algumas horas depois de um piquenique. Hoje todos estão bem. Falta entender como uma simples salada de arroz pôde causar tamanha confusão.
+D: Article: Le rapport écarte l'idée d'un coupable unique. Il décrit plutôt un enchaînement de négligences dont aucune, à elle seule, n'aurait suffi. = O relatório descarta a ideia de um culpado único. Descreve antes uma sequência de descuidos, nenhum dos quais teria bastado sozinho.
+D: Article: Le riz avait été cuit la veille. Faute de place dans la chambre froide, on l'a laissé toute la nuit sur un plan de travail. Or certaines bactéries se multiplient très vite à température ambiante. = O arroz tinha sido cozido na véspera. Por falta de espaço na câmara fria, ele passou a noite toda numa bancada. Acontece que certas bactérias se multiplicam muito rápido em temperatura ambiente.
+D: Article: Le thermomètre de la cuisine aurait dû donner l'alerte, mais il était en panne depuis trois semaines. Personne ne l'avait signalé, sous prétexte qu'un nouveau devait bientôt arriver. = O termômetro da cozinha deveria ter dado o alerta, mas estava quebrado havia três semanas. Ninguém tinha avisado, com a desculpa de que um novo chegaria em breve.
+D: Article: Le jour même, le car est parti avec deux heures de retard, si bien que les glacières sont restées en plein soleil. Une surveillante a goûté le riz et lui a trouvé un goût normal, ce qui a rassuré tout le monde. = No próprio dia, o ônibus saiu com duas horas de atraso, de modo que as caixas térmicas ficaram em pleno sol. Uma monitora provou o arroz e achou o gosto normal, o que tranquilizou todo mundo.
+D: Article: À force de n'avoir jamais eu d'incident, l'équipe ne vérifiait plus grand-chose. D'où cette phrase du rapport : l'habitude endort la vigilance. = De tanto nunca ter tido incidentes, a equipe já não verificava quase nada. Daí esta frase do relatório: o hábito adormece a vigilância.
+D: Article: Le cuisinier, un temps mis en cause, ne sera pas sanctionné. Le lycée installera une seconde chambre froide, et toute panne devra être signalée le jour même. = O cozinheiro, apontado por um tempo como responsável, não será punido. O colégio instalará uma segunda câmara fria, e qualquer defeito deverá ser comunicado no mesmo dia.
+D: Article: Quant aux élèves, ils ont tiré leurs propres leçons : pour la prochaine sortie, beaucoup ont promis d'apporter un sandwich. = Quanto aos alunos, eles tiraram suas próprias lições: para o próximo passeio, muitos prometeram levar um sanduíche.
+Q: Pourquoi le riz est-il resté hors de la chambre froide ? = Il n'y avait plus de place / La chambre froide était en panne / Le cuisinier l'a oublié / Il devait partir le soir même = Faute de place dans la chambre froide.
+Q: Que laisse entendre « sous prétexte qu'un nouveau devait bientôt arriver » ? = L'excuse n'était pas valable / Le nouveau thermomètre est arrivé à temps / La panne était inévitable / Le cuisinier avait prévenu la direction = Sous prétexte que introduit une justification que l'auteur juge insuffisante.
+Q: Pourquoi personne ne s'est-il méfié le jour du pique-nique ? = Le riz avait un goût normal / Le thermomètre indiquait une bonne température / Le car était à l'heure / Le riz venait d'être cuit = Une surveillante lui a trouvé un goût normal, ce qui a rassuré tout le monde.
+Q: Quelle est l'idée principale du rapport ? = Plusieurs petites fautes se sont additionnées / Une seule personne a tout provoqué / L'accident était imprévisible / Les élèves ont mal conservé leur repas = Un enchaînement de négligences dont aucune, à elle seule, n'aurait suffi.
+G: Dire la cause sans simplifier
+T: Faute de signale un manque qui provoque un problème : faute de temps, faute d'avoir vérifié. On met un nom sans article, ou un infinitif.
+T: Sous prétexte que rapporte une raison à laquelle on ne croit pas. Comparez : il est parti parce qu'il était malade, il est parti sous prétexte qu'il était malade. Dans la seconde phrase, je doute.
+T: Côté conséquence, si bien que raconte un résultat réel et prend l'indicatif. D'où, très concis, est suivi d'un nom : d'où ce retard, d'où leur colère. En portugais, on dirait daí.
+T: Pour ne pas accuser trop vite, préférez des verbes prudents : contribuer à, favoriser, jouer un rôle dans. Causer et provoquer affirment un lien direct.
+R: Cause|un manque:faute de preuves, l'affaire est close|une excuse douteuse:il s'absente sous prétexte qu'il pleut|une répétition:à force d'attendre, il s'est endormi|une cause partielle:la chaleur y a contribué
+R: Conséquence|résultat raconté:il a plu, si bien que le match a été annulé|résultat nommé:le pont est fermé, d'où ces bouchons|résultat logique:il a menti, par conséquent je me méfie
+N: Si bien que et bien que se ressemblent, mais tout les oppose. Si bien que exprime une conséquence et prend l'indicatif. Bien que exprime une concession et prend le subjonctif.
+V: faute de = por falta de = = Faute de budget, le projet s'arrête. = Rien à voir ici avec une faute d'orthographe.
+V: si bien que = de modo que = = Il a crié, si bien que tout le monde s'est retourné. = Toujours après la proposition principale.
+V: d'où = daí = = Elle a grandi au Chili, d'où son accent. = Dans ce sens, suivi d'un nom, sans verbe.
+V: sous prétexte que = com a desculpa de que = = Il a refusé sous prétexte qu'il était tard. = Avec un infinitif : sous prétexte de se reposer.
+V: une panne = um defeito, uma pane = = L'ascenseur est en panne. = Se dit d'une machine. Tomber en panne : cesser de fonctionner.
+V: un enchaînement = um encadeamento = = Un enchaînement de hasards les a réunis. = De chaîne. Le verbe est enchaîner.
+V: une négligence = um descuido = = Cette négligence nous a coûté cher. = Plus grave qu'une étourderie.
+V: signaler = comunicar, avisar = = Signalez tout objet abandonné. = On signale quelque chose à quelqu'un.
+V: mettre en cause = apontar como responsável = = Le rapport met en cause le fabricant. = Mettre en doute porte sur une idée, mettre en cause vise surtout un responsable.
+V: semer la pagaille = causar confusão = = La neige a semé la pagaille sur les routes. = Pagaille est familier. Semer, c'est d'abord planter des graines.
+V: favoriser = favorecer, contribuir para = = Le stress favorise l'insomnie. = Utile en science : on n'affirme pas une cause unique.
+V: tirer les leçons de = tirar as lições de = = Il faut tirer les leçons de cet échec. = Aussi au singulier : tirer une leçon.
+M: ___ temps, nous n'avons pas visité le musée. = Faute de / Grâce au / Faute du / À force de = Le manque de temps nous en a empêchés. Pas d'article après faute de.
+M: Il a plu pendant trois jours, ___ le terrain est inondé. = si bien que / bien que / sous prétexte que / faute que = Une conséquence réelle : si bien que + indicatif.
+M: Il n'est pas venu, ___ qu'il avait mal au ventre. Une heure après, je l'ai vu au café. = sous prétexte / à tel point / si bien / afin = La seconde phrase montre que l'excuse était fausse.
+M: Le musée a perdu la moitié de ses visiteurs, ___ la baisse du budget. = d'où / si bien que / parce que / donc que = D'où est suivi d'un nom, sans verbe.
+M: Une seule étude ne suffit pas : disons que le bruit ___ ces troubles du sommeil. = contribue à / contribue pour / contribue / contribue de = Contribuer à quelque chose.
+X: Faute [de] preuves, il a été libéré. = une préposition = Faute de + nom sans article.
+X: Elle a vécu dix ans à Rome, d'[où] son amour des pâtes. = un mot = D'où + nom. L'accent distingue où de ou.
+X: Il est sorti sous [prétexte] d'acheter du pain. = un mot = Sous prétexte de + infinitif.
+X: À [force] de répéter, elle a fini par retenir le texte. = un mot = À force de : par la répétition.
+X: La route était coupée, si bien que nous [avons] dormi sur place. = avoir, au présent, comme auxiliaire = Si bien que prend l'indicatif.
+O: Ela cresceu na Itália, daí o sotaque. = elle a grandi en Italie d'où son accent = D'où + nom, et l'accent prend un possessif.
+O: Vários fatores contribuíram para esse acidente. = plusieurs facteurs ont contribué à cet accident = Contribuer à, là où le portugais dit para.
+O: Ninguém comunicou o defeito do elevador. = personne n'a signalé la panne de l'ascenseur = Personne, sujet, est suivi de ne, sans pas.
+C: l'habitude endort la vigilance = Endort, du verbe endormir : le t final est muet.
+C: faute de place, on l'a laissé dehors = On l'a s'entend comme on la.
+I2: Hugo a mal à la tête depuis des semaines. Il en parle à son amie Nadia, qui est pharmacienne.
+D2: Hugo: Encore une boîte, s'il te plaît. J'ai dû en prendre tous les jours, ce mois-ci. = Mais uma caixa, por favor. Acho que tomei todos os dias neste mês.
+D2: Nadia: Tous les jours ? Tu sais qu'à force d'en prendre, on peut justement entretenir le mal de tête ? = Todos os dias? Você sabe que, de tanto tomar, a pessoa pode justamente alimentar a dor de cabeça?
+D2: Hugo: Tu plaisantes. Moi, j'accusais mon nouvel écran. = Você está brincando. Eu estava culpando a minha tela nova.
+D2: Nadia: Il joue peut-être un rôle, mais il n'est sans doute pas seul. Tu dors bien ? Tu manges à midi ? = Ela talvez tenha um papel, mas provavelmente não é a única causa. Você dorme bem? Almoça?
+D2: Hugo: Je saute souvent le déjeuner, sous prétexte que j'ai trop de travail. Du coup, je bois du café jusqu'au soir. = Pulo muito o almoço, com a desculpa de que tenho trabalho demais. Aí fico tomando café até de noite.
+D2: Nadia: D'où tes mauvaises nuits, probablement. Je ne te vends rien aujourd'hui. Note tes crises, tes repas et tes cachets, et prends rendez-vous chez ton médecin. = Daí as suas noites ruins, provavelmente. Não vou te vender nada hoje. Anote suas crises, suas refeições e seus comprimidos, e marque uma consulta com o seu médico.
+Q2: Quel risque Nadia signale-t-elle ? = Le médicament pris trop souvent peut nourrir le problème / Le nouvel écran peut abîmer les yeux / Le café annule l'effet du médicament / Sauter un repas fait grossir = À force d'en prendre, on peut entretenir le mal de tête.
+Q2: Que décide-t-elle finalement ? = De ne pas lui donner de boîte / De lui proposer un autre médicament / De lui en donner une plus petite / D'appeler elle-même le médecin = Je ne te vends rien aujourd'hui.
+P: Racontez en sept phrases un problème qui a eu plusieurs causes (un retard, une panne, un examen raté). Utilisez au moins trois connecteurs de la leçon, puis tirez-en une leçon. = L'hiver dernier, j'ai manqué l'examen de physiologie. Faute de sommeil, je n'ai pas entendu mon réveil. J'ai voulu prendre le bus, mais il y avait une grève, si bien que j'ai dû marcher. Mon téléphone était déchargé, d'où l'impossibilité de prévenir le professeur. Aucune de ces causes n'aurait suffi à elle seule. Le plus gênant, c'est que je n'avais rien préparé la veille, sous prétexte que j'étais fatigué. J'en ai tiré une leçon simple : je règle désormais deux réveils. = Dire un manque ou une cause:faute de|sous pretexte|a force d|a cause d|parce qu|comme ; Dire une conséquence:si bien qu|d'ou|du coup|par consequent|donc|c'est pourquoi ; Montrer la complexité:aucun|plusieurs|a (elle|lui) seul|aussi|en plus|ensuite|enchainement ; Tirer une leçon:lecon|desormais|depuis|maintenant|appris|compris|la prochaine fois = Faute de… si bien que… d'où… J'en ai tiré une leçon :…
+P: Quelqu'un affirme : « Si les jeunes dorment mal, c'est uniquement à cause du téléphone. » Nuancez cette phrase en trois ou quatre phrases. = Le téléphone joue certainement un rôle, mais il n'explique pas tout. Le stress des examens et les horaires contribuent aussi au manque de sommeil. En outre, certains jeunes regardent leur écran justement parce qu'ils n'arrivent pas à dormir. Je parlerais donc de causes multiples. = Admettre une part de vérité:joue|role|vrai|certes|certainement|sans doute|en partie|peut ; Ajouter d'autres causes:aussi|contribu|favoris|egalement|en outre|autre ; Conclure prudemment:donc|multiple|plusieurs|pas (tout|la seule)|unique = Le téléphone joue un rôle, mais… contribuent aussi à…
+L: Faute de place, on l'a laissé toute la nuit dehors. = Por falta de espaço, ele passou a noite toda do lado de fora.
+L: Le car est parti en retard, si bien que nous avons tout manqué. = O ônibus saiu atrasado, de modo que perdemos tudo.
+L: Aucune de ces erreurs, à elle seule, n'aurait suffi. = Nenhum desses erros, sozinho, teria bastado.
+
+@B2-5-3|Le dilemme|Ética: quel que soit, quoi que, où que|pesar os argumentos de um dilema e defender uma decisão
+I: Nadia vient de recevoir les résultats d'un test génétique. Son médecin aborde avec elle une question délicate.
+D: Docteur: Vos résultats confirment ce que nous pensions : vous portez l'anomalie qui a causé le malaise de votre père. Bien suivie, cette maladie du cœur se soigne. Encore faut-il savoir qu'on l'a. = Seus resultados confirmam o que pensávamos: você tem a alteração que causou o mal-estar do seu pai. Com bom acompanhamento, essa doença do coração tem tratamento. Mas é preciso saber que se tem.
+D: Nadia: Vous pensez à mon frère, c'est ça ? On ne s'est pas parlé depuis huit ans. = O senhor está pensando no meu irmão, não é? Faz oito anos que a gente não se fala.
+D: Docteur: Il a une chance sur deux de la porter aussi. Quelles que soient vos relations, cette information pourrait lui sauver la vie. = Ele tem uma chance em duas de também ter a alteração. Seja qual for a relação de vocês, essa informação poderia salvar a vida dele.
+D: Nadia: Vous ne pourriez pas l'appeler, vous ? = O senhor não poderia ligar para ele?
+D: Docteur: Pas sans votre accord : je suis tenu au secret. Et même avec votre accord, le courrier d'un inconnu risque de finir à la poubelle. = Sem a sua autorização, não: tenho o dever de sigilo. E, mesmo com ela, a carta de um desconhecido corre o risco de acabar no lixo.
+D: Nadia: Quoi que je fasse, il croira que j'ai une idée derrière la tête. La dernière fois, on s'est déchirés pour la maison de ma grand-mère. = Faça eu o que fizer, ele vai achar que tenho segundas intenções. Da última vez, brigamos feio por causa da casa da minha avó.
+D: Docteur: C'est possible. Mais si vous vous taisez, et qu'il lui arrive quelque chose ? = É possível. Mas e se você se calar e acontecer alguma coisa com ele?
+D: Nadia: Et s'il préfère ne pas savoir ? Il a toujours fui les médecins. J'aurais l'impression de lui voler sa tranquillité. = E se ele preferir não saber? Ele sempre fugiu dos médicos. Eu teria a impressão de roubar a tranquilidade dele.
+D: Docteur: Voilà le vrai dilemme : son droit de savoir contre son droit d'ignorer. Rien ne vous oblige à tout lui révéler d'un bloc. = Esse é o verdadeiro dilema: o direito dele de saber contra o direito de ignorar. Nada obriga você a revelar tudo de uma só vez.
+D: Nadia: Je pourrais lui écrire qu'il existe une information importante pour sa santé, sans dire laquelle, et le laisser décider. = Eu poderia escrever que existe uma informação importante para a saúde dele, sem dizer qual, e deixar que ele decida.
+D: Docteur: C'est une piste sérieuse. Où qu'il habite, il trouvera un spécialiste pour le recevoir. = É um caminho sério. Onde quer que ele more, vai encontrar um especialista que o atenda.
+D: Nadia: En tout cas, je ne lui enverrai pas ça par texto. Huit ans de silence, ça mérite au moins un timbre. = De todo modo, não vou mandar isso por mensagem de celular. Oito anos de silêncio merecem pelo menos um selo.
+Q: Pourquoi le frère de Nadia est-il concerné ? = Il pourrait avoir la même anomalie / Il a déjà eu un malaise / Il est médecin / Il a demandé à faire le test = Il a une chance sur deux de la porter aussi.
+Q: Pourquoi le médecin n'appelle-t-il pas lui-même ? = Il doit garder le secret médical / Il n'a pas le numéro / Il trouve la situation sans gravité / Il s'est disputé avec le frère = Pas sans votre accord : je suis tenu au secret.
+Q: Que craint surtout Nadia ? = D'être mal comprise et de troubler son frère / De devoir vendre la maison / De se tromper dans les termes médicaux / De transmettre la maladie à son frère = Il croira que j'ai une idée derrière la tête. J'aurais l'impression de lui voler sa tranquillité.
+Q: Quelle solution envisage-t-elle ? = Laisser à son frère le choix d'en savoir plus / Tout lui expliquer au téléphone / Demander à leur père de lui parler / Attendre qu'il reprenne contact = Lui écrire qu'il existe une information importante, sans dire laquelle, et le laisser décider.
+G: Quel que soit, quoi que, où que : peu importe le cas
+T: Ces tournures disent qu'une condition ne change rien au résultat. Elles sont toujours suivies du subjonctif : quoi que tu dises, où que tu ailles, qui que ce soit.
+T: Quel que s'écrit en deux mots devant être, et quel s'accorde avec le sujet : quel que soit le prix, quelle que soit l'heure, quels que soient les risques, quelles que soient vos raisons.
+T: Ne confondez pas quoi que, en deux mots (peu importe la chose), et quoique, en un mot (bien que). Quoi que tu fasses, je te soutiens. Quoique tu sois fatigué, tu continues.
+T: En portugais, on dirait seja qual for, faça o que fizer. Le français n'a pas de futur du subjonctif : un seul subjonctif présent suffit.
+R: Peu importe…|le prix (masculin):quel que soit le prix|la décision (féminin):quelle que soit la décision|les risques:quels que soient les risques|la chose:quoi que tu fasses|le lieu:où que tu ailles|la personne:qui que ce soit
+N: Quoi qu'il en soit sert à revenir à l'essentiel après une digression. On l'écrit volontiers au début d'un dernier paragraphe : Quoi qu'il en soit, il faut décider.
+V: quoi qu'il en soit = seja como for = = Quoi qu'il en soit, merci d'être venu. = Quoi que en deux mots.
+V: peser le pour et le contre = pesar os prós e os contras = = J'ai longtemps pesé le pour et le contre. = Au singulier : le pour, le contre.
+V: être tenu au secret = ter o dever de sigilo = = Un avocat est tenu au secret. = Être tenu à quelque chose, être tenu de faire quelque chose.
+V: une idée derrière la tête = segundas intenções = = Toi, tu as une idée derrière la tête ! = Une intention cachée, pas forcément mauvaise.
+V: se déchirer = brigar feio = = Une famille qui se déchire pour un héritage. = Déchirer, au sens propre : du papier, un vêtement.
+V: se taire = calar-se = = Mieux vaut parfois se taire. = Présent : je me tais, nous nous taisons. Participe : tu.
+V: ménager quelqu'un = poupar alguém = = Dis-lui la vérité sans le ménager. = Traiter avec douceur. Aucun lien avec le ménage de la maison.
+V: être partagé = estar dividido = = Sur ce sujet, je suis partagé. = Hésiter entre deux avis.
+V: de son plein gré = por livre vontade = = Elle a témoigné de son plein gré. = Le contraire : contre son gré.
+V: mettre devant le fait accompli = colocar diante do fato consumado = = Il nous a mis devant le fait accompli. = Informer quand il est trop tard pour choisir.
+V: couper les ponts = cortar relações = = Il a coupé les ponts avec sa famille. = Cesser tout contact, parfois pour toujours.
+V: avoir la conscience tranquille = estar com a consciência tranquila = = J'ai tout dit, j'ai la conscience tranquille. = Tranquille : on prononce tran-kil, sans le son ill de famille.
+M: ___ soit votre décision, nous la respecterons. = Quelle que / Quelque / Quel que / Quoi que = Décision est féminin, et l'expression s'écrit en deux mots devant être.
+M: Quoi que tu ___, il trouvera à redire. = dises / dis / diras / dirais = Quoi que exige le subjonctif.
+M: Où qu'elle ___, elle garde son accent du Sud. = aille / va / ira / allait = Où que exige le subjonctif.
+M: Je suis ___ : ses deux arguments me semblent bons. = partagé / séparé / parti / départagé = Être partagé, c'est hésiter entre deux avis.
+M: ___ les risques, elle partira. = Quels que soient / Quel que soit / Quelques soient / Quelles que soient = Risques est masculin pluriel.
+X: Quoi qu'il en [soit], nous devons répondre avant lundi. = être = Formule figée au subjonctif.
+X: Quoi que je [fasse], il se fâche. = faire = Quoi que + subjonctif.
+X: On a sonné ? N'ouvre pas, qui que ce [soit]. = être = Qui que ce soit : peu importe la personne.
+X: Il a avoué de son plein [gré], sans qu'on l'y oblige. = un mot = De son plein gré : volontairement.
+X: Avant de choisir, pesons le pour et le [contre]. = un mot = Expression figée au singulier.
+O: Não vou contar nada a quem quer que seja. = je ne dirai rien à qui que ce soit = Qui que ce soit renforce la négation : à personne, absolument personne.
+O: Você deveria deixá-lo decidir. = tu devrais le laisser décider = Le pronom se place devant laisser.
+O: Ela cortou relações com o irmão. = elle a coupé les ponts avec son frère = Toujours au pluriel : les ponts.
+C: quelles que soient vos raisons, écrivez-lui = Quelles que en deux mots, au féminin pluriel comme raisons.
+C: quoi que tu décides, je me tairai = Quoi que en deux mots. Tairai : futur de taire.
+I2: LER Une semaine plus tard, Nadia poste cette lettre.
+D2: Nadia: Samir, tu seras surpris de reconnaître mon écriture. Rassure-toi, papa va bien, et cette lettre ne parle ni d'argent ni de la maison. = Samir, você vai se surpreender ao reconhecer minha letra. Fique tranquilo, o papai está bem, e esta carta não fala nem de dinheiro nem da casa.
+D2: Nadia: J'ai passé des examens au printemps. Ils m'ont appris quelque chose qui concerne ma santé, et qui pourrait concerner la tienne. = Fiz exames na primavera. Eles me revelaram uma coisa que diz respeito à minha saúde e que poderia dizer respeito à sua.
+D2: Nadia: Je ne t'en dis pas plus ici, et ce n'est pas pour t'inquiéter ni pour te forcer la main. Tu as le droit de vouloir savoir, et tu as le droit de ne pas le vouloir. = Não digo mais nada aqui, e não é para preocupar nem para forçar você. Você tem o direito de querer saber e tem o direito de não querer.
+D2: Nadia: Si tu veux des précisions, le numéro de mon médecin est au dos. Tu peux l'appeler sans passer par moi. = Se quiser mais detalhes, o número do meu médico está no verso. Você pode ligar para ele sem passar por mim.
+D2: Nadia: Quant au reste, je ne sais plus très bien qui avait raison, il y a huit ans. Quoi que tu décides, ma porte est ouverte, et le café est toujours aussi mauvais. = Quanto ao resto, já não sei muito bem quem tinha razão, há oito anos. Decida o que decidir, minha porta está aberta, e o café continua tão ruim quanto antes.
+Q2: Pourquoi Nadia donne-t-elle le numéro de son médecin ? = Pour que Samir puisse s'informer sans elle / Pour qu'il prenne rendez-vous pour leur père / Pour prouver qu'elle est malade / Pour éviter qu'il vienne chez elle = Tu peux l'appeler sans passer par moi.
+Q2: Quel ton adopte la fin de la lettre ? = Apaisé, avec une pointe d'humour / Froid et administratif / Accusateur / Désespéré = Ma porte est ouverte, et le café est toujours aussi mauvais.
+P: Un ami a triché à un concours et vous l'avoue. Une autre personne risque d'être accusée à sa place. Que faites-vous ? Répondez en sept phrases : posez le dilemme, pesez deux arguments, décidez. = Je suis partagé entre la loyauté envers mon ami et la justice envers un innocent. D'un côté, il m'a parlé en confiance, et le trahir me coûterait beaucoup. De l'autre, si je me tais, quelqu'un paiera pour lui. Quelle que soit notre amitié, je ne peux pas accepter cela. Je lui laisserais donc deux jours pour tout avouer de son plein gré. Passé ce délai, je parlerais moi-même. Je le préviendrais, car je ne veux pas le mettre devant le fait accompli. = Poser le dilemme:partage|dilemme|d'un cote|entre|hesit|difficile ; Peser les arguments:de l'autre|mais|cependant|en revanche|si je (me tais|parle|ne|dis) ; Décider:je (lui |le |la )?(laisserais|parlerais|dirais|demanderais|proposerais|refuserais|conseillerais|choisi|vais|ferais|garderais|decide|denoncerais)|j'irais|j'essaierais ; Employer quel que soit ou quoi que:que(l|ls|lle|lles) que soi|quoi qu|qui que|ou qu = Je suis partagé entre… Quelle que soit… Je lui laisserais…
+P: Écrivez un court message (quatre phrases) à un proche avec qui vous avez coupé les ponts et que vous aimeriez revoir. Rassurez, n'accusez pas, laissez-le libre. = Salut Paul, rassure-toi, tout le monde va bien. Je pense souvent à nos étés à la rivière et je regrette notre silence. Je ne cherche pas à savoir qui avait tort. Quoi que tu décides, ma porte reste ouverte. = Rassurer:rassure|va bien|vont bien|ne t'inquiete|rien de grave ; Exprimer un regret ou un souvenir:regrett|manqu|pense|souvenir|souviens|dommage ; Laisser libre:quoi que|libre|si tu (veux|preferes|en as)|quand tu|porte|decid = Rassure-toi… Je regrette… Quoi que tu décides…
+L: Quelles que soient vos raisons, écrivez-lui. = Sejam quais forem as suas razões, escreva para ele.
+L: Quoi que je fasse, il croira que j'ai une idée derrière la tête. = Faça eu o que fizer, ele vai achar que tenho segundas intenções.
+L: Rien ne vous oblige à tout révéler d'un bloc. = Nada obriga você a revelar tudo de uma vez.
+
+@B2-5-4|L'erreur et la preuve|O alcance da negação: tous ne sont pas, pas forcément, rien ne prouve que|distinguir erro, fraude e falta de prova
+I: Une chercheuse a retiré l'étude qui l'avait rendue célèbre. Une journaliste lui demande de s'expliquer.
+D: Journaliste: Claire Vannier, il y a un an, votre étude sur une tisane qui améliorait la mémoire faisait le tour des journaux. Hier, vous l'avez retirée vous-même. Pourquoi ? = Claire Vannier, há um ano, seu estudo sobre um chá que melhorava a memória corria os jornais. Ontem, a senhora mesma o retirou. Por quê?
+D: Claire: Parce que son résultat était faux. Il n'était pas truqué, il était faux. Un étudiant de mon équipe a voulu reproduire l'expérience et n'a retrouvé aucun effet. = Porque o resultado estava errado. Não era fraudado, estava errado. Um aluno da minha equipe quis reproduzir o experimento e não encontrou nenhum efeito.
+D: Journaliste: Que s'était-il passé ? = O que tinha acontecido?
+D: Claire: Les volontaires qui buvaient la tisane passaient le test le matin, les autres en fin d'après-midi. Nous pensions mesurer l'effet d'une plante, nous mesurions la fatigue. = Os voluntários que tomavam o chá faziam o teste de manhã, os outros no fim da tarde. Achávamos que estávamos medindo o efeito de uma planta, e estávamos medindo o cansaço.
+D: Journaliste: Et personne ne l'avait remarqué ? = E ninguém tinha percebido?
+D: Claire: Les horaires figuraient dans une annexe, et tout le monde ne lit pas les annexes. Moi la première, j'aurais dû faire le lien. = Os horários estavam num anexo, e nem todo mundo lê os anexos. Eu, antes de todos, devia ter ligado os pontos.
+D: Journaliste: Certains en concluent que la science n'est pas fiable. = Alguns concluem disso que a ciência não é confiável.
+D: Claire: C'est l'inverse qui m'inquiéterait : une discipline où personne ne se tromperait jamais. Une erreur publiée n'est pas forcément une fraude. L'important, c'est qu'on puisse la trouver et la corriger. = O contrário é que me preocuparia: uma área em que ninguém jamais errasse. Um erro publicado não é necessariamente uma fraude. O importante é que se possa encontrá-lo e corrigi-lo.
+D: Journaliste: Donc, cette tisane ne marche pas. = Então esse chá não funciona.
+D: Claire: Attention, je n'ai pas dit cela. Nous n'avons pas prouvé qu'elle marche. Ce n'est pas la même chose que de prouver qu'elle ne marche pas. = Cuidado, eu não disse isso. Nós não provamos que ele funciona. Não é a mesma coisa que provar que ele não funciona.
+D: Journaliste: Cette honnêteté vous a-t-elle coûté cher ? = Essa honestidade custou caro?
+D: Claire: Un financement, et quelques nuits blanches. Mais le nouvel article sort en mars, et c'est l'étudiant qui le signe en premier. = Um financiamento e algumas noites em claro. Mas o novo artigo sai em março, e quem assina em primeiro lugar é o aluno.
+Q: Quelle était la cause de l'erreur ? = Les deux groupes n'étaient pas testés à la même heure / Les volontaires étaient trop peu nombreux / La tisane avait été mal préparée / Un étudiant avait modifié les chiffres = Les uns passaient le test le matin, les autres en fin d'après-midi.
+Q: Que veut dire Claire par « tout le monde ne lit pas les annexes » ? = Certains les lisent, d'autres non / Personne ne les lit / Il est interdit de les lire / Tout le monde devrait les supprimer = La négation porte sur tout le monde : nem todo mundo lê.
+Q: Que sait-on de la tisane aujourd'hui ? = Son efficacité n'est pas établie / Son inefficacité est démontrée / Elle est dangereuse / Elle agit seulement le matin = Nous n'avons pas prouvé qu'elle marche. Ce n'est pas la même chose que de prouver l'inverse.
+Q: Comment a-t-elle traité l'étudiant ? = Elle a reconnu publiquement son mérite / Elle l'a écarté de l'équipe / Elle lui a reproché son retard / Elle lui a demandé de se taire = C'est l'étudiant qui signe le nouvel article en premier.
+G: Ce que la négation nie vraiment
+T: Tous les patients ne guérissent pas veut dire que certains guérissent et d'autres non : nem todos. Pour dire que cela n'arrive à aucun, on écrit Aucun patient ne guérit. L'ordre des mots français surprend, car le portugais place nem devant todos.
+T: La place de la négation change la preuve. Je n'ai pas prouvé qu'il ment : la question reste ouverte. J'ai prouvé qu'il ne ment pas : la question est réglée.
+T: Pas forcément, pas toujours, pas nécessairement réduisent une affirmation sans l'inverser. Ce sont les adverbes de la prudence scientifique : un échec n'est pas forcément une faute.
+T: Avec toujours, l'ordre compte beaucoup. Il n'est pas toujours là : parfois, il est absent. Il n'est toujours pas là : on l'attend encore.
+R: Qui, combien, à quel point ?|certains oui, d'autres non:tous les élèves ne sont pas venus|zéro:aucun élève n'est venu|une partie des gens:tout le monde n'est pas d'accord|peut-être que non:ce n'est pas forcément vrai|parfois non:il n'a pas toujours raison|encore attendu:il n'est toujours pas arrivé
+N: Retirer un article scientifique s'appelle une rétractation. Le mot peut faire penser à une punition, mais il s'agit aussi d'une manière honnête de prévenir les lecteurs qu'ils ne doivent plus s'appuyer sur ce travail.
+V: truquer = fraudar, adulterar = = Les photos avaient été truquées. = De truc, au sens d'astuce de magicien.
+V: un biais = um viés = = Cette question introduit un biais. = Le s final est muet, au singulier aussi.
+V: un échantillon = uma amostra = = L'échantillon était trop réduit. = Dans une parfumerie, c'est un petit flacon offert.
+V: faire le lien = ligar os pontos = = Je n'avais pas fait le lien entre ces deux faits. = On fait le lien entre deux choses ou avec une chose.
+V: fiable = confiável = = Cherche une source fiable. = Pour une personne, on dit plutôt digne de confiance.
+V: de bonne foi = de boa-fé = = Elle s'est trompée de bonne foi. = Foi s'écrit sans e. Le foie est un organe, une fois se compte.
+V: remettre en cause = questionar, pôr em xeque = = Ces données remettent en cause la théorie. = À distinguer de mettre en cause une personne.
+V: faire fausse route = seguir o caminho errado = = L'enquête a longtemps fait fausse route. = Surtout au sens figuré.
+V: une nuit blanche = uma noite em claro = = J'ai passé une nuit blanche à réviser. = Passer une nuit blanche, faire nuit blanche.
+V: s'appuyer sur = apoiar-se em = = Elle s'appuie sur des faits précis. = Au sens propre : s'appuyer sur un mur.
+V: la rigueur = o rigor = = Ce travail manque de rigueur. = À la rigueur, en revanche, signifie en dernier recours.
+V: jusqu'à preuve du contraire = até prova em contrário = = Jusqu'à preuve du contraire, il est innocent. = Avec du, et non en.
+M: Certains étudiants ont réussi, d'autres non. Autrement dit, ___ réussi. = tous n'ont pas / aucun n'a / tous ont / personne n'a = Tous ne… pas signifie nem todos.
+M: Il est arrivé hier, mais sa valise n'est ___ là. J'attends encore. = toujours pas / pas toujours / plus / jamais = Toujours pas : la situation attendue tarde.
+M: Une hausse n'est pas ___ une bonne nouvelle : tout dépend de ce qui monte. = forcément / aucunement / jamais / aucune = Pas forcément réduit l'affirmation sans la nier.
+M: Nous n'avons pas prouvé que ce produit est dangereux. Cela signifie que ___. = la question reste ouverte / le produit est sans danger / le produit est dangereux / le test est truqué = L'absence de preuve ne prouve pas l'inverse.
+M: ___ étude ne va dans ce sens : nous avons tout lu. = Aucune / Toute / Chaque / Certaine = Aucune + ne, au singulier.
+X: Tout le monde n'[est] pas d'accord : trois personnes ont voté contre. = être, au présent = Tout le monde prend un verbe au singulier.
+X: Je l'attends depuis midi, et il n'est [toujours] pas là. = un mot = Toujours pas : l'attente dure. Pas toujours signifierait parfois absent.
+X: Elle s'est trompée de bonne [foi], sans vouloir tromper personne. = un mot = De bonne foi, sans e.
+X: Rien [ne] prouve qu'il a menti. = un mot = Rien, sujet, est suivi de ne.
+X: Jusqu'à [preuve] du contraire, il est innocent. = un mot = Expression figée.
+O: Nem todo mundo lê os anexos. = tout le monde ne lit pas les annexes = La négation entoure le verbe, pas le sujet.
+O: Ele ainda não respondeu. = il n'a toujours pas répondu = Toujours pas exprime une attente qui dure.
+O: Nenhum aluno encontrou o erro. = aucun élève n'a trouvé l'erreur = Aucun… ne, sans pas.
+C: une erreur n'est pas forcément une fraude = Forcément se termine par ment. Le t est muet.
+C: rien ne prouve qu'elle s'est trompée = Trompée prend un e : c'est elle qui se trompe.
+I2: LER Une page qui vérifie les informations répond à une rumeur née après la rétractation.
+D2: Article: Depuis hier, un message circule : « Une chercheuse avoue que les plantes n'ont aucun effet sur le cerveau. » C'est faux, pour deux raisons. = Desde ontem circula uma mensagem: "Pesquisadora confessa que as plantas não têm nenhum efeito sobre o cérebro". É falso, por duas razões.
+D2: Article: Premièrement, l'étude portait sur une seule tisane, testée sur soixante volontaires pendant un mois. Elle ne dit rien des autres plantes. = Primeiro, o estudo tratava de um único chá, testado em sessenta voluntários durante um mês. Ele não diz nada sobre as outras plantas.
+D2: Article: Deuxièmement, la chercheuse n'a pas démontré une absence d'effet. Elle a montré que son expérience, mal organisée, ne permettait aucune conclusion. = Segundo, a pesquisadora não demonstrou uma ausência de efeito. Ela mostrou que seu experimento, mal organizado, não permitia nenhuma conclusão.
+D2: Article: Le mot « avoue » pose également problème. Il évoque une faute cachée, alors que l'équipe a publié elle-même la correction. = A palavra "confessa" também é problemática. Ela sugere uma falta escondida, quando a própria equipe publicou a correção.
+D2: Article: Notre conseil : quand un titre contient rien, aucun, tous ou jamais, cherchez la phrase exacte. La science parle rarement ainsi. = Nosso conselho: quando um título contém nada, nenhum, todos ou nunca, procure a frase exata. A ciência raramente fala assim.
+Q2: Quelle erreur commet le message qui circule ? = Il étend à toutes les plantes un cas particulier / Il donne un mauvais nombre de volontaires / Il défend la tisane / Il attribue l'étude à un étudiant = L'étude portait sur une seule tisane. Elle ne dit rien des autres plantes.
+Q2: Pourquoi le verbe avouer est-il mal choisi ? = Il laisse croire à une faute dissimulée / Il appartient au langage familier / Il s'emploie seulement devant un juge / Il signifie prouver = Il évoque une faute cachée, alors que l'équipe a publié elle-même la correction.
+P: Un titre annonce : « Tous les gauchers sont créatifs, une étude le prouve. » L'étude portait sur vingt étudiants en art. Rédigez une mise au point de six phrases, prudente et précise. = Ce titre va beaucoup trop loin. L'étude s'appuie sur un échantillon de vingt personnes, toutes étudiantes en art. Ces volontaires étaient donc sans doute déjà créatifs, ce qui constitue un biais. Tous les gauchers ne sont pas artistes, et beaucoup de droitiers le sont. L'étude n'est pas forcément inutile, mais elle ne prouve rien de général. Jusqu'à preuve du contraire, la question reste ouverte. = Critiquer l'échantillon:echantillon|vingt|20|petit|biais|seulement|etudiants ; Limiter la généralisation:tous.*ne|pas (forcement|toujours|necessairement)|tout le monde|general ; Dire l'état de la preuve:ne (prouve|permet|demontre|montre|suffi)|rien ne|n'est pas (prouve|demontre)|question reste|preuve = L'étude s'appuie sur… Tous les gauchers ne sont pas… Rien ne prouve que…
+P: Vous avez envoyé un document avec une erreur à toute votre équipe. Écrivez un message de quatre phrases pour la signaler et la corriger. = Bonjour à tous, le tableau envoyé ce matin contient une erreur. J'ai additionné deux fois le mois de mars, de sorte que le total est faux. Vous trouverez ci-joint la version corrigée. Merci de ne plus vous appuyer sur la première, et toutes mes excuses. = Reconnaître l'erreur:erreur|trompe|faux|fausse|inexact ; Corriger:corrig|ci-joint|nouvelle version|remplac|rectifi|bonne version|bon chiffre ; S'excuser:excus|desole|pardon|regrette = Le document envoyé… contient une erreur. Vous trouverez ci-joint…
+L: Tout le monde ne lit pas les annexes. = Nem todo mundo lê os anexos.
+L: Une erreur publiée n'est pas forcément une fraude. = Um erro publicado não é necessariamente uma fraude.
+L: Nous n'avons pas prouvé qu'elle marche. = Nós não provamos que ela funciona.
+
+@B2-5-5|Avant que ce soit trop tard|Tempo: avant que, jusqu'à ce que, en attendant que, tant que|contar uma tomada de consciência e aconselhar alguém que adia|ler
+I: Hugo, batteur, raconte dans un magazine comment il a appris à protéger ses oreilles.
+D: Hugo: J'ai joué quinze ans avant qu'un médecin me demande si je portais des protections. J'ai ri. Dans mon groupe, les bouchons d'oreille, c'était bon pour les touristes. = Toquei por quinze anos antes que um médico me perguntasse se eu usava proteção. Eu ri. No meu grupo, protetor de ouvido era coisa de turista.
+D: Hugo: Après chaque concert, un sifflement m'accompagnait jusqu'au lit. J'attendais qu'il s'en aille, et il s'en allait. Alors je recommençais. = Depois de cada show, um zumbido me acompanhava até a cama. Eu esperava que ele fosse embora, e ele ia. Então eu recomeçava.
+D: Hugo: Ma sœur, infirmière, tirait la sonnette d'alarme à chaque Noël. Je lui promettais de consulter dès que la tournée serait finie. Il y avait toujours une autre tournée. = Minha irmã, enfermeira, dava o alerta todo Natal. Eu prometia procurar um médico assim que a turnê acabasse. Sempre havia outra turnê.
+D: Hugo: Un matin de novembre, le sifflement n'est pas parti. J'ai patienté un jour, puis une semaine, jusqu'à ce que je n'arrive plus à dormir. = Numa manhã de novembro, o zumbido não foi embora. Esperei um dia, depois uma semana, até não conseguir mais dormir.
+D: Hugo: Le test a été sans appel : j'avais perdu une partie des sons aigus. « Ils ne reviendront pas, m'a dit le médecin, mais on peut protéger ce qui reste. » = O exame foi categórico: eu tinha perdido parte dos sons agudos. "Eles não vão voltar", me disse o médico, "mas dá para proteger o que resta."
+D: Hugo: Le plus étrange, c'est que je n'avais rien remarqué. Je croyais que les gens articulaient mal. Après que j'ai compris, j'ai rappelé trois amis avec qui je m'étais fâché pour des phrases mal entendues. = O mais estranho é que eu não tinha percebido nada. Achava que as pessoas articulavam mal. Depois que entendi, liguei para três amigos com quem tinha me desentendido por causa de frases mal ouvidas.
+D: Hugo: Je joue toujours, avec des protections faites sur mesure. Je donne aussi des cours à des adolescents, et personne ne touche une baguette avant d'avoir mis ses bouchons. = Continuo tocando, com protetores feitos sob medida. Também dou aulas para adolescentes, e ninguém encosta numa baqueta antes de colocar os seus protetores.
+D: Hugo: Ils soupirent, bien sûr. En attendant qu'ils me croient, je leur apprends deux choses : le rythme, et le silence qui va avec. = Eles suspiram, claro. Enquanto não acreditam em mim, ensino a eles duas coisas: o ritmo e o silêncio que vem junto.
+Q: Pourquoi Hugo n'a-t-il pas réagi tout de suite ? = Le sifflement finissait toujours par passer / Son médecin l'avait rassuré / Sa sœur minimisait le problème / Il manquait d'argent = J'attendais qu'il s'en aille, et il s'en allait.
+Q: Quelle excuse donnait-il à sa sœur ? = Il consulterait après la tournée / Il portait déjà des protections / Il avait pris rendez-vous / Il allait changer de métier = Je lui promettais de consulter dès que la tournée serait finie.
+Q: Quelle conséquence inattendue sa perte d'audition a-t-elle eue ? = Des disputes nées de malentendus / Le départ de deux musiciens / L'arrêt de sa carrière / La fin de ses cours = Trois amis avec qui il s'était fâché pour des phrases mal entendues.
+Q: Que peut faire le médecin ? = Préserver l'audition restante / Rétablir les sons aigus / Supprimer définitivement le sifflement / Lui interdire de jouer = Les sons ne reviendront pas, mais on peut protéger ce qui reste.
+G: Avant que, jusqu'à ce que, en attendant que, après que
+T: Avant que, jusqu'à ce que et en attendant que prennent le subjonctif : le second fait n'est pas encore réalisé au moment dont on parle. Pars avant qu'il pleuve. Reste ici jusqu'à ce que je revienne.
+T: Après que prend l'indicatif, car le fait est accompli : après qu'il est parti. Beaucoup de francophones mettent le subjonctif à l'oral, mais l'indicatif est la forme recommandée à l'examen.
+T: Même sujet dans les deux parties ? Utilisez l'infinitif : je mange avant de partir, repose-toi en attendant de repartir. Avec avant que, il faut deux sujets différents.
+T: Tant que signifie pendant tout le temps que, et prend l'indicatif : tant que tu es là, je suis tranquille. En portugais, le mot enquanto couvre les deux idées, d'où l'hésitation avec en attendant que.
+R: Quel mode ?|antériorité:rentrons avant qu'il fasse nuit|limite:insiste jusqu'à ce qu'elle réponde|attente active:lis un peu en attendant qu'il arrive|durée:tant qu'il pleut, on reste|fait accompli:après qu'elle a signé, tout a changé|même sujet:réfléchis avant de répondre
+N: On rencontre souvent avant que ce ne soit trop tard. Ce ne n'a pas de valeur négative et on peut l'omettre sans faute. À votre niveau, il suffit de le reconnaître.
+V: un bouchon d'oreille = um protetor auricular = = Mets tes bouchons d'oreille avant le concert. = Un bouchon ferme aussi une bouteille ou bloque une route.
+V: un sifflement = um zumbido, um assobio = = J'entends un sifflement dans l'oreille gauche. = Le terme médical est acouphène.
+V: tirer la sonnette d'alarme = dar o alerta = = Les médecins tirent la sonnette d'alarme. = Au sens propre, dans un train.
+V: s'en aller = ir embora = = Il s'en va sans dire au revoir. = Au passé composé : il s'en est allé, rare. On dit plutôt il est parti.
+V: sans appel = categórico, sem recurso = = Le verdict est sans appel. = De la justice : une décision qu'on ne peut pas contester.
+V: sur mesure = sob medida = = Un costume fait sur mesure. = Au figuré aussi : un emploi du temps sur mesure.
+V: tant que = enquanto = = Tant que tu cries, je n'écoute pas. = Avec l'indicatif, présent ou futur.
+V: remettre à plus tard = deixar para depois = = Il remet toujours tout à plus tard. = On dit aussi remettre au lendemain.
+V: faire la sourde oreille = fazer-se de surdo = = J'ai réclamé, il a fait la sourde oreille. = Refuser d'entendre une demande.
+V: prendre au sérieux = levar a sério = = Prends ces symptômes au sérieux. = Avec au, et non à.
+V: un dépistage = um rastreamento, um exame preventivo = = Le dépistage est gratuit ce mois-ci. = De dépister : trouver la piste. On cherche une maladie avant les symptômes.
+V: soupirer = suspirar = = Elle soupire en regardant la pile de dossiers. = Le nom est un soupir.
+M: Range ta chambre avant que ta mère ne ___. = revienne / revient / reviendra / revenait = Avant que + subjonctif. Le ne qui précède n'est pas une négation.
+M: Je resterai ici jusqu'à ce que vous m'___. = expliquiez / expliquez / expliquerez / expliqueriez = Jusqu'à ce que + subjonctif : que vous expliquiez.
+M: ___ tu auras de la fièvre, tu resteras au lit. = Tant que / Jusqu'à ce que / Avant que / En attendant que = Durée entière : tant que, avec l'indicatif, ici au futur.
+M: Lave-toi les mains avant ___ manger. = de / que / à / que de = Même sujet : avant de + infinitif.
+M: Après qu'il ___ ses résultats, il a tout de suite appelé sa femme. = a reçu / reçoive / recevoir / aurait reçu = Le fait est accompli : après que + indicatif.
+X: Partons avant qu'il ne [soit] trop tard. = être = Avant que + subjonctif.
+X: Répète jusqu'à ce que tu le [saches] par cœur. = savoir = Subjonctif de savoir : que tu saches.
+X: Prends un café en attendant que le médecin [vienne]. = venir = En attendant que + subjonctif.
+X: Éteins la lumière avant [de] sortir. = un mot = Même sujet : avant de + infinitif.
+X: J'ai réclamé trois fois, il a fait la sourde [oreille]. = un mot = Faire la sourde oreille : ignorer une demande.
+O: Vá embora antes que ele acorde. = va-t'en avant qu'il se réveille = Impératif de s'en aller : va-t'en.
+O: Insista até ela responder. = insiste jusqu'à ce qu'elle réponde = Até + infinitivo devient jusqu'à ce que + subjonctif.
+O: Leve esses sintomas a sério. = prends ces symptômes au sérieux = Prendre au sérieux, avec au.
+C: il attend qu'elle s'en aille = Aille, du verbe aller, se prononce comme ail.
+C: tant que tu es là, je suis tranquille = Tant s'écrit avec un t. Temps, avec un p, désigne la durée.
+I2: Marc a un grain de beauté qui l'inquiète un peu. Sa sœur Sophie lui laisse un message.
+D2: Sophie: Marc, c'est encore moi. Tu ne décroches pas, donc je parle à ton répondeur, qui est plus patient que toi. = Marc, sou eu de novo. Você não atende, então falo com a sua caixa postal, que tem mais paciência do que você.
+D2: Sophie: Ton grain de beauté sur l'épaule, il a changé de couleur depuis l'été, tu me l'as dit toi-même. Ça ne se surveille pas tout seul devant un miroir. = Aquela pinta no seu ombro mudou de cor desde o verão, você mesmo me disse. Isso não se acompanha sozinho na frente do espelho.
+D2: Sophie: Je sais, tu attends que les travaux soient terminés. Et après, tu attendras que les enfants aient fini l'école. = Eu sei, você está esperando a obra terminar. E depois vai esperar as crianças acabarem a escola.
+D2: Sophie: C'est sûrement bénin, et je ne cherche pas à te faire peur. Mais seul un médecin peut le dire, et le plus tôt sera le mieux. = Com certeza é benigno, e não quero assustar você. Mas só um médico pode dizer, e quanto antes, melhor.
+D2: Sophie: J'ai appelé le cabinet près de chez toi. Il y a une place demain à dix-huit heures dix. Ils la gardent jusqu'à midi. = Liguei para o consultório perto da sua casa. Tem um horário amanhã às dezoito e dez. Eles seguram até o meio-dia.
+D2: Sophie: Confirme avant que quelqu'un d'autre la prenne. Et rappelle-moi, sinon je viens te chercher moi-même. = Confirme antes que outra pessoa pegue. E me ligue, senão eu mesma vou aí buscar você.
+Q2: Que reproche Sophie à son frère ? = De trouver toujours une raison d'attendre / De s'inquiéter pour rien / D'avoir annulé un rendez-vous / De ne pas lui avoir parlé du problème = Tu attends la fin des travaux, puis tu attendras la fin de l'école.
+Q2: Que doit faire Marc avant midi ? = Confirmer le rendez-vous / Aller chez le médecin / Passer chercher sa sœur / Photographier son épaule = Ils gardent la place jusqu'à midi.
+P: Un ami remet à plus tard une consultation importante. Écrivez-lui sept phrases : partez d'un fait précis, reconnaissez sa peur, dites pourquoi agir vite, proposez une aide concrète. Employez avant que ou jusqu'à ce que. = Karim, tu m'as dit que tu avais mal à la poitrine en montant l'escalier. Je comprends que tu aies peur du résultat, moi aussi j'aurais peur. Pourtant, ce genre de douleur doit être pris au sérieux. Va aux urgences si elle revient, n'attends pas qu'elle passe toute seule. Il faut consulter avant que la situation devienne grave. Je peux appeler le cabinet et t'accompagner demain. Je t'écrirai jusqu'à ce que tu me dises oui. = Partir d'un fait:tu m'as dit|depuis|j'ai (vu|remarque)|mal|tu as|tu tousses ; Reconnaître la peur:compren|peur|inqui|normal|je sais ; Employer avant que ou jusqu'à ce que:avant qu|jusqu'a ce qu|en attendant qu|tant qu ; Proposer une aide:accompagn|je peux|je viens|appeler|prendre rendez-vous|ensemble|avec toi = Tu m'as dit que… Je comprends que… avant que… Je peux t'accompagner…
+P: Quelle habitude avez-vous changée après un déclic ? Racontez en quatre phrases : avant, le moment qui a tout changé, depuis. = Pendant des années, j'ai révisé la nuit et je dormais cinq heures. Un matin, je me suis endormi en plein examen oral. J'ai compris que je faisais fausse route. Depuis, je ferme mes livres à vingt-deux heures. = Décrire l'avant:avant|pendant|longtemps|je [a-z']+ais\b|toujours|chaque ; Raconter le déclic:un (jour|matin|soir)|quand|jusqu'a ce|j'ai compris|declic|soudain ; Dire ce qui a changé:depuis|maintenant|aujourd'hui|desormais = Pendant des années, … Un matin, … Depuis, …
+L: Il faut consulter avant qu'il soit trop tard. = É preciso procurar um médico antes que seja tarde demais.
+L: J'ai patienté jusqu'à ce que je n'arrive plus à dormir. = Esperei até não conseguir mais dormir.
+L: Le plus tôt sera le mieux. = Quanto antes, melhor.
+
+@B2-5-6|Une heure de sommeil en plus|Missão do bloco 5: recomendar com expressões impessoais|avaliar uma medida de saúde numa reunião e redigir uma recomendação|missao
+I: Un lycée se demande s'il faut commencer les cours plus tard. Une réunion publique rassemble la directrice, un médecin, un père et une élève.
+D: Directrice: Merci d'être venus. L'idée est simple : commencer les cours à neuf heures au lieu de huit, à titre d'essai, pendant un trimestre. Docteur, vous avez la parole. = Obrigada pela presença. A ideia é simples: começar as aulas às nove em vez das oito, em caráter experimental, durante um trimestre. Doutor, a palavra é sua.
+D: Docteur: À l'adolescence, l'horloge biologique se décale : on s'endort plus tard, même avec de la bonne volonté. Il est donc peu réaliste d'exiger que tous les lycéens soient en forme à huit heures. = Na adolescência, o relógio biológico se desloca: a pessoa adormece mais tarde, mesmo com boa vontade. Portanto, é pouco realista exigir que todos os alunos estejam bem às oito.
+D: Luc: Permettez-moi d'en douter. Ma fille se couche à une heure parce qu'elle regarde des vidéos. Offrez-lui une heure de plus, elle la passera sur son téléphone. = Permita-me duvidar. Minha filha vai dormir à uma da manhã porque fica vendo vídeos. Dê a ela uma hora a mais, e ela vai passar no celular.
+D: Emma: Papa, je suis dans la salle. Et je prends le car à sept heures moins dix. Que je me couche à dix heures ou à minuit, je dors debout en maths. = Pai, eu estou aqui na sala. E pego o ônibus às dez para as sete. Deitando às dez ou à meia-noite, eu durmo em pé na aula de matemática.
+D: Docteur: Votre père n'a pas entièrement tort. Il convient d'agir sur les deux tableaux : les horaires et les écrans. L'un sans l'autre donnerait peu de résultats. = Seu pai não está totalmente errado. Convém agir nas duas frentes: os horários e as telas. Uma coisa sem a outra daria pouco resultado.
+D: Directrice: Reste une difficulté pratique. Le car transporte aussi les collégiens, et la région refuse d'en ajouter un second. = Resta uma dificuldade prática. O ônibus também leva os alunos do ensino fundamental, e a região se recusa a pôr um segundo.
+D: Luc: Donc, ils attendront une heure dans le froid ? = Então eles vão esperar uma hora no frio?
+D: Emma: Et si on ouvrait la bibliothèque dès huit heures ? On pourrait y travailler, ou y finir sa nuit. = E se abríssemos a biblioteca a partir das oito? Daria para estudar lá, ou terminar de dormir.
+D: Directrice: Il importe avant tout que personne ne reste dehors. L'idée me paraît réalisable, à condition de trouver deux surveillants. = O mais importante é que ninguém fique do lado de fora. A ideia me parece viável, desde que se encontrem dois monitores.
+D: Luc: Bon. Je veux bien venir le jeudi. Mais on mesure les résultats, et on arrête si ça ne sert à rien. = Está bem. Topo vir às quintas. Mas a gente mede os resultados e para se não servir para nada.
+D: Docteur: C'est exactement ainsi qu'il faut procéder. Je vous propose un questionnaire avant l'essai, et le même après. = É exatamente assim que se deve proceder. Proponho um questionário antes do teste e o mesmo depois.
+Q: Quel argument le médecin avance-t-il en premier ? = Le rythme naturel des adolescents est décalé / Les adolescents manquent de volonté / Les cours du matin sont trop difficiles / Les écrans abîment la vue = À l'adolescence, l'horloge biologique se décale.
+Q: Comment réagit-il à l'objection du père ? = Il la reprend en partie à son compte / Il la rejette entièrement / Il change de sujet / Il demande à Emma de sortir = Votre père n'a pas entièrement tort : il faut agir sur les horaires et sur les écrans.
+Q: Quel problème pose le transport ? = Un seul car sert deux établissements / Le car arrive souvent en retard / Le car coûte trop cher aux familles / Le chauffeur refuse le nouvel horaire = Le car transporte aussi les collégiens, et la région refuse d'en ajouter un second.
+Q: À quelle condition le père accepte-t-il ? = Qu'on évalue l'essai / Qu'on supprime les téléphones / Qu'on paie les surveillants / Qu'on ajoute un car = On mesure les résultats, et on arrête si ça ne sert à rien.
+G: Recommander sans donner d'ordres : les tournures impersonnelles
+T: Dans une recommandation, on efface le je : il convient de limiter les écrans, il est conseillé de dormir huit heures. Le ton paraît plus objectif. Le il ne désigne personne.
+T: De + infinitif quand le conseil vaut pour tous : il importe de mesurer les résultats. Que + subjonctif quand on précise qui agit : il importe que chacun réponde au questionnaire.
+T: Attention au mode. Les faits établis prennent l'indicatif : il est prouvé que le sommeil aide la mémoire. Les jugements prennent le subjonctif : il est souhaitable que les cours commencent plus tard.
+T: Au passif, on annonce une décision sans nommer son auteur : il a été décidé que l'essai durerait trois mois. C'est le style des comptes rendus et des communiqués.
+R: Du fait au conseil|un fait établi:il est prouvé que le sommeil aide la mémoire|une décision:il a été décidé que l'essai commencerait lundi|un conseil général:il convient de limiter les écrans|un souhait:il est souhaitable que les familles soient consultées|une priorité:il importe que personne ne reste dehors
+N: Un lycéen prépare le baccalauréat. Un collégien, plus jeune, est au collège, qui dure quatre ans en France. Collège n'a donc pas le sens de colégio, qui peut désigner n'importe quelle école au Brésil.
+V: à titre d'essai = em caráter experimental = = Le magasin ouvre le dimanche à titre d'essai. = On dit aussi à titre provisoire, à titre personnel.
+V: l'horloge biologique = o relógio biológico = = Les voyages dérèglent l'horloge biologique. = Une horloge est fixée au mur, une montre se porte au poignet.
+V: dormir debout = cair de sono = = Va te coucher, tu dors debout. = Une histoire à dormir debout est une histoire absurde.
+V: agir sur les deux tableaux = agir nas duas frentes = = Pour réussir, il faut agir sur les deux tableaux. = Tableau vient ici du jeu de hasard. On dit aussi jouer sur les deux tableaux, souvent avec ironie.
+V: il convient de = convém = = Il convient de rester prudent. = Très utile à l'écrit, un peu solennel à l'oral.
+V: préconiser = recomendar = = Les spécialistes préconisent une sieste courte. = Même sens que preconizar, mais bien plus courant en français.
+V: émettre une réserve = fazer uma ressalva = = Je soutiens l'idée, mais j'émets une réserve. = Souvent au pluriel : émettre des réserves.
+V: veiller à = zelar por, cuidar de que = = Veillez à fermer les fenêtres. = Avec un autre sujet : veiller à ce que, puis le subjonctif.
+V: s'assoupir = cochilar = = Il s'est assoupi devant le film. = Un sommeil léger et souvent involontaire.
+V: la mise en place = a implantação = = La mise en place du projet prendra un mois. = Du verbe mettre en place.
+V: un bilan = um balanço = = Faisons le bilan de l'année. = Un bilan de santé est un examen général.
+V: mitigé = misto, com altos e baixos = = Les résultats sont mitigés. = Ni bons ni mauvais. Le portugais mitigar, atténuer, exprime une autre idée.
+M: Il est souhaitable que chaque élève ___ au questionnaire. = réponde / répond / répondra / répondre = Un souhait : subjonctif.
+M: Il est prouvé que le manque de sommeil ___ la concentration. = réduit / réduise / réduire / réduisît = Un fait établi : indicatif.
+M: Il convient ___ les familles avant la rentrée. = d'informer / informer / à informer / qu'informer = Il convient de + infinitif.
+M: Il a été ___ que l'essai durerait un trimestre. = décidé / décidée / décider / décidés = Avec le il impersonnel, le participe reste au masculin singulier.
+M: Veillez à ce que les enfants ___ leur manteau. = aient / ont / auront / avoir = Veiller à ce que + subjonctif.
+X: Il importe que tout le monde [soit] informé. = être = Il importe que + subjonctif.
+X: Il est conseillé [de] dormir dans une pièce fraîche. = un mot = Il est conseillé de + infinitif.
+X: La mesure est adoptée à [titre] d'essai, pour un mois. = un mot = À titre d'essai : provisoirement.
+X: Il [convient] de rester prudent devant ces chiffres. = convenir, au présent = Il convient de, comme il vient.
+X: Tu n'as pas dormi ? Tu dors [debout] ! = un mot = Dormir debout : tomber de sommeil.
+O: Convém limitar o tempo de tela. = il convient de limiter le temps d'écran = De est obligatoire devant l'infinitif.
+O: Foi decidido que o teste começaria segunda-feira. = il a été décidé que l'essai commencerait lundi = Le futur dans le passé se dit au conditionnel.
+O: É importante que ninguém fique do lado de fora. = il importe que personne ne reste dehors = Personne garde son ne, même au subjonctif.
+C: il est souhaitable que les parents soient consultés = Soient se prononce comme soit. Consultés s'accorde avec parents.
+C: ces résultats sont encourageants mais mitigés = Encourageants garde un e après le g pour conserver le son.
+I2: LER Trois mois plus tard, le lycée adresse ce bilan aux familles. L'établissement et les chiffres sont fictifs.
+D2: Directrice: Madame, Monsieur, l'essai mené ce trimestre auprès de cent vingt élèves vient de s'achever. Nous tenons à vous en présenter les résultats en toute transparence. = Prezados pais, o teste realizado neste trimestre com cento e vinte alunos acaba de terminar. Fazemos questão de apresentar os resultados com toda a transparência.
+D2: Directrice: Les élèves déclarent dormir trente-cinq minutes de plus par nuit. Les retards en première heure ont diminué de moitié, et les enseignants jugent les classes plus attentives. = Os alunos declaram dormir trinta e cinco minutos a mais por noite. Os atrasos na primeira aula caíram pela metade, e os professores consideram as turmas mais atentas.
+D2: Directrice: Les notes, en revanche, n'ont pas progressé. Un trimestre est sans doute une période trop courte pour en juger. = Já as notas não melhoraram. Um trimestre é provavelmente um período curto demais para avaliar isso.
+D2: Directrice: Deux réserves s'imposent. Le sommeil a été évalué par les élèves eux-mêmes, et aucune classe n'avait conservé l'ancien horaire pour servir de comparaison. = Duas ressalvas são necessárias. O sono foi avaliado pelos próprios alunos, e nenhuma turma tinha mantido o horário antigo para servir de comparação.
+D2: Directrice: Enfin, la bibliothèque a accueilli jusqu'à quarante collégiens chaque matin. Il faudra un troisième surveillant si l'essai est prolongé. = Por fim, a biblioteca recebeu até quarenta alunos do fundamental por manhã. Será preciso um terceiro monitor se o teste for prorrogado.
+D2: Directrice: Il a été décidé de vous consulter avant toute décision. Merci de nous faire parvenir votre avis avant le quinze janvier. = Decidimos consultar as famílias antes de qualquer medida. Pedimos que nos enviem sua opinião até quinze de janeiro.
+Q2: Quel résultat est le plus décevant ? = Les notes n'ont pas changé / Les retards ont augmenté / Les professeurs se plaignent / Les élèves dorment moins = Les notes, en revanche, n'ont pas progressé.
+Q2: Pourquoi faut-il rester prudent sur l'effet du nouvel horaire ? = Aucun groupe ne permet de comparer / Trop de parents ont refusé de répondre / Les élèves étaient tous volontaires / Le médecin a changé de questionnaire = Aucune classe n'avait conservé l'ancien horaire pour servir de comparaison.
+Q2: Que décide le lycée pour la suite ? = Il attend l'avis des familles / Il prolonge l'essai d'un an / Il revient à huit heures / Il ferme la bibliothèque = Il a été décidé de vous consulter avant toute décision.
+P: Rédigez la réponse d'un parent ou d'un élève au bilan (huit phrases environ) : prenez position, citez deux résultats, émettez une réserve, formulez une recommandation impersonnelle. = Madame la Directrice, j'ai lu votre bilan avec intérêt et je suis favorable à la poursuite de l'essai. Les élèves dorment davantage et les retards ont diminué de moitié, ce qui n'est pas rien. Certes, les notes n'ont pas progressé. Je partage votre prudence : faute de groupe de comparaison, on ne peut pas tout attribuer au nouvel horaire. Il conviendrait donc de garder une classe à huit heures l'an prochain. Il est également souhaitable que les familles limitent les écrans le soir. Je suis prêt à surveiller la bibliothèque un matin par semaine. Veuillez agréer, Madame la Directrice, mes salutations distinguées. = Prendre position:favorable|oppose|je (soutiens|pense|souhaite|suis|crois)|a mon avis|selon moi ; Citer des résultats:sommeil|dorm|retard|note|attenti|moitie|minutes ; Émettre une réserve:reserve|cependant|toutefois|certes|mais|prudence|comparaison|faute de ; Recommander:il (conviendrait|convient|importe|serait|est (souhaitable|conseille|important|necessaire|preferable)|faudrait|vaudrait) = Je suis favorable à… Certes, … Il conviendrait de… Il est souhaitable que…
+P: Expliquez à un enfant de dix ans pourquoi on doit dormir. Cinq phrases, une image, aucun mot savant. = Quand tu dors, ton corps ne s'arrête pas, il travaille. C'est un peu comme si une équipe de nuit entrait dans une école vide. Elle range ce que tu as appris et elle répare ce qui est abîmé. Si tu te couches trop tard, elle n'a pas le temps de finir. Le lendemain, tu cherches tes idées dans le désordre et tu es de mauvaise humeur. = Employer une image:comme si|comme|imagine|un peu ; Expliquer l'utilité:range|repar|repos|grandi|apprend|appris|force|energie ; Donner une conséquence:si tu|le lendemain|sinon|fatigu|humeur = Quand tu dors, … C'est comme si… Si tu te couches trop tard, …
+P: Un ami déclare : « L'essai prouve que commencer à neuf heures améliore la santé de tous les élèves. » Répondez en quatre phrases en distinguant ce qu'on sait et ce qu'on ignore. = Tu vas un peu vite. On sait que les élèves disent dormir plus et qu'ils arrivent moins en retard. En revanche, rien ne prouve que l'horaire soit la seule cause, puisqu'il n'y avait pas de groupe de comparaison. Et tous les élèves n'ont pas forcément réagi de la même façon. = Dire ce qu'on sait:on sait|c'est vrai|il est (vrai|exact)|les eleves (disent|declarent|dorment)|certes|effectivement ; Dire ce qu'on ignore:rien ne prouve|on (ignore|ne sait)|ne prouve|n'est pas prouve|pas forcement|impossible|reste ; Justifier:puisque|parce qu|car|comparaison|groupe|eux-memes|trimestre = On sait que… En revanche, rien ne prouve que…
+L: Il importe que personne ne reste dehors. = O importante é que ninguém fique do lado de fora.
+L: Il convient d'agir sur les deux tableaux. = Convém agir nas duas frentes.
+L: Deux réserves s'imposent. = Duas ressalvas são necessárias.

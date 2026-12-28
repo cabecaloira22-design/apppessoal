@@ -1,0 +1,333 @@
+@A2-5-2|Les règles de la coloc|Regras da casa: il est interdit de, devoir, avoir à|entender e explicar o que é proibido, obrigatório ou opcional
+I: Hugo acaba de chegar ao apartamento que vai dividir com Nadia.
+D: Nadia: Bienvenue, Hugo ! Avant de poser tes valises, écoute les règles de la coloc. = Bem-vindo, Hugo! Antes de largar as malas, ouça as regras da casa.
+D: Hugo: Il y en a beaucoup ? = São muitas?
+D: Nadia: Trois. D'abord, il est interdit de fumer ici, même à la fenêtre. = Três. Primeiro, é proibido fumar aqui, mesmo na janela.
+D: Hugo: Pas de problème, je ne fume pas. = Sem problema, eu não fumo.
+D: Nadia: Ensuite, chacun doit laver sa vaisselle le soir, pas le lendemain. = Depois, cada um tem que lavar sua louça à noite, não no dia seguinte.
+D: Hugo: Et le ménage ? = E a faxina?
+D: Nadia: On le fait à tour de rôle. Cette semaine, tu n'as rien à faire, c'est à moi. = A gente se reveza. Esta semana você não tem que fazer nada, é a minha vez.
+D: Hugo: Super ! Et la troisième règle ? = Ótimo! E a terceira regra?
+D: Nadia: Tu ne dois pas nourrir le chat. Il pleure très bien, mais il a déjà mangé ! = Você não deve dar comida ao gato. Ele chora muito bem, mas já comeu!
+Q: Onde Hugo pode fumar no apartamento? = Em lugar nenhum / Na janela / Na cozinha / No próprio quarto = Il est interdit de fumer ici, même à la fenêtre.
+Q: Quem faz a faxina esta semana? = Nadia / Hugo / Os dois juntos / Uma faxineira = On le fait à tour de rôle. Cette semaine, c'est à moi.
+Q: Por que não se deve alimentar o gato? = Ele finge estar com fome / Ele está doente / Ele é da vizinha / Ele só come uma ração especial = Il pleure très bien, mais il a déjà mangé.
+G: Proibido, obrigatório, opcional
+T: Il est interdit de + infinitivo é a proibição geral, a das placas. Na fala entre amigos, basta c'est interdit, ou on n'a pas le droit de.
+T: Devoir + infinitivo dá a cada um a sua obrigação: chacun doit laver sa vaisselle. Na negativa, é proibição ou conselho forte: tu ne dois pas nourrir le chat.
+T: Você não precisa não se traduz com tu ne dois pas, que soa como proibição. Diga tu n'es pas obligé de venir, ou tu n'as pas à payer, no sentido de isso não cabe a você.
+T: Avoir à + infinitivo fala de uma tarefa: j'ai un mail à écrire, tu n'as rien à faire. O português usa que ou para: tenho um e-mail para escrever.
+R: devoir|je:dois|tu:dois|il, elle, on:doit|nous:devons|vous:devez|ils, elles:doivent
+R: Do proibido ao opcional|placa:il est interdit de fumer|proibido a você:tu ne dois pas entrer|obrigação:tu dois payer avant lundi|tarefa:tu as un papier à signer|não precisa:tu n'es pas obligé de venir
+N: Coloc é a forma curta de colocation, o apartamento dividido, e de colocataire, a pessoa com quem se divide. Assim, ma coloc pode ser a casa ou a colega: o contexto separa.
+V: la colocation = o apartamento dividido = = Je vis en colocation. = Na fala: la coloc.
+V: laver la vaisselle = lavar a louça = = C'est toi qui laves la vaisselle ce soir ? = Muito usado também: faire la vaisselle.
+V: faire le ménage = fazer faxina, limpar a casa = = On fait le ménage le samedi. = Sem relação com manejo. Ménage também é o casal ou a família.
+V: à tour de rôle = em rodízio, cada um na sua vez = = On cuisine à tour de rôle. = Rôle tem circunflexo.
+V: c'est à toi de = é sua vez de, cabe a você = = C'est à toi de cuisiner. = Com outras pessoas: c'est à lui de, c'est à nous de.
+V: il est interdit de = é proibido = = Il est interdit de courir ici. = Nas placas: interdit de fumer.
+V: être obligé de = ser obrigado a = = On est obligés de partir tôt. = O português diz obrigado a. O francês diz de.
+V: nourrir = alimentar, dar de comer a = = Tu peux nourrir le chat demain ? = Comida, em geral: la nourriture.
+V: le lendemain = o dia seguinte = = Il est revenu le lendemain. = Conta a partir de outro dia da história. Amanhã, a partir de hoje, é demain.
+V: sortir les poubelles = levar o lixo para fora = = Qui sort les poubelles ce soir ? = Aqui, sortir leva complemento e, no passado, usa avoir: j'ai sorti les poubelles.
+V: partager = dividir, compartilhar = = On partage les courses. = Com nous, mantém o e: nous partageons.
+V: ranger = arrumar, guardar = = Range ta chambre ! = Pôr em ordem. Limpar é nettoyer.
+M: Il est interdit ___ manger dans le bus. = de / à / pour / que = Il est interdit de + infinitivo.
+M: C'est gratuit : tu ___ payer. = n'as pas à / n'as pas / n'as pas de / n'es pas à = Avoir à, na negativa: não precisa.
+M: Ce soir, c'est ___ faire la vaisselle. = à toi de / toi de / ta fois de / ton de = É a sua vez de: c'est à toi de.
+M: Tu ___ ouvrir cette porte, c'est très dangereux ! = ne dois pas / n'es pas obligé d' / n'as pas besoin d' / n'as rien à = Perigo pede proibição: tu ne dois pas.
+M: Nous ___ ranger la cuisine ce soir. = devons / doivons / devez / doivent = Nous devons, com e.
+X: Mes colocataires [doivent] partir tôt demain. = devoir, presente = Ils doivent: aqui o v soa.
+X: Je n'ai rien [à] faire aujourd'hui. = uma palavra = Avoir quelque chose à faire. O à leva acento.
+X: Chez nous, on cuisine à tour de [rôle]. = uma palavra: a expressão quer dizer em rodízio = À tour de rôle.
+X: Il pleut trop, tu n'es pas [obligé] de venir. = obrigado = Être obligé de.
+X: Il est [interdit] de fumer dans l'hôpital. = proibido = Il est interdit de. O t final não soa.
+S: Il doit partir. / Ils doivent partir. / Il devait partir. = Doit termina em uá, doivent termina em v, devait começa com de.
+S: C'est à toi de cuisiner. / C'est à moi de cuisiner. / C'est à lui de cuisiner. = A palavra depois de à diz de quem é a vez: toi, moi ou lui.
+O: É proibido comer na biblioteca. = il est interdit de manger dans la bibliothèque = Interdit de + infinitivo.
+O: Você não é obrigado a vir. = tu n'es pas obligé de venir = Obrigado a vira obligé de.
+O: É a minha vez de levar o lixo para fora. = c'est à moi de sortir les poubelles = C'est à moi de + infinitivo.
+C: ils doivent faire le ménage = Doivent termina em ent, que não soa.
+C: tu n'as rien à faire = À com acento, porque é a preposição.
+I2: Claire manda uma mensagem de voz para os colegas de apartamento.
+D2: Claire: Salut tout le monde ! On doit parler de la fête de dimanche. = Oi, pessoal! A gente precisa falar da festa de domingo.
+D2: Claire: Vous avez le droit d'inviter des amis, bien sûr, mais pas vingt personnes ! = Vocês podem convidar amigos, claro, mas não vinte pessoas!
+D2: Claire: La dame du premier n'a pas dormi, et elle travaille à six heures. = A senhora do primeiro andar não dormiu, e ela trabalha às seis.
+D2: Claire: Alors, je propose une règle : pas de musique après vingt-deux heures. = Então proponho uma regra: nada de música depois das vinte e duas horas.
+D2: Claire: Thomas, tu n'es pas obligé d'aller la voir, mais un petit mot, ce serait gentil. = Thomas, você não é obrigado a ir falar com ela, mas um bilhetinho seria gentil.
+D2: Claire: Et la personne qui a cassé ma tasse doit m'acheter une autre tasse. La même ! = E a pessoa que quebrou minha xícara tem que me comprar outra. Igual!
+Q2: Quem foi prejudicado pela festa? = A moradora do primeiro andar / Um colega que trabalha cedo / O proprietário / Os vinte convidados = La dame du premier n'a pas dormi, et elle travaille à six heures.
+Q2: O que Claire propõe? = Silêncio depois das 22h / O fim das visitas / Festas só no domingo / Um limite de dez convidados = Pas de musique après vingt-deux heures.
+Q2: O que ela espera de Thomas? = Um bilhete, se ele quiser / Uma visita obrigatória à vizinha / Uma xícara nova / Uma faxina na sala = Tu n'es pas obligé d'aller la voir, mais un petit mot, ce serait gentil.
+P: Um amigo francês vai passar um mês na sua casa. Explique as regras: uma proibição, uma obrigação e uma coisa que ele não precisa fazer. = Chez moi, il est interdit de fumer. Chacun doit ranger sa chambre et laver sa vaisselle. On n'a pas le droit de faire du bruit après vingt-trois heures. Tu n'es pas obligé de cuisiner, mais tu peux ! = Disse o que é proibido:interdit|pas le droit|(ne|n') ?(dois|doit|peux|peut|faut) pas ; Disse o que é obrigatório:\b(tu|on|chacun|il|nous) (dois|doit|devons|faut)\b|c'est a toi de ; Disse o que é opcional:pas oblige|pas a \w+|pas besoin|pas la peine|rien a \w+ = Il est interdit de… Chacun doit… Tu n'es pas obligé de…
+L: Il est interdit de fumer ici, même à la fenêtre. = É proibido fumar aqui, mesmo na janela.
+L: On fait le ménage à tour de rôle. = A gente se reveza na faxina.
+L: Tu n'es pas obligé de venir. = Você não é obrigado a vir.
+
+@A2-5-3|Un voisin bruyant|Conflito com cortesia: ça m'énerve, arrêter de, faire du bruit|reclamar de um incômodo sem estragar a relação
+I: Emma bate à porta do vizinho Paul, num domingo à tarde.
+D: Emma: Bonjour, je suis votre voisine du dessus. Excusez-moi de vous déranger. = Boa tarde, sou sua vizinha de cima. Desculpe incomodar.
+D: Paul: Pas du tout. Il y a un problème ? = Imagine. Algum problema?
+D: Emma: Un petit problème, oui. Tous les matins, j'entends un bruit très fort à cinq heures. = Um probleminha, sim. Toda manhã ouço um barulho muito forte às cinco.
+D: Paul: À cinq heures ? Mais je dors, moi, à cette heure-là ! = Às cinco? Mas eu estou dormindo a essa hora!
+D: Emma: C'est bizarre, ça vient de votre cuisine. On dirait un moteur. = Que estranho, vem da sua cozinha. Parece um motor.
+D: Paul: Ah ! C'est ma machine à café. Je la programme le soir, et je mets des bouchons d'oreilles. = Ah! É minha máquina de café. Eu programo à noite, e uso protetor de ouvido.
+D: Emma: Ça m'embête de vous demander ça, mais vous pourriez changer l'heure ? = Fico sem jeito de pedir isso, mas o senhor poderia mudar o horário?
+D: Paul: Bien sûr, je suis vraiment désolé. Venez prendre un café demain ! = Claro, sinto muito mesmo. Venha tomar um café amanhã!
+D: Emma: Avec plaisir, mais pas à cinq heures ! = Com prazer, mas não às cinco!
+Q: De onde vem o barulho? = Da máquina de café / De um carro na rua / Da máquina de lavar / Do despertador de Paul = C'est ma machine à café.
+Q: Por que Paul nunca notou o barulho? = Dorme de protetor de ouvido / Sai de casa antes das cinco / Trabalha à noite / Dorme do outro lado do prédio = Je mets des bouchons d'oreilles.
+Q: O que Emma pede? = Que ele mude o horário / Que ele desligue a máquina de vez / Que ele troque de máquina / Que ele use a máquina na sala = Vous pourriez changer l'heure ?
+G: Reclamar sem brigar
+T: Para dizer que algo irrita, monte ça + pronome + verbo: ça me dérange, ça m'embête, ça m'énerve. Vão do mais leve ao mais forte.
+T: Para dizer o quê, há dois caminhos simples. Se a pessoa é a mesma, de + infinitivo: ça m'énerve d'attendre. Se é outra, use quand: ça m'énerve quand tu cries.
+T: Você também vai ouvir ça m'énerve que. Essa construção pede o subjuntivo, assunto do B1. Por enquanto, com quand você não erra.
+T: Para pedir o fim de algo, arrêter de + infinitivo. A ordem arrête de crier só cabe com íntimos. Com um vizinho, vous pourriez arrêter de… ?
+R: Do suave ao forte|sem jeito:ça m'embête de vous demander ça|pedido:vous pourriez faire moins de bruit ?|claro:ça me dérange beaucoup|irritado:ça m'énerve quand tu cries|no limite:j'en ai marre
+N: A abertura faz metade do trabalho: excusez-moi de vous déranger. J'en ai marre é familiar. Com um desconhecido, soa como começo de briga.
+V: faire du bruit = fazer barulho = = Les enfants font du bruit. = Na negação: ne faites pas de bruit.
+V: déranger = incomodar = = Je vous dérange ? = No hotel, a plaquinha diz: ne pas déranger.
+V: ça m'énerve = isso me irrita = = Ça m'énerve d'attendre. = Falso amigo: não é deixar nervoso de medo.
+V: ça m'embête = isso me chateia, fico sem jeito = = Ça m'embête de partir si tôt. = Familiar e leve.
+V: en avoir marre de = estar de saco cheio de = = J'en ai marre de ce bruit. = Só entre pessoas próximas.
+V: du dessus = de cima = = La voisine du dessus est sympa. = De baixo é du dessous. O u faz toda a diferença.
+V: baisser le son = abaixar o volume = = Tu peux baisser le son ? = Aumentar: monter le son.
+V: fort = alto, forte = = Ne parle pas si fort. = De som, alto é fort, e não haut.
+V: crier = gritar = = Arrête de crier ! = Falso amigo: criar é créer.
+V: faire attention à = prestar atenção em, tomar cuidado com = = Fais attention à la marche. = Atenção à preposição à.
+V: le mur = a parede, o muro = = Les murs sont très fins. = Fin é fino.
+V: une dispute = uma briga, uma discussão = = Ils ont eu une dispute. = Disputa esportiva é une compétition.
+M: Arrête ___ taper sur la table ! = de / à / pour / que = Arrêter de + infinitivo.
+M: Ça m'énerve ___ tu es en retard. = quand / de / pour / à = Outra pessoa, com verbo conjugado: quand.
+M: Ne faites pas ___ bruit, le bébé dort. = de / du / des / le = Na negação, faire du bruit perde o du.
+M: Excusez-moi ___ vous déranger. = de / à / en / que = S'excuser de + infinitivo.
+M: J'en ai ___ d'attendre le bus ! = marre / peur / raison / mal = En avoir marre de: estar de saco cheio de.
+X: Vous pourriez [baisser] le son ? = abaixar, no infinitivo = Depois de pourriez, infinitivo.
+X: Votre musique me [dérange] le soir. = déranger, presente = Musique, singular: dérange.
+X: Le bruit vient du plafond : c'est le voisin du [dessus]. = de cima = Dessus, com o u francês.
+X: Il n'arrête pas [de] chanter sous la douche. = uma palavra = Arrêter de + infinitivo.
+X: Nos voisins [font] du bruit jusqu'à minuit. = faire, presente = Ils font.
+S: C'est le voisin du dessus. / C'est le voisin du dessous. / C'est la voisine du dessus. = Dessus tem o u de rue, dessous tem o u de vous.
+S: Ça m'énerve. / Ça m'a énervé. / Ça l'énerve. = Em m'a énervé há duas vogais seguidas e o final é é.
+O: Vocês poderiam fazer menos barulho? = vous pourriez faire moins de bruit = Moins de + substantivo.
+O: Me irrita quando você grita. = ça m'énerve quand tu cries = Quand + verbo no presente.
+O: Desculpe incomodar tão tarde. (com vous) = excusez-moi de vous déranger si tard = Excusez-moi de + infinitivo.
+C: j'en ai marre de ce bruit = J'en ai tem ligação: o n soa antes de ai.
+C: les murs sont très fins = Murs, com o u francês, e s mudo.
+I2: LER Dois bilhetes colados no elevador do mesmo prédio.
+D2: Julien: Chers voisins, depuis lundi, quelqu'un joue de la trompette après minuit. = Caros vizinhos, desde segunda, alguém toca trompete depois da meia-noite.
+D2: Julien: J'aime beaucoup la musique, mais ma fille a deux mois, et elle se réveille à chaque fois. = Gosto muito de música, mas minha filha tem dois meses e acorda todas as vezes.
+D2: Julien: Est-ce que vous pourriez arrêter de jouer après vingt et une heures ? Merci d'avance. = Vocês poderiam parar de tocar depois das vinte e uma horas? Desde já, obrigado.
+D2: Sophie: Cher Julien, la trompette, c'est moi, et je suis vraiment désolée. = Caro Julien, o trompete sou eu, e sinto muito mesmo.
+D2: Sophie: Je prépare un concours, et je ne savais pas que les murs étaient si fins. = Estou me preparando para um concurso, e não sabia que as paredes eram tão finas.
+D2: Sophie: À partir de ce soir, je jouerai chez mon frère. = A partir de hoje à noite, vou tocar na casa do meu irmão.
+D2: Sophie: Et pour m'excuser, je vous invite à mon prochain concert, avec votre fille ! = E, para me desculpar, convido vocês para o meu próximo concerto, você e sua filha!
+Q2: Por que o trompete atrapalha Julien? = Acorda a filha dele / Ele não gosta do instrumento / Ele trabalha cedo / Ele também estuda música = Ma fille a deux mois, et elle se réveille à chaque fois.
+Q2: Que solução Sophie encontra? = Tocar em outro lugar / Tocar só até as 21h / Parar até o concurso / Isolar as paredes = Je jouerai chez mon frère.
+P: Escreva um bilhete a um vizinho barulhento: apresente-se, descreva o barulho, diga por que incomoda e peça uma mudança com educação. = Bonjour, je suis votre voisin du premier étage. Le soir, j'entends votre télévision dans ma chambre, et ça me dérange parce que je me lève très tôt. Est-ce que vous pourriez baisser le son après vingt-deux heures ? Merci beaucoup. Léo = Apresentou-se:voisin|je suis|j'habite|je m'appelle ; Descreveu o barulho:bruit|musique|television|tele\b|entends|fete|chien|son\b|cri ; Disse que incomoda:derang|embete|dormir|dors|reveill|travail|tot\b|etudi ; Pediu com educação:pourriez|serait-il possible|s'il vous plait|merci de = Je suis votre voisin du… J'entends… Ça me dérange parce que… Vous pourriez… ?
+L: Excusez-moi de vous déranger. = Desculpe incomodar.
+L: Ça m'embête de vous demander ça. = Fico sem jeito de pedir isso.
+L: Vous pourriez faire moins de bruit ? = Vocês poderiam fazer menos barulho?
+
+@A2-5-4|On déménage|Mudança: je l'ai mise là, emporter, amener, emmener|dizer onde você pôs cada coisa e quem leva o quê
+I: Claire e Thomas carregam a mudança. Falta abrir o apartamento novo.
+D: Claire: Attention, ce carton est lourd ! Tu le portes tout seul ? = Cuidado, essa caixa é pesada! Vai carregar sozinho?
+D: Thomas: Oui, ça va. Et la lampe rouge ? Tu l'as prise ? = Vou, tranquilo. E a luminária vermelha? Você pegou?
+D: Claire: Oui, je l'ai mise dans la voiture ce matin. = Peguei, coloquei no carro hoje cedo.
+D: Thomas: Parfait. Alors, tu ouvres ? = Perfeito. Então, você abre a porta?
+D: Claire: Moi ? Les clés, c'est toi qui les as prises ! = Eu? As chaves, foi você que pegou!
+D: Thomas: Ah oui, je les ai laissées dans ma veste. = Ah, é, deixei no meu casaco.
+D: Claire: Et elle est où, ta veste ? = E cadê o seu casaco?
+D: Thomas: Euh, dans un carton. Mais je ne sais plus dans quel carton. = Ih, numa caixa. Mas não sei mais em qual.
+D: Claire: Il y en a quarante ! Bon, ma mère a un double. Je vais la chercher et je l'amène ici. = São quarenta! Bom, minha mãe tem uma cópia. Vou buscá-la e trago ela para cá.
+Q: Onde está a luminária vermelha? = No carro / No apartamento antigo / Numa das caixas / Com a mãe de Claire = Je l'ai mise dans la voiture ce matin.
+Q: Por que eles não conseguem entrar? = As chaves estão numa caixa, e ninguém sabe qual / Thomas perdeu as chaves na rua / Claire esqueceu as chaves em casa / A fechadura foi trocada = Je les ai laissées dans ma veste. Dans un carton. Je ne sais plus dans quel carton.
+Q: Como Claire vai resolver? = Vai buscar a mãe, que tem uma cópia / Vai abrir as quarenta caixas / Vai chamar um chaveiro / Vai falar com o proprietário = Ma mère a un double. Je vais la chercher et je l'amène ici.
+G: O particípio que se ouve, e os quatro verbos de levar e trazer
+T: Você já viu que o particípio concorda com o objeto direto que vem antes: les clés, je les ai prises. Quase sempre isso só aparece na escrita, mas com mis, pris, fait, écrit e ouvert a consoante do feminino soa: mise, prise, faite, écrite, ouverte.
+T: Na negação, ne vem antes do pronome e pas depois do auxiliar: je ne les ai pas prises.
+T: Para trazer e levar, o francês pergunta duas coisas. É um objeto que você carrega? Família de porter: apporter é trazer, emporter é levar embora. É alguém que anda com você? Família de mener: amener é trazer, emmener é levar.
+T: Na conversa, muita gente diz amener un gâteau. Você vai ouvir, mas em prova e na escrita prefira apporter un gâteau.
+R: Trazer e levar|trazer algo:apporter une lampe|levar algo:emporter un livre|trazer alguém:amener un ami|levar alguém:emmener les enfants à l'école|carregar:porter un carton
+R: Concordância que soa|mettre:la lampe, je l'ai mise là|prendre:les clés, je les ai prises|ouvrir:la porte, je l'ai ouverte|écrire:la lettre, je l'ai écrite
+N: No balcão de um café, a pergunta é sur place ou à emporter ?, para comer aqui ou para levar.
+V: déménager = mudar de casa = = On déménage samedi. = É sair do lugar antigo. Mudar, em geral, é changer.
+V: emménager = instalar-se na casa nova = = Ils ont emménagé en mai. = Repare no par: dé- para sair, em- para entrar.
+V: le carton = a caixa de papelão = = Le carton est plein de livres. = Encaixotar tudo: faire ses cartons.
+V: lourd = pesado = = Cette valise est lourde. = O d só soa no feminino. O contrário: léger.
+V: emporter = levar embora, levar consigo = = Emporte un pull, il fait froid. = Também: à emporter, para viagem.
+V: amener = trazer alguém = = Tu peux amener ta sœur. = O e ganha acento: j'amène.
+V: emmener = levar alguém = = J'emmène mon fils à l'école. = Com dois m, e o começo é nasal.
+V: laisser = deixar = = J'ai laissé mon sac chez toi. = Também permitir: laisse-moi parler.
+V: un double = uma cópia da chave = = Ma voisine a un double. = Forma curta de un double des clés.
+V: le camion = o caminhão = = On a loué un camion. = Uma van é une camionnette.
+V: les meubles = os móveis = = On a vendu les vieux meubles. = No singular, un meuble é um móvel só.
+V: aller chercher = ir buscar = = Je vais chercher ma mère à la gare. = Vale para pessoas e coisas: va chercher du pain.
+M: Les photos ? Je les ai ___ dans le salon. = mises / mis / mise / mettues = Les photos, feminino plural, vem antes: mises.
+M: Ces livres, je ne ___ pas lus. = les ai / ai les / l'ai / leur ai = Ne + les + ai + pas + lus.
+M: Samedi, il ___ sa grand-mère à l'aéroport. = emmène / emporte / apporte / porte = Pessoa que vai junto: emmener.
+M: C'est pour manger sur place ou à ___ ? = emporter / emmener / porter / amener = Comida é coisa: à emporter.
+M: La porte ? Oui, je l'ai ___. = ouverte / ouvert / ouvrie / ouvrue = La porte vem antes: ouverte, e o t soa.
+X: La lettre ? Je l'ai [écrite] hier. = écrire = La lettre, feminino: écrite.
+X: Viens dîner chez nous et [amène] ton copain ! = trazer alguém, com tu = Trazer uma pessoa: amener.
+X: Tes clés ? Je ne les ai pas [prises]. = prendre = Les clés, feminino plural: prises.
+X: Ne porte pas cette table, elle est trop [lourde]. = lourd = Feminino: lourde, e o d soa.
+X: Nous avons [déménagé] en juin. = déménager = Verbo em -er com avoir: déménagé.
+S: Je l'ai mis là. / Je l'ai mise là. / Je les mets là. = Mise termina em som de z. Mets tem é aberto.
+S: Il a emménagé. / Il a déménagé. / Il va emménager. = Em- é nasal, dé- tem som de ê.
+O: As chaves? Eu as deixei na mesa. = les clés je les ai laissées sur la table = Les antes do auxiliar, e o particípio concorda.
+O: Meu pai me levou ao hospital. = mon père m'a emmené à l'hôpital = Levar alguém: emmener.
+O: Essas fotos, eu nunca as vi. = ces photos je ne les ai jamais vues = Ne antes do pronome, jamais depois do auxiliar.
+C: ce carton est trop lourd = Lourd com d mudo no fim.
+C: la porte je l'ai ouverte = Ouverte: o t soa, então escreva o e.
+I2: No dia da mudança, Karim, da transportadora, liga para Élise.
+D2: Karim: Bonjour madame, on est là avec le camion, mais votre rue est fermée. = Bom dia, senhora, estamos aqui com o caminhão, mas sua rua está fechada.
+D2: Élise: Ah, zut, c'est le jour du marché ! J'ai complètement oublié. = Ah, droga, é dia de feira! Esqueci completamente.
+D2: Karim: On peut porter les meubles à pied, mais ça va prendre deux heures de plus. = Podemos carregar os móveis a pé, mas vai levar duas horas a mais.
+D2: Élise: Tant pis, allez-y. Et le piano, vous l'emportez aujourd'hui aussi ? = Paciência, podem fazer. E o piano, vocês levam hoje também?
+D2: Karim: Quel piano ? Je ne l'ai pas vu sur la liste, madame. = Que piano? Não vi na lista, senhora.
+D2: Élise: Je l'ai ajouté hier soir, par mail ! = Acrescentei ontem à noite, por e-mail!
+D2: Karim: On ne l'a pas lu, désolé. Pour un piano, il faut quatre personnes, et on est deux. = Não lemos, desculpe. Para um piano, são necessárias quatro pessoas, e somos dois.
+D2: Karim: On reviendra demain avec des collègues. = Voltamos amanhã com uns colegas.
+Q2: Por que o caminhão não chega ao prédio? = É dia de feira na rua / Há uma obra na rua / O endereço está errado / O caminhão é largo demais = Votre rue est fermée. C'est le jour du marché.
+Q2: Por que o piano fica para o dia seguinte? = Faltam carregadores / Não cabe no caminhão / Élise ainda não pagou / Já está tarde demais = Il faut quatre personnes, et on est deux.
+P: Conte uma mudança, real ou inventada: quando foi, onde você pôs duas coisas, quem ajudou e um problema. Use pronomes para não repetir. = J'ai déménagé en janvier. Mes livres, je les ai mis dans dix cartons. Ma lampe, je l'ai cassée dans l'escalier ! Un ami m'a aidé, et il a emporté mes vieux meubles. = Disse quando foi:demenag|emmenag ; Usou um pronome no passado:\b(je|on|il|elle) (l'(ai|a)|les (ai|a))\b ; Disse quem ajudou:aide|ami|frere|soeur|parents|pere|mere|voisin|cousin ; Contou um problema:casse|perdu|oublie|lourd|probleme|pluie|panne|mais|trop = J'ai déménagé en… Mes livres, je les ai mis… Ma lampe, je l'ai…
+L: Je les ai laissées dans ma veste. = Deixei as chaves no meu casaco.
+L: Je l'ai mise dans la voiture. = Coloquei a luminária no carro.
+L: Je vais la chercher et je l'amène ici. = Vou buscá-la e trago ela para cá.
+
+@A2-5-5|Bricolage|Ferramentas e consertos: servir à, celui, celle, ceux|explicar para que serve um objeto e escolher entre vários
+I: Antoine entra numa loja de ferramentas sem saber bem do que precisa.
+D: Antoine: Bonjour, je voudrais fixer une étagère, mais je n'y connais rien. = Bom dia, queria fixar uma prateleira, mas não entendo nada disso.
+D: Vendeuse: Votre mur, il est en béton ou en plâtre ? = Sua parede é de concreto ou de gesso?
+D: Antoine: Aucune idée. Quand je tape dessus, ça sonne creux. = Não faço ideia. Quando bato nela, soa oco.
+D: Vendeuse: Alors, c'est du plâtre. Il vous faut des chevilles. = Então é gesso. O senhor precisa de buchas.
+D: Antoine: Des chevilles ? À quoi ça sert ? = Buchas? Para que serve isso?
+D: Vendeuse: Ça sert à tenir la vis dans le mur. Prenez celles de gauche, elles sont plus solides. = Serve para segurar o parafuso na parede. Leve as da esquerda, são mais resistentes.
+D: Antoine: Et pour la perceuse, vous me conseillez celle-ci ? = E a furadeira, a senhora me recomenda esta?
+D: Vendeuse: Elle est très bien, mais pour deux petits trous, louez-en une ! = Ela é muito boa, mas, para dois furinhos, alugue uma!
+D: Antoine: Deux trous ? Vous ne m'avez jamais vu bricoler ! = Dois furos? A senhora nunca me viu fazendo conserto em casa!
+Q: Como a vendedora descobre que a parede é de gesso? = Pelo som quando Antoine bate / Pela cor da parede / Por uma foto no celular / Pela idade do prédio = Quand je tape dessus, ça sonne creux. Alors, c'est du plâtre.
+Q: Para que servem as buchas? = Para segurar o parafuso na parede / Para fazer o furo / Para nivelar a prateleira / Para proteger a parede = Ça sert à tenir la vis dans le mur.
+Q: O que ela aconselha sobre a furadeira? = Alugar uma / Comprar a mais barata / Levar a da esquerda / Pedir emprestada a um vizinho = Pour deux petits trous, louez-en une !
+Q: O que Antoine quer dizer no fim? = Que ele erra muito e vai fazer mais furos / Que ele é experiente / Que ele já tem furadeira / Que ele prefere chamar um profissional = Vous ne m'avez jamais vu bricoler ! Dois furos não vão bastar.
+G: Para que serve, e qual deles
+T: Servir à + infinitivo diz a função: ça sert à tenir la vis. O português diz serve para, e o francês pede à. A pergunta é à quoi ça sert ?
+T: Celui, celle, ceux e celles evitam repetir o nome. São o nosso o, a, os, as em o da esquerda, a do meu pai: celui de gauche, celle de mon père.
+T: Eles nunca ficam sozinhos. Depois vem -ci ou -là (celle-ci), de (ceux de Paul) ou qui, que (celle que je préfère).
+T: Para o material, en: un mur en béton, une table en bois. O português usa de.
+R: Escolher entre vários|masculino:celui de gauche|feminino:celle de droite|masculino plural:ceux de mon frère|feminino plural:celles du haut|apontando:celle-ci ou celle-là ?
+R: Para que serve|martelo:un marteau, ça sert à planter un clou|chave de fenda:un tournevis, ça sert à visser|furadeira:une perceuse, ça sert à faire un trou
+N: Esqueceu o nome de um objeto? Na fala, os franceses dizem un truc ou un machin: passe-moi le truc, là. Com ça sert à, você explica o resto.
+V: bricoler = fazer consertos em casa = = Mon père adore bricoler. = Le bricolage é um passatempo muito comum na França.
+V: un marteau = um martelo = = Passe-moi le marteau. = Plural em x: des marteaux.
+V: un clou = um prego = = J'ai planté un clou dans le mur. = Plural: des clous.
+V: un tournevis = uma chave de fenda = = Je cherche un petit tournevis. = O s final soa.
+V: une vis = um parafuso = = Il manque une vis. = Palavra feminina, e o s soa: visse.
+V: une perceuse = uma furadeira = = Ma voisine a une perceuse. = Vem de percer, furar.
+V: un trou = um furo, um buraco = = Il y a un trou dans mon pull. = Plural: des trous.
+V: une étagère = uma prateleira, uma estante = = Les livres sont sur l'étagère. = Estante grande de livros: une bibliothèque.
+V: servir à = servir para = = Cette clé sert à ouvrir la cave. = Presente: je sers, il sert.
+V: réparer = consertar = = Il a réparé mon vélo. = Falso amigo: reparar, notar, é remarquer.
+V: en bois = de madeira = = J'ai acheté une table en bois. = Mesmo modelo: en métal, en plastique, en verre.
+V: je n'y connais rien = não entendo nada disso = = Les voitures ? Je n'y connais rien. = Com assunto: je n'y connais rien en informatique.
+M: Mon marteau est cassé, je prends ___ de mon voisin. = celui / celle / le / ce = Marteau é masculino, e depois vem de: celui de.
+M: Un tournevis, ça sert ___ visser. = à / de / en / que = Servir à + infinitivo.
+M: Ces chaises sont plus solides que ___ du salon. = celles / ceux / les / ces = Chaises, feminino plural: celles.
+M: J'ai acheté une table ___ bois. = en / du / à / par = Material: en.
+M: Quelle lampe ? ___ qui est sur la table. = Celle / La / Celui / Cette = Antes de qui: celle. La sozinho não funciona aqui.
+X: C'est quoi, ce truc ? À quoi ça [sert] ? = servir = Ça sert, com t mudo.
+X: Prends les clous de droite, [ceux] de gauche sont trop petits. = uma palavra = Clous, masculino plural: ceux.
+X: J'ai fait un [trou] dans le mur avec la perceuse. = furo = Un trou.
+X: Ma perceuse ne marche plus, je prends [celle] de mon père. = uma palavra = Perceuse, feminino: celle de.
+X: Mon grand-père sait tout [réparer]. = consertar, no infinitivo = Depois de savoir, infinitivo.
+S: Celui de droite. / Celle de droite. / Ceux de droite. = Celui termina em ui, celle termina em l, ceux tem os lábios arredondados.
+S: Ça sert à couper. / Ça sert à coller. / Ça servait à couper. = Coller tem o aberto e l. Servait tem uma sílaba a mais.
+O: Para que serve esta ferramenta? = à quoi sert cet outil = Sem ça, o objeto vem depois do verbo. Outil não pronuncia o l.
+O: Os do meu irmão são mais caros. = ceux de mon frère sont plus chers = Ceux de + pessoa.
+O: Não entendo nada de informática. = je n'y connais rien en informatique = Expressão fixa: n'y connaître rien.
+C: à quoi ça sert = À com acento, ça com cedilha, sert com t mudo.
+C: celle de mon père est en bois = Celle com dois l. Bois termina em s mudo.
+I2: Num vídeo, Nadia ensina a consertar uma torneira.
+D2: Nadia: Votre robinet goutte ? Pas de panique, on va le réparer ensemble. = Sua torneira está pingando? Calma, vamos consertar juntos.
+D2: Nadia: D'abord, coupez l'eau. C'est l'étape que tout le monde oublie ! = Primeiro, fechem o registro. É a etapa que todo mundo esquece!
+D2: Nadia: Ensuite, dévissez la partie du haut avec une clé comme celle-ci. = Em seguida, desparafusem a parte de cima com uma chave como esta.
+D2: Nadia: Vous voyez ce petit cercle en caoutchouc ? C'est le joint. Il sert à bloquer l'eau. = Estão vendo este pequeno círculo de borracha? É a vedação. Serve para bloquear a água.
+D2: Nadia: S'il est abîmé, changez-le. Ceux du supermarché coûtent moins de deux euros. = Se estiver estragado, troquem. Os do supermercado custam menos de dois euros.
+D2: Nadia: Remontez tout et ouvrez l'eau doucement. = Montem tudo de novo e abram a água devagar.
+D2: Nadia: Ça goutte encore ? Cette fois, appelez un plombier ! = Continua pingando? Desta vez, chamem um encanador!
+Q2: Que etapa muita gente esquece? = Fechar a água / Limpar a torneira / Comprar a peça antes / Testar no fim = Coupez l'eau. C'est l'étape que tout le monde oublie !
+Q2: Para que serve o pequeno círculo de borracha? = Para impedir a passagem da água / Para segurar a chave / Para reduzir o barulho / Para esquentar a água = Il sert à bloquer l'eau.
+Q2: O que fazer se a torneira continuar pingando? = Chamar um profissional / Repetir as etapas / Trocar a torneira / Apertar mais forte = Cette fois, appelez un plombier !
+P: Você está numa loja e não sabe o nome do objeto que procura. Descreva: de que material é, para que serve, e compare com o de outra pessoa. = Bonjour, je cherche un objet, mais je ne connais pas son nom. C'est petit et en métal, et ça sert à ouvrir les bouteilles. Celui de mon ami est rouge, mais je préfère un modèle simple. = Disse para que serve:\bser(t|vent) a \w+ ; Descreveu o objeto:\ben (metal|bois|plastique|verre|caoutchouc|papier|tissu|cuir)|petit|grand|rond|long|leger|lourd ; Usou celui ou celle:\b(celui|celle|ceux|celles)\b = Je cherche un objet… C'est en… Ça sert à… Celui de…
+L: À quoi ça sert ? = Para que serve isso?
+L: Prenez celles de gauche, elles sont plus solides. = Leve as da esquerda, são mais resistentes.
+L: Je n'y connais rien. = Não entendo nada disso.
+
+@A2-5-6|On pend la crémaillère|Missão do bloco 5: morar, combinar e conviver|apresentar a casa nova, convidar e manter a paz com os vizinhos|missao
+I: Karim liga para Inès, que acaba de mudar de casa.
+D: Karim: Alors, cet appartement ? Tu l'as pris ? = E aí, aquele apartamento? Você ficou com ele?
+D: Inès: Oui ! Un trois-pièces au dernier étage. Le salon donne sur les toits. = Fiquei! Dois quartos, no último andar. A sala dá para os telhados.
+D: Karim: Génial ! Et le déménagement, ça s'est bien passé ? = Que ótimo! E a mudança, correu bem?
+D: Inès: Presque. J'ai cassé deux étagères dans l'escalier : la petite et celle de ma grand-mère. = Quase. Quebrei duas prateleiras na escada: a pequena e a da minha avó.
+D: Karim: Celle en bois ? Apporte-la chez moi, je vais la réparer. = A de madeira? Traga aqui em casa, que eu conserto.
+D: Inès: Merci ! Vendredi, on pend la crémaillère avec ma coloc. Tu viens ? = Obrigada! Na sexta, eu e minha colega de casa vamos dar a festa de inauguração. Você vem?
+D: Karim: Avec plaisir ! J'apporte mes enceintes ? = Com prazer! Levo minhas caixas de som?
+D: Inès: Surtout pas ! Le voisin du dessous est boulanger, il se lève à trois heures. = De jeito nenhum! O vizinho de baixo é padeiro, ele levanta às três.
+D: Karim: Alors, invite-le ! Il apportera peut-être des croissants. = Então convide ele! Talvez ele leve uns croissants.
+Q: O que Inès vê da sala? = Os telhados / Um parque / O pátio / A padaria = Le salon donne sur les toits.
+Q: O que Karim se oferece para fazer? = Consertar a prateleira de madeira / Emprestar uma prateleira / Ajudar na mudança / Comprar os croissants = Celle en bois ? Apporte-la chez moi, je vais la réparer.
+Q: Por que Inès recusa as caixas de som? = Um vizinho acorda de madrugada / A colega não gosta de música / O apartamento é pequeno demais / Ela já tem as dela = Le voisin du dessous est boulanger, il se lève à trois heures.
+Q: Qual é a ideia de Karim para evitar problemas? = Chamar o vizinho para a festa / Mudar o dia da festa / Terminar a festa cedo / Fazer a festa na casa dele = Alors, invite-le !
+G: Três jeitos de não repetir
+T: A tarefa deste bloco é viver com os outros: descrever um lugar, combinar regras, reclamar com jeito, consertar o que quebrou. Em todas, você fala muito da mesma coisa, e repetir o nome cansa.
+T: Se é exatamente a coisa já citada, use le, la, les: l'étagère, je la répare. Se é uma quantidade dela, use en: des étagères, j'en ai deux.
+T: Se é outra do mesmo tipo, a de alguém ou de algum lugar, use celui, celle, ceux, celles: ma chambre et celle de ma coloc.
+R: Qual escolher|a própria coisa:je la répare|quantidade:j'en ai deux|a de alguém:celle de ma grand-mère|com qui:ceux qui habitent en bas
+R: Recusar uma oferta|entre amigos:surtout pas !|com carinho:c'est gentil, mais ce n'est pas la peine|formal:non, je vous remercie
+N: Pendre la crémaillère quer dizer pendurar a cremalheira, a peça de metal que segurava a panela sobre o fogo da lareira. Pendurá-la era o último gesto da instalação. Hoje a expressão indica só a festa de casa nova.
+V: pendre la crémaillère = dar uma festa de casa nova = = On pend la crémaillère samedi. = A festa: une pendaison de crémaillère, ou só une crémaillère.
+V: le dernier étage = o último andar = = Ils habitent au dernier étage. = Antes de vogal, dernier soa como dernière.
+V: le toit = o telhado = = Le chat est sur le toit. = O teto visto de dentro é le plafond.
+V: une enceinte = uma caixa de som = = Baisse un peu tes enceintes. = Como adjetivo, enceinte é grávida.
+V: surtout pas = de jeito nenhum = = Du sucre ? Surtout pas ! = Surtout sozinho é principalmente.
+V: s'installer = instalar-se, ir morar = = Ils se sont installés à Lyon. = Também é acomodar-se: installez-vous.
+V: s'habituer à = acostumar-se com = = Je m'habitue au bruit. = O português aceita a ou com. O francês, só à.
+V: le règlement = o regulamento = = Lisez le règlement de l'immeuble. = Uma regra só: une règle, que também é régua.
+V: l'immeuble = o prédio = = C'est un immeuble de six étages. = Falso amigo: não é qualquer imóvel.
+V: la boîte aux lettres = a caixa de correio = = Mets ton nom sur la boîte aux lettres. = A mesma expressão serve para a caixa amarela da rua.
+V: sonner = tocar a campainha, tocar = = On a sonné, tu peux ouvrir ? = Vale também para telefone e despertador.
+V: éteindre = apagar, desligar = = Éteins la lumière, s'il te plaît. = Particípio: éteint. O contrário é allumer.
+M: Et l'étagère ? Je l'ai ___ hier. = réparée / réparé / réparer / réparés = Étagère é feminino e vem antes: réparée.
+M: Ma chambre est plus grande que ___ de mon colocataire. = celle / celui / la / cette = Chambre, feminino, antes de de: celle.
+M: Des cartons vides ? Oui, j'___ ai dix. = en / les / y / leur = Dez é quantidade: en.
+M: Les enceintes font trop de bruit, ne les ___ pas ! = apporte / apportes / apporter / apporté = Imperativo com tu, verbo em -er: sem s.
+M: Les fenêtres de ma chambre ___ sur les toits. = donnent / donne / font / vont = Donner sur, com sujeito plural.
+X: Vendredi, on [pend] la crémaillère. = pendre = On pend, com d mudo.
+X: Les clés ? Je les ai [laissées] chez toi. = laisser = Les clés, feminino plural, vem antes: laissées.
+X: L'entrée est gratuite : vous n'avez rien [à] payer. = uma palavra = N'avoir rien à + infinitivo.
+X: Arrêtez de [crier], les voisins dorment ! = gritar, no infinitivo = Arrêter de + infinitivo.
+X: Je me suis habitué [au] bruit de la rue. = uma palavra = S'habituer à + le: au.
+S: Il est au dernier étage. / Il est au deuxième étage. / Il est au premier étage. = Dernier e premier têm r, deuxième tem z e m.
+S: Éteins la lumière. / Il éteint la lumière. / Il a éteint la lumière. = O imperativo começa direto pelo verbo, sem il.
+O: Convide o vizinho de baixo. = invite le voisin du dessous = De baixo é du dessous.
+O: Apague a luz antes de sair. = éteins la lumière avant de sortir = Avant de + infinitivo.
+O: Ainda não me acostumei com o barulho. = je ne me suis pas encore habitué au bruit = Pronominal: être. Pas encore antes do particípio.
+C: le salon donne sur les toits = Toits tem t e s mudos.
+C: nous avons sonné deux fois = Sonné com dois n. Fois, vez, termina em s.
+I2: LER Carta que Inès encontra na caixa de correio na semana da festa.
+D2: Marc: Chère voisine, bienvenue dans l'immeuble ! Je suis Marc, le boulanger du cinquième. = Cara vizinha, bem-vinda ao prédio! Sou o Marc, o padeiro do quinto andar.
+D2: Marc: Quelques règles à connaître : il est interdit de laisser des vélos dans l'entrée. = Algumas regras que convém conhecer: é proibido deixar bicicletas na entrada.
+D2: Marc: On sort les poubelles à tour de rôle, le mardi soir. Cette semaine, c'est à moi. = A gente leva o lixo para fora em rodízio, na terça à noite. Esta semana é a minha vez.
+D2: Marc: Si la lumière de l'escalier s'éteint, tapez sur le bouton. Il est vieux, mais il marche. = Se a luz da escada apagar, bata no botão. É velho, mas funciona.
+D2: Marc: Merci pour votre invitation ! Ne vous inquiétez pas pour le bruit : samedi, je ne travaille pas. = Obrigado pelo convite! Não se preocupe com o barulho: no sábado eu não trabalho.
+D2: Marc: Alors, vendredi, je viendrai avec plaisir, et j'apporterai le dessert. = Então, na sexta, irei com prazer e levarei a sobremesa.
+Q2: O que não se pode fazer no prédio? = Deixar bicicleta na entrada / Pôr o lixo para fora à noite / Usar a escada no escuro / Dar festas durante a semana = Il est interdit de laisser des vélos dans l'entrée.
+Q2: Por que a festa não vai incomodar Marc? = Ele estará de folga no dia seguinte / Ele vai dormir em outro lugar / Ele mora longe da sala / Ele usa protetor de ouvido = Samedi, je ne travaille pas. E ele vai à festa.
+Q2: O que Inès precisa fazer com o lixo esta semana? = Nada, é a vez de Marc / Levar para fora na terça / Dividir a tarefa com Marc / Deixar na entrada = Cette semaine, c'est à moi, escreve Marc.
+P: Convide um amigo para a festa da sua casa nova: descreva o apartamento, diga o dia e a hora, e peça para ele trazer algo ou alguém. = Salut Karim ! Je me suis installé dans un deux-pièces au troisième étage. Le salon donne sur un parc. Samedi à vingt heures, je pends la crémaillère. Tu peux venir et amener ta sœur ? Apporte aussi un dessert ! = Descreveu a casa:etage|donne|pieces?\b|studio|lumineux|grand|petit|chambre|salon ; Disse o dia e a hora:(lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche|demain).*(heures?|\dh|midi) ; Convidou:viens|venir|invite|cremaillere|fete ; Pediu para trazer:apport|amen = Je me suis installé dans… Samedi à… Apporte… Amène…
+P: Escreva um bilhete para o vizinho de baixo antes da festa: avise, peça desculpas pelo barulho, diga até que horas vai e ofereça uma solução. = Bonjour, je suis votre nouveau voisin du troisième. Samedi soir, je fais une petite fête chez moi. Je suis désolé pour le bruit : on arrêtera la musique à minuit. Si ça vous dérange, appelez-moi. Et venez prendre un verre avec nous ! = Avisou da festa:fete|cremaillere|invite|soiree ; Pediu desculpas pelo barulho:desole|excuse|pardon ; Disse o horário:heures?|minuit|\dh ; Ofereceu uma solução:venez|appelez|sonnez|arreter|baiss|telephon = Je suis votre voisin du… Samedi soir, … Je suis désolé pour… Si ça vous dérange, …
+P: Na festa, um convidado grita na janela e outro quer fumar na sala. Diga o que você fala a cada um, com firmeza e simpatia. = Paul, arrête de crier, s'il te plaît, les voisins dorment ! Hugo, tu ne peux pas fumer ici, c'est interdit dans l'appartement. Mais tu peux descendre dans la cour. = Pediu para parar o barulho:arret\w+ de|moins (de bruit|fort)|pas (si|trop) fort|doucement|crie pas ; Proibiu o cigarro:interdit|pas le droit|(peux|dois|faut) pas|ne fume ; Foi cortês ou deu uma alternativa:s'il (te|vous) plait|desole|mais|dehors|merci = Arrête de…, s'il te plaît. Tu ne peux pas… ici, mais…
+L: Le salon donne sur les toits. = A sala dá para os telhados.
+L: Apporte-la chez moi, je vais la réparer. = Traga aqui em casa, que eu conserto.
+L: Vendredi, on pend la crémaillère. = Na sexta, a gente faz a festa da casa nova.

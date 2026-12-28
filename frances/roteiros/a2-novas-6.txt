@@ -1,0 +1,423 @@
+# A2, bloco 8: Ver o mundo
+
+@A2-8-1|Tu as vu ce film ?|Resumir um filme e opinar: ça parle de, il s'agit de|contar do que trata um filme e dizer o que achou, sem revelar o fim
+I: Thomas quer ir ao cinema e pede a opinião de Léa, que já viu o filme.
+D: Thomas: Tu as vu Le Dernier Phare ? J'hésite à y aller. = Você viu O Último Farol? Estou em dúvida se vou.
+D: Léa: Oui, hier. Ça parle d'un gardien de phare qui reçoit des lettres. = Vi, ontem. É sobre um guardião de farol que recebe cartas.
+D: Thomas: Ce sont des lettres d'amour ? = São cartas de amor?
+D: Léa: On le croit au début. En fait, il s'agit d'une erreur d'adresse. = No começo a gente acha que sim. Na verdade, é um erro de endereço.
+D: Thomas: Et ça se passe à notre époque ? = E se passa nos dias de hoje?
+D: Léa: Non, dans les années cinquante, sur une île. Les images sont magnifiques. = Não, nos anos cinquenta, numa ilha. As imagens são magníficas.
+D: Thomas: Alors, tu me le conseilles ? = Então você me recomenda?
+D: Léa: Oui, pour les acteurs. Mais j'ai trouvé le film un peu long. = Sim, pelos atores. Mas achei o filme um pouco longo.
+D: Thomas: Et à la fin, il répond aux lettres ? = E no fim ele responde às cartas?
+D: Léa: Ah non, je ne te raconte pas la fin ! Va le voir. = Ah, não, não vou te contar o fim! Vai ver.
+Q: Por que o guardião recebe as cartas? = Por engano de endereço / Porque alguém o ama / Porque ele escreveu antes / Porque é carteiro = Il s'agit d'une erreur d'adresse.
+Q: Onde e quando se passa a história? = Numa ilha, nos anos 50 / Numa ilha, hoje / Numa cidade, nos anos 50 / Num navio, há cem anos = Dans les années cinquante, sur une île.
+Q: O que Léa critica? = A duração / Os atores / As imagens / O preço = J'ai trouvé le film un peu long.
+G: Apresentar e avaliar uma história
+T: Ça parle de + assunto é o jeito mais natural de resumir. Il s'agit de + nome é mais cuidado, e o il não se refere ao filme: é impessoal. Não diga le film s'agit de. Diga dans ce film, il s'agit de, ou le film parle de.
+T: O resumo se conta no presente, como em português: un gardien reçoit des lettres. Para situar, use ça se passe + lugar ou época: ça se passe à Marseille, dans les années cinquante.
+T: Achei o filme longo é j'ai trouvé le film long. Trouver recebe a coisa e depois o adjetivo: je l'ai trouvé long. Com uma frase inteira, use je trouve que: je trouve que c'est trop long.
+R: Resumir|assunto:ça parle d'une famille|impessoal:il s'agit d'une histoire vraie|personagem:c'est l'histoire d'un homme qui perd la mémoire|lugar e época:ça se passe en Italie, dans les années vingt
+R: Opinar|gostei muito:ça m'a beaucoup plu|achei longo:je l'ai trouvé long|vale a pena:ça vaut le coup|não vi graça:je n'ai pas accroché|não perca:ne le rate pas
+N: Nos cinemas franceses, VOST quer dizer versão original com legendas, e VF é a versão dublada em francês. Un navet, um nabo, é um filme muito ruim.
+V: le réalisateur = o diretor (de cinema) = = Le réalisateur a trente ans. = Feminino: la réalisatrice. Le directeur dirige uma empresa.
+V: le personnage = o personagem = = Le personnage principal est une infirmière. = Uma pessoa real importante: une personnalité.
+V: jouer dans = atuar em = = Elle joue dans une série. = O papel é le rôle.
+V: ça parle de = é sobre, fala de = = Ça parle de quoi ? = Pergunta básica sobre filmes e livros.
+V: il s'agit de = trata-se de = = Il s'agit d'une erreur. = Sempre il, impessoal.
+V: tiré de = baseado em = = Un film tiré d'un roman. = Inspiré de é mais livre.
+V: émouvant = comovente = = La fin est très émouvante. = O t só soa no feminino.
+V: drôle = engraçado = = C'est le film le plus drôle de l'année. = Un drôle de film é um filme esquisito.
+V: sous-titré = legendado = = Le film est sous-titré en français. = As legendas: les sous-titres.
+V: la bande-annonce = o trailer = = J'ai regardé la bande-annonce. = Plural: les bandes-annonces.
+V: ça vaut le coup = vale a pena = = Va le voir, ça vaut le coup ! = O p de coup não soa.
+V: un navet = um filme ruim = = Ne va pas voir ça, c'est un navet. = Literalmente, um nabo.
+M: Ça parle ___ deux sœurs qui ouvrent un hôtel. = de / sur / à / pour = Parler de. O português aceita falar sobre, o francês pede de.
+M: Dans ce film, ___ d'un voyage au Pôle Nord. = il s'agit / le film s'agit / s'agit / ça agit = Il s'agit de: impessoal, com il.
+M: J'ai trouvé les acteurs ___ . = excellents / excellent / que excellents / d'excellents = O adjetivo concorda com les acteurs.
+M: L'histoire ___ à Lyon pendant la guerre. = se passe / passe / est passée / se passé = Acontecer em um lugar: se passer.
+M: La série, je ___ ai trouvée géniale. = l' / la / lui / en = Trouver quelque chose: la vira l' antes de ai.
+M: C'est un film tiré ___ une histoire vraie. = d' / en / sur / par = Baseado em: tiré de.
+X: C'est l'histoire d'un homme [qui] vit seul dans une forêt. = uma palavra = Sujeito de vit: qui.
+X: Ça se [passe] où, ce film ? = passer, no presente = Se passer: acontecer, ter lugar.
+X: Je l'ai [trouvé] un peu triste, ce livre. = trouver, particípio = Achei + adjetivo: je l'ai trouvé.
+X: Va le voir, ça vaut le [coup] ! = uma palavra: vale a pena = Ça vaut le coup.
+X: Elle [joue] dans une série policière très connue. = atuar, no presente = Jouer dans + filme ou série.
+S: Ça parle d'un gardien. / Ça parle d'une gardienne. / Ça parle du gardien. = D'un é nasal, du tem u francês. Em une, o n soa.
+S: Je l'ai trouvé long. / Je le trouve long. / Je l'ai trouvée longue. = L'ai indica passado, e long não deixa ouvir o g.
+O: Achei o filme um pouco longo. = j'ai trouvé le film un peu long = Trouver + coisa + adjetivo.
+O: É a história de uma mulher que perde a memória. = c'est l'histoire d'une femme qui perd la mémoire = Qui é o sujeito de perd.
+O: Não me conte o fim! = ne me raconte pas la fin ! = No imperativo negativo, me vem antes do verbo.
+C: Ça parle d'une erreur d'adresse. = Adresse, com um d só, ao contrário de address em inglês.
+C: Les acteurs sont excellents. = Excellents com xc. A ligação entre sont e excellents é opcional: son-tekselã.
+I2: Uma jornalista apresenta no rádio a comédia da semana.
+D2: Journaliste: Cette semaine, je vous conseille une comédie : Cent Jours sans pluie. = Esta semana recomendo uma comédia: Cem dias sem chuva.
+D2: Journaliste: Il s'agit d'une histoire vraie : un village n'a plus d'eau pour ses fleurs. = É uma história verdadeira: um vilarejo não tem mais água para as flores.
+D2: Journaliste: Le personnage principal est une factrice de soixante ans, drôle et têtue. = A personagem principal é uma carteira de sessenta anos, engraçada e teimosa.
+D2: Journaliste: Elle n'y connaît rien, mais elle veut fabriquer une machine à pluie ! = Ela não entende nada do assunto, mas quer fabricar uma máquina de chuva!
+D2: Journaliste: L'actrice n'est pas une professionnelle : dans la vie, elle est vraiment factrice. = A atriz não é profissional: na vida real, ela é mesmo carteira.
+D2: Journaliste: Seul regret : la musique, trop forte. Mais allez-y en famille, ça vaut le coup ! = Única pena: a música, alta demais. Mas vão em família, vale a pena!
+Q2: O que há de especial na atriz? = Ela é carteira de verdade / Ela dirigiu o filme / Ela tem cem anos / Ela inventou uma máquina = Dans la vie, elle est vraiment factrice.
+Q2: O que a jornalista não gostou? = Da música / Da história / Da atriz / Do fim = Seul regret : la musique, trop forte.
+Q2: Para quem ela recomenda o filme? = Para famílias / Só para adultos / Para quem gosta de ciência / Para casais = Allez-y en famille, ça vaut le coup !
+P: Recomende a um amigo um filme ou série: assunto, lugar ou época, e sua opinião com um ponto fraco. = Regarde cette série, ça vaut le coup ! Ça parle d'un médecin qui arrive dans un petit village. Ça se passe en Bretagne, dans les années soixante. J'ai trouvé les acteurs excellents, mais la fin est un peu triste. = Disse o assunto:parle d|s'agit d|l'histoire d|raconte ; Situou:se passe|se deroule|annees|en \d+|a l'epoque|dans un|dans une ; Deu a opinião:trouve|ador|plu|aime|vaut|excellent|genial|magnifique|drole|recommande|conseille = Ça parle de… Ça se passe… J'ai trouvé…
+P: Você detestou um filme que todos adoram. Explique por quê, com educação, em três frases. = Tout le monde adore ce film, mais moi, je n'ai pas accroché. Je l'ai trouvé trop long et l'histoire n'est pas originale. Par contre, la musique est très belle. = Deu a opinião negativa:n'ai pas|n'est pas|trop|ennuy|decu|decevant|navet|deteste ; Usou trouver ou outra forma de opinar:trouve|je pense|pour moi|a mon avis|moi = Moi, je n'ai pas accroché. Je l'ai trouvé…
+L: Ça parle d'un gardien de phare qui reçoit des lettres. = É sobre um guardião de farol que recebe cartas.
+L: J'ai trouvé le film un peu long. = Achei o filme um pouco longo.
+L: Je ne te raconte pas la fin ! = Não vou te contar o fim!
+
+@A2-8-2|Les infos du jour|Notícias curtas: nomes que resumem ações e a voz passiva para reconhecer|entender as notícias do dia e resumir uma delas
+I: Boletim de notícias numa rádio local, de manhã.
+D: Journaliste: Bonjour, il est huit heures, voici les titres de ce lundi. = Bom dia, são oito horas, aqui estão as manchetes desta segunda.
+D: Journaliste: Ouverture ce matin du nouveau pont pour les vélos, dans le centre. = Abertura, nesta manhã, da nova ponte para bicicletas, no centro.
+D: Journaliste: Incendie cette nuit dans un garage : gros dégâts, mais aucun blessé. = Incêndio na madrugada numa oficina: grandes danos, mas nenhum ferido.
+D: Journaliste: Dix familles ont été réveillées par les pompiers. Elles sont rentrées chez elles. = Dez famílias foram acordadas pelos bombeiros. Já voltaram para casa.
+D: Journaliste: Hausse du prix du bus : le ticket passera à deux euros en janvier. = Aumento do preço do ônibus: a passagem vai passar a dois euros em janeiro.
+D: Journaliste: Arrivée de la neige en montagne : la circulation sera difficile ce soir. = Chegada da neve na montanha: o trânsito será difícil hoje à noite.
+D: Journaliste: Enfin, un chat perdu depuis deux ans a été retrouvé dans une école. = Por fim, um gato perdido havia dois anos foi encontrado numa escola.
+D: Journaliste: Son propriétaire ? Le directeur de l'école, qui le cherchait partout ailleurs ! = O dono? O diretor da escola, que o procurava em todos os outros lugares!
+Q: O que aconteceu com as pessoas perto do incêndio? = Foram acordadas e já voltaram / Ficaram feridas / Foram para um hotel / Ainda não podem voltar = Dix familles ont été réveillées… Elles sont rentrées chez elles.
+Q: O que muda em janeiro? = O preço do ônibus / O horário do ônibus / A ponte das bicicletas / O diretor da escola = Le ticket passera à deux euros en janvier.
+Q: Por que a notícia do gato é engraçada? = Estava na escola do próprio dono / Pegou o ônibus sozinho / Causou o incêndio / Voltou a pé pela ponte = Son propriétaire ? Le directeur de l'école.
+G: A língua das manchetes
+T: Manchetes trocam o verbo por um nome: on ouvre un pont vira ouverture d'un pont; la neige arrive vira arrivée de la neige. O artigo inicial costuma desaparecer.
+T: Muitos desses nomes seguem o verbo: fermer, la fermeture; arriver, l'arrivée; augmenter, l'augmentation. Os terminados em tion, ure e ée são femininos, e os em ment são masculinos: le changement.
+T: Para reconhecer a voz passiva, procure être + particípio: un chat a été retrouvé, um gato foi encontrado. Quem faz a ação, quando aparece, vem com par: par les pompiers. Por enquanto, basta entender.
+R: Do verbo ao nome|ouvrir:l'ouverture|fermer:la fermeture|arriver:l'arrivée|partir:le départ|augmenter:l'augmentation|changer:le changement
+R: Passiva para reconhecer|presente:le pont est fermé par la police|passado:le pont a été fermé|futuro:le pont sera fermé demain
+N: Les infos é a forma corrente de les informations, no plural: écouter les infos. Uma só notícia é une info ou une nouvelle. E cette nuit pode ser a noite que passou ou a que vem: o verbo decide.
+V: les titres = as manchetes = = Voici les titres du journal. = Os mais importantes: les gros titres.
+V: les dégâts = os danos, os estragos = = La tempête a fait des dégâts. = Quase sempre no plural.
+V: un incendie = um incêndio = = Un incendie a détruit la forêt. = Masculino. Fogo em geral: le feu.
+V: le pompier = o bombeiro = = Les pompiers sont arrivés vite. = Na França, o número deles é o dezoito.
+V: blessé = ferido = = Il y a deux blessés légers. = Falso amigo do inglês blessed. Ferir-se: se blesser.
+V: la hausse = a alta, o aumento = = La hausse des prix continue. = O contrário: la baisse. O h não soa e não aceita l'.
+V: la circulation = o trânsito = = La circulation est difficile. = Sair no trânsito: circuler.
+V: le témoin = a testemunha = = Le témoin a tout vu. = Masculino, também para mulher.
+V: une enquête = uma investigação = = Une enquête est en cours. = Também pesquisa com perguntas.
+V: retrouver = reencontrar, achar de novo = = On a retrouvé le voleur. = Encontrar algo novo: trouver.
+V: le maire = o prefeito = = Le maire a visité l'école. = A prefeitura é la mairie. Mesmo som de la mère: o artigo separa.
+V: avoir lieu = acontecer, realizar-se = = Le match aura lieu dimanche. = Para eventos marcados. O sujeito é o evento.
+M: ___ d'une nouvelle piscine en juin. = Ouverture / Ouvrir / Ouvert / Ouvre = Manchete com nome: ouverture de.
+M: Trois tableaux ont été ___ cette nuit. = volés / volé / volées / voler = Passiva: o particípio concorda com trois tableaux.
+M: La route est fermée ___ la police. = par / de / pour / pela = O agente vem com par.
+M: ___ des prix inquiète les familles. = La hausse / L'hausse / Le hausse / Haut = H aspirado: la hausse, sem elisão.
+M: Le concert ___ samedi, place du marché. = aura lieu / prendra place / fera lieu / sera lieu = Realizar-se: avoir lieu.
+X: Le magasin ferme : [fermeture] définitive samedi. = nome de fermer = Fermer, la fermeture.
+X: Le voleur a été [arrêté] par la police. = arrêter, particípio = Passiva no passado: a été arrêté.
+X: L'[arrivée] du train est prévue à midi. = nome de arriver = Arriver, l'arrivée, com dois e.
+X: Il y a eu un accident, mais [aucun] blessé. = nenhum = Aucun + singular.
+X: La réunion aura [lieu] à la mairie. = uma palavra = Avoir lieu.
+S: Le pont a été fermé. / Le pont a fermé. / Le pont était fermé. = A été são três vogais: a-ê-tê.
+S: La baisse des prix. / La hausse des prix. / Le bus est pris. = Baisse começa com b, hausse começa pela vogal.
+O: Um gato foi encontrado pelos bombeiros. = un chat a été retrouvé par les pompiers = Quem faz a ação vem com par.
+O: O preço da passagem vai aumentar. = le prix du ticket va augmenter = Du ticket: de + le.
+O: A festa vai se realizar na praça. = la fête aura lieu sur la place = Avoir lieu no futuro: aura lieu. Na praça: sur la place.
+C: L'incendie a fait beaucoup de dégâts. = Dégâts com acento agudo e circunflexo.
+C: La circulation sera difficile ce soir. = Difficile com dois f. Ce soir, e não se soir.
+I2: LER Notícia de um jornal local sobre um museu.
+D2: Article: Fermeture surprise du musée de la Mer, hier après-midi. = Fechamento inesperado do Museu do Mar, ontem à tarde.
+D2: Article: Vers quinze heures, un employé a entendu un bruit étrange derrière un tableau. = Por volta das quinze horas, um funcionário ouviu um barulho estranho atrás de um quadro.
+D2: Article: Les visiteurs ont été évacués en dix minutes, et une spécialiste est venue sur place. = Os visitantes foram retirados em dez minutos, e uma especialista foi ao local.
+D2: Article: Résultat de l'enquête : trois mille abeilles vivaient dans le mur ! = Resultado da investigação: três mil abelhas viviam na parede!
+D2: Article: Elles ont été transportées à la campagne, chez un producteur de miel. = Elas foram levadas para o campo, para a propriedade de um produtor de mel.
+D2: Article: La réouverture aura lieu mercredi. Les visiteurs d'hier pourront revenir gratuitement. = A reabertura será na quarta. Os visitantes de ontem poderão voltar de graça.
+D2: Article: Quant au miel, il sera bientôt vendu à la boutique du musée. = Quanto ao mel, ele logo será vendido na loja do museu.
+Q2: Qual era a causa do barulho? = Abelhas na parede / Um quadro que caiu / Um visitante preso / Um problema elétrico = Trois mille abeilles vivaient dans le mur !
+Q2: O que ganha quem estava no museu? = Uma nova entrada gratuita / Um pote de mel / O dinheiro de volta / Um desconto na loja = Les visiteurs d'hier pourront revenir gratuitement.
+Q2: Para onde foram os insetos? = Para a casa de um produtor de mel / Para um laboratório / Para o jardim do museu / Para outra parede = Elles ont été transportées à la campagne, chez un producteur de miel.
+P: Resuma para um amigo francês uma notícia recente, real ou inventada: o que, onde, quando e o resultado. = Hier soir, il y a eu un incendie dans un restaurant du centre-ville. Les pompiers sont arrivés en cinq minutes. Il y a des dégâts, mais aucun blessé. Le restaurant rouvrira en mars. = Disse quando:hier|ce matin|cette nuit|aujourd'hui|lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche|semaine|mois ; Disse onde:\b(dans|a|au|en|pres|sur)\b ; Contou o fato:il y a eu|\b(a|ont|est|sont) (\w+ )?\w+(e|es|ee|ees|u|us|is|it|i|ert)\b = Hier, à…, il y a eu… Les… sont… Résultat :…
+P: Escreva três manchetes sem verbo sobre a sua cidade: uma abertura, uma mudança de preço e um evento. = Ouverture d'une nouvelle bibliothèque dans le centre. Baisse du prix du café à la fac. Arrivée de cent musiciens pour la fête de samedi. = Anunciou uma abertura:ouverture|inauguration|reouverture ; Falou de preço:(hausse|baisse|augmentation|changement) d ; Anunciou um evento:arrivee|fete|concert|match|festival|depart|retour|visite|course = Ouverture de… Hausse de… Arrivée de…
+L: Voici les titres de ce lundi. = Aqui estão as manchetes desta segunda.
+L: Un chat perdu depuis deux ans a été retrouvé. = Um gato perdido havia dois anos foi encontrado.
+L: Gros dégâts, mais aucun blessé. = Grandes danos, mas nenhum ferido.
+
+@A2-8-3|Un geste pour la planète|Agir pelo ambiente: pour, sans e il suffit de + infinitivo|explicar hábitos ecológicos, com finalidade e modo
+I: Inès e Hugo dividem um apartamento e conversam na cozinha.
+D: Inès: Hugo, tu as encore jeté une bouteille en verre dans la mauvaise poubelle ! = Hugo, você jogou de novo uma garrafa de vidro na lixeira errada!
+D: Hugo: Oh, pardon. Trier, c'est trop compliqué pour moi. = Ah, desculpa. Separar o lixo é complicado demais para mim.
+D: Inès: Mais non ! Il suffit de regarder l'affiche sur le frigo. = Que nada! É só olhar o cartaz na geladeira.
+D: Hugo: Et toi, tu restes vingt minutes sous la douche sans penser à l'eau ! = E você, que fica vinte minutos no banho sem pensar na água!
+D: Inès: C'est vrai… Je pourrais mettre un réveil pour sortir plus vite. = É verdade… Eu poderia pôr um despertador para sair mais rápido.
+D: Hugo: On fait un pari ? Une semaine sans rien gaspiller. = Vamos apostar? Uma semana sem desperdiçar nada.
+D: Inès: D'accord. Et le perdant ? = Combinado. E quem perder?
+D: Hugo: Il descend les poubelles pendant un mois ! = Leva o lixo para baixo durante um mês!
+D: Inès: Ça marche. Au fait, tu as laissé la lumière de ta chambre allumée. = Fechado. Aliás, você deixou a luz do seu quarto acesa.
+D: Hugo: Zut ! On commence demain ? = Puxa! A gente começa amanhã?
+Q: O que Inès critica primeiro? = Hugo colocou vidro no lugar errado / Hugo deixou a luz acesa / Hugo demora no banho / Hugo não desceu o lixo = Tu as encore jeté une bouteille en verre dans la mauvaise poubelle !
+Q: Qual é o ponto fraco de Inès? = Os banhos longos / A luz acesa / A geladeira aberta / A separação do lixo = Tu restes vingt minutes sous la douche.
+Q: O que acontece com quem perder a aposta? = Vai cuidar do lixo por um mês / Vai pagar a conta de água / Vai limpar a cozinha / Vai fazer um cartaz = Il descend les poubelles pendant un mois !
+Q: Por que Hugo quer começar só no dia seguinte? = Já cometeu um erro naquele dia / Vai viajar à noite / A lixeira está cheia / Falta comprar o despertador = Tu as laissé la lumière de ta chambre allumée. Zut !
+G: Finalidade, ausência, condição mínima
+T: Pour + infinitivo diz a finalidade: un réveil pour sortir plus vite. Na forma negativa, ne pas fica junto, antes do verbo: pour ne pas gaspiller, para não desperdiçar.
+T: Sans + infinitivo diz o que não acontece: sans penser à l'eau, sem pensar na água. Com nada, sans já é negativo, então basta rien: sans rien jeter, sem jogar nada fora.
+T: Il suffit de + infinitivo é basta, é só. O de é obrigatório, e o il não é ninguém: il suffit de lire l'affiche.
+R: Com infinitivo|para:pour économiser l'eau|para não:pour ne pas polluer|sem:sans gaspiller|basta:il suffit de trier|em vez de:au lieu de jeter
+R: Gestos do dia a dia|apagar:éteindre la lumière|fechar a torneira:fermer le robinet|consertar:réparer au lieu de jeter|usar de novo:réutiliser les sacs|comprar usado:acheter d'occasion
+N: Na França, as lixeiras têm cores conforme o tipo de lixo. As regras variam de cidade para cidade, mas o vidro costuma ter um contêiner próprio na rua.
+V: jeter = jogar fora = = Ne jette pas ce sac ! = Je jette, nous jetons. Jogar bola é jouer.
+V: la poubelle = a lixeira = = Mets ça à la poubelle. = Sortir les poubelles: pôr o lixo na rua.
+V: trier = separar, fazer a triagem = = On trie le papier et le plastique. = O substantivo: le tri.
+V: les déchets = o lixo, os resíduos = = On produit trop de déchets. = O t e o s finais não soam.
+V: le verre = o vidro, o copo = = Une bouteille en verre. = Mesmo som de vert, verde, e de vers.
+V: gaspiller = desperdiçar = = On gaspille trop de nourriture. = O substantivo: le gaspillage.
+V: il suffit de = basta = = Il suffit de demander. = Ça suffit ! é chega!
+V: le robinet = a torneira = = Ferme bien le robinet. = O t não soa.
+V: d'occasion = usado, de segunda mão = = J'ai un vélo d'occasion. = Une occasion também é uma oportunidade.
+V: réparer = consertar = = Il répare les vieux téléphones. = Reparar em algo é remarquer.
+V: polluer = poluir = = Cette usine pollue la rivière. = Com dois l.
+V: se passer de = ficar sem, abrir mão de = = Je peux me passer de voiture. = Outro sentido de se passer: acontecer.
+M: Je prends le vélo ___ polluer moins. = pour / par / de / afin = Finalidade: pour + infinitivo.
+M: Éteins la télé pour ___ de l'électricité. = ne pas gaspiller / ne gaspiller pas / pas gaspiller ne / non gaspiller = Com infinitivo, ne pas fica junto.
+M: Il suffit ___ fermer la fenêtre. = de / à / pour / que = Il suffit de + infinitivo.
+M: Elle est partie sans ___ la lumière. = éteindre / éteint / éteignant / éteins = Sans + infinitivo.
+M: On a mangé toute la semaine sans ___ jeter. = rien / pas / aucun / personne = Sem jogar nada: sans rien + infinitivo.
+X: Il part toujours [sans] dire au revoir : c'est impoli. = uma palavra = Sem + infinitivo: sans.
+X: Pour réussir, il [suffit] de pratiquer un peu chaque jour. = suffire, no presente = Il suffit, com dois f e t mudo.
+X: Marche au lieu [de] prendre la voiture. = uma palavra = Au lieu de + infinitivo.
+X: Parle doucement pour ne [pas] réveiller le bébé. = uma palavra: para não = Pour ne pas + infinitivo.
+X: J'ai acheté un téléphone d'[occasion], presque neuf. = uma palavra: usado = D'occasion: de segunda mão.
+S: Il part sans manger. / Il part en mangeant. / Il parle sans manger. = Sans + infinitivo termina em jê. Part e parle diferem no l.
+S: Il suffit de trier. / Il a fallu trier. / Il sait déjà trier. = Suffit tem o u francês seguido de fi.
+O: Basta fechar a torneira. = il suffit de fermer le robinet = Il suffit de + infinitivo.
+O: Ele saiu sem apagar a luz. = il est sorti sans éteindre la lumière = Sans + infinitivo.
+O: Eu posso ficar sem carro. = je peux me passer de voiture = Se passer de, sem artigo.
+C: Il suffit de trier les déchets. = Suffit com dois f. Déchets com t e s mudos.
+C: On peut vivre sans gaspiller. = Sans, e não cent: os dois soam igual.
+I2: Uma jornalista visita uma oficina gratuita de consertos, coordenada por Antoine.
+D2: Journaliste: Antoine, chaque samedi, vous réparez des objets gratuitement. Pourquoi ? = Antoine, todo sábado você conserta objetos de graça. Por quê?
+D2: Antoine: Pour éviter de jeter ! Souvent, il suffit de changer une petite pièce. = Para evitar jogar fora! Muitas vezes basta trocar uma pecinha.
+D2: Journaliste: Qu'est-ce qu'on vous apporte le plus ? = O que as pessoas mais trazem?
+D2: Antoine: Des cafetières et des lampes. Et une fois, un accordéon ! = Cafeteiras e luminárias. E uma vez, um acordeão!
+D2: Journaliste: Un accordéon ! Et vous l'avez réparé ? = Um acordeão! E você conseguiu consertar?
+D2: Antoine: Oui, mais sa propriétaire n'est jamais revenue. Depuis, j'apprends à en jouer. = Sim, mas a dona nunca voltou. Desde então estou aprendendo a tocar.
+D2: Journaliste: Et pour venir, il faut un rendez-vous ? = E para vir, é preciso marcar hora?
+D2: Antoine: Non, mais ne partez pas sans apprendre : ici, on répare ensemble. = Não, mas não vá embora sem aprender: aqui a gente conserta junto.
+Q2: Por que Antoine criou a oficina? = Para reduzir o que vai para o lixo / Para ganhar dinheiro / Para vender peças / Para dar aulas de música = Pour éviter de jeter !
+Q2: O que aconteceu com o acordeão? = A dona não voltou para buscar / Não teve conserto / Foi vendido / Foi jogado fora = Sa propriétaire n'est jamais revenue.
+Q2: O que se espera dos visitantes? = Que participem do conserto / Que marquem hora / Que paguem as peças / Que deixem o objeto e voltem depois = Ne partez pas sans apprendre : ici, on répare ensemble.
+P: Escreva um cartaz para o seu prédio com três conselhos ecológicos. Use pour, sans e il suffit de. = Chers voisins, pour économiser l'eau, il suffit de fermer le robinet pendant la vaisselle. Ne quittez pas la cave sans éteindre la lumière. Et prenez l'escalier pour rester en forme ! = Usou pour + infinitivo:pour (ne pas |l'|les |la |le |moins |mieux )?\w+(er|ir|re|oir)\b ; Usou sans:\bsans\b ; Usou il suffit de:suffit (de|d') ? = Pour économiser…, il suffit de… Ne… pas sans…
+P: Conte o que você já faz pelo ambiente, o que ainda não consegue fazer e por quê. = Je trie mes déchets et je répare mes vieux vêtements au lieu de les jeter. Mais je ne peux pas encore me passer de voiture, parce que mon hôpital est loin. = Disse o que faz:\bje (\w+ )?\w+|j'\w+ ; Disse o que não consegue:ne (\w+ )?(\w+ )?(pas|plus|jamais)|n'\w+ (pas|plus|jamais)|difficile|du mal ; Disse por quê:parce qu|car|pour|a cause = Je trie… au lieu de… Mais je ne peux pas encore… parce que…
+L: Il suffit de regarder l'affiche. = É só olhar o cartaz.
+L: Une semaine sans rien gaspiller. = Uma semana sem desperdiçar nada.
+L: On répare au lieu de jeter. = A gente conserta em vez de jogar fora.
+
+@A2-8-4|Jours de fête|Explicar tradições com qui, que, où e avoir lieu|apresentar uma festa a um estrangeiro: data, origem dos objetos e costumes
+I: É janeiro. Karim participa pela primeira vez de um costume francês na casa de Emma.
+D: Emma: Regardez bien dans votre part de galette ! Qui a la fève ? = Olhem bem no seu pedaço de torta! Quem está com a fava?
+D: Karim: La quoi ? Moi, j'ai mordu dans quelque chose de dur… = A o quê? Eu mordi alguma coisa dura…
+D: Emma: C'est elle ! C'est le petit objet qu'on cache dans la galette. = É ela! É o objetinho que a gente esconde na torta.
+D: Karim: Et qu'est-ce que je gagne ? Une visite chez le dentiste ? = E o que eu ganho? Uma visita ao dentista?
+D: Emma: Une couronne ! La personne qui trouve la fève devient le roi ou la reine. = Uma coroa! A pessoa que acha a fava vira o rei ou a rainha.
+D: Karim: Super ! Et le roi, qu'est-ce qu'il fait ? = Legal! E o que o rei faz?
+D: Emma: Chez nous, il achète la prochaine galette. = Aqui em casa, ele compra a próxima torta.
+D: Karim: Ah, voilà le piège ! Et la fête a lieu quand, exactement ? = Ah, aí está a armadilha! E quando é a festa, exatamente?
+D: Emma: Début janvier. Mais c'est un gâteau qu'on mange pendant tout le mois. = No começo de janeiro. Mas é um bolo que se come o mês inteiro.
+D: Karim: Alors, la prochaine fois, je prendrai une toute petite part. = Então, da próxima vez, vou pegar um pedaço bem pequeno.
+Q: O que é a fève? = Um objeto escondido no doce / Uma coroa / Um tipo de torta / Um presente para o rei = C'est le petit objet qu'on cache dans la galette.
+Q: Na casa de Emma, o que o rei deve fazer? = Comprar a próxima torta / Cortar a torta / Escolher a data / Usar a coroa o mês todo = Chez nous, il achète la prochaine galette.
+Q: Por que Karim quer um pedaço pequeno na próxima vez? = Para não achar a fava / Porque não gostou / Porque está de dieta / Para sobrar para Emma = Ah, voilà le piège !
+G: Explicar uma tradição
+T: Para explicar uma palavra que não existe na outra língua, dê a categoria e uma relativa: c'est un objet qu'on cache, c'est une fête qui dure trois jours, c'est un jour où on ne travaille pas.
+T: Avoir lieu diz quando e onde um evento se realiza: la fête a lieu en février, le défilé aura lieu place de la mairie. O sujeito é o evento, nunca uma pessoa.
+T: As datas vêm com le e sem preposição: le quatorze juillet. Só o primeiro dia do mês usa ordinal: le premier mai.
+R: Definir com uma relativa|um objeto:c'est un objet qu'on cache|um bolo:c'est un gâteau qui se mange en janvier|um dia:c'est un jour où on offre des fleurs|uma pessoa:c'est la personne qui porte la couronne
+R: Situar uma festa|data:le quatorze juillet|mês:en février|começo do mês:début janvier|véspera:la veille de Noël|evento:le défilé a lieu le matin
+N: La galette des rois é da Epifania, no começo de janeiro. Em dois de fevereiro, na Chandeleur, comem-se crêpes. No primeiro de maio, dá-se um raminho de muguet, o lírio-do-vale, para dar sorte.
+V: la galette = a torta de reis = = On partage la galette en huit. = Em geral de massa folhada com creme de amêndoa. Na Bretanha, é uma panqueca salgada.
+V: cacher = esconder = = Où as-tu caché les cadeaux ? = Esconder-se: se cacher.
+V: la couronne = a coroa = = Le roi porte une couronne en papier. = Dois n em francês.
+V: le jour férié = o feriado = = Lundi, c'est un jour férié. = No plural: les jours fériés.
+V: faire le pont = emendar o feriado = = On fait le pont jusqu'à dimanche. = A mesma imagem da ponte entre o feriado e o fim de semana.
+V: le défilé = o desfile = = Le défilé commence à dix heures. = Vale para o militar, o de carnaval e o de moda.
+V: le feu d'artifice = os fogos de artifício = = On regarde le feu d'artifice. = No singular para o espetáculo inteiro.
+V: se déguiser en = fantasiar-se de = = Il se déguise en pirate. = En, e não de. A fantasia: le déguisement.
+V: porter bonheur = dar sorte = = Ce bijou me porte bonheur. = O contrário: porter malheur.
+V: souhaiter = desejar (votos) = = Je vous souhaite une bonne année. = O voto, no plural: les vœux.
+V: le réveillon = a ceia de Natal ou de Ano-Novo = = On passe le réveillon chez mes parents. = Para as duas noites, de 24 e de 31.
+V: la coutume = o costume = = C'est une vieille coutume. = Feminino. Falso amigo: le costume é o terno.
+M: C'est un gâteau ___ on mange en janvier. = qu' / qui / où / que = On é o sujeito, o bolo é o objeto: que vira qu'.
+M: Noël est une fête ___ réunit la famille. = qui / que / où / qu'elle = A festa é o sujeito de réunit.
+M: Le premier janvier est un jour ___ tout est fermé. = où / que / qui / quand = Com jour, tempo: où.
+M: La fête ___ chaque année en juin. = a lieu / est lieu / prend lieu / fait lieu = Realizar-se: avoir lieu.
+M: Pour le carnaval, elle se déguise ___ médecin. = en / de / comme de / à = Se déguiser en.
+M: Je suis né ___ mai. = le premier / en premier / au premier / le un = Data com le, e premier para o dia um.
+X: Le concert aura [lieu] sur la plage. = uma palavra = Avoir lieu: realizar-se.
+X: Je vous [souhaite] une bonne année ! = desejar, no presente = Souhaiter, com t que soa.
+X: Voilà le cadeau [que] ma mère m'a offert. = uma palavra = Ma mère é o sujeito, então o cadeau é objeto: que.
+X: C'est la ville [où] le défilé est le plus beau. = uma palavra = Lugar: où, com acento.
+X: Le muguet porte [bonheur]. = uma palavra: sorte = Porter bonheur: dar sorte.
+S: C'est le roi qui choisit. / C'est le roi que je choisis. / C'est la loi qui choisit. = Com qui, o rei escolhe. Com que, ele é escolhido. Roi e loi diferem na primeira consoante.
+S: Il fait le pont. / Il fait le point. / Il fait les ponts. = Pont tem on nasal, point soa puã. Le e les mudam a vogal.
+O: É uma festa que dura três dias. = c'est une fête qui dure trois jours = Sujeito de dure: qui.
+O: É o objeto que se esconde no bolo. = c'est l'objet qu'on cache dans le gâteau = Objeto direto: que, qu' antes de on.
+O: Desejo a vocês um bom ano. = je vous souhaite une bonne année = Année, e não an, nos votos.
+C: Le défilé a lieu le matin. = Défilé com dois acentos agudos. A lieu em duas palavras.
+C: C'est une fête qu'on aime beaucoup. = Fête com circunflexo. Qu'on com apóstrofo.
+I2: Numa crônica de rádio, uma moradora conta a festa do vilarejo dela.
+D2: Narratrice: Dans mon village, la plus grande fête a lieu le premier dimanche de septembre. = No meu vilarejo, a maior festa acontece no primeiro domingo de setembro.
+D2: Narratrice: C'est la fête de la pomme de terre, que nous préparons pendant des mois ! = É a festa da batata, que preparamos durante meses!
+D2: Narratrice: Le matin, il y a un défilé où les enfants se déguisent en légumes. = De manhã, tem um desfile em que as crianças se fantasiam de legumes.
+D2: Narratrice: À midi, on mange sur la place, à une table qui mesure cent mètres. = Ao meio-dia, comemos na praça, numa mesa que mede cem metros.
+D2: Narratrice: L'an dernier, il a plu toute la journée, mais personne n'est parti. = No ano passado, choveu o dia inteiro, mas ninguém foi embora.
+D2: Narratrice: Il n'y a pas eu de feu d'artifice, alors on a dansé sous les parapluies. = Não teve fogos de artifício, então dançamos debaixo dos guarda-chuvas.
+D2: Narratrice: Depuis, c'est devenu une coutume : on danse avec un parapluie, même au soleil ! = Desde então virou costume: dançamos com guarda-chuva, mesmo com sol!
+Q2: Do que as crianças se fantasiam? = De legumes / De reis / De guarda-chuvas / De cozinheiros = Les enfants se déguisent en légumes.
+Q2: O que não aconteceu no ano passado? = O espetáculo de fogos / O almoço / A dança / A festa = Il n'y a pas eu de feu d'artifice.
+Q2: De onde vem o costume do guarda-chuva? = De um ano de chuva / De uma lenda antiga / De um desfile de moda / Do sol forte de setembro = L'an dernier, il a plu… on a dansé sous les parapluies. Depuis, c'est devenu une coutume.
+P: Explique a um francês uma festa brasileira: quando acontece, o que se faz, e uma palavra típica com c'est un… qui ou que. = La fête de la Saint-Jean a lieu en juin. On danse autour d'un grand feu et on mange du maïs. Il y a aussi la canjica : c'est un dessert qu'on prépare avec du lait et du maïs. = Situou a festa:a lieu|\b(en|le) (\w+ )?(janvier|fevrier|mars|avril|mai|juin|juillet|aout|septembre|octobre|novembre|decembre) ; Contou o que se faz:\bon \w+ ; Definiu com relativa:c'est (un|une|le|la) .*(\bqui\b|\bque\b|qu'|\bou\b) = La fête de… a lieu… On… C'est un… qu'on…
+P: Escreva um cartão de Ano-Novo a uma família francesa que recebeu você: votos, uma lembrança boa e um convite. = Chers amis, je vous souhaite une très bonne année ! Je n'oublie pas la galette que nous avons mangée ensemble. Venez au Brésil en juin : il y a une fête qui vous plaira beaucoup. Je vous embrasse, Léo = Desejou:souhaite|bonne annee|meilleurs voeux|bonheur ; Lembrou algo:oublie|souviens|pense|avons|merci|c'etait|etait ; Convidou:venez|viens|j'aimerais|invite|vous pouvez|attends = Je vous souhaite… Je n'oublie pas… Venez…
+L: C'est le petit objet qu'on cache dans la galette. = É o objetinho que a gente esconde na torta.
+L: La fête a lieu début janvier. = A festa acontece no começo de janeiro.
+L: Je vous souhaite une bonne année ! = Desejo a vocês um bom ano!
+
+@A2-8-5|Pourtant, je le savais|Ligar ideias: pourtant, par contre, en plus, c'est pour ça que|contar um tropeço, marcando contraste, acréscimo e consequência
+I: Hugo acaba de sair de uma prova oral. Claire o espera no corredor.
+D: Claire: Alors, ton oral ? Tu en fais, une tête ! = E aí, sua prova oral? Que cara é essa!
+D: Hugo: J'ai oublié une date. Pourtant, je la savais par cœur ! = Esqueci uma data. E olha que eu sabia de cor!
+D: Claire: C'est le trac. Ça arrive à tout le monde. = É o nervosismo. Acontece com todo mundo.
+D: Hugo: En plus, l'examinatrice écrivait sans jamais sourire. = E ainda por cima, a examinadora escrevia sem nunca sorrir.
+D: Claire: Et la deuxième question ? = E a segunda pergunta?
+D: Hugo: Là, par contre, j'ai bien parlé. Elle m'a même félicité. = Aí, já foi diferente, falei bem. Ela até me deu os parabéns.
+D: Claire: Tu vois ! Tu t'inquiètes pour rien. = Está vendo? Você se preocupa à toa.
+D: Hugo: Attends. À la fin, j'ai dit au revoir, et je suis entré dans le placard. = Espera. No fim, eu disse até logo e entrei no armário.
+D: Claire: Non ! C'est pour ça que tu es tout rouge ? = Não! É por isso que você está todo vermelho?
+D: Hugo: Oui. Mais au moins, l'examinatrice a souri ! = É. Mas pelo menos a examinadora sorriu!
+Q: Por que Hugo está frustrado com a data? = Ele a sabia de cor / Ninguém a ensinou / Ela não estava no programa / Ele a confundiu com um nome = Pourtant, je la savais par cœur !
+Q: Como foi a segunda pergunta? = Ele se saiu bem / Ele não respondeu / Ela foi anulada / Ela era mais longa = Là, par contre, j'ai bien parlé.
+Q: O que fez a examinadora sorrir? = Hugo errou de porta / Hugo contou uma piada / Hugo ficou vermelho ao falar / Hugo acertou a data = Je suis entré dans le placard.
+G: Quatro conectores da conversa
+T: Pourtant opõe um fato ao que se esperava: j'ai oublié ; pourtant, je le savais. É o nosso e olha que, no entanto. Par contre só coloca lado a lado duas coisas diferentes: la date, non ; la deuxième question, par contre, oui.
+T: Par contre não é pelo contrário. Para negar e afirmar o oposto, use au contraire: tu es déçu ? Non, au contraire, je suis ravi !
+T: C'est pour ça que apresenta a consequência, e parce que apresenta a causa. A ordem se inverte: je suis tombé, c'est pour ça que je suis en retard. Je suis en retard parce que je suis tombé.
+R: Conectores|contra a expectativa:pourtant, je le savais|contraste:par contre, l'oral était facile|acréscimo:en plus, il pleuvait|consequência:c'est pour ça que je suis en retard|o oposto:au contraire, j'ai adoré
+R: Falar de provas|passar por ela:passer un examen|ser aprovado:réussir un examen|ser reprovado:rater un examen|repetir a prova:repasser un examen
+N: Passer un examen é fazer a prova, e não ser aprovado. J'ai passé mon examen ainda não diz o resultado. Em en plus, com o sentido de além disso, o s soa: ã plüss.
+V: pourtant = no entanto, e olha que = = Il est fatigué. Pourtant, il a dormi. = Não é portanto, que é donc.
+V: par contre = já, em compensação = = Le film est long. Par contre, il est beau. = Em texto formal: en revanche.
+V: en plus = além disso, ainda por cima = = Il est en retard, et en plus, il râle ! = O s soa.
+V: c'est pour ça que = é por isso que = = C'est pour ça que je t'appelle. = Mais formal: c'est pourquoi.
+V: par cœur = de cor = = Je connais son numéro par cœur. = Cœur é coração, e o nosso de cor vem da mesma palavra latina.
+V: le trac = o nervosismo antes de se apresentar = = J'ai le trac avant chaque oral. = De palco, prova ou entrevista.
+V: rater = perder, ir mal em = = J'ai raté mon examen. = Também rater le bus.
+V: oser = ousar, ter coragem de = = Je n'ose pas lui parler. = Seguido direto do infinitivo.
+V: pour rien = à toa, por nada = = J'ai couru pour rien. = Também quase de graça: il l'a eu pour rien.
+V: faire exprès = fazer de propósito = = Pardon, je n'ai pas fait exprès ! = O s final não soa: ekspré.
+V: féliciter = dar parabéns = = Je te félicite pour ton examen. = Félicitations ! Em aniversário: joyeux anniversaire.
+V: changer d'avis = mudar de ideia = = Elle a changé d'avis. = Sem artigo e no singular.
+M: Il ne répond pas. ___, son téléphone est allumé. = Pourtant / Donc / Parce que / C'est pour ça que = O fato contraria o esperado.
+M: J'ai raté le bus, ___ je suis en retard. = c'est pour ça que / parce que / pourtant / par contre = Perder o ônibus é a causa, o atraso é a consequência.
+M: Je n'aime pas le thé. ___, j'adore le café. = Par contre / Donc / C'est pour ça que / En plus = Duas coisas diferentes, lado a lado.
+M: Le restaurant est sale, et ___ , le service est lent. = en plus / pourtant / par contre / parce que = Um segundo ponto negativo: acréscimo.
+M: Tu es fâché ? Non, ___, je suis très content ! = au contraire / par contre / pourtant / à cause = O oposto: au contraire.
+X: Il fait froid, et en [plus], il pleut. = uma palavra = En plus: ainda por cima.
+X: J'ai beaucoup révisé. [Pourtant|Cependant|Toutefois], j'ai raté l'examen. = no entanto = Contra a expectativa: pourtant.
+X: Je connais cette chanson par [cœur]. = uma palavra = De cor: par cœur.
+X: Je suis désolé, je n'ai pas fait [exprès]. = uma palavra = Faire exprès: fazer de propósito.
+X: Au début, elle voulait venir, mais elle a changé d'[avis]. = uma palavra: ideia = Changer d'avis.
+S: Pourtant, il est venu. / Pour toi, il est venu. / Pourquoi il est venu ? = Tant é nasal; toi e quoi terminam em uá.
+S: En plus, je suis en retard. / Un bus est en retard. / Je ne suis plus en retard. = En plus com s que soa, antes de je suis.
+O: É por isso que eu não vim. = c'est pour ça que je ne suis pas venu = C'est pour ça que + frase completa.
+O: Eu não tive coragem de responder. = je n'ai pas osé répondre = Oser sem preposição.
+O: Ela mudou de ideia por minha causa. = elle a changé d'avis à cause de moi = Changer d'avis, e à cause de + pessoa.
+C: Pourtant, je le savais par cœur. = Cœur com o e a colados. Savais termina em ais.
+C: C'est pour ça que je suis en retard. = Ça com cedilha. Retard com d mudo.
+I2: Thomas deixa um recado de voz para Léa sobre uma decisão difícil.
+D2: Thomas: Salut Léa ! J'ai eu la réponse pour le poste : c'est oui ! = Oi, Léa! Recebi a resposta da vaga: é sim!
+D2: Thomas: Pourtant, j'étais sûr d'avoir raté l'entretien. = E olha que eu tinha certeza de ter ido mal na entrevista.
+D2: Thomas: Le salaire est bon et, en plus, je pourrais travailler chez moi le vendredi. = O salário é bom e, além disso, eu poderia trabalhar em casa às sextas.
+D2: Thomas: Par contre, le bureau est à l'autre bout de la ville : une heure de trajet ! = Já o escritório fica do outro lado da cidade: uma hora de trajeto!
+D2: Thomas: C'est pour ça que j'hésite. Et ils veulent ma réponse demain matin. = É por isso que estou em dúvida. E eles querem minha resposta amanhã de manhã.
+D2: Thomas: Toi aussi, tu as changé de travail. Tu regrettes ? Rappelle-moi ce soir ! = Você também mudou de emprego. Você se arrepende? Me liga hoje à noite!
+Q2: Por que a resposta surpreendeu Thomas? = Ele achava que tinha ido mal / Ele não tinha se candidatado / A vaga já estava ocupada / Ele tinha recusado = J'étais sûr d'avoir raté l'entretien.
+Q2: O que o faz hesitar? = A distância / O salário / O horário de sexta / O chefe = Le bureau est à l'autre bout de la ville… C'est pour ça que j'hésite.
+Q2: Até quando ele deve responder? = Até a manhã seguinte / Até sexta / Até hoje à noite / Até a semana que vem = Ils veulent ma réponse demain matin.
+P: Conte um dia em que tudo deu errado. Use pourtant, en plus e c'est pour ça que. = Lundi, j'ai raté le bus. Pourtant, je suis parti tôt ! En plus, il pleuvait et je n'avais pas de parapluie. C'est pour ça que je suis arrivé en retard à mon examen. = Marcou o contraste:pourtant|par contre|mais ; Acrescentou:en plus|de plus|aussi ; Marcou a consequência:c'est pour (ca|cela) qu|donc|alors|c'est pourquoi = J'ai… Pourtant… En plus… C'est pour ça que…
+P: Responda a Thomas: diga um ponto a favor, um contra e o que faria no lugar dele. = Félicitations ! Le salaire est bon et tu peux rester chez toi le vendredi. Par contre, deux heures de transport par jour, c'est fatigant. À ta place, je dirais oui, et je chercherais un appartement plus près. = Reagiu:felicit|bravo|super|content|bonne nouvelle|genial ; Marcou o contraste:par contre|mais|pourtant|cependant ; Aconselhou:a ta place|tu devrais|tu pourrais|je pense|je dirais|accepte|si j'etais = Félicitations ! … Par contre,… À ta place, je…
+L: Pourtant, je la savais par cœur ! = E olha que eu sabia de cor!
+L: C'est pour ça que tu es tout rouge ? = É por isso que você está todo vermelho?
+L: Je n'ai pas fait exprès. = Não fiz de propósito.
+
+@A2-8-6|Le bilan du A2|Prova do nível A2|mostrar o que você já sabe fazer no nível A2, no formato do DELF|prova
+I: Élise liga para o serviço de objetos perdidos da estação.
+D: Agent: Objets trouvés, bonjour. Je vous écoute. = Objetos perdidos, bom dia. Pode falar.
+D: Élise: Bonjour, hier soir, j'ai oublié mon sac dans le train pour Dijon. = Bom dia, ontem à noite esqueci minha mochila no trem para Dijon.
+D: Agent: Vous pouvez me le décrire ? = Pode descrevê-la para mim?
+D: Élise: C'est un sac à dos vert, assez vieux. Il y avait un ordinateur dedans. = É uma mochila verde, bem velha. Tinha um computador dentro.
+D: Agent: On vient justement de m'apporter deux sacs verts. Il y avait autre chose ? = Acabaram de me trazer duas mochilas verdes. Tinha mais alguma coisa?
+D: Élise: Oui, un cahier de musique et une boîte de biscuits. = Tinha, um caderno de música e uma caixa de biscoitos.
+D: Agent: Alors, c'est bien ce sac. Mais je ne vois pas d'ordinateur… = Então é mesmo esta. Mas não estou vendo nenhum computador…
+D: Élise: Oh non ! Attendez, mon frère m'écrit : je l'ai laissé sur sa table ! = Ah, não! Espere, meu irmão está me escrevendo: deixei em cima da mesa dele!
+D: Agent: Tant mieux ! Venez avant samedi, avec une pièce d'identité. = Que bom! Venha antes de sábado, com um documento de identidade.
+D: Élise: Je travaille toute la semaine. Mon frère peut venir à ma place ? = Trabalho a semana toda. Meu irmão pode ir no meu lugar?
+D: Agent: Oui, si vous lui donnez une lettre signée. On ferme à dix-neuf heures. = Pode, se a senhora der a ele uma carta assinada. Fechamos às dezenove horas.
+Q: O que Élise perdeu no trem? = Uma mochila / Uma mala / Um violão / Um casaco = J'ai oublié mon sac dans le train… C'est un sac à dos vert.
+Q: Por que o agente precisa de mais detalhes? = Recebeu duas parecidas / Não acha nenhuma / Não acredita em Élise / A mochila está vazia = On vient justement de m'apporter deux sacs verts.
+Q: O que permite reconhecer a mochila certa? = O caderno e os biscoitos / O computador / O nome escrito nela / A cor = Un cahier de musique et une boîte de biscuits… Alors, c'est bien ce sac.
+Q: Onde está o computador? = Na casa do irmão / No trem / Na outra mochila / No trabalho de Élise = Mon frère m'écrit : je l'ai laissé sur sa table !
+Q: Por que Élise não vai buscar a mochila? = Trabalha todos os dias / Está em Dijon / Está doente / Não tem documento = Je travaille toute la semaine.
+Q: O que o irmão dela vai precisar levar? = Uma carta assinada / O caderno de música / A passagem de trem / O computador = Oui, si vous lui donnez une lettre signée.
+G: Como funciona o DELF A2
+T: A prova tem quatro partes, com 25 pontos cada: compreensão oral, compreensão escrita, produção escrita e produção oral. Para passar, é preciso ter 50 em 100 e pelo menos 5 em cada parte.
+T: Na escuta, leia as perguntas antes do áudio e sublinhe a palavra que decide: quem, quando, quanto. Desconfie da primeira informação: uma mudança costuma vir depois de mais, finalement ou en fait.
+T: Na escrita há dois textos de 60 palavras no mínimo: contar uma experiência e escrever uma mensagem para convidar, agradecer, pedir desculpas ou responder. Reserve cinco minutos para reler verbos, concordâncias e acentos.
+T: No oral, você se apresenta, fala sozinho sobre um tema sorteado e resolve uma situação com o examinador. Se não entender, peça para repetir: isso também é saber comunicar.
+R: Frases que salvam no oral|pedir repetição:vous pouvez répéter, s'il vous plaît ?|ganhar tempo:c'est une bonne question|corrigir-se:pardon, je voulais dire samedi|dar exemplo:par exemple, l'été dernier|encerrar:voilà, c'est tout
+R: Revisão dos tempos|fato passado:hier, j'ai oublié mon sac|cenário:il pleuvait et j'étais fatigué|acabou de acontecer:je viens d'arriver|plano:demain, j'irai au marché|condição:si tu veux, on y va ensemble|conselho:tu devrais partir plus tôt
+N: Releia a consigne antes de entregar. Se ela pede que você agradeça, recuse e proponha outra data, são três coisas, e cada uma vale pontos.
+V: les objets trouvés = os achados e perdidos = = Allez aux objets trouvés. = O francês fala só do que foi achado.
+V: dedans = dentro = = Il n'y a rien dedans. = Sem complemento depois. Com complemento: dans le sac.
+V: tant mieux = que bom, melhor assim = = Il va mieux ? Tant mieux ! = O contrário: tant pis.
+V: une pièce d'identité = um documento de identidade = = Vous avez une pièce d'identité ? = Pièce de novo com outro sentido.
+V: au plus tard = no máximo, o mais tardar = = Arrivez à midi au plus tard. = O contrário: au plus tôt.
+V: remercier = agradecer = = Je te remercie pour ton aide. = Com objeto direto: je te, je le remercie.
+V: s'excuser = pedir desculpas = = Il s'est excusé pour son retard. = Excuse-moi, excusez-moi.
+V: dormir sur place = dormir no local = = On peut dormir sur place. = Sur place vale para qualquer atividade.
+V: un sac de couchage = um saco de dormir = = Prends ton sac de couchage. = Vem de coucher, deitar.
+V: accepter de = aceitar = = Elle a accepté de venir. = De + infinitivo. Refuser funciona igual.
+V: faire une surprise = fazer uma surpresa = = On lui fait une surprise. = À pessoa: lui.
+V: dès que possible = assim que possível = = Répondez-moi dès que possible. = Fórmula útil em mensagens.
+M: Quand j'étais enfant, je ___ au foot tous les dimanches. = jouais / ai joué / joue / jouerai = Hábito no passado: imparfait.
+M: Hier, elles ___ au marché à pied. = sont allées / ont allé / sont allé / allaient été = Aller com être, e concordância feminina plural.
+M: Tu as parlé à tes parents ? Oui, je ___ ai tout raconté. = leur / les / lui / eux = Raconter à eux: leur.
+M: C'est un roman ___ j'ai lu en deux jours. = que / qui / où / quoi = Je é o sujeito, e o romance é o objeto: que.
+M: Il fait plus froid ici ___ à Nice. = qu' / de / comme / que de = Comparação: plus… que.
+M: Si tu ___ le train de midi, on pourra déjeuner ensemble. = prends / prendras / prendrais / prendre = Depois de si, presente. O resultado vai para o futuro.
+M: Je ne bois plus ___ café le soir. = de / du / le / un = Depois da negação: de.
+M: Tu as l'air fatigué, tu ___ te coucher plus tôt. = devrais / devrai / dois de / devras de = Conselho: tu devrais + infinitivo.
+X: Nous sommes [arrivés] trop tard, le musée était fermé. = arriver, particípio (um grupo de homens) = Com être, concordância: arrivés.
+X: Je connais bien Rome, j'[y] vais chaque année. = uma palavra = Lugar já citado: y.
+X: C'est la plus belle ville [du] monde. = uma palavra = Superlativo com de: de + le vira du.
+X: J'habite à Lyon [depuis] trois ans, et j'y suis toujours. = uma palavra = Começou no passado e continua: depuis.
+X: Demain, il [fera] beau dans toute la France. = faire, no futuro = Futuro irregular: fer-.
+X: L'homme [qui] parle est mon professeur. = uma palavra = Sujeito de parle: qui.
+X: Je me suis [levé] à six heures ce matin. = se lever, particípio (fala Léo) = Pronominal com être: levé.
+X: Ces lunettes sont à ma mère. Je [les] lui rends ce soir. = um pronome = Coisa no plural, antes de lui: les.
+S: J'ai oublié mon sac. / J'oubliais mon sac. / J'oublie mon sac. = Ai marca o passado composto, e o fim é -é.
+S: Il vient d'arriver. / Il vient arriver. / Il va arriver. = Vient d' é passado recente, va é futuro.
+O: Acabei de receber sua mensagem. = je viens de recevoir ton message = Venir de + infinitivo.
+O: Você pode vir no meu lugar? = tu peux venir à ma place ? = À ma place: no meu lugar.
+O: É o melhor filme do ano. = c'est le meilleur film de l'année = Bon vira le meilleur, com de.
+C: J'ai laissé mon ordinateur chez mon frère. = Laissé com dois s e acento. Chez com z mudo.
+C: Quand j'étais petit, nous habitions à la campagne. = Étais com s, e habitions no imparfait.
+I2: LER E-mail de convite que Marc manda a você.
+D2: Marc: Salut Léo ! Nadia va avoir trente ans, et nous lui préparons une surprise. = Oi, Léo! Nadia vai fazer trinta anos, e estamos preparando uma surpresa para ela.
+D2: Marc: La fête aura lieu samedi, dans la maison de ses parents, au bord du lac. = A festa será no sábado, na casa dos pais dela, à beira do lago.
+D2: Marc: Nadia croit que nous allons au cinéma. Surtout, ne lui dis rien ! = Nadia acha que vamos ao cinema. Por favor, não diga nada a ela!
+D2: Marc: Arrive à dix-huit heures au plus tard : elle sera là une demi-heure après. = Chegue às dezoito horas no máximo: ela vai estar lá meia hora depois.
+D2: Marc: Pour y aller, prends le bus douze. Mais attention, il n'y en a plus après vingt-deux heures ! = Para ir, pegue o ônibus doze. Mas atenção, depois das vinte e duas não há mais nenhum!
+D2: Marc: Si tu veux dormir sur place, apporte un sac de couchage : il reste plusieurs lits. = Se quiser dormir lá, leve um saco de dormir: ainda há várias camas.
+D2: Marc: On lui offre un vélo. Chacun donne quinze euros, mais tu peux me les donner samedi. = Vamos dar uma bicicleta a ela. Cada um dá quinze euros, mas você pode me entregar no sábado.
+D2: Marc: Réponds-moi avant jeudi. Et dis-moi si tu peux apporter un dessert ! Marc = Me responda antes de quinta. E me diga se você pode levar uma sobremesa! Marc
+Q2: A que horas Nadia deve chegar? = Às 18h30 / Às 18h / Às 22h / Às 12h = Arrive à dix-huit heures au plus tard : elle sera là une demi-heure après.
+Q2: O que Nadia pensa que vai fazer no sábado? = Ir ao cinema / Jantar com os pais / Andar de bicicleta / Dormir no lago = Nadia croit que nous allons au cinéma.
+Q2: Que problema terá quem quiser ir embora às onze da noite? = Não há mais ônibus / A casa fica trancada / Não há mais camas / É preciso avisar antes = Il n'y en a plus après vingt-deux heures.
+Q2: O que você precisa dizer a Marc antes de quinta? = Se vai e se leva a sobremesa / Que presente vai comprar / Se já pagou os quinze euros / Que ônibus vai pegar = Réponds-moi avant jeudi. Et dis-moi si tu peux apporter un dessert !
+P: Escrita 1, 60 palavras ou mais: você passou um fim de semana na casa de amigos. Conte onde foi, o que fez, como era o lugar e o que achou. = Le week-end dernier, je suis allé chez des amis à la campagne. Ils habitent dans une vieille maison entourée d'arbres. Samedi, nous avons fait une longue promenade et nous avons mangé au bord de la rivière. Il faisait beau, mais l'eau était très froide ! Le soir, on a joué aux cartes jusqu'à minuit. C'était génial, et j'aimerais y retourner cet été. = Contou fatos no passado:(suis|sommes|est) (\w+ )?(alle|parti|arrive|rentre|reste|venu|sorti)|\b(ai|a|avons) \w+(e|u|is|it|i)\b ; Descreveu com o imparfait:etait|etaient|avait|faisait|j'etais ; Deu a opinião:genial|super|ador|aime|magnifique|content|agreable|plu|bien|decu ; Escreveu 60 palavras ou mais:(\S+ ){57,}\S+ = Le week-end dernier, je suis allé… Il faisait… Nous avons… C'était…
+P: Escrita 2, 60 palavras ou mais: responda ao e-mail de Marc. Agradeça, aceite, diga como vai chegar, responda sobre a sobremesa e faça uma pergunta. = Salut Marc ! Merci beaucoup pour ton invitation, c'est une très bonne idée. Je viendrai avec plaisir, et je te promets de ne rien dire à Nadia. Je prendrai le bus douze et j'arriverai vers dix-sept heures trente. Je peux apporter un gâteau au chocolat, c'est ma spécialité. J'aimerais aussi dormir sur place : est-ce que je peux arriver plus tôt pour vous aider ? À samedi, Léo = Agradeceu:merci|remercie|gentil ; Aceitou:avec plaisir|viendrai|je viens|serai la|d'accord|accepte|j'y serai ; Disse como chega:bus|voiture|train|velo|a pied|taxi|metro ; Falou da sobremesa:dessert|gateau|tarte|glace|mousse|crepes|chocolat|fruits ; Fez uma pergunta:est-ce qu|quelle?s?|combien|tu (peux|veux|as)|comment|\bou\b|qui ; Escreveu 60 palavras ou mais:(\S+ ){57,}\S+ = Merci pour… Je viendrai… Je prendrai… J'apporterai… Est-ce que… ?
+P: Preparação do oral: a cidade onde você mora agrada a você? Dê sua posição, duas razões, um ponto negativo e o que você mudaria. = Oui, ma ville me plaît beaucoup. D'abord, les gens sont accueillants et on y mange très bien. En plus, il y a toujours quelque chose à faire le week-end. Par contre, la circulation est terrible : je passe une heure par jour dans le bus. À la place du maire, je créerais plus de pistes pour les vélos. = Deu a posição:plait|aime|ador|deteste|prefere|oui|non ; Organizou as razões:d'abord|en plus|ensuite|aussi|parce qu|car ; Marcou um ponto negativo:par contre|mais|pourtant|trop|dommage|manque ; Disse o que mudaria:\w+rais\b|il faudrait|il faut|on devrait|on pourrait = Ma ville me plaît… D'abord,… En plus,… Par contre,… Je…rais
+L: On vient justement de m'apporter deux sacs verts. = Acabaram de me trazer duas mochilas verdes.
+L: Il suffit de prendre le bus douze. = Basta pegar o ônibus doze.
+L: Je viendrai avec plaisir. = Vou com prazer.

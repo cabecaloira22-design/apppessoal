@@ -1,0 +1,318 @@
+@B1-4-3|Coup de gueule|Irritação e queixa: ça m'agace que, j'en ai assez que|reclamar com clareza, do desabafo entre amigos à queixa educada
+I: No escritório, Chloé está furiosa e desabafa com Julien.
+D: Chloé: J'en ai assez ! Quelqu'un a encore mangé mon yaourt dans le frigo du bureau. = Já chega! Alguém comeu de novo meu iogurte da geladeira do escritório.
+D: Julien: Un yaourt ? C'est peut-être juste un oubli. = Um iogurte? Vai ver foi só uma distração.
+D: Chloé: C'est le troisième cette semaine ! Et ça m'agace que personne ne dise rien. J'avais écrit mon prénom dessus, en rouge. = É o terceiro esta semana! E me irrita que ninguém fale nada. Eu tinha escrito meu nome nele, em vermelho.
+D: Julien: Ah… Un yaourt à la vanille, dans un petit pot en verre ? = Ah… Um iogurte de baunilha, num potinho de vidro?
+D: Chloé: Oui. Comment tu le sais ? = É. Como você sabe?
+D: Julien: Euh… Le matin, je n'ai pas encore mes lentilles. Je croyais que c'étaient ceux de la cantine. = É que… de manhã ainda estou sem as lentes. Eu achava que eram os do refeitório.
+D: Chloé: Je n'en reviens pas ! Et tu m'as laissée accuser Karim pendant trois jours ? = Não acredito! E você me deixou acusar o Karim por três dias?
+D: Julien: J'ai honte, je te jure. Demain, je t'en rapporte six, et j'écris ton nom sur chaque pot. = Estou com vergonha, juro. Amanhã trago seis para você e escrevo seu nome em cada pote.
+Q: O que mais irrita Chloé, além do sumiço? = O silêncio dos colegas / O preço dos iogurtes / A sujeira da geladeira / O atraso de Karim = Ça m'agace que personne ne dise rien.
+Q: Como Julien se entrega? = Ele descreve o iogurte / Ele deixa um pote na mesa / Karim conta tudo / Ele escreveu o nome dele no pote = Un yaourt à la vanille, dans un petit pot en verre ?
+Q: Qui Chloé a-t-elle accusé par erreur ? = Karim / Julien / La cantine / Le directeur = Tu m'as laissée accuser Karim pendant trois jours ?
+G: Reclamar: subjuntivo, infinitivo ou substantivo
+T: Ça m'agace, ça m'énerve, j'en ai assez exprimem emoção. Se outra pessoa faz a ação, vem que + subjuntivo: ça m'agace qu'il soit toujours en retard. É como em português: me irrita que ele seja assim.
+T: Se quem reclama e quem faz são a mesma pessoa, use de + infinitivo: j'en ai assez d'attendre. Com coisa, de + substantivo: j'en ai assez du bruit. O en de j'en ai assez é parte fixa da expressão e não sai.
+T: O tom muda tudo. Entre amigos, j'en ai marre. Neutro, j'en ai assez. Numa reclamação a um serviço, je trouve inadmissible que ou je regrette que, também com subjuntivo.
+R: Do familiar ao formal|estou cheio:j'en ai marre que tu cries|já chega:j'en ai assez que tu cries|não suporto:je ne supporte pas que tu cries|formal:je trouve inadmissible qu'on nous parle ainsi
+R: Três construções|que + subjuntivo:j'en ai assez que tu sois en retard|de + infinitivo:j'en ai assez d'attendre|de + substantivo:j'en ai assez du bruit
+N: Un coup de gueule é um desabafo irritado em público. É familiar, porque la gueule é a cara ou a boca de um animal. Cuidado com ta gueule, que é um cala a boca grosseiro.
+V: en avoir assez de = estar farto de = = J'en ai assez de ce bruit. = Mais familiar: en avoir marre de.
+V: agacer = irritar, dar nos nervos = = Sa façon de rire m'agace. = Mais fraco que mettre en colère.
+V: ne pas supporter = não suportar = = Je ne supporte pas l'odeur du tabac. = Falso amigo: dar suporte é soutenir ou aider.
+V: un oubli = um esquecimento = = Désolé, c'est un oubli de ma part. = Do verbo oublier. O jeito educado de não acusar.
+V: ne pas en revenir = não acreditar, ficar pasmo = = Il a démissionné ? Je n'en reviens pas ! = Expressa surpresa forte, boa ou ruim.
+V: accuser quelqu'un de = acusar alguém de = = On m'a accusé d'avoir menti. = Falso amigo parcial: accuser réception é confirmar o recebimento.
+V: avoir honte de = ter vergonha de = = J'ai honte de mon erreur. = Ser tímido é être timide. Avoir honte é por algo que se fez.
+V: des écouteurs = fones de ouvido = = Tu as vu mes écouteurs ? = Os grandes, que cobrem a orelha, são un casque.
+V: le savoir-vivre = a boa educação, os bons modos = = Dire bonjour, c'est du savoir-vivre. = Não confunda com l'éducation, que é também o ensino.
+V: oser = ousar, ter coragem de = = Je n'ose pas lui demander. = Direto com infinitivo, sem preposição.
+V: rougir = ficar vermelho, corar = = Elle rougit quand on la regarde. = Vem de rouge. Também blanchir e jaunir.
+V: râler = resmungar, reclamar = = Arrête de râler et aide-moi ! = Familiar. Quem vive reclamando é un râleur, une râleuse.
+M: Ça m'énerve qu'il ___ toujours en retard. = soit / est / sera / être = Irritação + que: subjuntivo.
+M: J'en ai assez ___ attendre. = d' / que / pour / à = Mesma pessoa: de + infinitivo.
+M: Je ne supporte pas qu'on me ___ comme ça. = réponde / répond / répondra / répondre = Emoção + que: subjuntivo, réponde.
+M: J'___ ai marre de ce travail. = en / y / le / lui = En avoir marre: en é fixo.
+M: Je n'ose pas ___ mon chef. = réveiller / de réveiller / à réveiller / que réveiller = Oser vem direto com infinitivo.
+X: Ça m'agace que tu ne [fasses] jamais la vaisselle. = faire = Subjuntivo de faire: fasses.
+X: J'en ai assez [du] bruit des voisins. = de + le = De + le bruit: du bruit.
+X: Il a mangé tout le gâteau ? Je n'en [reviens] pas ! = revenir = Ne pas en revenir, no presente.
+X: Je trouve inadmissible que le train [ait] deux heures de retard. = avoir = Opinião de reprovação + que: subjuntivo de avoir.
+X: J'ai [honte] d'avoir menti. = vergonha = Avoir honte de, sem artigo.
+O: Estou farto de esperar o ônibus. = j'en ai assez d'attendre le bus = Attendre não pede preposição antes de le bus.
+O: Me irrita que ele não responda. = ça m'agace qu'il ne réponde pas = Que + subjuntivo, com ne e pas em volta do verbo.
+O: Não tenho coragem de falar com ele. = je n'ose pas lui parler = Lui antes do infinitivo.
+C: J'en ai assez que tu cries. = Cries com -es não se distingue de crie pelo som.
+C: Ça m'énerve qu'il soit en retard. = Ça com cedilha. Soit, do subjuntivo, soa suá.
+I2: LER Uma leitora escreveu à revista do trem.
+D2: Article: Chaque matin, je prends le train de sept heures et j'aimerais lire. Impossible : un voyageur regarde ses vidéos sans écouteurs, une autre raconte son divorce au téléphone. = Toda manhã pego o trem das sete e gostaria de ler. Impossível: um passageiro vê vídeos sem fone, outra conta o divórcio ao telefone.
+D2: Article: J'en ai assez qu'on m'impose ces conversations. Un wagon n'est pas un salon privé. = Estou farta de que me imponham essas conversas. Um vagão não é uma sala particular.
+D2: Article: On me conseille souvent de mettre un casque. Mais pourquoi serait-ce à moi de m'équiper, si ce sont les autres qui manquent de savoir-vivre ? = Muita gente me aconselha a usar fone. Mas por que eu é que teria de me equipar, se são os outros que não têm educação?
+D2: Article: Hier, j'ai enfin osé parler à mon voisin. Il a rougi, il a coupé le son et il m'a remerciée : personne ne lui avait jamais rien dit. = Ontem, enfim tive coragem de falar com o passageiro ao meu lado. Ele ficou vermelho, desligou o som e me agradeceu: ninguém nunca tinha dito nada a ele.
+D2: Article: Depuis, je le sais : râler dans son coin ne sert à rien. Il vaut mieux demander, avec le sourire, dès le premier jour. = Desde então eu sei: resmungar sozinha não adianta nada. É melhor pedir, com um sorriso, desde o primeiro dia.
+Q2: Por que ela não aceita a ideia de usar um fone? = Acha que os outros é que devem mudar / Não gosta de música / Quer ouvir os avisos do trem / O fone dela quebrou = Pourquoi serait-ce à moi de m'équiper ?
+Q2: Como reagiu o passageiro? = Desligou o som e agradeceu / Mudou de lugar / Respondeu mal / Fingiu que não ouviu = Il a coupé le son et il m'a remerciée.
+Q2: Quelle leçon tire-t-elle ? = Il faut parler tôt et gentiment / Il faut prendre le train plus tard / Il faut écrire à la compagnie / Il faut râler plus fort = Il vaut mieux demander, avec le sourire, dès le premier jour.
+P: Escreva seu desabafo sobre um hábito que irrita você no transporte, na faculdade ou em casa. Explique, reclame com que + subjuntivo e proponha algo. = J'en ai assez que les gens parlent pendant les cours ! Hier, je n'ai rien entendu pendant une heure. Ça m'agace que personne ne dise rien. Il vaudrait mieux sortir pour discuter. = Expressou irritação:assez|marre|agace|enerve|supporte|inadmissible ; Usou que na queixa:(assez|marre|agace|enerve|supporte pas|supporte plus|inadmissible) qu ; Propôs uma solução:il faut|il faudrait|vaut mieux|vaudrait mieux|on pourrait|on devrait|pourquoi ne pas|je propose|demand = J'en ai assez que… Ça m'agace que… On pourrait…
+P: Agora diga a mesma coisa à pessoa, com educação, em duas frases. = Excusez-moi, je n'arrive pas à entendre le professeur. Est-ce que vous pourriez parler moins fort, s'il vous plaît ? = Começou com cortesia:excus|pardon|desole|bonjour ; Pediu com suavidade:pourriez|pourrais|serait il|serait-il|s'il (vous|te) plait|ca vous derange|ca te derange = Excusez-moi, je n'arrive pas à… Vous pourriez…
+L: Ça m'agace que personne ne dise rien. = Me irrita que ninguém fale nada.
+L: Je n'en reviens pas ! = Não acredito!
+L: J'en ai assez qu'on m'impose ces conversations. = Estou farta de que me imponham essas conversas.
+
+@B1-4-4|On fait la paix|Desculpas: en vouloir à, s'excuser d'avoir fait|reconhecer um erro, pedir desculpas e aceitar as do outro
+I: Luc percebe que Inès anda distante e vai falar com ela.
+D: Luc: Inès, tu as deux minutes ? Depuis samedi, tu ne réponds plus à mes messages. = Inès, você tem dois minutos? Desde sábado você não responde mais às minhas mensagens.
+D: Inès: Franchement, je t'en veux, Luc. Tu as raconté à tout le monde que je voulais démissionner. = Francamente, estou chateada com você, Luc. Você contou para todo mundo que eu queria pedir demissão.
+D: Luc: Je sais, et je m'excuse d'en avoir parlé. Je croyais que tes collègues étaient déjà au courant. = Eu sei, e peço desculpas por ter falado disso. Achei que seus colegas já soubessem.
+D: Inès: Mais non ! Mon chef l'a appris par eux. Tu imagines ma tête, quand il m'a appelée dans son bureau ? = Claro que não! Meu chefe ficou sabendo por eles. Imagina a minha cara quando ele me chamou na sala dele?
+D: Luc: C'est entièrement ma faute. Si tu veux, je l'appelle pour lui expliquer. = A culpa é toda minha. Se você quiser, ligo para ele e explico.
+D: Inès: Surtout pas ! Bon… En réalité, il l'a bien pris. Il m'a même proposé une augmentation. = De jeito nenhum! Bom… Na verdade, ele reagiu bem. Até me ofereceu um aumento.
+D: Luc: Alors, tu me pardonnes ? = Então, você me perdoa?
+D: Inès: Oui. Mais la prochaine fois que je te confie un secret, garde-le pour toi. Et c'est toi qui paies le dîner ! = Perdoo. Mas da próxima vez que eu te confiar um segredo, guarde para você. E quem paga o jantar é você!
+Q: Por que Inès está chateada? = Luc contou os planos dela a outras pessoas / Luc esqueceu o jantar / Luc falou mal do trabalho dela / Luc pediu demissão sem avisar = Tu as raconté à tout le monde que je voulais démissionner.
+Q: Como Luc explica o erro? = Achava que os colegas já soubessem / Queria ajudá-la a ter um aumento / Não sabia que era sério / O chefe tinha perguntado = Je croyais que tes collègues étaient déjà au courant.
+Q: Comment le chef a-t-il réagi ? = Il lui a proposé plus d'argent / Il l'a renvoyée / Il a appelé Luc / Il ne lui a rien dit = Il m'a même proposé une augmentation.
+G: En vouloir à e o infinitivo passado
+T: En vouloir à quelqu'un é ficar chateado com alguém, guardar rancor. A pessoa vem com à, e por isso vira me, te, lui, leur: je lui en veux. O en é fixo, como em j'en ai assez.
+T: Para se desculpar de algo já feito, use de + infinitivo passado: je m'excuse d'avoir crié, je suis désolé d'être arrivé si tard. Equivale ao nosso por ter gritado. O francês usa de, e não pour nem par, com s'excuser.
+T: Na negativa, ne pas fica junto antes do auxiliar: je suis désolé de ne pas avoir appelé. O motivo de um rancor segue o mesmo molde: je t'en veux d'avoir menti.
+R: En vouloir à|estou chateado com você:je t'en veux|com ele ou ela:je lui en veux|com eles:je leur en veux|não fique chateado:ne m'en veux pas
+R: Pedir desculpas|com avoir:je m'excuse d'avoir crié|com être:je suis désolé d'être parti|na negativa:je regrette de ne pas avoir appelé|formal:je vous prie de m'excuser
+N: Je m'excuse é comum, mas há quem ache pouco educado, como se a pessoa perdoasse a si mesma. Com um desconhecido ou um chefe, prefira excusez-moi ou je vous prie de m'excuser.
+V: en vouloir à = estar chateado com, guardar rancor de = = Tu m'en veux encore ? = Sem o en muda tudo: vouloir é querer.
+V: s'excuser de = pedir desculpas por = = Il s'est excusé de son retard. = Com ação passada: s'excuser d'avoir oublié.
+V: être au courant = estar sabendo = = Tu es au courant de la nouvelle ? = Mettre au courant é avisar. Le courant também é a corrente elétrica.
+V: démissionner = pedir demissão = = Elle a démissionné en mai. = Ser demitido é être licencié, ou, na fala, être viré.
+V: bien le prendre = reagir bem, levar numa boa = = Je lui ai dit la vérité, et il l'a bien pris. = O contrário: mal le prendre.
+V: surtout pas = de jeito nenhum = = Ne lui dis surtout pas ! = Falso amigo: surtout pas não é sobretudo não, é uma proibição enfática.
+V: une augmentation = um aumento de salário = = J'ai demandé une augmentation. = De preço, também se diz une hausse.
+V: pardonner à = perdoar = = Je lui ai pardonné. = A pessoa vem com à: lui, leur, e nunca le.
+V: confier = confiar algo a alguém = = Elle m'a confié ses clés. = Confiar em alguém é faire confiance à.
+V: garder pour soi = não contar a ninguém = = Garde ça pour toi. = Quem não consegue guardar segredo ne sait pas tenir sa langue.
+V: vexé = ofendido, magoado = = Il est vexé, il ne me parle plus. = Verbo se vexer. Vexame em português é outra coisa: une honte.
+V: faire la paix = fazer as pazes = = On s'est disputés, puis on a fait la paix. = Também se réconcilier. Em francês, la paix fica no singular.
+M: Tu ne me parles plus. Tu ___ ? = m'en veux / me veux / m'y veux / en veux = En vouloir à quelqu'un: tu m'en veux.
+M: Je m'excuse ___ si tard hier soir. = d'avoir appelé / pour appeler / d'avoir appeler / d'appelé = De + avoir + particípio.
+M: Je suis désolé ___ prévenu. = de ne pas t'avoir / à ne pas t'avoir / de pas ne t'avoir / ne pas de t'avoir = Ne pas junto antes de t'avoir.
+M: Elle a menti à ses parents, mais ils ___ ont pardonné. = lui / l' / la / leur = Pardonner à quelqu'un: lui.
+M: Il regrette ___ parti sans dire au revoir. = d'être / d'avoir / de / pour être = Partir usa être: d'être parti.
+X: Sa sœur a cassé son vélo, et il [lui] en veut. = pronome para à sa sœur = En vouloir à quelqu'un: lui.
+X: Je m'excuse de vous [avoir] réveillée. = auxiliar = Réveiller usa avoir: de vous avoir réveillée.
+X: Désolée d'être [arrivée] en retard, dit Léa. = arriver = Com être, concorda com Léa: arrivée.
+X: Ne m'[en] veux pas, s'il te plaît. = pronome fixo = Ne m'en veux pas: não fique chateado comigo.
+X: C'est ma [faute], j'ai oublié de te prévenir. = culpa = Faute: culpa ou erro. C'est ma faute, sem preposição.
+O: Desculpe não ter ligado. = je suis désolé de ne pas avoir appelé = Ne pas antes de avoir. Désolé pede de.
+O: Ainda estou chateado com eles. = je leur en veux encore = Leur antes de en.
+O: Ele não estava sabendo. = il n'était pas au courant = Être au courant.
+C: Je m'excuse d'avoir crié. = Crié com é, porque é particípio depois de avoir.
+C: Est-ce que tu m'en veux encore ? = M'en veux: três palavras coladas na fala. Veux com x mudo.
+I2: Élise deixa uma mensagem de voz para a irmã, Claire.
+D2: Élise: Salut Claire, c'est moi. N'efface pas ce message avant la fin, s'il te plaît. = Oi, Claire, sou eu. Não apague esta mensagem antes do fim, por favor.
+D2: Élise: Je voulais m'excuser d'être partie si vite dimanche. J'étais vexée, et j'ai dit des choses que je ne pensais pas. = Queria pedir desculpas por ter ido embora tão rápido no domingo. Eu estava magoada e disse coisas que não pensava.
+D2: Élise: Tu avais raison pour papa : il ne devrait plus conduire la nuit. = Você tinha razão sobre o papai: ele não deveria mais dirigir à noite.
+D2: Élise: J'ai refusé de t'écouter parce que ça me fait peur, à moi aussi, de le voir vieillir. = Eu me recusei a te ouvir porque também me dá medo ver ele envelhecer.
+D2: Élise: Je ne te demande pas de tout oublier, mais j'aimerais qu'on en reparle calmement, toutes les deux. = Não te peço para esquecer tudo, mas queria que a gente voltasse a falar disso com calma, só nós duas.
+D2: Élise: Jeudi soir, je passe dans ta rue. Si tu veux bien me voir, laisse la lumière du balcon allumée. Je t'embrasse. = Quinta à noite passo na sua rua. Se você quiser me ver, deixe a luz da varanda acesa. Um beijo.
+Q2: Qual foi o assunto da briga? = O pai continuar dirigindo à noite / A venda do carro do pai / O aniversário do pai / A mudança de Claire = Il ne devrait plus conduire la nuit.
+Q2: Por que Élise não quis ouvir? = Tem medo de ver o pai envelhecer / Achava que Claire mentia / Estava com pressa / Queria ficar com o carro = Ça me fait peur, à moi aussi, de le voir vieillir.
+Q2: Comment Claire peut-elle dire oui ? = En laissant une lumière allumée / En rappelant avant jeudi / En écrivant un message / En passant chez Élise = Si tu veux bien me voir, laisse la lumière du balcon allumée.
+P: Você esqueceu o aniversário de um grande amigo. Mande uma mensagem: reconheça, peça desculpas com infinitivo passado e proponha uma reparação. = Salut Thomas, je suis désolé d'avoir oublié ton anniversaire. C'est entièrement ma faute, et je comprends que tu m'en veuilles. Je t'invite à dîner samedi, d'accord ? = Pediu desculpas:excus|desole|pardon|regrette ; Usou infinitivo passado:(d'|de |de ne pas |de t'|de ne pas t')(avoir|etre) \w+ ; Reconheceu o erro:ma faute|tu as raison|j'ai eu tort|j'aurais du|je comprends|je sais|honte ; Propôs reparar:invite|on pourrait|je peux|je te propose|je paie|samedi|dimanche|cadeau|diner|si tu veux = Je suis désolé d'avoir… C'est ma faute… Je t'invite…
+P: Alguém pediu desculpas a você. Aceite, mas ponha um limite, em duas frases. = Je ne t'en veux plus, n'en parlons plus. Mais la prochaine fois, préviens-moi avant, s'il te plaît. = Aceitou:t'en veux (plus|pas)|pardonn|pas grave|n'en parlons plus|c'est oublie|je comprends|d'accord ; Pôs um limite:prochaine fois|mais|ne .* plus|j'aimerais que|a condition = Je ne t'en veux plus, mais la prochaine fois…
+L: Je m'excuse d'en avoir parlé. = Peço desculpas por ter falado disso.
+L: Franchement, je t'en veux un peu. = Francamente, estou um pouco chateada com você.
+L: C'est entièrement ma faute. = A culpa é toda minha.
+
+@B1-4-5|Le rôle de chacun|Chacun, aucun, la plupart, les uns, les autres|dividir tarefas e falar de um grupo sem repetir les gens
+I: Nadia convoca a família para uma conversa na cozinha.
+D: Nadia: J'ai noté tout ce qu'on a fait cette semaine à la maison. Regardez : la plupart des tâches portent mon nom. = Anotei tudo o que a gente fez esta semana em casa. Vejam: a maioria das tarefas está com o meu nome.
+D: Karim: Attends, moi, j'ai sorti les poubelles ! = Espera aí, eu levei o lixo para fora!
+D: Nadia: Une fois. Et aucun de vous n'a pensé à prendre rendez-vous chez le dentiste. Ça aussi, c'est du travail. = Uma vez. E nenhum de vocês pensou em marcar o dentista. Isso também é trabalho.
+D: Emma: Maman a raison. On pourrait se répartir les tâches, et chacun choisirait les siennes. = A mamãe tem razão. A gente poderia dividir as tarefas, e cada um escolheria as suas.
+D: Hugo: Alors moi, je m'occupe de nourrir le chat. = Então eu cuido da comida do gato.
+D: Emma: Hugo, la gamelle est automatique ! = Hugo, o comedouro é automático!
+D: Karim: Bon, soyons justes : les uns préparent le repas, les autres font la vaisselle, et on échange chaque dimanche. = Bom, vamos ser justos: uns fazem a comida, outros lavam a louça, e a gente troca todo domingo.
+D: Nadia: Parfait. Et moi, cette semaine, je me repose. J'ai pris de l'avance ! = Perfeito. E eu, esta semana, vou descansar. Já estou adiantada!
+Q: O que Nadia mostra à família? = Que ela faz quase tudo em casa / Que a casa está suja / Que falta dinheiro para o dentista / Que Karim nunca ajuda = La plupart des tâches portent mon nom.
+Q: Por que a proposta de Hugo não convence? = O comedouro já é automático / O gato só aceita a Emma / Ele tem alergia ao gato / A família não tem gato = La gamelle est automatique !
+Q: Qu'est-ce que la famille décide ? = D'échanger les tâches chaque semaine / D'embaucher quelqu'un / De laisser Karim cuisiner / De manger à l'extérieur le dimanche = On échange chaque dimanche.
+G: Falar das partes de um grupo
+T: Chaque vem sempre com substantivo: chaque enfant. Chacun anda sozinho, no lugar do nome: chacun choisit. Os dois pedem verbo no singular. Para precisar o grupo: chacun de nous, chacune d'entre elles.
+T: Aucun quer dizer nenhum e já é negativo. Precisa de ne, mas dispensa pas: aucun de vous n'a appelé, je n'ai aucune idée. Concorda em gênero: aucun ami, aucune amie.
+T: La plupart des + substantivo plural leva o verbo ao plural: la plupart des gens pensent. O português deixa escolher entre a maioria pensa e pensam, e o francês fica com o plural.
+R: Quantos do grupo|cada um:chacun a son rôle|nenhum:aucun ne vient|a maioria:la plupart viennent|alguns, outros:certains rient, d'autres pleurent|uns, outros:les uns cuisinent, les autres mangent
+R: Chaque e chacun|com nome:chaque élève a un livre|sem nome:chacun a un livre|no feminino:chacune a un livre
+N: La plupart du temps, quase sempre, é a exceção que fica no singular. E chacun son tour, cada um na sua vez, é frase de fila e de brincadeira.
+V: une tâche = uma tarefa = = C'est une tâche difficile. = Com circunflexo. Sem ele, une tache é uma mancha.
+V: la plupart de = a maioria de = = La plupart de mes amis travaillent. = O p do meio soa, o t final não.
+V: sortir les poubelles = levar o lixo para fora = = C'est ton tour de sortir les poubelles. = Aqui sortir tem objeto e usa avoir: j'ai sorti les poubelles.
+V: aucun = nenhum = = Il n'y a aucun problème. = Sempre com ne, nunca com pas.
+V: se répartir = dividir entre si = = On s'est réparti le travail. = Cada um fica com uma parte. Partager é dividir em geral.
+V: nourrir = alimentar, dar de comer a = = Il nourrit les oiseaux du parc. = La nourriture é a comida em geral.
+V: prendre de l'avance = adiantar-se = = J'ai pris de l'avance dans mes révisions. = O contrário é prendre du retard.
+V: les uns, les autres = uns, outros = = Les uns chantent, les autres dansent. = Em francês os dois levam artigo.
+V: un associé = um sócio = = Son associé s'occupe de la vente. = Sócio de clube ou associação é un membre ou un adhérent.
+V: à tour de rôle = cada um na sua vez, em rodízio = = On conduit à tour de rôle. = Não tem relação com papel: é ordem de vez.
+V: toucher un salaire = receber um salário = = Il touche un petit salaire. = Toucher é tocar e, com dinheiro, receber.
+V: s'opposer à = opor-se a = = Personne ne s'oppose au projet. = À + le vira au.
+M: ___ a apporté quelque chose à manger. = Chacun / Chaque / Aucun / Tous = Sem substantivo depois e com verbo no singular: chacun.
+M: La plupart des étudiants ___ à pied. = viennent / vient / venir / viens = La plupart des + plural: verbo no plural.
+M: ___ de mes amis n'habite ici. = Aucun / Chacun / Certains / La plupart = Com ne e sem pas: aucun de.
+M: ___ candidat a dix minutes pour parler. = Chaque / Chacun / La plupart / Tous = Antes de substantivo singular: chaque.
+M: Les uns arrivent tôt, ___ arrivent toujours en retard. = les autres / d'autre / l'autre / autre = Les uns pede les autres.
+X: Je n'ai [aucune] idée. = nenhuma = Idée é feminino: aucune idée.
+X: Chacun de nous [doit] faire un effort. = devoir, presente = Chacun pede verbo no singular.
+X: La plupart des gens [pensent] comme toi. = penser, presente = Verbo no plural.
+X: Marie et Léa sont parties [chacune] de leur côté. = cada uma = No feminino: chacune.
+X: On lave la voiture à tour de [rôle]. = uma palavra = À tour de rôle: em rodízio.
+O: Nenhum de vocês me avisou. = aucun de vous ne m'a prévenu = Aucun com ne e sem pas.
+O: A maioria dos meus colegas mora longe. = la plupart de mes collègues habitent loin = Verbo no plural.
+O: Cada um paga a sua parte. = chacun paie sa part = Chacun com verbo no singular e sa.
+C: Aucun de nous n'a compris. = Entre nous e a, há um n' que é obrigatório na escrita.
+C: Chacun a choisi sa tâche. = Tâche, tarefa, tem circunflexo.
+I2: Uma repórter visita uma padaria que não tem patrão.
+D2: Journaliste: Dans cette boulangerie, il n'y a pas de patron. Antoine, comment est-ce que ça marche ? = Nesta padaria não há patrão. Antoine, como funciona?
+D2: Antoine: Nous sommes huit associés. Chacun a une voix, et chacun touche le même salaire. = Somos oito sócios. Cada um tem um voto, e cada um recebe o mesmo salário.
+D2: Journaliste: Et quand vous n'êtes pas d'accord ? = E quando vocês não estão de acordo?
+D2: Antoine: On discute, et on ne décide rien si l'un de nous s'y oppose vraiment. C'est long, mais la plupart des décisions tiennent. = A gente conversa e não decide nada se um de nós for realmente contra. Demora, mas a maioria das decisões se mantém.
+D2: Journaliste: Et qui se lève à trois heures du matin ? = E quem se levanta às três da manhã?
+D2: Antoine: Tout le monde, à tour de rôle. Les uns font le pain, les autres s'occupent de la vente, et on change chaque mois. = Todo mundo, em rodízio. Uns fazem o pão, outros cuidam da venda, e a gente troca todo mês.
+D2: Journaliste: Un chef ne vous manque jamais ? = Um chefe nunca faz falta?
+D2: Antoine: Si, le jour où il faut répondre aux clients mécontents ! = Faz, no dia em que é preciso responder aos clientes insatisfeitos!
+Q2: O que acontece se um sócio for realmente contra? = A decisão não é tomada / A maioria decide / Ele sai da padaria / Chama-se um especialista = On ne décide rien si l'un de nous s'y oppose vraiment.
+Q2: Como se organiza quem acorda cedo? = Em rodízio, com troca mensal / Por sorteio / Os mais novos acordam primeiro / Quem ganha mais acorda cedo = Tout le monde, à tour de rôle, et on change chaque mois.
+Q2: Dans quel cas Antoine aimerait-il avoir un chef ? = Pour parler aux clients mécontents / Pour fixer les salaires / Pour faire le pain / Pour choisir les horaires = Le jour où il faut répondre aux clients mécontents.
+P: Explique como as tarefas são divididas na sua casa, no seu grupo de estudos ou no seu time. Use chacun, aucun ou la plupart e diga o que mudaria. = Dans mon groupe d'étude, chacun prépare un chapitre. La plupart de mes amis arrivent à l'heure, mais aucun ne relit le travail des autres. J'aimerais qu'on se relise à tour de rôle. = Falou das partes do grupo:chacun|chaque|aucun|la plupart|les uns|certains ; Usou duas dessas palavras:(chacun|chaque|aucun|la plupart|les uns|certains).*(chacun|chaque|aucun|la plupart|les autres|d'autres|certains) ; Propôs uma mudança:j'aimerais|je voudrais|il faudrait|on pourrait|on devrait|je changerais|je prefererais|il vaudrait = Chacun… La plupart de… mais aucun ne… J'aimerais que…
+L: La plupart des tâches portent mon nom. = A maioria das tarefas está com o meu nome.
+L: Aucun de vous n'a pensé au dentiste. = Nenhum de vocês pensou no dentista.
+L: Les uns cuisinent, les autres font la vaisselle. = Uns cozinham, outros lavam a louça.
+
+@B1-4-6|La cour de l'immeuble|Missão do bloco 4|participar de uma reunião de vizinhos: expor um problema, desculpar-se e propor uma divisão de tarefas|missao,ler
+I: Leia o aviso que uma moradora colou na entrada do prédio.
+D: Article: Chers voisins, j'habite ici depuis quarante ans. Autrefois, nous nous connaissions tous, et la cour était un vrai lieu de rencontre. = Caros vizinhos, moro aqui há quarenta anos. Antigamente, todos nos conhecíamos, e o pátio era um verdadeiro ponto de encontro.
+D: Article: Aujourd'hui, la plupart d'entre nous se croisent sans se dire bonjour, et la cour sert de parking à vélos et à vieux meubles. = Hoje, a maioria de nós se cruza sem se cumprimentar, e o pátio serve de estacionamento para bicicletas e móveis velhos.
+D: Article: J'en ai assez que les règles ne soient pas respectées. Mardi, je suis tombée à cause d'une poussette laissée dans l'escalier. = Estou farta de que as regras não sejam respeitadas. Na terça, caí por causa de um carrinho de bebê deixado na escada.
+D: Article: Je n'en veux à personne : chacun a ses soucis. Mais j'aimerais que nous trouvions une solution ensemble. = Não estou chateada com ninguém: cada um tem seus problemas. Mas gostaria que achássemos uma solução juntos.
+D: Article: Je propose une réunion jeudi à dix-neuf heures, dans la cour. J'apporterai un gâteau, et chacun apportera sa chaise. = Proponho uma reunião na quinta às dezenove horas, no pátio. Eu levo um bolo, e cada um leva sua cadeira.
+D: Article: Dernière chose : une perruche verte est entrée par ma fenêtre dimanche. Si elle est à vous, venez vite, elle n'arrête pas de parler ! Claire, troisième étage. = Uma última coisa: um periquito verde entrou pela minha janela no domingo. Se for seu, venha logo, ele não para de falar! Claire, terceiro andar.
+Q: O que mudou no prédio, segundo Claire? = Os vizinhos quase não se falam mais / O aluguel ficou caro / Construíram um estacionamento / Há moradores demais = La plupart d'entre nous se croisent sans se dire bonjour.
+Q: O que aconteceu com Claire na terça? = Tropeçou num carrinho de bebê / Perdeu um periquito / Brigou com um vizinho / Teve os móveis roubados = Je suis tombée à cause d'une poussette laissée dans l'escalier.
+Q: Quel est le ton du message ? = Ferme, mais ouvert au dialogue / Agressif contre un voisin précis / Triste et sans solution / Très officiel et froid = Je n'en veux à personne… trouvions une solution ensemble.
+Q: Que doit apporter chaque voisin ? = Une chaise / Un gâteau / Une plante / Une table = Chacun apportera sa chaise.
+G: Levar um problema a uma reunião
+T: Uma boa fala tem quatro tempos: o fato, o efeito, o que se sente e a proposta. Une poussette bloque l'escalier. Je suis tombée. J'en ai assez. Je propose qu'on vide le local.
+T: Fale do problema, e não da pessoa. Il y a des vélos partout acusa menos que vous laissez vos vélos partout. On e a voz passiva ajudam: les règles ne sont pas respectées.
+T: Proposer tem duas construções: proposer de + infinitivo (je propose de nettoyer la cour) e proposer que + subjuntivo (je propose que chacun vienne). A segunda deixa claro quem age.
+R: Os quatro tempos|fato:il y a un problème avec la cour|efeito:du coup, on ne peut plus passer|sentimento:ça m'agace que rien ne change|proposta:je propose qu'on se réunisse
+R: Fechar um acordo|aceitar:j'accepte de le faire|com condição:d'accord, à condition que tu m'aides|encarregar-se:je m'en occupe|resumir:donc, on fait comme ça
+N: Na França, muitos prédios têm une cour, pátio interno, e moradores que se tratam por vous durante anos. O convite clássico para quebrar o gelo é un apéro, bebida e petiscos antes do jantar.
+V: la cour = o pátio = = Les enfants jouent dans la cour. = Não confunda com le cours, a aula, nem com le court, a quadra de tênis.
+V: se croiser = cruzar-se, topar com alguém = = On s'est croisés dans l'escalier. = Encontro por acaso. Combinado é se retrouver.
+V: servir de = servir de, fazer as vezes de = = Cette pièce sert de bureau. = Servir à diz a utilidade: ça sert à couper.
+V: une poussette = um carrinho de bebê = = Elle plie la poussette avant de monter. = Vem de pousser, empurrar.
+V: une règle = uma regra = = Il faut respecter les règles. = Também é a régua. As regras de um prédio: le règlement.
+V: un lieu de rencontre = um ponto de encontro = = Ce café est devenu un lieu de rencontre. = Lieu no singular, lieux no plural.
+V: un local = um cômodo de uso comum, um depósito = = On range les vélos dans le local. = Falso amigo: o local onde algo acontece é le lieu ou l'endroit.
+V: être en panne = estar quebrado, sem funcionar = = L'ascenseur est en panne. = Para máquinas. Um copo quebrado é cassé.
+V: vider = esvaziar = = On a vidé la cave ce week-end. = Vem de vide, vazio. O contrário é remplir.
+V: repeindre = repintar = = Il faut repeindre la porte. = Conjuga como peindre: je repeins, nous repeignons, repeint.
+V: des jumeaux = gêmeos = = Elle a eu des jumeaux. = Só meninas: des jumelles, que também quer dizer binóculo.
+V: se réunir = reunir-se = = On se réunit tous les mois. = O substantivo é une réunion. Reencontrar alguém depois de um tempo é retrouver.
+M: Autrefois, les voisins se ___ davantage. = parlaient / parlent / parleront / parler = Hábito de outra época: imparfait.
+M: La cour sert ___ parking. = de / à / pour / en = Servir de + substantivo: fazer as vezes de.
+M: Je propose que chacun ___ une chaise. = apporte / apporter / apportera / apportait = Proposer que + subjuntivo.
+M: Je suis désolée ___ laissé la poussette ici. = d'avoir / d'être / pour / avoir = De + infinitivo passado, com avoir.
+M: ___ ne s'est opposé à cette idée. = Personne / Chacun / La plupart / Quelqu'un = Com ne e sem pas: personne.
+M: J'accepte ___ nettoyer le local. = de / à / pour / en = Accepter de + infinitivo.
+X: J'en ai assez que les règles ne [soient] pas respectées. = être = Que + subjuntivo plural: soient.
+X: La [plupart|majorité] des voisins sont venus. = maioria = La plupart des + verbo no plural.
+X: Je ne vous en [veux] plus. = vouloir = En vouloir à: je vous en veux.
+X: L'ascenseur ne marche [plus] depuis lundi. = não… mais = Funcionava antes: ne… plus.
+X: Qui peut m'aider [à] vider la cave ? = preposição = Aider quelqu'un à + infinitivo.
+X: Merci d'[être] venus. = auxiliar = Merci de + infinitivo passado, com être para venir.
+O: Proponho que cada um traga uma cadeira. = je propose que chacun apporte une chaise = Proposer que + subjuntivo.
+O: Não estou chateada com ninguém. = je n'en veux à personne = Ne… personne, com à de en vouloir à.
+O: Os vizinhos não se cumprimentam mais. = les voisins ne se disent plus bonjour = Se dire bonjour, com ne e plus em volta de se disent.
+C: Chacun a apporté sa chaise. = Apporté com dois p e é final.
+C: La cour ne sert plus à rien. = Cour sem s: o pátio.
+I2: Quinta à noite, no pátio, a reunião começa.
+D2: Claire: Merci d'être venus ! Alors, qui a laissé la poussette dans l'escalier ? = Obrigada por terem vindo! Então, quem deixou o carrinho na escada?
+D2: Inès: C'est moi, et je m'excuse de ne pas l'avoir rangée. L'ascenseur était en panne et je portais les jumeaux. = Fui eu, e peço desculpas por não ter guardado. O elevador estava quebrado e eu carregava os gêmeos.
+D2: Claire: Ah, je comprends mieux. Je ne vous en veux plus du tout. = Ah, agora entendo melhor. Não estou mais nem um pouco chateada com você.
+D2: Paul: On pourrait vider le local du rez-de-chaussée pour y mettre les poussettes et les vélos. Je m'occupe des vieux meubles. = A gente poderia esvaziar o depósito do térreo e pôr lá os carrinhos e as bicicletas. Eu cuido dos móveis velhos.
+D2: Antoine: Et moi, j'accepte de repeindre, à condition que quelqu'un m'aide à nettoyer avant. = E eu aceito pintar, desde que alguém me ajude a limpar antes.
+D2: Inès: Je peux le faire samedi, pendant la sieste des petits. = Posso fazer isso no sábado, durante a soneca dos pequenos.
+D2: Claire: Formidable ! Et la perruche, elle est à qui ? = Que maravilha! E o periquito, é de quem?
+D2: Paul: Euh… à moi. J'espère qu'elle ne vous a rien raconté sur les voisins ! = É… meu. Espero que ele não tenha contado nada sobre os vizinhos!
+Q2: Por que o carrinho ficou na escada? = O elevador estava quebrado / O depósito estava trancado / Inès estava de mudança / As crianças brincavam ali = L'ascenseur était en panne et je portais les jumeaux.
+Q2: Qual é a condição de Antoine? = Que alguém o ajude a limpar / Que Paul pague a tinta / Que seja num domingo / Que retirem as bicicletas = À condition que quelqu'un m'aide à nettoyer avant.
+Q2: À quoi servira le local ? = À ranger les poussettes et les vélos / À faire des réunions / À garder les vieux meubles / À loger la perruche = Pour y mettre les poussettes et les vélos.
+P: Você mora no prédio e não pode ir à reunião. Escreva a Claire: diga o que irrita você, reconheça um erro seu e proponha algo. = Bonjour Claire, je ne peux pas venir jeudi, mais je suis d'accord avec vous. Ça m'agace que la cour soit pleine de meubles. Je m'excuse d'avoir laissé mon vélo devant la porte. Je propose que chacun nettoie la cour à tour de rôle. = Expressou incômodo:agace|enerve|assez|marre|dommage|supporte|probleme ; Reconheceu um erro:excus|desole|ma faute|pardon|regrette ; Fez uma proposta:propose|on pourrait|il faudrait|j'aimerais|je peux|je m'occupe = Ça m'agace que… Je m'excuse d'avoir… Je propose que…
+P: Escreva o resumo da reunião para afixar na entrada: o que foi decidido e quem faz o quê, em três ou quatro frases. = Nous avons décidé de vider le local du rez-de-chaussée. Paul s'occupe des vieux meubles, Antoine repeint et Inès l'aide à nettoyer samedi. À partir de dimanche, chacun rangera son vélo dans le local. = Disse a decisão:decid|on va|nous allons|vider|le local ; Distribuiu tarefas:paul|antoine|ines|chacun|les uns|s'occupe ; Marcou quando:samedi|dimanche|lundi|a partir|bientot|semaine|prochain = Nous avons décidé de… Paul s'occupe de… Chacun…
+P: Um vizinho responde que antes todo mundo se entendia e que hoje não vale a pena tentar. Convença-o em duas ou três frases. = Autrefois, les voisins se parlaient plus, c'est vrai. Mais la plupart d'entre nous ont envie de changer les choses. Venez boire un verre dimanche, et on en reparle ! = Reconheceu ou comparou:autrefois|avant|c'est vrai|comprends|raison|de nos jours|aujourd'hui ; Contra-argumentou:mais|pourtant|cependant|au contraire ; Convidou ou propôs:venez|viens|essayons|on pourrait|je propose|pourquoi ne pas|je vous invite|parlons|si on = C'est vrai, autrefois… Mais la plupart… Venez…
+L: J'aimerais que nous trouvions une solution ensemble. = Gostaria que achássemos uma solução juntos.
+L: Je m'excuse de ne pas l'avoir rangée. = Peço desculpas por não ter guardado.
+L: J'accepte de repeindre, à condition que quelqu'un m'aide. = Aceito pintar, desde que alguém me ajude.
+
+@B1-5-1|Le sommeil|Faire + infinitivo: provocar ou mandar fazer|entender um artigo de divulgação e explicar o que causa um efeito|ler
+I: Leia um artigo de divulgação sobre o sono.
+D: Article: Nous passons environ un tiers de notre vie à dormir. Pourtant, beaucoup d'entre nous considèrent encore le sommeil comme du temps perdu. = Passamos cerca de um terço da vida dormindo. Mesmo assim, muitos de nós ainda consideram o sono um tempo perdido.
+D: Article: La nuit, notre cerveau continue de travailler. Il trie les informations de la journée, ce qui aide à fixer les souvenirs. = À noite, nosso cérebro continua trabalhando. Ele faz a triagem das informações do dia, o que ajuda a fixar as lembranças.
+D: Article: Une nuit se compose de plusieurs cycles d'environ une heure et demie. Il est donc normal de se réveiller brièvement entre deux cycles. = Uma noite se compõe de vários ciclos de cerca de uma hora e meia. Portanto, é normal acordar brevemente entre dois ciclos.
+D: Article: Qu'est-ce qui nous fait veiller si tard ? Les écrans, souvent : leur lumière joue un rôle, mais une série à suspense peut suffire à nous tenir éveillés. = O que nos faz ficar acordados até tão tarde? As telas, muitas vezes: a luz delas tem seu papel, mas uma série de suspense pode bastar para nos manter acordados.
+D: Article: L'effet du café, lui, dure plusieurs heures. Une tasse bue en fin d'après-midi peut retarder l'endormissement. = Já o efeito do café dura várias horas. Uma xícara tomada no fim da tarde pode atrasar o começo do sono.
+D: Article: Le conseil le plus simple ? Se lever à la même heure tous les jours, même le week-end. Si les difficultés durent, il faut en parler à un médecin. = O conselho mais simples? Levantar-se na mesma hora todos os dias, mesmo no fim de semana. Se as dificuldades persistirem, é preciso falar com um médico.
+Q: Segundo o texto, o que o cérebro faz à noite? = Organiza as informações do dia / Para completamente / Apaga as lembranças antigas / Trabalha mais do que de dia = Il trie les informations de la journée.
+Q: Acordar por um instante durante a noite é sinal de quê? = De algo normal, entre dois ciclos / De uma doença do sono / De excesso de café / De um quarto quente demais = Il est donc normal de se réveiller brièvement entre deux cycles.
+Q: Pourquoi une série peut-elle nous empêcher de dormir ? = Son histoire nous garde éveillés / Elle dure une heure et demie / Elle fait du bruit / Elle fatigue les yeux = Une série à suspense peut suffire à nous tenir éveillés.
+Q: Quel conseil l'article donne-t-il en premier ? = Se lever toujours à la même heure / Ne plus jamais boire de café / Dormir plus le week-end / Éteindre la lumière plus tôt = Se lever à la même heure tous les jours.
+G: Faire + infinitivo
+T: Faire + infinitivo diz que alguém ou algo provoca a ação: le café me fait veiller, ce film fait pleurer mon père. Os dois verbos ficam colados, e quem sofre o efeito vem depois: a ordem do português, faz meu pai chorar, não funciona aqui.
+T: O pronome vem antes de faire: ça me fait rire, ça les fait dormir. Com adjetivo, o verbo muda: ça me rend triste, ça me rend nerveux. Me faz triste é um erro clássico de brasileiro.
+T: Se faire + infinitivo é mandar fazer para si. Em português dizemos cortei o cabelo, mesmo que outra pessoa tenha cortado. Em francês, je me suis coupé les cheveux é com sua própria tesoura, e no salão é je me suis fait couper les cheveux.
+R: Provocar um efeito|faz rir:ça me fait rire|faz pensar:ça nous fait réfléchir|faz o bebê dormir:cette musique fait dormir le bébé|com adjetivo:ça me rend nerveux
+R: Mandar fazer ou sofrer algo|cortar o cabelo:je me fais couper les cheveux|consertar algo:je fais réparer ma voiture|no passado:j'ai fait réparer ma voiture|ser roubado:il s'est fait voler son vélo
+N: Nessa construção, fait não muda nunca: elle s'est fait couper les cheveux. E ça me fait penser à toi quer dizer isso me lembra você.
+V: le sommeil = o sono = = Je manque de sommeil en ce moment. = Avoir sommeil é estar com sono. Un somme é uma soneca.
+V: un tiers = um terço = = Un tiers des élèves est absent. = Também un quart, um quarto, e la moitié, a metade.
+V: trier = separar, fazer a triagem = = On trie les déchets à la maison. = O substantivo é le tri: le tri des déchets.
+V: un souvenir = uma lembrança = = J'ai de bons souvenirs de Lyon. = Para a lembrança da memória e para a de viagem.
+V: veiller = ficar acordado até tarde = = On a veillé jusqu'à deux heures. = Veiller sur quelqu'un é zelar por alguém.
+V: jouer un rôle = ter um papel, influenciar = = Le stress joue un rôle important. = O verbo é jouer, e não faire.
+V: retarder = atrasar algo = = La pluie a retardé le départ. = Eu me atraso: je suis en retard. O relógio atrasa: la montre retarde.
+V: une nuit blanche = uma noite em claro = = J'ai passé une nuit blanche. = Usa passer ou faire. É a noite em que não se dorme.
+V: avoir une petite mine = estar com cara de cansado = = Tu as une petite mine, ça va ? = La mine é o aspecto do rosto. Avoir bonne mine: estar com boa cara.
+V: se rendormir = voltar a dormir = = Je n'arrive pas à me rendormir. = O re- indica repetição, como em relire e refaire.
+V: bâiller = bocejar = = Tout le monde bâille pendant ce cours. = Com circunflexo no a. É contagioso até na leitura.
+V: un mode d'emploi = um manual de instruções = = Lis le mode d'emploi avant de l'allumer. = Le mode é o modo. La mode é a moda.
+M: Cette histoire me ___ rire. = fait / rend / donne / met = Faire + infinitivo. Rendre é com adjetivo.
+M: Ce temps gris me ___ triste. = rend / fait / donne / devient = Com adjetivo: rendre.
+M: Le film ___. = a fait pleurer mon père / a fait mon père pleurer / a pleuré mon père / a rendu pleurer mon père = Faire e o infinitivo ficam colados.
+M: Mes cheveux sont trop longs, je vais ___ chez le coiffeur. = me les faire couper / les me faire couper / me faire les couper / me couper les = Os pronomes ficam juntos, antes de faire: me les faire couper.
+M: Le café ? Ça ___ dormir. = m'empêche de / me empêche / m'empêche à / m'empêche pour = Empêcher quelqu'un de + infinitivo.
+X: Je vais me [faire] couper les cheveux samedi. = fazer = No salão, outra pessoa corta: se faire couper.
+X: Nous avons fait [réparer] la voiture au garage. = réparer = Depois de faire, infinitivo.
+X: Trop de travail me [rend] nerveux. = rendre, presente = Rendre + adjetivo.
+X: Elle s'est [fait] couper les cheveux. = faire = Fait é invariável antes de infinitivo.
+X: Un [tiers] de douze, c'est quatre. = um terço = Un tiers, com s que não soa.
+O: Essa música faz meu filho dormir. = cette musique fait dormir mon fils = Fait dormir colados, mon fils depois.
+O: Não consigo voltar a dormir. = je n'arrive pas à me rendormir = Me antes do infinitivo.
+O: Mandei consertar o computador. = j'ai fait réparer l'ordinateur = Faire + infinitivo: outra pessoa consertou.
+C: Ça me fait toujours rire. = Fait e toujours têm letras finais mudas.
+C: Le café m'empêche de dormir. = Empêche tem circunflexo e -che final.
+I2: De manhã, no trabalho, Antoine repara na cara de Emma.
+D2: Antoine: Tu as une petite mine, ce matin. Encore une nuit blanche ? = Você está com cara de cansada hoje. Mais uma noite em claro?
+D2: Emma: Presque. Le bébé des voisins m'a réveillée à trois heures, et impossible de me rendormir. = Quase. O bebê dos vizinhos me acordou às três, e foi impossível voltar a dormir.
+D2: Antoine: Et qu'est-ce que tu as fait ? = E o que você fez?
+D2: Emma: J'ai regardé l'heure toutes les dix minutes. Ça me rendait encore plus nerveuse ! = Olhei a hora de dez em dez minutos. Aquilo me deixava ainda mais nervosa!
+D2: Antoine: Moi, j'ai caché mon réveil. Et si je ne dors pas, je me lève et je lis quelque chose d'ennuyeux. = Eu escondi meu despertador. E, se não durmo, levanto e leio alguma coisa chata.
+D2: Emma: Comme quoi ? = Tipo o quê?
+D2: Antoine: Le mode d'emploi du lave-vaisselle. Il me fait bâiller dès la page trois. Je n'ai jamais lu la page quatre ! = O manual da lava-louças. Ele me faz bocejar já na página três. Nunca li a página quatro!
+Q2: O que deixou Emma mais nervosa? = Ver as horas a todo momento / O choro do bebê até de manhã / O barulho da lava-louças / A reunião do dia seguinte = J'ai regardé l'heure toutes les dix minutes.
+Q2: O que Antoine faz quando não consegue dormir? = Levanta e lê algo chato / Fica na cama de olhos fechados / Toma um chá quente / Vê uma série = Je me lève et je lis quelque chose d'ennuyeux.
+Q2: Pourquoi n'a-t-il jamais lu la page quatre ? = Il s'endort avant / La page est perdue / Le texte est trop difficile / Il préfère les romans = Il me fait bâiller dès la page trois.
+P: Escreva um pequeno artigo sobre seu sono: o que faz você dormir mal, o que ajuda e um conselho. Use faire + infinitivo e rendre + adjetivo. = Je dors environ six heures par nuit. Les séries me font veiller trop tard, et le manque de sommeil me rend nerveux. Par contre, un bon livre me fait dormir en dix minutes. Mon conseil : laissez votre téléphone dans une autre pièce. = Usou faire + infinitivo:(fait|font|faisait|faire) \w+(er|ir|re)\b ; Usou rendre + adjetivo:(rend|rendent|rendait) \w+ ; Deu um conselho:conseil|il faut|vaut mieux|vaudrait mieux|evitez|evite|laisse|essay|leve|devrait|devriez = Les séries me font… Ça me rend… Mon conseil…
+P: Conte duas coisas que você manda fazer em vez de fazer sozinho. = Je me fais couper les cheveux tous les mois. Et je fais réparer mon vélo par un ami, parce que je n'y connais rien. = Usou faire + infinitivo:(fais|fait|faire) (\w+ )?\w+(er|ir|re)\b ; Deu dois exemplos:(fais|fait|faire) .*(fais|fait|faire) = Je me fais couper… Je fais réparer…
+L: Qu'est-ce qui nous fait veiller si tard ? = O que nos faz ficar acordados até tão tarde?
+L: Je me suis fait couper les cheveux. = Cortei o cabelo no salão.
+L: Ça me rendait encore plus nerveuse. = Aquilo me deixava ainda mais nervosa.

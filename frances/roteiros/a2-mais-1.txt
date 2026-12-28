@@ -1,0 +1,256 @@
++a1-05
+I2: Thomas conta a Chloé por que não atendeu a ligação dela.
+D2: Chloé: Thomas, j'ai appelé hier soir. Tu n'as pas répondu ! = Thomas, eu liguei ontem à noite. Você não atendeu!
+D2: Thomas: J'ai perdu mon téléphone dans le bus. = Perdi meu telefone no ônibus.
+D2: Chloé: Oh non ! Et qu'est-ce que tu as fait ? = Ah, não! E o que você fez?
+D2: Thomas: Je suis retourné à l'arrêt, mais je n'ai rien trouvé. = Voltei ao ponto, mas não encontrei nada.
+D2: Chloé: Et ce matin ? = E hoje de manhã?
+D2: Thomas: Ce matin, une dame a appelé ma mère avec mon téléphone. = Hoje de manhã, uma senhora ligou para minha mãe com o meu telefone.
+D2: Chloé: Quelle chance ! = Que sorte!
+D2: Thomas: Oui ! Elle est venue ici, et j'ai payé le café. = Pois é! Ela veio aqui, e eu paguei o café.
+Q2: Onde Thomas perdeu o telefone? = No ônibus / No ponto de ônibus / No café / Na casa da mãe = Ele diz: j'ai perdu mon téléphone dans le bus. Ao ponto ele só voltou para procurar.
+Q2: Quem encontrou o telefone? = Uma senhora / A mãe dele / Chloé / O motorista = Une dame a appelé ma mère avec mon téléphone.
+V: hier soir = ontem à noite = iér suar = Hier soir, j'ai regardé un film. = Le soir vai até a hora de dormir. Depois disso, é la nuit.
+V: perdre = perder = pérdr = J'ai perdu ma clé. = Particípio: perdu.
+V: trouver = encontrar, achar = truvê = J'ai trouvé ton sac. = Serve também para opinião: je trouve ça bon.
+V: répondre = responder, atender = rêpondr = Elle n'a pas répondu. = Particípio: répondu. Com telefone: répondre au téléphone.
+V: ce matin = hoje de manhã = se matã = Ce matin, je suis parti tôt. = Ao pé da letra, esta manhã. Do mesmo jeito, ce soir é hoje à noite.
+V: retourner = voltar a um lugar = returnê = Je suis retourné au café. = Voltar para casa é rentrer. Os dois usam être.
+V: quelle chance ! = que sorte! = kél xãs = Tu as deux billets ? Quelle chance ! = Chance é sorte. Oportunidade é une occasion.
+M: Thomas a ___ son téléphone dans le bus. = perdu / perdre / perdé / perdi = Verbos em -dre costumam fazer o particípio em -du: perdu, répondu.
+M: Ce matin, une dame ___ venue chez moi. = est / a / suis / ont = Venir usa être, e une dame pede est.
+X: Tu as [fait] tes exercices ? = faire = Particípio irregular de faire: fait.
+X: Nous [sommes] allés au restaurant hier soir. = être = Aller usa être. Com nous: sommes.
+X: Je n'ai [rien] trouvé. = nada, uma palavra = Ne… rien é nada. Rien fica entre o auxiliar e o particípio.
+S: Elle est restée à Paris. / Elle est rentrée à Paris. / Elle reste à Paris. = Est restée tem o som de est antes do verbo e termina em ê. O meio separa restée de rentrée, que tem som nasal.
+O: Eu não atendi o telefone. = je n'ai pas répondu au téléphone = Répondre pede à: à + le vira au.
+L: J'ai perdu mon téléphone dans le bus. = Perdi meu telefone no ônibus.
+
++d7-2
+Q: Em que veículo eles viajaram? = Num carro alugado / No trem / Num ônibus / No carro de Léa = Non, on a loué une voiture.
+I2: Nadia conta a Thomas o fim de semana nos Alpes.
+D2: Thomas: Tu es rentrée quand des Alpes ? = Quando você voltou dos Alpes?
+D2: Nadia: Hier, à trois heures du matin. Quel voyage ! = Ontem, às três da manhã. Que viagem!
+D2: Thomas: Ton train est arrivé en retard ? = Seu trem chegou atrasado?
+D2: Nadia: Non, j'ai raté le dernier train, alors j'ai pris un car de nuit. = Não, perdi o último trem, então peguei um ônibus noturno.
+D2: Thomas: Et la randonnée, c'était bien ? = E a trilha, foi boa?
+D2: Nadia: Magnifique ! On est montés jusqu'au lac et on a mangé là-haut. = Linda! Subimos até o lago e comemos lá em cima.
+D2: Thomas: Tu me montres tes photos ? = Você me mostra as fotos?
+D2: Nadia: Impossible, mon appareil est tombé dans le lac ! = Impossível, minha câmera caiu no lago!
+Q2: Como Nadia voltou para casa? = Num ônibus noturno / No último trem / De carro / No primeiro trem da manhã = J'ai raté le dernier train, alors j'ai pris un car de nuit.
+Q2: Por que ela não pode mostrar as fotos? = A câmera caiu na água / Esqueceu a câmera nos Alpes / A bateria acabou / O tempo estava fechado = Mon appareil est tombé dans le lac.
+V: rater = perder o trem, o ônibus = = J'ai raté mon bus ce matin. = Só para o que passa sem você. Perder um objeto é perdre.
+V: la randonnée = a trilha, a caminhada longa = = On a fait une randonnée de dix kilomètres. = Na conversa, muita gente diz une rando.
+V: le car = o ônibus de viagem = = Le car part à minuit. = Na cidade é le bus. Não confunda com o car do inglês.
+V: rentrer = voltar para casa = = Nous sommes rentrés dimanche soir. = Já inclui a ideia de casa: não precisa dizer à la maison.
+V: jusqu'à = até = = J'ai marché jusqu'au lac. = Lugar ou hora: jusqu'à midi. Com le, vira jusqu'au.
+V: le lendemain = no dia seguinte = = Le lendemain, on a dormi jusqu'à midi. = Num relato, substitui demain.
+V: le sac à dos = a mochila = = J'ai mis de l'eau dans mon sac à dos. = Ao pé da letra, saco para as costas.
+M: Mes sœurs sont ___ à Nice en train. = allées / allés / allé / aller = Com être, o particípio concorda. Sœurs é feminino plural: allées.
+M: Nous ___ rentrés à trois heures du matin. = sommes / avons / êtes / allons = Rentrer usa être. Com nous: sommes.
+M: Le car ___ parti sans nous. = est / a / s'est / ont = Partir usa être e não é reflexivo.
+X: Elle est [montée] jusqu'au lac. = monter = Com être, o particípio concorda com elle: montée.
+X: J'ai [mis] un pull dans mon sac à dos. = mettre = Particípio de mettre: mis, sem som de s no fim.
+X: Vous [êtes] arrivés à quelle heure ? = uma palavra, o auxiliar = Arriver usa être. Com vous: êtes.
+S: Elle est montée au lac. / Elles sont montées au lac. / Elle montait au lac. = Est marca o singular; sont, o plural. Montait não tem auxiliar.
+O: Nós perdemos o último trem. = nous avons raté le dernier train = Rater usa avoir e vem sem preposição.
+O: Ela voltou para casa sozinha. = elle est rentrée toute seule = Rentrer já quer dizer voltar para casa. Tout seul, no feminino, é toute seule.
+C: le car est arrivé à minuit = O t de est costuma se ligar à vogal seguinte: est arrivé.
+L: J'ai raté le dernier train. = Perdi o último trem.
+L: On est montés jusqu'au lac. = Subimos até o lago.
+
++d7-3
+Q: A que horas passava o ônibus da escola? = Às 7h / Às 6h / Às 8h / Às 7h30 = Il passait à sept heures.
+I2: Hugo conta a Chloé as férias que passava com os avós.
+D2: Hugo: Chaque été, je passais un mois chez mes grands-parents. = Todo verão, eu passava um mês na casa dos meus avós.
+D2: Chloé: Et vous faisiez quoi, toute la journée ? = E o que vocês faziam o dia todo?
+D2: Hugo: On ramassait des fruits et on faisait des confitures. = A gente catava frutas e fazia geleia.
+D2: Chloé: Tu dormais bien, là-bas ? = Você dormia bem lá?
+D2: Hugo: Non ! La nuit, j'entendais un monstre à la cave. = Não! À noite, eu ouvia um monstro no porão.
+D2: Chloé: Un monstre ? C'était quoi, en vrai ? = Um monstro? O que era, na verdade?
+D2: Hugo: Mon grand-père ! Il ronflait très fort, alors il dormait en bas. = Meu avô! Ele roncava muito alto, então dormia lá embaixo.
+Q2: O que era o barulho que Hugo ouvia à noite? = O avô roncando / Um animal no porão / O vento lá fora / A avó na cozinha = Mon grand-père ! Il ronflait très fort.
+Q2: Como ele passava os dias? = Catando frutas e fazendo geleia / Pescando com o avô / Vendo tevê com a avó / Vendendo frutas na feira = On ramassait des fruits et on faisait des confitures.
+V: ramasser = catar, recolher = = On ramassait des pommes dans le jardin. = O que está no chão. Colher do pé é cueillir.
+V: la confiture = a geleia = = Je mange du pain avec de la confiture. = Tem pedaços de fruta. A transparente, sem pedaços, é la gelée.
+V: la cave = o porão, a adega = = Le vin est à la cave. = Falso amigo: caverna é la grotte.
+V: ronfler = roncar = = Mon père ronfle toutes les nuits. = O ronco: le ronflement.
+V: avoir l'habitude de = ter o costume de = = On avait l'habitude de dîner tôt. = Seguido de infinitivo.
+V: chaque = cada, todo = = Chaque été, on allait à la mer. = Sempre no singular: chaque jour, mas tous les jours.
+V: à l'époque = na época, naquele tempo = = À l'époque, il n'y avait pas internet. = Também à cette époque-là.
+M: Chaque été, ma cousine ___ avec nous. = venait / venais / venaient / venir = Ma cousine é elle: venait. As três primeiras soam igual, mas só uma concorda.
+M: À l'époque, les enfants n'___ pas de portable. = avaient / avait / auraient / ont = Les enfants pede plural, e à l'époque pede imparfait: avaient.
+M: À quatre ans, il ne ___ pas encore lire. = savait / sait / savais / saura = Estado no passado, com il: savait.
+X: Mon grand-père [ronflait] toutes les nuits. = ronfler, imparfait = Hábito no passado, com il: -ait.
+X: Nous [mangions] sur la terrasse. = manger, imparfait = Antes de i, o e extra some: mangions, mas je mangeais.
+X: Quand vous [étiez] petits, vous aviez un chien ? = être, imparfait = Être parte de ét-: vous étiez.
+S: On ramassait des fruits. / On a ramassé des fruits. / On ramasse des fruits. = Ramassait não tem o a do auxiliar e termina em é aberto.
+O: A gente fazia geleia com minha avó. = on faisait des confitures avec ma grand-mère = Faire no imparfait: on faisait.
+O: Meu avô não tinha carro. = mon grand-père n'avait pas de voiture = Depois de pas, un e une viram de.
+C: j'avais peur du noir = Peur e noir: os dois r soam. O oi de noir soa uá.
+L: Chaque été, j'allais chez mes grands-parents. = Todo verão, eu ia para a casa dos meus avós.
+L: On faisait des confitures. = A gente fazia geleia.
+
++d7-4
+Q: Onde Claire se machucou? = No joelho / No pé / No braço / Na cabeça = Un peu au genou.
+I2: Julien está na delegacia, e um agente faz perguntas.
+D2: Agent: Racontez-moi votre après-midi, monsieur. = Conte-me como foi sua tarde, senhor.
+D2: Julien: J'étais assis à une terrasse et je lisais le journal. = Eu estava sentado à mesa de um café, lendo o jornal.
+D2: Agent: Et votre sac ? = E sua bolsa?
+D2: Julien: Il était par terre, à côté de ma chaise. = Estava no chão, ao lado da cadeira.
+D2: Agent: Vous avez vu le voleur ? = O senhor viu o ladrão?
+D2: Julien: Non. Une femme m'a demandé l'heure. J'ai baissé les yeux, et le sac n'était plus là. = Não. Uma mulher me perguntou as horas. Olhei para baixo, e a bolsa não estava mais lá.
+D2: Agent: Il y avait de l'argent dedans ? = Havia dinheiro dentro?
+D2: Julien: Non, seulement mon sandwich ! = Não, só meu sanduíche!
+Q2: Em que momento a bolsa sumiu? = Quando uma mulher perguntou as horas / Quando ele pagou a conta / Enquanto ele dormia / Quando ele foi ao banheiro = Une femme m'a demandé l'heure. J'ai baissé les yeux, et le sac n'était plus là.
+Q2: O que o ladrão levou de fato? = Um lanche / Dinheiro / Documentos / Um jornal = Seulement mon sandwich.
+V: raconter = contar uma história = = Raconte-moi ta journée. = Contar números é compter.
+V: le voleur = o ladrão = = Le voleur portait un manteau noir. = Feminino: la voleuse. O verbo voler é roubar e também voar.
+V: assis = sentado = = J'étais assis près de la porte. = É o estado. O gesto é s'asseoir. Feminino: assise, com som de z.
+V: par terre = no chão = = Mes clés sont tombées par terre. = Sem artigo.
+V: baisser = abaixar = = Baisse un peu la musique, s'il te plaît. = Com ss e som de s. Com um s só, vira outro verbo, bem vulgar.
+V: le témoin = a testemunha = = La police cherche un témoin. = Masculino também para uma mulher.
+V: crier = gritar = = Quelqu'un a crié dans la rue. = Un cri é um grito. Falso amigo: criar é créer.
+M: Elle ___ un café quand son frère est entré. = buvait / boit / buvais / boira = Ação em curso no passado, com elle: buvait.
+M: Il ___ très tard, et la rue était vide. = était / a été / est / sera = Hora no passado é cenário: il était tard.
+M: Nous dînions quand, soudain, quelqu'un ___ à la porte. = a frappé / frappait / frappe / frappera = Soudain introduz a ação que interrompe: passé composé.
+X: Quand je suis entré, il [lisait] le journal. = lire, imparfait = Nous lisons, il lisait: a ação já estava em curso.
+X: J'étais au marché quand j'ai [perdu] mes clés. = perdre = O fato que faz a história andar: j'ai perdu.
+X: Il [pleuvait], alors j'ai pris un taxi. = pleuvoir, imparfait = A chuva é o cenário, e o táxi, a ação.
+S: Il a crié dans la rue. / Il criait dans la rue. / Il crie dans la rue. = Só a primeira tem o a do auxiliar.
+O: Eu estava sentado perto da janela. = j'étais assis près de la fenêtre = Perto de: près de.
+O: Minha bolsa não estava mais lá. = mon sac n'était plus là = Ne… plus abraça o verbo.
+C: le voleur portait un manteau noir = Portait: o ait final soa é aberto. Manteau se escreve com eau.
+L: J'étais assis quand il est entré. = Eu estava sentado quando ele entrou.
+L: Raconte-moi ta journée. = Me conte como foi seu dia.
+
++d7-5
+Q: O que Sophie estava fazendo quando ouviu a música? = Voltando para casa / Dormindo / Olhando pela janela / Saindo para uma festa = Je rentrais chez moi vers onze heures.
+I2: LER Karim responde a Sophie por e-mail e conta a noite dele.
+D2: Karim: Salut Sophie, ton histoire m'a fait rire ! Moi aussi, j'ai passé une drôle de soirée. = Oi, Sophie, sua história me fez rir! Eu também tive uma noite estranha.
+D2: Karim: Vendredi, je révisais à la bibliothèque. Il faisait chaud et j'étais épuisé. = Na sexta, eu estava estudando na biblioteca. Fazia calor, e eu estava exausto.
+D2: Karim: J'ai fermé les yeux cinq minutes. Quand je me suis réveillé, il faisait noir et la porte était fermée à clé. = Fechei os olhos por cinco minutos. Quando acordei, estava escuro e a porta estava trancada.
+D2: Karim: J'ai appelé, mais personne n'a répondu. Alors, j'ai mangé des biscuits et j'ai lu un roman. = Chamei, mas ninguém respondeu. Então comi biscoitos e li um romance.
+D2: Karim: Vers minuit, le gardien est enfin passé. Il a crié plus fort que moi ! = Lá pela meia-noite, o vigia finalmente passou. Gritou mais alto que eu!
+Q2: Por que Karim ficou preso na biblioteca? = Pegou no sono / Perdeu a chave / O vigia o trancou de propósito / A porta quebrou = J'ai fermé les yeux cinq minutes. Quando acordou, estava tudo fechado.
+Q2: O que ele fez enquanto esperava? = Comeu e leu / Estudou mais um pouco / Dormiu até de manhã / Ligou para Sophie = J'ai mangé des biscuits et j'ai lu un roman.
+Q2: Como o vigia reagiu? = Levou um susto / Ficou bravo / Chamou a polícia / Pediu os documentos dele = Il a crié plus fort que moi !
+V: drôle = engraçado = = Ton histoire est drôle. = Antes do nome e com de, vira estranho: une drôle de soirée.
+V: épuisé = exausto = = Après le voyage, j'étais épuisé. = Mais forte que fatigué. Um produto épuisé está esgotado.
+V: réviser = estudar para a prova = = Je révise pour l'examen de lundi. = É rever a matéria. Fazer faculdade é étudier.
+V: il fait noir = está escuro = = En hiver, il fait noir à cinq heures. = Com il fait, como no clima: il fait froid.
+V: fermer à clé = trancar = = Tu as fermé la porte à clé ? = Ao pé da letra, fechar à chave.
+V: le gardien = o vigia, o zelador = = Le gardien a les clés de l'immeuble. = Também o goleiro: le gardien de but.
+V: rire = rir = = On a beaucoup ri. = Particípio: ri. Fazer rir: faire rire.
+M: ___ n'a répondu à mon message. = Personne / Rien / Quelqu'un / Tout le monde = Personne ne… é ninguém. Rien é nada, para coisas.
+M: Il faisait noir et j'___ un peu peur. = avais / étais / ai / aurais = Avoir peur, com avoir, no imparfait porque é o cenário.
+M: J'ai cherché mes clés partout. ___, elles étaient dans ma poche ! = Finalement / Au lieu / Pendant que / Personne = Finalement dá o desfecho do relato.
+M: Au lieu de ___, elle a regardé un film. = réviser / révisait / révisé / révise = Au lieu de pede infinitivo.
+X: La porte [était] fermée, alors j'ai attendu. = être, imparfait = Descrição da situação: était.
+X: Hier soir, je n'ai [rien] mangé. = nada = Rien fica entre o auxiliar e o particípio.
+X: Tout à coup, elle a [ouvert] la fenêtre. = ouvrir = Particípio irregular: ouvert.
+X: C'était très drôle, on a beaucoup [ri]. = rire = Particípio de rire: ri, sem t.
+S: Il n'y avait personne. / Il y avait une personne. / Il n'y a personne. = Avait é passado, e personne sem une é ninguém.
+S: Elle rentrait chez elle. / Elle est rentrée chez elle. / Elle rentre chez elle. = Rentrait não tem est e termina em é aberto: a ação estava em curso.
+O: Eu não ouvi nada. = je n'ai rien entendu = Rien antes do particípio.
+O: Ninguém vai acreditar em você. = personne ne va te croire = Personne como sujeito pede ne. Te fica antes do infinitivo.
+C: il faisait noir dans la rue = O primeiro ai de faisait soa como um e fraco: fezé.
+L: Moi aussi, j'ai passé une drôle de soirée. = Eu também tive uma noite estranha.
+L: J'ai appelé, mais personne n'a répondu. = Chamei, mas ninguém respondeu.
+
++d8-1
+Q: Por que eles não ficam no terraço? = Só haveria lugar mais tarde / Estava fechado / Era pequeno para seis / Estava frio = En terrasse, ce serait à vingt et une heures trente.
+I2: Sophie liga para um hotel de praia, e Karim atende.
+D2: Karim: Hôtel des Pins, bonjour. Je vous écoute. = Hotel des Pins, bom dia. Pois não?
+D2: Sophie: Bonjour, j'aurais besoin d'une chambre double pour deux nuits, à partir de vendredi. = Bom dia, eu precisaria de um quarto de casal para duas noites, a partir de sexta.
+D2: Karim: Avec vue sur la mer ou sur le jardin ? = Com vista para o mar ou para o jardim?
+D2: Sophie: Sur la mer, si possible. Le petit déjeuner est inclus ? = Para o mar, se possível. O café da manhã está incluído?
+D2: Karim: Oui, mais la chambre est au quatrième étage, sans ascenseur. = Sim, mas o quarto fica no quarto andar, sem elevador.
+D2: Sophie: Aïe, je marche avec des béquilles. Auriez-vous une chambre au rez-de-chaussée ? = Ai, estou andando de muletas. O senhor teria um quarto no térreo?
+D2: Karim: Oui, côté jardin. Je vous la réserve ? = Tenho, do lado do jardim. Reservo para a senhora?
+D2: Sophie: Volontiers, merci beaucoup ! = Com prazer, muito obrigada!
+Q2: Por que Sophie desiste da vista para o mar? = Não consegue subir as escadas / O preço é alto demais / Falta o café da manhã / O quarto já está ocupado = Je marche avec des béquilles, e o quarto fica no quarto andar sem elevador.
+Q2: Por quanto tempo ela vai ficar? = Duas noites / Uma noite / Quatro noites / Uma semana = Une chambre double pour deux nuits.
+V: une chambre double = um quarto de casal = = Je voudrais une chambre double. = Para uma pessoa: une chambre simple.
+V: la vue sur = a vista para = = On a une belle vue sur la mer. = O francês diz sur onde o português diz para.
+V: inclus = incluído = = Le petit déjeuner est inclus. = O s não soa. No feminino, incluse, soa como z.
+V: l'ascenseur = o elevador = = L'ascenseur est en panne. = Masculino: un ascenseur.
+V: le rez-de-chaussée = o térreo = = Ma chambre est au rez-de-chaussée. = O z de rez não soa. Le premier étage já é um andar acima.
+V: complet = lotado, completo = = L'hôtel est complet ce week-end. = Feminino: complète.
+V: volontiers = com prazer, aceito = = Un café ? Volontiers ! = Resposta educada a uma oferta. O s não soa.
+M: J'___ besoin d'un renseignement, s'il vous plaît. = aurais / serais / avoir / voudrais = Avoir besoin de no condicional: um pedido delicado.
+M: Je voudrais une chambre avec vue ___ la mer. = sur / pour / à / de = Vista para: vue sur.
+M: Il n'y a plus de place, l'hôtel est ___. = complet / inclus / compris / double = Lotado: complet. Inclus e compris são incluído.
+X: [Pourriez]-vous me rappeler demain ? = pouvoir, condicional = Com vous: pourriez, com dois r.
+X: Nous [aimerions] une chambre calme. = aimer, condicional = Infinitivo aimer + -ions: nous aimerions.
+X: La chambre est au troisième [étage]. = andar = Au + número ordinal + étage.
+S: Vous auriez une chambre double ? / Vous avez une chambre double ? / Vous aurez une chambre double ? = Auriez termina em iê: é o condicional, mais educado.
+O: O café da manhã está incluído? = le petit déjeuner est inclus = Na fala, a entonação basta para fazer a pergunta.
+O: Seria possível mudar de quarto? = serait-il possible de changer de chambre = Changer de, sem artigo, é trocar de.
+C: l'hôtel est complet ce soir = O t de complet não soa, e o h de hôtel é mudo.
+L: J'aurais besoin d'une chambre pour deux nuits. = Eu precisaria de um quarto para duas noites.
+L: Le petit déjeuner est inclus ? = O café da manhã está incluído?
+
++d8-2
+Q: Quando o encanador vai passar? = Amanhã de manhã / Hoje à noite / Na terça-feira / Amanhã à tarde = Je vous envoie un plombier demain matin.
+I2: Luc liga para a assistência técnica por causa da máquina de lavar.
+D2: Agent: Service après-vente, bonjour. Je vous écoute. = Assistência técnica, bom dia. Pois não?
+D2: Luc: Bonjour, ma machine à laver ne démarre plus. Je l'ai achetée le mois dernier ! = Bom dia, minha máquina de lavar não liga mais. Comprei no mês passado!
+D2: Agent: Vous avez appuyé sur le bouton vert ? = O senhor apertou o botão verde?
+D2: Luc: Oui, dix fois. Rien, même pas une petite lumière. = Sim, dez vezes. Nada, nem uma luzinha.
+D2: Agent: Regardez derrière, s'il vous plaît. Elle est bien branchée ? = Olhe atrás, por favor. Ela está mesmo na tomada?
+D2: Luc: Attendez… Ah ! Ma fille l'a débranchée pour charger son téléphone. = Espere… Ah! Minha filha tirou da tomada para carregar o telefone.
+D2: Agent: Alors, je ne vous envoie personne ! = Então não vou mandar ninguém!
+Q2: Por que a máquina não funcionava? = Estava fora da tomada / O botão estava quebrado / Faltava água / A porta estava aberta = Ma fille l'a débranchée pour charger son téléphone.
+Q2: Como termina a ligação? = Não é preciso mandar um técnico / Um técnico vai amanhã / A máquina será trocada / Luc vai levar a máquina à loja = Alors, je ne vous envoie personne !
+V: la machine à laver = a máquina de lavar = = La machine à laver fait du bruit. = A de lavar louça é le lave-vaisselle.
+V: démarrer = ligar, dar partida = = La voiture ne démarre pas. = Para carro, motor, computador.
+V: appuyer sur = apertar = = Appuyez sur le bouton rouge. = Sempre com sur. O y vira i: j'appuie.
+V: brancher = ligar na tomada = = Tu as branché la télé ? = O contrário é débrancher.
+V: la prise = a tomada = = La prise est derrière le lit. = Feminino, como em português.
+V: réparer = consertar = = Il répare mon vélo. = O conserto: la réparation.
+V: même pas = nem mesmo = = Il n'a même pas répondu. = Reforça a negação.
+M: Mes clés ? Je ___ ai perdues ! = les / leur / l' / lui = Perdre algo é direto, e clés é plural: les.
+M: La télé ne marche pas, tu ___ as branchée ? = l' / la / lui / y = Antes de vogal, la vira l'.
+M: Le technicien ne nous a pas ___. = rappelés / rappeler / rappelez / rappelait = Passado composto: auxiliar a + particípio, que aqui concorda com nous.
+X: La porte ? Je l'ai [réparée] moi-même. = réparer = O objeto feminino vem antes: réparée.
+X: Appuyez [sur] le bouton vert. = uma palavra = Appuyer sur: apertar.
+X: Le plombier ? Oui, je [le] connais bien. = uma palavra = Connaître é direto, e plombier é masculino: le.
+S: Je l'ai branché. / Je l'ai débranché. / Je le branche. = Dé- inverte o sentido: tirar da tomada. L'ai marca o passado.
+O: Ele não me ligou de volta. = il ne m'a pas rappelé = O pronome fica antes do auxiliar: ne m'a pas.
+O: Você pode me ajudar a consertar a porta? = tu peux m'aider à réparer la porte = Aider quelqu'un à + infinitivo.
+C: ma voiture ne démarre plus = Démarre tem dois r e termina em e mudo.
+L: Ma machine à laver ne démarre plus. = Minha máquina de lavar não liga mais.
+L: Vous avez appuyé sur le bouton vert ? = O senhor apertou o botão verde?
+
++d8-3
+Q: O que os dois apartamentos têm em comum? = O preço / O número de cômodos / A luz / A localização = Le deuxième coûte autant.
+I2: Antoine hesita entre duas bicicletas numa loja.
+D2: Antoine: Quelle est la différence entre ces deux vélos ? = Qual é a diferença entre estas duas bicicletas?
+D2: Vendeuse: Le rouge est plus léger, et il est aussi solide que le gris. = A vermelha é mais leve e é tão resistente quanto a cinza.
+D2: Antoine: Et le gris, qu'est-ce qu'il a de mieux ? = E a cinza, o que tem de melhor?
+D2: Vendeuse: Il est électrique. Vous ferez moins d'efforts dans les montées. = É elétrica. O senhor vai fazer menos esforço nas subidas.
+D2: Antoine: Mais il pèse le double ! J'habite au cinquième, sans ascenseur. = Mas pesa o dobro! Moro no quinto andar, sem elevador.
+D2: Vendeuse: Alors, prenez le rouge. C'est le meilleur rapport qualité-prix. = Então leve a vermelha. É o melhor custo-benefício.
+D2: Antoine: Parfait. Et je ferai plus de sport que mon voisin ! = Perfeito. E vou fazer mais exercício que meu vizinho!
+Q2: Qual é a vantagem da bicicleta cinza? = É elétrica / É mais leve / É mais barata / É mais resistente = Il est électrique. Em resistência, as duas são iguais: aussi solide que.
+Q2: Por que Antoine não quer a cinza? = Teria que carregar muito peso na escada / Não gosta da cor / Mora perto do trabalho / Acha pouco resistente = Il pèse le double ! J'habite au cinquième, sans ascenseur.
+V: léger = leve = = Ce sac est très léger. = Feminino: légère. Pesado é lourd.
+V: solide = resistente = = Je cherche des chaussures solides. = Para objetos que duram.
+V: peser = pesar = = Ma valise pèse vingt kilos. = Ganha acento quando o final é mudo: je pèse, nous pesons.
+V: le rapport qualité-prix = o custo-benefício = = Ce restaurant a un bon rapport qualité-prix. = Ao pé da letra, relação qualidade-preço.
+V: la montée = a subida = = Je déteste cette montée ! = A descida: la descente.
+V: hésiter entre = ficar em dúvida entre = = J'hésite entre les deux couleurs. = O h é mudo: j'hésite.
+V: valoir la peine = valer a pena = = Ce musée vaut la peine. = Na conversa também se diz ça vaut le coup.
+M: Ce vélo est ___ solide que l'autre. = aussi / autant / tant / même = Igualdade com adjetivo: aussi… que. Autant vai com verbo ou com de.
+M: Il fait ___ de sport que moi. = autant / aussi / mieux / si = Igualdade com substantivo: autant de… que.
+M: C'est ___ idée de la journée ! = la meilleure / la mieux / la plus bonne / le meilleur = Idée é feminino, e bonne vira meilleure.
+X: Cette valise est plus [légère] que l'autre. = léger = Valise é feminino: légère.
+X: J'ai moins [de] temps que toi. = uma palavra = Com substantivo: moins de.
+X: C'est le [meilleur] restaurant du quartier. = bon, no superlativo = Bon vira meilleur: le meilleur.
+S: C'est le plus léger. / C'est plus léger. / C'est le moins léger. = O le faz o superlativo: o mais leve.
+O: Esta bolsa pesa menos que a outra. = ce sac pèse moins que l'autre = Com verbo: moins que.
+O: É o melhor preço da loja. = c'est le meilleur prix du magasin = Superlativo + de: du magasin.
+C: ce vélo est trop lourd = O p de trop e o d de lourd não soam.
+L: Le rouge est plus léger que le gris. = O vermelho é mais leve que o cinza.
+L: J'hésite entre les deux. = Estou em dúvida entre os dois.

@@ -1,0 +1,323 @@
+@B1-5-2|Stress|A escala do conselho: tu ferais mieux de, il vaudrait mieux que|dar conselhos mais suaves ou mais firmes, conforme a pessoa e a situação
+I: Léa está nervosa com o que tem que fazer no sábado e fala com Thomas.
+D: Léa: Je n'en peux plus, Thomas. Samedi, je fais un discours au mariage de ma sœur, et j'ai déjà la boule au ventre. = Não aguento mais, Thomas. No sábado faço um discurso no casamento da minha irmã, e já estou com um frio na barriga.
+D: Thomas: Tu l'as écrit, au moins ? = Você já escreveu, pelo menos?
+D: Léa: Oui, douze pages. Je suis en train de les apprendre par cœur. = Já, doze páginas. Estou decorando tudo.
+D: Thomas: Douze pages ! Tu ferais mieux d'en garder deux. Et il vaudrait mieux que tu aies des notes sous les yeux. = Doze páginas! É melhor você ficar com duas. E seria melhor você ter umas anotações à mão.
+D: Léa: Et si je me mets à pleurer ? = E se eu começar a chorar?
+D: Thomas: Tout le monde trouvera ça touchant. À ta place, je m'entraînerais devant quelqu'un. Vas-y, je t'écoute. = Todo mundo vai achar comovente. No seu lugar, eu treinaria na frente de alguém. Vai, estou ouvindo.
+D: Léa: Maintenant ? Bon… Chers amis, j'ai rencontré ma sœur le jour de sa naissance. J'avais trois ans, et j'aurais préféré un vélo. = Agora? Bom… Queridos amigos, conheci minha irmã no dia em que ela nasceu. Eu tinha três anos e teria preferido uma bicicleta.
+D: Thomas: Tu vois, je ris déjà ! Respire, ralentis un peu, et surtout, garde cette phrase. = Está vendo, já estou rindo! Respire, vá um pouco mais devagar e, principalmente, mantenha essa frase.
+Q: O que Léa está tentando fazer? = Decorar um texto longo demais / Escrever as primeiras linhas / Desistir da festa / Convencer Thomas a falar no lugar dela = Douze pages. Je suis en train de les apprendre par cœur.
+Q: Qual é a opinião de Thomas sobre chorar durante o discurso? = Os convidados vão se comover / É melhor evitar / A irmã vai ficar brava / Ninguém vai notar = Tout le monde trouvera ça touchant.
+Q: Pourquoi Thomas rit-il ? = Le début du discours est drôle / Léa parle trop vite / Léa a oublié son texte / Il se moque du mariage = J'aurais préféré un vélo. Je ris déjà !
+G: Aconselhar sem mandar
+T: Tu ferais mieux de + infinitivo é o nosso é melhor você, dito com franqueza. Entre amigos funciona bem, mas a um chefe pode soar como bronca. Tu ferais mieux de te taire é até agressivo.
+T: Il vaudrait mieux é mais impessoal e mais suave. Sem dizer quem age, infinitivo: il vaudrait mieux partir. Dizendo quem age, que + subjuntivo: il vaudrait mieux que tu partes. O português usa infinitivo nos dois casos, é melhor você ir, e daí vem o erro.
+T: À ta place pede condicional: à ta place, je m'entraînerais. Você se põe no lugar do outro, e por isso é o conselho mais delicado de todos.
+R: Do mais suave ao mais firme|no seu lugar:à ta place, je dormirais plus|você poderia:tu pourrais dormir plus|você deveria:tu devrais dormir plus|seria melhor que:il vaudrait mieux que tu dormes plus|é melhor você:tu ferais mieux de dormir
+R: Evitar algo|é melhor não:tu ferais mieux de ne pas y aller|seria melhor não:il vaudrait mieux ne pas y aller|com outra pessoa:il vaudrait mieux que tu n'y ailles pas
+N: Il vaut mieux, no presente, serve para verdades gerais: il vaut mieux tard que jamais. Il vaudrait mieux fala da situação concreta de alguém.
+V: ne plus en pouvoir = não aguentar mais = = Je n'en peux plus, je m'arrête. = De cansaço ou de irritação. O en é fixo.
+V: avoir la boule au ventre = estar com frio na barriga, com aperto de medo = = J'ai la boule au ventre avant chaque examen. = Une boule é uma bola: a imagem é um nó no estômago.
+V: un discours = um discurso = = Elle a fait un discours très court. = Com verbo faire ou prononcer. O s final não soa.
+V: par cœur = de cor = = Je connais ton numéro par cœur. = Decorar é apprendre par cœur. Décorer é enfeitar.
+V: se mettre à = começar a = = Il s'est mis à pleuvoir. = Começo repentino, com à + infinitivo.
+V: touchant = comovente = = C'est une histoire touchante. = Vem de toucher, tocar.
+V: s'entraîner = treinar = = Je m'entraîne devant le miroir. = Para esporte, fala ou música. L'entraînement é o treino.
+V: ralentir = ir mais devagar = = Ralentis, il y a une école ! = O contrário é accélérer.
+V: pas forcément = não necessariamente = = Cher, ce n'est pas forcément bon. = Muito usado sozinho, como resposta prudente.
+V: durer = durar = = Le film dure deux heures. = Também para o que resiste: ça ne va pas durer.
+V: de confiance = de confiança = = C'est une personne de confiance. = Confiar em alguém: faire confiance à quelqu'un.
+V: au quotidien = no dia a dia = = Le bruit est difficile à vivre au quotidien. = Un quotidien também é um jornal diário.
+M: Il vaudrait mieux que tu ___ un médecin. = voies / vois / verras / voir = Il vaudrait mieux que + subjuntivo.
+M: Tu ferais mieux ___ te coucher. = de / à / que / pour = Faire mieux de + infinitivo.
+M: À ta place, je ___ la vérité. = dirais / dis / dise / dire = À ta place + condicional.
+M: Il est tard, il vaudrait mieux ___. = rentrer / que rentrer / rentrons / de rentrer = Sem dizer quem age: infinitivo direto.
+M: Vous feriez mieux de ___ répondre à ce message. = ne pas / ne / pas / non = Ne pas fica junto antes do infinitivo.
+X: Il vaudrait mieux que vous [soyez] à l'heure. = être = Subjuntivo de être com vous: soyez.
+X: Tu [ferais] mieux d'attendre demain. = faire, condicional = Tu ferais mieux de.
+X: Elle s'est mise [à] rire. = preposição = Se mettre à + infinitivo.
+X: Je connais cette chanson par [cœur|coeur]. = de cor = Par cœur, com œ.
+X: À ta [place], je prendrais le train. = lugar = À ta place: no seu lugar.
+O: É melhor você ficar em casa. = tu ferais mieux de rester chez toi = Faire mieux de + infinitivo.
+O: Seria melhor que ele viesse amanhã. = il vaudrait mieux qu'il vienne demain = Que + subjuntivo presente, mesmo com o condicional antes.
+O: Não aguento mais. = je n'en peux plus = En é fixo, entre n' e peux.
+C: Tu ferais mieux de dormir un peu. = Ferais tem o som de fré, com o e quase apagado.
+C: Il vaudrait mieux que tu partes maintenant. = Vaudrait com -ait. Partes, no subjuntivo, com o t que soa.
+I2: Um médico responde às perguntas dos ouvintes no rádio.
+D2: Journaliste: Docteur, beaucoup d'auditeurs nous disent qu'ils sont stressés. Est-ce que c'est grave ? = Doutor, muitos ouvintes nos dizem que estão estressados. Isso é grave?
+D2: Docteur: Pas forcément. Un peu de stress avant un examen, c'est normal : le corps se prépare à agir. = Não necessariamente. Um pouco de estresse antes de uma prova é normal: o corpo se prepara para agir.
+D2: Journaliste: Et quand ça ne passe pas ? = E quando não passa?
+D2: Docteur: Si ça dure plusieurs semaines, ou si on n'a plus envie de rien, il vaudrait mieux consulter sans attendre. = Se durar várias semanas, ou se a pessoa não tiver mais vontade de nada, seria melhor procurar um médico sem esperar.
+D2: Journaliste: Et au quotidien, qu'est-ce que vous conseillez ? = E no dia a dia, o que o senhor aconselha?
+D2: Docteur: Bouger, garder des horaires réguliers et parler à une personne de confiance. Respirer lentement quelques minutes aide aussi beaucoup de gens. = Mexer-se, manter horários regulares e conversar com uma pessoa de confiança. Respirar devagar por alguns minutos também ajuda muita gente.
+D2: Journaliste: Et vous, docteur, comment vous détendez-vous ? = E o senhor, doutor, como relaxa?
+D2: Docteur: Je jardine. Les salades, elles, ne me posent jamais de questions ! = Cuido da horta. As alfaces nunca me fazem perguntas!
+Q2: Segundo o médico, em que caso é melhor procurar ajuda logo? = Quando dura várias semanas / Quando aparece antes de uma prova / Quando o corpo se prepara para agir / Quando a pessoa muda de horário = Si ça dure plusieurs semaines, il vaudrait mieux consulter sans attendre.
+Q2: O que ele aconselha no dia a dia? = Mexer-se e ter horários regulares / Dormir à tarde / Evitar falar do assunto / Parar de trabalhar = Bouger, garder des horaires réguliers et parler à une personne de confiance.
+Q2: Pourquoi aime-t-il les salades ? = Elles le laissent tranquille / Elles sont bonnes pour le stress / Elles poussent très vite / Ses patients lui en offrent = Elles ne me posent jamais de questions !
+P: Um amigo vai apresentar um trabalho amanhã e não consegue dormir. Mande três conselhos: um suave, um com il vaudrait mieux e um com tu ferais mieux de. = Salut Marc ! À ta place, je relirais mes notes une seule fois. Il vaudrait mieux que tu te couches tôt ce soir. Et tu ferais mieux d'éteindre ton téléphone. Tout va bien se passer ! = Usou um conselho suave:a ta place|si j'etais toi|tu pourrais|tu devrais|pourquoi ne pas ; Usou il vaudrait mieux:il vaudrait mieux ; Usou ferais mieux de:(ferais|feriez) mieux d = À ta place, je… Il vaudrait mieux que… Tu ferais mieux de…
+P: Agora aconselhe seu chefe, que trabalha demais, sem parecer que dá ordens. = Vous avez l'air fatigué. À votre place, je prendrais quelques jours de repos. Il vaudrait peut-être mieux que la réunion soit reportée. = Usou vous:\bvous\b|votre|vos ; Suavizou o conselho:a votre place|si j'etais vous|pourriez|peut-etre|peut etre|vaudrait|devriez = À votre place, je… Il vaudrait peut-être mieux que…
+L: Tu ferais mieux d'en garder deux. = É melhor você ficar com duas.
+L: Il vaudrait mieux que tu aies des notes. = Seria melhor você ter umas anotações.
+L: À ta place, je m'entraînerais devant quelqu'un. = No seu lugar, eu treinaria na frente de alguém.
+
+@B1-5-3|Aux urgences|Relatar sintomas e contar o que houve, em ordem|explicar a um profissional de saúde o que aconteceu, quando e o que se sente
+I: Sophie chega ao pronto-socorro e conversa com o médico.
+D: Docteur: Bonjour, madame. Qu'est-ce qui vous amène ? = Bom dia. O que a traz aqui?
+D: Sophie: Je suis tombée de vélo il y a deux heures, en voulant éviter un chien. J'ai très mal au poignet droit. = Caí da bicicleta há duas horas, tentando desviar de um cachorro. Estou com muita dor no punho direito.
+D: Docteur: Vous êtes tombée sur la main ? Et votre tête, elle a touché le sol ? = A senhora caiu em cima da mão? E a cabeça, bateu no chão?
+D: Sophie: Sur la main, oui. La tête, non : j'avais mon casque, et je n'ai pas perdu connaissance. = Em cima da mão, sim. A cabeça, não: eu estava de capacete e não desmaiei.
+D: Docteur: La douleur est apparue tout de suite ? = A dor apareceu na hora?
+D: Sophie: Sur le moment, ça allait. Puis le poignet a gonflé, et maintenant, j'ai des fourmis dans les doigts. = Na hora, eu estava bem. Depois o punho inchou, e agora estou com formigamento nos dedos.
+D: Docteur: Vous êtes allergique à un médicament ? Vous suivez un traitement ? = Tem alergia a algum remédio? Faz algum tratamento?
+D: Sophie: Je suis allergique à la pénicilline. Sinon, je ne prends rien. = Tenho alergia a penicilina. Fora isso, não tomo nada.
+D: Docteur: Très bien. On va faire une radio. En attendant, retirez votre bague et gardez la main en hauteur. = Muito bem. Vamos fazer uma radiografia. Enquanto isso, tire o anel e fique com a mão para cima.
+Q: Como foi o acidente? = Ela tentou desviar de um cachorro / Um carro a derrubou / A bicicleta estava quebrada / Ela escorregou na chuva = En voulant éviter un chien.
+Q: O que mudou desde o acidente? = O punho inchou e os dedos formigam / A dor passou aos poucos / Ela ficou tonta / A cabeça começou a doer = Le poignet a gonflé, et j'ai des fourmis dans les doigts.
+Q: Quelle information importante donne-t-elle sur sa santé ? = Elle ne supporte pas la pénicilline / Elle suit un long traitement / Elle a déjà eu une fracture / Elle porte des lunettes = Je suis allergique à la pénicilline.
+Q: Que va-t-il se passer maintenant ? = On va faire une radio du poignet / Elle va rentrer chez elle / Elle va prendre un médicament / Le docteur va appeler sa famille = On va faire une radio.
+G: Um relato que ajuda quem escuta
+T: Conte nesta ordem: o motivo (j'ai mal au poignet), quando e como (je suis tombée il y a deux heures), a evolução (puis il a gonflé), o que não aconteceu (je n'ai pas perdu connaissance) e a sua saúde de base (je suis allergique à).
+T: Escolha o tempo do verbo: passé composé para o que aconteceu, presente para o que você sente agora, depuis + presente para o que continua. J'ai mal depuis hier, e não j'ai eu mal depuis hier.
+T: O francês evita o possessivo com partes do corpo quando já se sabe de quem são: je me suis cassé le poignet, j'ai mal à la tête. O reflexivo faz o trabalho do meu. A dor em si é la douleur.
+R: A ordem do relato|motivo:j'ai très mal au ventre|começo:ça a commencé hier soir|evolução:au début, c'était supportable, puis ça a empiré|sinais que faltam:je n'ai pas de fièvre|tratamento:je prends un médicament contre l'asthme
+R: Machucar-se|bati, me machuquei:je me suis fait mal au genou|quebrei:je me suis cassé le bras|cortei:je me suis coupé le doigt|torci:je me suis tordu la cheville
+N: Na França, o número do socorro médico, o SAMU, é o quinze. O cento e doze funciona em toda a União Europeia, para qualquer emergência. Je suis constipé é estou com prisão de ventre: resfriado se diz enrhumé.
+V: Qu'est-ce qui vous amène ? = O que o traz aqui? = = Bonjour, qu'est-ce qui vous amène aujourd'hui ? = Pergunta clássica de médico. Responda com o motivo.
+V: le poignet = o punho, o pulso = = Il porte une montre au poignet. = O gn soa como nh, e o t não soa.
+V: perdre connaissance = desmaiar = = Elle a perdu connaissance quelques secondes. = Sem artigo. Na conversa: s'évanouir ou tomber dans les pommes.
+V: sur le moment = na hora = = Sur le moment, je n'ai rien compris. = É aquele instante. Na hora certa, pontual, é à l'heure.
+V: gonfler = inchar, encher de ar = = Ma cheville a gonflé. = Também serve para pneu e balão. Inchado: gonflé.
+V: avoir des fourmis = estar com formigamento = = J'ai des fourmis dans les jambes. = Une fourmi é uma formiga. A imagem é a mesma do português.
+V: une radio = uma radiografia = = On lui a fait une radio du genou. = É também o rádio e a estação. O contexto decide.
+V: un traitement = um tratamento, uma medicação regular = = Je suis un traitement depuis un mois. = Diz-se suivre un traitement.
+V: empirer = piorar = = La douleur a empiré pendant la nuit. = O contrário é s'améliorer ou aller mieux.
+V: la hanche = o quadril = = Elle a mal à la hanche. = O h impede a elisão: la hanche, e nunca l'hanche.
+V: se relever = levantar-se depois de cair = = Il est tombé et s'est relevé tout seul. = Sair da cama é se lever, sem re-.
+V: déplacer = tirar do lugar = = On a déplacé les meubles. = Déplacer un rendez-vous também é mudar a data.
+M: J'ai mal ___ dents depuis hier. = aux / à les / dans les / des = À + les vira aux: mal aux dents.
+M: Je me suis cassé ___ bras. = le / mon / au / du = Com reflexivo e parte do corpo: artigo definido.
+M: Ça ___ mal depuis ce matin, et ça continue. = me fait / m'a fait / me faisait / me fera = Começou antes e continua: depuis + presente.
+M: Elle est tombée ___ deux heures. = il y a / depuis / pendant / en = Ponto no passado: il y a.
+M: Au début, ça allait, ___ la douleur a empiré. = puis / avant / pendant / dès = Etapa seguinte do relato: puis.
+X: Elle s'est [fait] mal au dos. = faire = Se faire mal à: fait é invariável.
+X: Il a [perdu] connaissance pendant une minute. = perdre = Perdre connaissance: desmaiar.
+X: Je suis allergique [aux] noix. = à + les = Allergique à: à + les noix, aux noix.
+X: J'ai mal au dos [depuis] trois jours, et ça continue. = há = Ainda continua: depuis.
+X: Sa cheville a beaucoup [gonflé]. = gonfler = Passé composé com avoir.
+O: Quebrei o pé jogando futebol. = je me suis cassé le pied en jouant au foot = Se casser le pied, sem possessivo.
+O: Ele não consegue se levantar do chão. = il n'arrive pas à se relever = Se relever: levantar-se depois de uma queda.
+O: Não desmaiei. = je n'ai pas perdu connaissance = Connaissance vem sem artigo.
+C: J'ai des fourmis dans les doigts. = Doigts tem g e t que não soam.
+C: La douleur est apparue hier soir. = Apparue concorda com la douleur: -ue.
+I2: Nadia liga para o serviço de emergência.
+D2: Agent: Service des urgences, bonjour. Que se passe-t-il ? = Serviço de emergência, bom dia. O que está acontecendo?
+D2: Nadia: Mon voisin vient de tomber dans l'escalier. Il a quatre-vingts ans, et il n'arrive pas à se relever. = Meu vizinho acabou de cair na escada. Ele tem oitenta anos e não consegue se levantar.
+D2: Agent: Est-ce qu'il est conscient ? Il vous répond ? = Ele está consciente? Responde à senhora?
+D2: Nadia: Oui, il me parle et il respire bien. Mais il a très mal à la hanche, et il est tout pâle. = Sim, ele fala comigo e respira bem. Mas está com muita dor no quadril e muito pálido.
+D2: Agent: Ne le déplacez pas et couvrez-le. Donnez-moi l'adresse exacte et l'étage. = Não o tire do lugar e cubra-o. Diga o endereço exato e o andar.
+D2: Nadia: Huit, rue des Carmes, entre le premier et le deuxième étage. La porte de l'immeuble est ouverte. = Rua des Carmes, oito, entre o primeiro e o segundo andar. A porta do prédio está aberta.
+D2: Agent: Une ambulance arrive. Restez près de lui et rappelez-nous tout de suite si son état change. = Uma ambulância está a caminho. Fique perto dele e ligue de novo na mesma hora se o estado dele mudar.
+Q2: Qual é o estado do vizinho? = Consciente, com dor no quadril / Desmaiou e respira mal / Está de pé, mas tonto / Não reconhece Nadia = Il me parle et il respire bien. Mais il a très mal à la hanche.
+Q2: O que Nadia não deve fazer? = Tirar o vizinho do lugar / Cobrir o vizinho / Falar com ele / Ligar de novo = Ne le déplacez pas et couvrez-le.
+Q2: Dans quel cas doit-elle rappeler ? = Si l'état du voisin change / Si la porte se ferme / Si le voisin a froid / Si un autre voisin arrive = Rappelez-nous tout de suite si son état change.
+P: Você caiu ontem jogando bola e está no pronto-socorro. Conte ao médico: motivo, quando e como, evolução, o que não aconteceu e alergias ou remédios. = Bonjour docteur. J'ai très mal à la cheville. Je suis tombé hier soir en jouant au foot. Au début, ça allait, puis elle a gonflé. Je n'ai pas entendu de bruit et je n'ai pas de fièvre. Je ne prends aucun médicament et je ne suis pas allergique. = Disse o que dói:mal (a la|au|aux|a l)|douleur|fait mal ; Situou no tempo:hier|il y a|depuis|ce matin|cette nuit|soir ; Contou a evolução:puis|ensuite|apres|au debut|maintenant|gonfl|empir ; Disse o que não houve:n'ai pas|ne suis pas|pas de ; Falou de alergia ou remédio:allerg|medicament|traitement = J'ai mal à… Je suis tombé… Au début… puis… Je ne suis pas allergique…
+P: Um colega passou mal na sua frente e você liga para a emergência. Diga o que houve, como ele está e onde vocês estão. = Bonjour, mon collègue vient de perdre connaissance. Il s'est réveillé, il respire bien, mais il est très pâle. Nous sommes à la faculté, dix rue Pasteur, au premier étage. = Disse o que houve:vient de|est tombe|perdu connaissance|s'est |a eu ; Descreveu o estado:conscient|respire|parle|repond|pale|mal ; Deu o lugar:rue|avenue|place|etage|faculte|gare|nous sommes|on est|adresse = Mon collègue vient de… Il respire… Nous sommes…
+L: Sur le moment, ça allait, puis le poignet a gonflé. = Na hora, eu estava bem, depois o punho inchou.
+L: Je n'ai pas perdu connaissance. = Não desmaiei.
+L: Mon voisin n'arrive pas à se relever. = Meu vizinho não consegue se levantar.
+
+@B1-5-4|Accros aux écrans|À force de; plus…, plus…; plus…, moins…|falar de hábitos, do que eles provocam e do que você tenta mudar
+I: No café, Chloé tenta conversar com Paul.
+D: Chloé: Paul, ça fait trois fois que je te pose la même question ! = Paul, já é a terceira vez que te faço a mesma pergunta!
+D: Paul: Pardon, je regardais juste l'heure. = Desculpe, eu só estava vendo a hora.
+D: Chloé: Pendant dix minutes ? À force de faire deux choses à la fois, tu n'en fais aucune. = Por dez minutos? De tanto fazer duas coisas ao mesmo tempo, você não faz nenhuma.
+D: Paul: Tu exagères. Je ne suis pas accro, je peux arrêter quand je veux. = Você está exagerando. Não sou viciado, posso parar quando quiser.
+D: Chloé: Chiche ! Regarde ton temps d'écran d'hier. = Duvido! Veja seu tempo de tela de ontem.
+D: Paul: Voyons… Cinq heures quarante ? Impossible ! Plus j'essaie de m'en passer, plus je l'allume, on dirait. = Vamos ver… Cinco horas e quarenta? Impossível! Quanto mais tento ficar sem ele, mais eu ligo, pelo visto.
+D: Chloé: Moi, j'ai coupé les notifications. Moins il sonne, moins j'y pense. Et la nuit, je le laisse dans l'entrée. = Eu desliguei as notificações. Quanto menos ele toca, menos penso nele. E à noite deixo na entrada de casa.
+D: Paul: D'accord, j'essaie pendant une semaine. Attends, je mets un rappel sur mon téléphone… = Certo, vou tentar por uma semana. Espera, vou pôr um lembrete no celular…
+Q: O que Paul estava fazendo no começo? = Mexendo no celular / Esperando uma ligação / Olhando o cardápio / Lendo o jornal = Je regardais juste l'heure. Pendant dix minutes ?
+Q: O que Chloé fez para usar menos o celular? = Desligou as notificações / Comprou um relógio / Apagou todas as fotos / Trocou de aparelho = J'ai coupé les notifications.
+Q: Pourquoi la fin est-elle drôle ? = Paul reprend son téléphone pour s'en passer / Paul perd son téléphone / Chloé regarde aussi son téléphone / Chloé oublie sa question = Je mets un rappel sur mon téléphone…
+G: O hábito e seu efeito
+T: À force de + infinitivo diz que algo aconteceu de tanto se repetir: à force de lire tard, il s'endort en cours. O mesmo sujeito faz as duas ações. Funciona para resultado bom ou ruim, e com substantivo sem artigo: à force de patience.
+T: Quanto mais…, mais… é plus…, plus…, sem nenhuma palavra para quanto e sem que: plus je lis, plus j'aime lire. O sujeito vem logo depois de plus. Combina também com moins: plus on dort, moins on est nerveux.
+T: Com substantivo, o de separa plus do nome, mas o plus fica no começo: plus j'ai de temps, plus j'en perds. Com adjetivo, ele vai para depois do verbo: plus il fait froid, plus elle est contente.
+R: Quanto mais, quanto menos|mais, mais:plus je cours, plus j'ai faim|mais, menos:plus il parle, moins je comprends|menos, mais:moins on dort, plus on est nerveux|com substantivo:plus j'ai d'amis, plus je sors
+R: De tanto|de tanto correr:à force de courir, il est tombé|de tanto treinar:à force de m'entraîner, j'y suis arrivé|com substantivo:à force de travail, elle a réussi
+N: Em plus…, plus…, o s em geral não soa antes de consoante, plü je lis, e liga com som de z antes de vogal, plüz on dort. Atenção à ordem: plus je mange, plus j'ai faim, e nunca plus que je mange.
+V: être accro à = ser viciado em = = Elle est accro au chocolat. = Familiar, de accroché. Para dependência séria, diz-se être dépendant de.
+V: à force de = de tanto = = À force de crier, il a perdu sa voix. = La force é a força: a imagem é insistir.
+V: à la fois = ao mesmo tempo = = Il est à la fois drôle et timide. = Parecido, mas diferente: une fois, uma vez.
+V: Chiche ! = Duvido! Topo! = = Tu veux essayer ? Chiche ! = Familiar. Desafia o outro ou aceita o desafio.
+V: se passer de = ficar sem, dispensar = = Je ne peux pas me passer de café. = Com en: je m'en passe. Sem de, se passer é acontecer.
+V: on dirait = parece, pelo visto = = Il va pleuvoir, on dirait. = On dirait que + indicativo: on dirait qu'il dort.
+V: un rappel = um lembrete = = J'ai reçu un rappel pour demain. = Também é a dose de reforço de uma vacina.
+V: au bout de = ao fim de, depois de = = Au bout d'une heure, il est parti. = Com lugar: au bout de la rue, no fim da rua.
+V: finir par = acabar + gerúndio = = Il a fini par accepter. = Finir de é terminar de: j'ai fini de manger.
+V: pénible = chato, cansativo = = Ce voyage a été pénible. = Mais comum e mais leve que penoso. Uma pessoa chata também é pénible.
+V: la salle d'attente = a sala de espera = = La salle d'attente est pleine. = Do verbo attendre, esperar.
+V: autant que = tanto quanto = = Je travaille autant que toi. = Com verbo. Com substantivo: autant de livres que toi.
+M: ___ je dors, plus je suis fatigué ! = Plus / Plus que / Le plus / Quant plus = Quanto mais: só plus, no começo.
+M: Plus il pleut, ___ on a envie de sortir. = moins / moins que / le moins / et moins que = Quanto mais, menos: plus…, moins….
+M: À force ___ répéter, j'ai fini par retenir. = de / à / que / en = À force de + infinitivo.
+M: Il a fini ___ accepter, après deux heures de discussion. = par / pour / à / en = Finir par: acabar aceitando.
+M: Plus ___, plus j'en perds. = j'ai de temps / j'ai temps / de temps j'ai / que j'ai du temps = Plus no começo, de antes do substantivo.
+X: Moins je le vois, [mieux] je me porte ! = melhor = Melhor com verbo: mieux. Moins…, mieux….
+X: À [force] de chercher, il a trouvé. = uma palavra = À force de: de tanto.
+X: Je ne peux pas me [passer] de musique. = ficar sem = Se passer de.
+X: Au [bout|terme] d'un mois, elle parlait déjà bien. = ao fim de = Au bout de + duração.
+X: Ne parlez pas tous à la [fois]. = ao mesmo tempo = À la fois.
+O: Quanto mais leio, mais quero ler. = plus je lis plus j'ai envie de lire = Plus…, plus…, sem que.
+O: Acabei entendendo. = j'ai fini par comprendre = Finir par + infinitivo.
+O: Ela não consegue ficar sem o celular. = elle n'arrive pas à se passer de son téléphone = Se passer de + coisa.
+C: Plus j'attends, plus j'ai froid. = Attends e froid têm consoantes finais mudas.
+C: Il a fini par éteindre son téléphone. = Éteindre: desligar, apagar. Presente: j'éteins.
+I2: LER O diário de alguém que ficou uma semana sem redes sociais.
+D2: Article: Lundi. J'ai effacé toutes mes applications. Au bout d'une heure, ma main cherchait déjà le téléphone dans ma poche, toute seule. = Segunda. Apaguei todos os meus aplicativos. Depois de uma hora, minha mão já procurava o celular no bolso, sozinha.
+D2: Article: Mercredi. Salle d'attente, ennui total. À force de regarder les murs, j'ai fini par parler avec une dame qui avait traversé l'Atlantique à la voile. = Quarta. Sala de espera, tédio total. De tanto olhar para as paredes, acabei conversando com uma senhora que tinha atravessado o Atlântico num veleiro.
+D2: Article: Vendredi. J'ai raté l'anniversaire de Thomas : l'invitation était en ligne. C'est le côté pénible de l'expérience. = Sexta. Perdi o aniversário do Thomas: o convite estava na internet. É o lado chato da experiência.
+D2: Article: Dimanche. J'ai lu deux romans en une semaine, autant que l'année dernière. Plus je lis, plus j'ai envie de lire. = Domingo. Li dois romances em uma semana, tanto quanto no ano passado. Quanto mais leio, mais tenho vontade de ler.
+D2: Article: Lundi. J'ai réinstallé une seule application, celle qui me sert à parler avec ma famille. Les autres attendront. = Segunda. Reinstalei um só aplicativo, o que uso para falar com minha família. Os outros vão esperar.
+Q2: O que aconteceu de bom na quarta-feira? = Uma conversa com uma desconhecida / Um convite de aniversário / Um passeio de barco / A compra de um romance = J'ai fini par parler avec une dame.
+Q2: Qual foi o lado ruim? = Não soube de uma festa / Não conseguiu trabalhar / Discutiu com a família / Dormiu mal = J'ai raté l'anniversaire de Thomas : l'invitation était en ligne.
+Q2: Combien de romans avait-il lus l'année précédente ? = Deux / Un / Aucun / Quatre = Deux romans en une semaine, autant que l'année dernière.
+P: Descreva um hábito seu com o celular ou outra coisa: o que ele provoca, com à force de ou plus…, plus…, e o que vai mudar. = Je suis accro aux vidéos courtes. Plus j'en regarde, moins je dors. À force de me coucher tard, j'ai fini par rater un cours. Cette semaine, je vais laisser mon téléphone dans la cuisine. = Disse o hábito:accro|je regarde|je passe|j'ai l'habitude|je (suis|joue|mange|bois|consulte|lis)|heures ; Mostrou o efeito:a force d|(plus|moins) (je|j'|on|il|elle|ca|le|la|les|mes|c'est).* (plus|moins|mieux) (je|j'|on|il|elle|ca|le|la|les|mes|c'est) ; Disse o que vai mudar:je vais|j'essaie|je voudrais|j'aimerais|desormais|j'ai decide|il faut|a partir de = Je suis accro à… Plus je…, moins je… Je vais…
+P: Um amigo diz que consegue parar quando quiser. Desafie-o em duas frases. = Chiche ! Essaie de te passer de ton téléphone pendant deux jours, et on en reparle dimanche. = Lançou o desafio:chiche|prouve|essaie|essaye|montre|pari|cap ; Deu um limite de tempo:jour|heure|semaine|soir|week-end|week end|dimanche|demain|mois = Chiche ! Essaie de te passer de… pendant…
+L: À force de faire deux choses à la fois, tu n'en fais aucune. = De tanto fazer duas coisas ao mesmo tempo, você não faz nenhuma.
+L: Plus je lis, plus j'ai envie de lire. = Quanto mais leio, mais tenho vontade de ler.
+L: Moins il sonne, moins j'y pense. = Quanto menos ele toca, menos penso nele.
+
+@B1-5-5|Apprendre à dire non|O discurso indireto na vida real e quand même|recusar um pedido sem grosseria e contar depois o que cada um disse
+I: Élise liga para Antoine no fim do dia.
+D: Élise: Demain, je vais encore rentrer à vingt et une heures. Karim m'a demandé si je pouvais finir son rapport. = Amanhã vou chegar de novo às vinte e uma. O Karim me perguntou se eu podia terminar o relatório dele.
+D: Antoine: Et tu lui as dit que tu étais d'accord ? = E você disse que tudo bem?
+D: Élise: Je lui ai dit que j'avais déjà trop de travail. Mais il a insisté, alors j'ai accepté quand même. = Eu disse que já tinha trabalho demais. Mas ele insistiu, então aceitei mesmo assim.
+D: Antoine: Et toi, qui t'aide quand tu es débordée ? = E você, quem te ajuda quando está sobrecarregada?
+D: Élise: Personne. J'ai peur qu'on me trouve égoïste si je refuse. = Ninguém. Tenho medo de que me achem egoísta se eu recusar.
+D: Antoine: Refuser un service, ce n'est pas refuser la personne. Dis-lui simplement : je ne peux pas, mais je te montre comment faire. = Recusar um favor não é rejeitar a pessoa. Diga simplesmente: não posso, mas te mostro como fazer.
+D: Élise: Et s'il insiste ? = E se ele insistir?
+D: Antoine: Tu répètes la même phrase, sans te justifier. D'ailleurs, tu me prêtes ta voiture samedi ? = Você repete a mesma frase, sem se justificar. Aliás, você me empresta o carro no sábado?
+D: Élise: Non. Je ne peux pas, mais je te montre où passe le bus ! = Não. Não posso, mas te mostro onde passa o ônibus!
+Q: Por que Élise acaba aceitando os pedidos? = Teme parecer egoísta / Quer uma promoção / Gosta de fazer relatórios / Deve favores a Karim = J'ai peur qu'on me trouve égoïste si je refuse.
+Q: O que fazer se a pessoa insistir, segundo Antoine? = Repetir a mesma frase / Dar mais explicações / Aceitar pela última vez / Mudar de assunto = Tu répètes la même phrase, sans te justifier.
+Q: Comment voit-on qu'Élise a compris le conseil ? = Elle l'utilise contre Antoine / Elle appelle Karim / Elle prête sa voiture / Elle prend le bus = Je ne peux pas, mais je te montre où passe le bus !
+G: Recusar e depois contar
+T: Você já conhece o recuo dos tempos em il m'a dit que. Falta ajustar o resto da frase: as pessoas (je te rappelle vira il m'a dit qu'il me rappelait) e as palavras de tempo, quando você conta num outro dia.
+T: Se o dia ainda é o mesmo, demain continua demain: il m'a dit ce matin qu'il viendrait demain. Se você conta a história mais tarde, demain vira le lendemain, hier vira la veille, e aujourd'hui vira ce jour-là.
+T: Um bom não tem três partes curtas: o reconhecimento, a recusa e, se quiser, uma alternativa. Je comprends, mais là, je ne peux pas. Demande à Marc. Quanto mais você explica, mais o outro acha argumentos.
+R: Contar mais tarde|amanhã:le lendemain|ontem:la veille|hoje:ce jour-là|agora:à ce moment-là|semana que vem:la semaine suivante
+R: Recusar|suave:ça ne va pas être possible|firme:non, je préfère pas|ganhar tempo:je te dis ça demain|com alternativa:je ne peux pas, mais demande à Marc|diante da insistência:je comprends, mais c'est non
+N: Quand même tem três empregos: apesar disso (il pleut, mais je sors quand même), indignação (quand même, tu exagères !) e cortesia (merci quand même, obrigado mesmo assim). Je préfère pas, sem ne, é da fala. Na escrita: je préfère ne pas.
+V: un rapport = um relatório = = Le rapport fait vingt pages. = Também relação: il n'y a aucun rapport entre les deux.
+V: insister = insistir = = N'insiste pas, c'est non. = Insister sur é dar ênfase a algo.
+V: quand même = mesmo assim = = Il est malade, mais il travaille quand même. = Fica em geral depois do verbo.
+V: débordé = sobrecarregado, atolado = = Je suis débordé cette semaine. = Déborder é transbordar: a imagem é a do copo cheio.
+V: égoïste = egoísta = = Ne sois pas égoïste, partage ! = Masculino e feminino iguais. O trema separa o e i.
+V: refuser = recusar = = Il a refusé mon aide. = Com verbo: refuser de. O contrário é accepter.
+V: rendre service à = fazer um favor a = = Tu peux me rendre un service ? = Fazer um favor nunca é faire une faveur nesse uso.
+V: se justifier = justificar-se = = Tu n'as pas à te justifier. = Ne pas avoir à + infinitivo: não ter que.
+V: d'ailleurs = aliás = = Il est absent, comme hier d'ailleurs. = Sozinho, ailleurs é em outro lugar.
+V: Quel culot ! = Que cara de pau! = = Il m'a demandé de l'argent. Quel culot ! = Familiar. Avoir du culot é ter muita cara de pau.
+V: la suite = a continuação = = Attends, écoute la suite ! = Tout de suite é imediatamente.
+V: le lendemain = o dia seguinte = = Le lendemain, tout allait mieux. = No dia seguinte à festa: le lendemain de la fête.
+M: Il m'a demandé si je ___ l'aider. = pouvais / puisse / pouvait / pouvoir = Pergunta no passado: o presente vira imparfait.
+M: Elle m'a dit qu'elle me ___ le lendemain. = rappellerait / rappellera / rappelle / rappeler = Futuro visto do passado: condicional.
+M: Il pleut, mais on sort ___. = quand même / même quand / même si / quand = Apesar disso, no fim da frase: quand même.
+M: Je lui ai demandé ___ il voulait. = ce qu' / qu'est-ce qu' / que / quoi = Pergunta indireta: ce que. Qu'est-ce que, aqui, é da fala descuidada.
+M: Je lui ai dit ___ insister. = de ne pas / de ne / ne pas de / qu'il ne pas = Ordem negativa no indireto: de ne pas + infinitivo.
+X: Il m'a dit qu'il [était] débordé ce jour-là. = être = Je suis débordé vira il était débordé.
+X: Elle est arrivée le lundi et repartie le [lendemain], le mardi. = o dia seguinte = Le lendemain.
+X: Tu peux me [rendre] un service ? = fazer (um favor) = Rendre un service, nunca faire.
+X: Non, mais merci quand [même] ! = mesmo assim = Merci quand même.
+X: Elle refuse [de] se justifier. = preposição = Refuser de + infinitivo.
+O: Eu disse que não podia. = j'ai dit que je ne pouvais pas = Presente vira imparfait: je ne pouvais pas.
+O: Ela me perguntou o que eu fazia. = elle m'a demandé ce que je faisais = Ce que, sem est-ce que.
+O: Ele me disse para não insistir. = il m'a dit de ne pas insister = De ne pas + infinitivo.
+C: Il a accepté quand même. = Quand même: o d não soa, e o m soa duas vezes.
+C: Je lui ai dit que je ne pouvais pas. = Pouvais com -ais. Lui ai são dois sons separados.
+I2: Alguns dias depois, Élise conta a Sophie como foi a conversa.
+D2: Sophie: Alors, tu as parlé à Karim ? = E aí, você falou com o Karim?
+D2: Élise: Oui. Je lui ai expliqué que je ne pouvais plus faire son travail à sa place. = Falei. Expliquei que eu não podia mais fazer o trabalho dele no lugar dele.
+D2: Sophie: Et il s'est vexé ? = E ele ficou ofendido?
+D2: Élise: Même pas ! Il m'a répondu qu'il comprenait, et qu'il demandait toujours aux gens qui disaient oui. = Nem um pouco! Respondeu que entendia e que sempre pedia para as pessoas que diziam sim.
+D2: Sophie: Quel culot, quand même ! = Mas que cara de pau!
+D2: Élise: Attends la suite. Il m'a demandé ce que je faisais le lendemain midi. Il voulait m'inviter au restaurant pour me remercier. = Espera a continuação. Ele me perguntou o que eu ia fazer no dia seguinte, na hora do almoço. Queria me convidar para um restaurante, para agradecer.
+D2: Sophie: Et tu as refusé, j'espère ? = E você recusou, espero.
+D2: Élise: Ah non ! Là, j'ai dit oui tout de suite ! = Ah, não! Aí eu disse sim na hora!
+Q2: Como Karim explica que sempre pedia a ela? = Ela sempre dizia sim / Ela é a mais rápida / O chefe tinha mandado / Os outros estavam de férias = Il demandait toujours aux gens qui disaient oui.
+Q2: O que Karim quis fazer para agradecer? = Convidá-la para almoçar / Fazer o relatório dela / Emprestar o carro / Falar com o chefe = Il voulait m'inviter au restaurant pour me remercier.
+Q2: Quelle phrase exacte Karim a-t-il pu dire ? = Qu'est-ce que tu fais demain midi ? / Qu'est-ce que tu as fait hier midi ? / Qu'est-ce que tu feras ce soir ? / Qu'est-ce que tu faisais là-bas ? = Ce que je faisais le lendemain midi: presente recuado para o imparfait, demain vira le lendemain.
+P: Um colega pede que você faça a parte dele no trabalho, de novo. Responda por mensagem: reconheça, recuse e, se quiser, ofereça uma alternativa. = Salut Hugo, je comprends que tu sois débordé, mais cette fois, je ne peux pas faire ta partie. Je peux quand même t'expliquer comment commencer demain à midi. = Reconheceu a situação:comprends|je sais|je vois|desole|imagine ; Recusou com clareza:ne (peux|pourrai|vais) pas|pas possible|c'est non|non|je refuse|je prefere (ne )?pas ; Ofereceu algo ou manteve o limite:mais|quand meme|demande a|je peux|par contre = Je comprends, mais… je ne peux pas… Je peux quand même…
+P: Conte a um amigo, no dia seguinte, a conversa que você teve: o que o colega pediu, o que você disse e como ele reagiu. = Hier, Hugo m'a demandé si je pouvais faire sa partie. Je lui ai dit que j'avais trop de travail. Il m'a répondu qu'il comprenait, mais il était un peu vexé quand même. = Contou o pedido:m'a (demande|dit|propose|supplie) ; Contou sua resposta com recuo:(ai|avais) (dit|repondu|explique) (que|qu) .*(ais|ait)\b ; Contou a reação:(il|elle) (m'a (repondu|dit)|a (repondu|dit|accepte|insiste|compris|ri)|etait|s'est) = Il m'a demandé si… Je lui ai dit que… Il m'a répondu que…
+L: Je comprends, mais je ne peux pas. = Entendo, mas não posso.
+L: Il a insisté, alors j'ai accepté quand même. = Ele insistiu, então aceitei mesmo assim.
+L: Il m'a demandé ce que je faisais le lendemain. = Ele me perguntou o que eu ia fazer no dia seguinte.
+
+@B1-5-6|Besoin de souffler|Missão do bloco 5|ler um pedido de ajuda num fórum, responder com tato e resolver a situação|missao,ler
+I: Leia a mensagem que Julien publicou num fórum de estudantes.
+D: Article: Bonjour à tous. J'ai vingt-six ans, je termine mes études et je travaille le soir dans un restaurant. Depuis deux mois, je dors très mal. = Olá a todos. Tenho vinte e seis anos, estou terminando a faculdade e trabalho à noite num restaurante. Há dois meses durmo muito mal.
+D: Article: Au début, je mettais une heure à m'endormir. Puis je me suis mis à me réveiller vers quatre heures. À force de manquer de sommeil, j'oublie tout. = No começo, eu levava uma hora para pegar no sono. Depois passei a acordar por volta das quatro. De tanto dormir pouco, esqueço tudo.
+D: Article: La semaine dernière, j'ai fait tomber un plateau plein de verres. Mon patron m'a demandé si j'avais la tête ailleurs. = Na semana passada, derrubei uma bandeja cheia de copos. Meu patrão me perguntou se eu estava com a cabeça em outro lugar.
+D: Article: Mes amis me disent que je ferais mieux de démissionner, mais j'ai besoin de cet argent pour finir l'année. = Meus amigos dizem que é melhor eu pedir demissão, mas preciso desse dinheiro para terminar o ano.
+D: Article: Le pire, c'est que je dis oui à tout le monde : aux heures supplémentaires, aux soirées, aux collègues qui veulent changer d'horaire. = O pior é que digo sim para todo mundo: às horas extras, às festas, aos colegas que querem trocar de horário.
+D: Article: Par où commencer ? Merci d'avance à ceux qui prendront le temps de me répondre. Julien. = Por onde começar? Desde já agradeço a quem tirar um tempo para me responder. Julien.
+Q: Como o problema de sono evoluiu? = Primeiro demorava a dormir, depois passou a acordar cedo demais / Primeiro acordava cedo, depois parou de dormir / Dorme mal desde criança / Melhorou desde a semana passada = Au début, je mettais une heure à m'endormir. Puis je me suis mis à me réveiller vers quatre heures.
+Q: O que aconteceu no restaurante? = Ele derrubou uma bandeja / Ele foi demitido / Ele dormiu no serviço / Ele brigou com um cliente = J'ai fait tomber un plateau plein de verres.
+Q: Pourquoi ne suit-il pas le conseil de ses amis ? = Il a besoin de son salaire / Il aime beaucoup son patron / Il a peur de s'ennuyer / Il a déjà un autre travail = J'ai besoin de cet argent pour finir l'année.
+Q: D'après Julien, qu'est-ce qui est le plus grave ? = Il ne sait pas refuser / Il gagne trop peu / Il ne voit plus ses amis / Il a raté son année = Le pire, c'est que je dis oui à tout le monde.
+G: Responder a quem pede conselho
+T: Antes de aconselhar, mostre que leu. Retome o fato com suas palavras: si je comprends bien, tu travailles tous les soirs. Só depois vem o conselho. Quem recebe três ordens na primeira linha para de ler.
+T: Dê poucos conselhos e gradue: um para hoje (à ta place, je dirais non samedi), um para a semana (il vaudrait mieux que tu parles à ton patron) e um limite (si ça dure, va voir un médecin).
+T: Termine abrindo a conversa: tiens-nous au courant, dá notícias, ou courage, a palavra francesa para força, aguenta firme.
+R: Montar a resposta|reformular:si je comprends bien, tu dors peu|acolher:ça ne doit pas être facile|aconselhar:tu ferais mieux de ralentir|encaminhar:si ça dure, parles-en à un médecin|encorajar:courage, tiens-nous au courant
+R: Contar a evolução|no começo:au début, ça allait|depois:puis ça a empiré|de tanto:à force de travailler|agora:maintenant, je n'en peux plus
+N: Bon courage se diz a quem tem algo difícil pela frente, inclusive um simples dia de trabalho. Bonne chance é para o que depende da sorte. Para uma prova, os dois servem.
+V: souffler = tomar fôlego, descansar um pouco = = J'ai besoin de souffler ce week-end. = O sentido primeiro é soprar: souffler les bougies.
+V: mettre du temps à = levar tempo para = = J'ai mis deux heures à venir. = Com à + infinitivo. O sujeito é a pessoa: je mets dix minutes.
+V: manquer de = ter pouco de, sentir falta de = = Il manque de confiance. = Saudade é outra construção: tu me manques, sinto sua falta.
+V: un plateau = uma bandeja = = Le serveur porte un plateau. = Também é o cenário de televisão e o planalto.
+V: avoir la tête ailleurs = estar com a cabeça em outro lugar = = Excuse-moi, j'ai la tête ailleurs. = Sem possessivo: la tête, e nunca ma tête.
+V: les heures supplémentaires = as horas extras = = Je fais des heures supplémentaires en décembre. = Na conversa: des heures sup.
+V: le pire = o pior = = Le pire, c'est l'attente. = O melhor é le mieux ou le meilleur.
+V: par où = por onde = = Je ne sais pas par où passer. = Par où commencer ? é pergunta fixa de quem está perdido.
+V: avancer = adiantar, antecipar = = On a avancé la réunion à lundi. = O contrário é repousser ou reporter.
+V: tenir au courant = manter informado = = Tiens-moi au courant ! = Com pronome no imperativo: tiens-moi, tenez-nous.
+V: une pièce = um cômodo = = L'appartement a trois pièces. = Também moeda e peça de teatro. Pedaço é un morceau.
+V: prendre soin de = cuidar de = = Prends soin de toi. = Despedida carinhosa a quem está cansado ou doente.
+M: ___ de travailler la nuit, il est épuisé. = À force / À cause / Grâce / Par = À force de + infinitivo: de tanto.
+M: Il vaudrait mieux que tu en ___ à ton patron. = parles / parler / parleras / parlait = Que + subjuntivo.
+M: Il m'a demandé si j'___ la tête ailleurs. = avais / aie / avoir / aurai = Pergunta no passado: imparfait.
+M: Plus je suis fatigué, ___ je suis patient. = moins / le moins / moins que / pas plus = Quanto mais, menos: plus…, moins….
+M: Ce bruit me ___ nerveux. = rend / fait / met / donne = Rendre + adjetivo.
+X: Tu ferais mieux [de] refuser. = preposição = Faire mieux de + infinitivo.
+X: Je mets une heure [à] m'endormir. = preposição = Mettre du temps à + infinitivo.
+X: Il est fatigué, mais il travaille quand [même]. = mesmo assim = Quand même: apesar disso.
+X: J'ai fait [tomber] tous les verres. = tomber = Faire tomber: derrubar. Depois de faire, infinitivo.
+X: Tiens-nous au [courant] ! = informado = Tenir au courant.
+O: Por onde a gente começa? = par où est-ce qu'on commence = Par où, depois est-ce que.
+O: Ele me aconselhou a pedir ajuda. = il m'a conseillé de demander de l'aide = Conseiller à quelqu'un de + infinitivo.
+O: O pior é que ele não dorme mais. = le pire c'est qu'il ne dort plus = Le pire, c'est que + indicativo.
+C: Au début, je ne disais jamais non. = Début tem t mudo. Disais com -ais.
+C: Prends soin de toi et repose-toi. = Prends com ds mudos. Repose-toi com hífen.
+I2: Algumas semanas depois, Julien está no consultório médico.
+D2: Docteur: Bonjour Julien. Qu'est-ce qui vous amène ? = Bom dia, Julien. O que o traz aqui?
+D2: Julien: Je dors mal depuis trois mois. Au début, j'avais du mal à m'endormir. Maintenant, je me réveille aussi au milieu de la nuit. = Durmo mal há três meses. No começo, tinha dificuldade para pegar no sono. Agora também acordo no meio da noite.
+D2: Docteur: Vous buvez du café ? Vous regardez un écran au lit ? = Você toma café? Fica olhando para uma tela na cama?
+D2: Julien: Quatre cafés par jour, le dernier vers vingt-deux heures. Et je regarde mes messages jusqu'à deux heures. = Quatro cafés por dia, o último por volta das vinte e duas. E fico olhando mensagens até as duas da manhã.
+D2: Docteur: Commençons par là. Il vaudrait mieux que vous preniez le dernier café en début d'après-midi, et que le téléphone dorme dans une autre pièce. = Vamos começar por aí. Seria melhor tomar o último café no começo da tarde e deixar o celular dormir em outro cômodo.
+D2: Julien: Et le restaurant ? = E o restaurante?
+D2: Docteur: Demandez à votre patron si vous pouvez finir plus tôt certains soirs. On se revoit dans trois semaines, ou avant si ça ne va pas. = Pergunte ao seu patrão se pode sair mais cedo em algumas noites. Nós nos vemos de novo em três semanas, ou antes, se não estiver bem.
+D2: Julien: D'accord. Mais mon téléphone, il va se sentir seul ! = Está bem. Mas meu celular vai se sentir sozinho!
+Q2: Quais hábitos o médico quer mudar primeiro? = O café à noite e o celular na cama / As festas e o esporte / A comida do restaurante e o barulho / Os estudos e a leitura = Commençons par là: le dernier café e le téléphone.
+Q2: O que Julien deve perguntar ao patrão? = Se pode sair mais cedo às vezes / Se pode mudar de função / Se pode ter um aumento / Se pode tirar férias = Demandez à votre patron si vous pouvez finir plus tôt certains soirs.
+Q2: Quand doivent-ils se revoir au plus tard ? = Dans trois semaines / Dans trois mois / Le lendemain / À la fin de l'année = On se revoit dans trois semaines, ou avant si ça ne va pas.
+P: Responda à mensagem de Julien no fórum: mostre que entendeu, dê dois conselhos de força diferente e termine com uma palavra de apoio. = Salut Julien. Si je comprends bien, tu travailles tous les soirs et tu ne dors plus. Ça ne doit pas être facile. À ta place, je refuserais les heures supplémentaires. Et il vaudrait mieux que tu en parles à un médecin. Bon courage, tiens-nous au courant ! = Mostrou que entendeu:comprends|facile|je sais|j'imagine|normal|moi aussi|je vois ; Deu um conselho suave:a ta place|si j'etais toi|tu pourrais|tu devrais|je te conseille|pourquoi ne pas ; Deu um conselho mais firme:vaudrait mieux|vaut mieux|ferais mieux|il faut ; Encorajou:courage|au courant|prends soin|ca va aller|repose|bonne chance = Si je comprends bien… À ta place… Il vaudrait mieux que… Courage…
+P: Você é Julien. Escreva ao patrão para recusar as horas extras de sábado, com educação e uma alternativa. = Bonjour, je comprends que vous ayez besoin de monde samedi, mais je ne peux pas faire d'heures supplémentaires cette semaine. J'ai demandé à Marc : il est d'accord pour me remplacer. Bien cordialement, Julien. = Abriu com cortesia:bonjour|monsieur|madame|cher ; Recusou com clareza:ne (peux|pourrai|suis|vais) pas|impossible|refus ; Ofereceu alternativa:remplac|demande a|je peux|par contre|en revanche|la semaine prochaine|dimanche|une autre|propose = Je comprends que… mais je ne peux pas… Par contre…
+P: Você está no consultório por causa de um problema de sono. Conte em ordem: há quanto tempo, como começou, como evoluiu e o que você já tentou. = Je dors mal depuis un mois. Au début, je mettais une heure à m'endormir, puis je me suis mis à me réveiller la nuit. À force de dormir peu, je suis toujours fatigué. J'ai essayé d'arrêter le café, mais ça n'a rien changé. = Disse há quanto tempo:depuis|il y a|ca fait ; Contou a evolução:au debut.*(puis|ensuite|apres|maintenant) ; Disse o que tentou:essaye|arrete|j'ai (bu|pris|change|coupe|eteint|laisse|reduit|fait) = Je dors mal depuis… Au début… puis… J'ai essayé de…
+L: À force de manquer de sommeil, j'oublie tout. = De tanto dormir pouco, esqueço tudo.
+L: Le pire, c'est que je dis oui à tout le monde. = O pior é que digo sim para todo mundo.
+L: Si ça dure, il vaudrait mieux consulter. = Se isso durar, seria melhor procurar um médico.

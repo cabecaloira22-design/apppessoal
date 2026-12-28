@@ -1,0 +1,391 @@
+# B1, bloco 6: ciência e mídia
+
+@B1-6-1|Vrai ou faux ?|Boatos e certezas: douter que, être sûr que, il paraît que|avaliar uma informação duvidosa e dizer o quanto você acredita nela
+I: Claire recebe no celular um aviso alarmante e mostra a Julien.
+D: Claire: Tu as vu le message dans le groupe de l'immeuble ? Il paraît que l'eau sera coupée pendant une semaine. = Você viu a mensagem no grupo do prédio? Dizem que a água vai ser cortada por uma semana.
+D: Julien: Une semaine entière ? Je doute que ce soit vrai. Qui a écrit ça ? = Uma semana inteira? Duvido que seja verdade. Quem escreveu isso?
+D: Claire: Le voisin du troisième. Il l'a reçu d'un cousin, qui le tient d'une collègue. = O vizinho do terceiro andar. Recebeu de um primo, que soube por uma colega.
+D: Julien: Autrement dit, personne ne sait d'où ça vient. Tu ne trouves pas ça louche ? = Ou seja, ninguém sabe de onde veio. Você não acha isso suspeito?
+D: Claire: Un peu. Mais la gardienne a déjà acheté quarante bouteilles, et il n'y en a plus à l'épicerie. = Um pouco. Mas a zeladora já comprou quarenta garrafas, e não tem mais na mercearia.
+D: Julien: Attends, je vérifie sur le site de la ville. Voilà : une coupure est prévue mardi, de neuf heures à midi, et seulement dans notre rue. = Espera, vou conferir no site da prefeitura. Aqui: está previsto um corte na terça, das nove ao meio-dia, e só na nossa rua.
+D: Claire: Trois heures ! Je me doutais bien que c'était exagéré. = Três horas! Eu bem que desconfiava que era exagero.
+D: Julien: Alors, envoie vite le lien à tout le monde, avant que quelqu'un remplisse sa baignoire. = Então mande logo o link para todo mundo, antes que alguém encha a banheira.
+D: Claire: Trop tard. La mienne est pleine depuis ce matin. = Tarde demais. A minha está cheia desde hoje de manhã.
+Q: O que o site da prefeitura anuncia? = Um corte de três horas na rua deles / Um corte de uma semana no prédio / Um corte de três horas na cidade toda / Nenhum corte previsto = Mardi, de neuf heures à midi, et seulement dans notre rue.
+Q: Por que Julien desconfia da mensagem? = Ninguém sabe qual é a origem dela / Ela tem erros de francês / O vizinho costuma mentir / A data já passou = Personne ne sait d'où ça vient.
+Q: Qu'est-ce que Claire a déjà fait ? = Elle a rempli sa baignoire / Elle a acheté des bouteilles / Elle a envoyé le lien / Elle a appelé la mairie = La mienne est pleine depuis ce matin. Quem comprou garrafas foi a zeladora.
+G: O quanto eu acredito nisso
+T: Douter que expressa dúvida e pede subjuntivo: je doute que ce soit vrai. Être sûr que, être certain que e savoir que afirmam, e pedem indicativo: je suis sûr que c'est faux.
+T: Se você nega a certeza, a dúvida volta, e com ela o subjuntivo: je ne suis pas sûr que ce soit vrai.
+T: Il paraît que passa adiante o que você ouviu, sem garantir nada. Equivale a dizem que, e leva indicativo. Para uma impressão sua, use on dirait que: on dirait qu'il va pleuvoir.
+T: Cuidado com o par douter e se douter. Je doute qu'il vienne: acho que ele não vem. Je me doute qu'il viendra: imagino que ele vem. Um pronome inverte o sentido.
+R: Do não ao sim|duvido:je doute que ce soit vrai|não tenho certeza:je ne suis pas sûr que ce soit vrai|ouvi dizer:il paraît que c'est vrai|já imagino:je me doute que c'est vrai|certeza:je suis sûr que c'est vrai
+N: Notícia falsa é une fausse nouvelle ou une infox, palavra formada com info e intox. Na conversa, muita gente diz fake news mesmo.
+V: il paraît que = dizem que, parece que = = Il paraît que le film est excellent. = Informação de segunda mão, com indicativo.
+V: douter que = duvidar que = = Je doute qu'il réponde. = Pede subjuntivo. Com substantivo: douter de.
+V: se douter de = desconfiar de, já imaginar = = Elle ne se doutait de rien. = Je m'en doute: imagino.
+V: louche = suspeito, estranho = = Ce site est un peu louche. = Informal. O substantivo une louche é uma concha de cozinha.
+V: une coupure = um corte, uma interrupção = = Il y a eu une coupure de courant. = Vem de couper. Também é o corte no dedo.
+V: vérifier = conferir, checar = = Vérifie l'adresse avant de partir. = Mais comum que o nosso verificar.
+V: autrement dit = ou seja, em outras palavras = = Il est complet, autrement dit, trop tard. = Serve para tirar a conclusão do que foi dito.
+V: une rumeur = um boato = = Ce n'est qu'une rumeur. = Rumor de barulho é un bruit.
+V: faire circuler = espalhar, passar adiante = = Quelqu'un fait circuler une fausse photo. = Também se diz un message qui circule.
+V: tomber dans le panneau = cair na armadilha, cair na conversa = = J'ai cru au message, je suis tombé dans le panneau. = Informal. Passé composé com être.
+V: se méfier de = desconfiar de, ficar com o pé atrás = = Méfie-toi des offres trop belles. = Imperativo: méfiez-vous.
+V: une source fiable = uma fonte confiável = = Il me faut une source fiable. = Fiable vale também para carro, site e pessoa.
+M: Je doute qu'il ___ la vérité. = dise / dit / dira / dire = Douter que pede subjuntivo: dise.
+M: Je suis certain que ce message ___ faux. = est / soit / ait / être = Certeza afirmada: indicativo.
+M: Il paraît que ce vieux cinéma ___ fermer. = va / aille / aller / vas = Il paraît que leva indicativo.
+M: Tu n'as rien mangé depuis hier ? Je ___ bien que tu as faim ! = me doute / doute / me demande / me trompe = Se douter que: já imaginar. Je doute diria o contrário.
+M: Elle n'est pas sûre que cette adresse ___ correcte. = soit / est / ait / être = Certeza negada: subjuntivo.
+X: Je doute que cette photo [soit] récente. = être = Dúvida: subjuntivo.
+X: Ne partage rien avant d'avoir [vérifié] la source. = vérifier = Avant de + infinitivo composto: avoir vérifié.
+X: Il [paraît|parait] que le musée va fermer, mais rien n'est confirmé. = paraître, para um boato = Dizem que: il paraît que.
+X: Je m'en [doutais] ! Ce prix était trop beau pour être vrai. = se douter, imparfait = Eu já desconfiava: je m'en doutais.
+X: Je ne suis pas sûr que nous [ayons] le temps. = avoir = Que nous ayons, sem i antes do -ons.
+S: Je m'en doute. / J'en doute. / Je m'en doutais. = O m muda tudo: imagino que sim, e não duvido.
+O: Duvido que esta informação seja verdadeira. = je doute que cette information soit vraie = Douter que + subjuntivo.
+O: Dizem que o preço vai aumentar. = il paraît que le prix va augmenter = Il paraît que + indicativo.
+O: Desconfie das mensagens que dão medo. = méfie-toi des messages qui font peur = Se méfier de, com de + les virando des.
+C: je doute que ce soit vrai = Je doute que ce soit vrai. Soit, com t mudo, é o subjuntivo de être.
+C: tu ne trouves pas ça louche = Tu ne trouves pas ça louche ? Ça leva cedilha.
+I2: LER Uma revista para estudantes conta a história de uma foto que assustou uma região.
+D2: Article: La semaine dernière, la photo d'un loup devant une école a fait le tour des téléphones de la région. En deux jours, des milliers de personnes l'avaient partagée. = Na semana passada, a foto de um lobo em frente a uma escola correu os celulares da região. Em dois dias, milhares de pessoas a tinham compartilhado.
+D2: Article: Certains parents ont gardé leurs enfants à la maison. Pourtant, l'image avait été prise dix ans plus tôt, dans un parc animalier. = Alguns pais ficaram com os filhos em casa. No entanto, a imagem tinha sido feita dez anos antes, num zoológico.
+D2: Article: Comment le savoir ? Il suffit de faire une recherche à partir de l'image : on retrouve souvent la page où elle a été publiée pour la première fois. = Como saber? Basta fazer uma busca a partir da imagem: muitas vezes se encontra a página onde ela foi publicada pela primeira vez.
+D2: Article: Regardez aussi les détails. Derrière l'animal, il y avait une barrière, mais quelqu'un avait coupé la photo juste au-dessus. = Olhe também os detalhes. Atrás do animal havia uma grade, mas alguém tinha cortado a foto logo acima.
+D2: Article: Méfiez-vous enfin des messages qui vous demandent d'agir tout de suite : quand on a peur, on réfléchit moins. = Por fim, desconfie das mensagens que pedem para agir na hora: quem está com medo pensa menos.
+D2: Article: Et si vous avez partagé une erreur, ne vous contentez pas de l'effacer. Dites-le, car vos contacts, eux, y croient peut-être encore. = E se você compartilhou um erro, não se limite a apagar. Avise, porque seus contatos talvez ainda acreditem nele.
+Q2: Qual é a verdade sobre a foto? = Era antiga e vinha de um zoológico / Era uma montagem com dois animais / Mostrava um cachorro grande / Foi feita na escola anos antes = Prise dix ans plus tôt, dans un parc animalier.
+Q2: O que o texto aconselha a quem compartilhou um erro? = Contar aos contatos que era falso / Apagar a mensagem sem comentar / Avisar a polícia / Parar de usar o aplicativo = Ne vous contentez pas de l'effacer. Dites-le.
+Q2: Pourquoi faut-il se méfier des messages urgents ? = Parce que la peur empêche de bien réfléchir / Parce qu'ils contiennent un virus / Parce qu'ils sont toujours faux / Parce que la source est cachée = Quand on a peur, on réfléchit moins.
+P: Um amigo manda este recado: « Il paraît que le café va disparaître dans cinq ans ! » Responda: diga se acredita, por quê, e o que vai fazer para conferir. = Je doute que ce soit vrai, parce que ton message ne cite aucune source. Je suis sûr que c'est exagéré. Je vais vérifier sur un site fiable et je t'envoie le lien. = Disse o quanto acredita:doute|sur que|certain|crois|pense|parait|probable|possible ; Deu uma razão:parce qu|car|puisqu|comme|source|auteur|date ; Disse como conferir:verifi|cherch|recherche|regard|consult|demand|lire = Je doute que… parce que… Je vais vérifier…
+P: Conte uma vez em que você, ou alguém que você conhece, acreditou numa informação falsa. = L'année dernière, ma tante a reçu un message qui annonçait la fermeture de sa banque. Elle est tombée dans le panneau et elle a retiré tout son argent. En réalité, c'était une rumeur. = Contou no passado:(j'ai|j'avais|a|ai|est|suis|avait|etait|croyais) \w+ ; Disse que era falso:faux|fausse|rumeur|panneau|pas vrai|erreur|mensonge|en realite|en fait|infox = J'ai reçu… J'ai cru que… En réalité…
+L: Il paraît que l'eau sera coupée demain. = Dizem que a água vai ser cortada amanhã.
+L: Je doute que ce soit vrai. = Duvido que seja verdade.
+L: Je m'en doutais, c'était trop beau. = Eu já desconfiava, era bom demais.
+
+@B1-6-2|Une invention utile|Para que serve e como funciona: permettre de, grâce auquel|descrever um objeto, sua função e seu funcionamento
+I: Num concurso de inventores, uma jornalista para diante da mesa de Élise.
+D: Journaliste: Élise, votre invention tient dans la main. À quoi sert-elle ? = Élise, sua invenção cabe na mão. Para que ela serve?
+D: Élise: C'est un petit boîtier qu'on fixe près de la porte. Quand quelqu'un sonne, toutes les lampes de la maison clignotent. = É uma caixinha que se fixa perto da porta. Quando alguém toca a campainha, todas as lâmpadas da casa piscam.
+D: Journaliste: D'où vous est venue cette idée ? = De onde veio essa ideia?
+D: Élise: De mon grand-père, qui n'entend presque plus. Il ratait toutes les visites et croyait que ses amis l'avaient oublié. = Do meu avô, que quase não ouve mais. Ele perdia todas as visitas e achava que os amigos o tinham esquecido.
+D: Journaliste: Et ça a marché du premier coup ? = E funcionou de primeira?
+D: Élise: Pas du tout ! Le premier modèle réagissait aussi quand le chien aboyait. Le salon ressemblait à une discothèque. = Nem um pouco! O primeiro modelo reagia também quando o cachorro latia. A sala parecia uma discoteca.
+D: Journaliste: Comment avez-vous réglé le problème ? = Como resolveu o problema?
+D: Élise: J'ai ajouté un bouton grâce auquel l'appareil apprend à reconnaître un seul son. = Acrescentei um botão graças ao qual o aparelho aprende a reconhecer um único som.
+D: Journaliste: Et votre grand-père, qu'en dit-il ? = E o seu avô, o que diz disso?
+D: Élise: Qu'il préférait la discothèque ! Mais il ne rate plus personne, et ses voisins en veulent un. = Que preferia a discoteca! Mas não perde mais ninguém, e os vizinhos querem um igual.
+Q: A quem o aparelho ajuda, em primeiro lugar? = Quem ouve mal / Quem enxerga mal / Quem passa o dia fora / Quem tem cachorro = Mon grand-père, qui n'entend presque plus.
+Q: Qual era o defeito do primeiro modelo? = Reagia aos latidos / Não reconhecia a campainha / Queimava as lâmpadas / Era grande demais = Le premier modèle réagissait aussi quand le chien aboyait.
+Q: À quoi sert le bouton ? = À apprendre un son précis à l'appareil / À éteindre toutes les lampes / À appeler les voisins / À ouvrir la porte = Un bouton grâce auquel l'appareil apprend à reconnaître un seul son.
+G: Permettre de, grâce auquel
+T: Permettre pede duas preposições: à para a pessoa, de antes do infinitivo. Cette appli permet aux voyageurs de trouver un hôtel. O português diz permite que os viajantes encontrem, e o francês costuma preferir o infinitivo.
+T: Grâce à + lequel dá uma palavra só no masculino e nos plurais: grâce auquel, grâce auxquels, grâce auxquelles. No feminino singular fica separado: grâce à laquelle. A escolha depende do objeto de que você fala.
+T: Para a função, servir à + infinitivo: ça sert à couper. A pergunta da conversa é à quoi ça sert ? Em registro cuidado: à quoi sert-il ?
+R: Graças ao qual|masculino:un outil grâce auquel on gagne du temps|feminino:une carte grâce à laquelle on paie moins|masculino plural:des gants grâce auxquels je n'ai plus froid|feminino plural:des lunettes grâce auxquelles je lis mieux
+R: Ficha de um objeto|função:ça sert à ouvrir les bouteilles|vantagem:ça permet de gagner du temps|material:c'est en métal|formato:c'est rond et plat|energia:ça marche à piles
+N: Marcher é andar a pé, e também funcionar: mon téléphone ne marche plus. Ça marche ! numa conversa quer dizer combinado.
+V: un boîtier = uma caixinha, um aparelho pequeno = = Le boîtier est en plastique. = Caixa comum é une boîte.
+V: sonner = tocar a campainha, tocar = = On a sonné, tu peux ouvrir ? = Vale para porta, telefone e despertador.
+V: clignoter = piscar = = La lumière rouge clignote. = Para luzes. Piscar o olho é cligner des yeux.
+V: fixer = fixar, prender = = On fixe l'étagère au mur. = Também marcar: fixer un rendez-vous.
+V: du premier coup = de primeira = = Il a réussi du premier coup. = Coup entra em dezenas de expressões.
+V: régler un problème = resolver um problema = = On va régler ce problème ensemble. = Régler l'addition é pagar a conta.
+V: reconnaître = reconhecer = = Je ne l'ai pas reconnu tout de suite. = Particípio: reconnu.
+V: appuyer sur = apertar = = Appuyez sur le bouton vert. = Com sur, sempre. Também é apoiar.
+V: marcher à piles = funcionar a pilha = = Cette lampe marche à piles. = Na tomada: sur secteur. Recarregável: rechargeable.
+V: éteindre = apagar, desligar = = Éteins ton téléphone, s'il te plaît. = Contrário: allumer. Particípio: éteint.
+V: le mode d'emploi = o manual de instruções = = J'ai perdu le mode d'emploi. = De objeto ou remédio. O livro didático é un manuel.
+V: un tapis = um tapete = = Le tapis est devant la porte. = O s final não soa.
+M: C'est un outil grâce ___ on ouvre les bocaux sans effort. = auquel / à laquelle / duquel / à qui = Outil é masculino, e à + lequel dá auquel.
+M: Cette carte permet aux étudiants ___ payer moins cher. = de / à / pour / que = Permettre à alguém de fazer.
+M: J'utilise une application grâce ___ je retrouve mes clés. = à laquelle / auquel / de laquelle / auxquelles = Application é feminino singular.
+M: Ce petit appareil ___ à mesurer la température. = sert / permet / fait / utilise = Servir à. Permettre pediria de.
+M: Le jouet de mon neveu marche ___ piles. = à / en / par / de = Marcher à piles: a preposição indica a energia.
+X: Ces lunettes [permettent] de lire sans fatigue. = permettre = Sujeito no plural: permettent, final mudo.
+X: Pour commencer, il faut appuyer [sur] le bouton vert. = uma palavra = Appuyer sur.
+X: Voici les gants grâce [auxquels] je n'ai plus froid. = à + lesquels = Gants é masculino plural.
+X: C'est joli, mais à quoi ça [sert] ? = servir = Servir à: ça sert.
+X: Avant de dormir, pense à [éteindre] la lumière. = contrário de allumer = Éteindre: apagar.
+O: Este aparelho permite ganhar tempo. = cet appareil permet de gagner du temps = Permettre de + infinitivo.
+O: Funcionou de primeira. = ça a marché du premier coup = Marcher usa avoir.
+O: É um botão que serve para abrir a porta. = c'est un bouton qui sert à ouvrir la porte = Servir à, sem pour.
+C: à quoi sert cet appareil = À quoi sert cet appareil ? Appareil tem dois p e termina em -eil.
+C: toutes les lampes de la maison clignotent = O -ent de clignotent não se pronuncia.
+I2: Karim liga para a assistência porque o despertador novo não para de tocar.
+D2: Karim: Bonjour, j'ai acheté votre réveil hier, et il sonne depuis vingt minutes. Impossible de l'éteindre ! = Bom dia, comprei o despertador de vocês ontem, e ele está tocando há vinte minutos. Não consigo desligar!
+D2: Chloé: Ne vous inquiétez pas. Vous avez posé le tapis au pied du lit ? = Não se preocupe. O senhor colocou o tapete ao pé da cama?
+D2: Karim: Quel tapis ? = Que tapete?
+D2: Chloé: Celui qui était dans la boîte. Pour arrêter le réveil, il faut rester debout dessus pendant dix secondes. = O que estava na caixa. Para desligar o despertador, é preciso ficar em pé em cima dele por dez segundos.
+D2: Karim: Ah, ce tapis-là ! Je l'ai mis devant la douche. Il est très joli. = Ah, esse tapete! Coloquei na frente do chuveiro. É muito bonito.
+D2: Chloé: Eh bien, allez-y, monsieur. C'est justement le but : vous faire sortir du lit. = Pois então vá até lá, senhor. O objetivo é justamente esse: fazer o senhor sair da cama.
+D2: Karim: Attendez… huit, neuf, dix. Ça y est, il s'est arrêté ! Et si je veux dormir le dimanche ? = Espere… oito, nove, dez. Pronto, parou! E se eu quiser dormir no domingo?
+D2: Chloé: Il y a un bouton sous l'appareil. C'est à la page deux du mode d'emploi. = Tem um botão embaixo do aparelho. Está na página dois do manual.
+Q2: O que é preciso fazer para o despertador parar? = Ficar dez segundos em pé no tapete / Apertar o botão de cima / Tirar as pilhas / Pisar duas vezes no tapete = Rester debout dessus pendant dix secondes.
+Q2: Onde estava o tapete? = Diante do chuveiro / Ainda na caixa / Ao pé da cama / Embaixo do aparelho = Je l'ai mis devant la douche.
+Q2: Qu'est-ce que Karim n'a sans doute pas fait ? = Lire le mode d'emploi / Ouvrir la boîte / Régler l'heure / Garder le tapis = Tudo o que ele pergunta está no manual, a começar pela página dois.
+P: Descreva um objeto que você usa todo dia sem dizer o nome dele: aparência, função e vantagem. = C'est un petit objet rond, en métal, qu'on porte au poignet. Il sert à savoir l'heure. Grâce à lui, je n'arrive jamais en retard. = Descreveu o objeto:petit|grand|rond|carre|plat|long|leger|lourd|en (metal|bois|plastique|verre|tissu|papier|cuir) ; Disse para que serve:ser(t|vent) a|permet|pour \w+ ; Deu uma vantagem ou um uso:grace a|gagner|jamais|plus|mieux|facile|pratique|utile = C'est un objet… Il sert à… Grâce à lui…
+P: Invente um aparelho que resolva um problema da sua rotina. Diga como funciona. = J'ai inventé un sac grâce auquel on n'oublie plus rien. Quand un livre manque, une lampe rouge clignote. Il marche à piles et permet aux étudiants de partir tranquilles. = Usou grâce a + relativo:grace (auquel|a laquelle|auxquels|auxquelles) ; Usou permettre de ou servir à:permet|permettr|ser(t|vent|vira) a ; Explicou o funcionamento:quand|des que|il suffit|appu|marche|il faut|si = J'ai inventé un… grâce auquel… Il permet de…
+L: Ça a marché du premier coup ! = Funcionou de primeira!
+L: Il suffit d'appuyer sur ce bouton. = Basta apertar este botão.
+L: C'est un appareil grâce auquel on gagne du temps. = É um aparelho graças ao qual se ganha tempo.
+
+@B1-6-3|L'interview|Perguntas com inversão e a arte de reformular|conduzir uma entrevista e confirmar o que o outro quis dizer
+I: Uma jornalista recebe Hugo, que acaba de voltar de uma base de pesquisa na Antártida.
+D: Journaliste: Hugo, vous venez de passer huit mois en Antarctique. Pourquoi avez-vous accepté cette mission ? = Hugo, você acaba de passar oito meses na Antártida. Por que aceitou essa missão?
+D: Hugo: Au départ, par curiosité. Je suis électricien, je n'imaginais pas qu'on puisse avoir besoin de moi là-bas ! = No começo, por curiosidade. Sou eletricista, não imaginava que pudessem precisar de mim lá!
+D: Journaliste: Combien étiez-vous dans la base ? = Quantos vocês eram na base?
+D: Hugo: Treize. L'hiver, aucun avion ne peut atterrir, donc on apprend vite à se supporter. = Treze. No inverno, nenhum avião consegue pousar, então a gente aprende rápido a se aguentar.
+D: Journaliste: Vous voulez dire que le plus dur, c'était la vie en groupe ? = Quer dizer que o mais difícil era a vida em grupo?
+D: Hugo: Non, justement, on s'entendait très bien. Le plus dur, ça a été le retour. = Não, pelo contrário, a gente se dava muito bem. O mais difícil foi a volta.
+D: Journaliste: Qu'entendez-vous par là ? = O que quer dizer com isso?
+D: Hugo: Le premier jour, je suis entré dans un supermarché. Trop de bruit, trop de couleurs : je suis ressorti sans rien acheter. = No primeiro dia, entrei num supermercado. Barulho demais, cores demais: saí de novo sem comprar nada.
+D: Journaliste: Si je comprends bien, vous repartiriez demain ? = Se entendi bem, você voltaria para lá amanhã?
+D: Hugo: Demain, non : ma fille vient de naître. Mais posez-moi la question dans dix ans. = Amanhã, não: minha filha acabou de nascer. Mas me faça essa pergunta daqui a dez anos.
+Q: O que foi mais difícil para Hugo? = Voltar à vida normal / Conviver com o grupo / Suportar o frio / Ficar longe da filha = Le plus dur, ça a été le retour.
+Q: Por que ele saiu do supermercado? = Não aguentou o barulho e as cores / Achou tudo caro / Não achou o que queria / Tinha esquecido o dinheiro = Trop de bruit, trop de couleurs.
+Q: Pourquoi ne repartirait-il pas maintenant ? = Il est papa depuis peu / Il a trouvé un autre travail / La base est fermée / Il s'est disputé avec l'équipe = Ma fille vient de naître.
+G: Perguntar com inversão, reformular a resposta
+T: Na inversão, o verbo vem antes do pronome, com hífen: êtes-vous prêt ? No passado, o pronome vai logo depois do auxiliar: avez-vous accepté ? Entre vogal e il, elle ou on, entra um -t- só pelo som: a-t-il répondu ?, parle-t-on ?
+T: Quando o sujeito é um nome, ele fica antes do verbo, e o pronome o repete: Pourquoi Hugo est-il parti ? Parece redundante para nós, mas é a forma cuidada.
+T: Bom entrevistador escuta e devolve a ideia com outras palavras: vous voulez dire que… ? si je comprends bien… en d'autres termes… O outro confirma ou corrige, e você ganha tempo.
+R: Três registros|conversa:tu pars quand ?|neutro:quand est-ce que tu pars ?|cuidado:quand pars-tu ?
+R: Inversão|presente:que pensez-vous de ce projet ?|passado:avez-vous eu peur ?|vogal com il:a-t-il répondu ?|com nome:Hugo a-t-il eu froid ?|com je:puis-je vous poser une question ?
+N: No dia a dia quase ninguém inverte, salvo em fórmulas prontas: comment allez-vous ?, quelle heure est-il ?, pourriez-vous m'aider ? Na imprensa, no e-mail formal e na prova, a inversão é bem-vinda.
+V: au départ = no começo = = Au départ, je n'étais pas d'accord. = Un départ é uma partida.
+V: se supporter = aguentar um ao outro = = Ils ne se supportent plus. = Je ne le supporte pas: não o aguento. Apoiar é soutenir.
+V: s'entendre bien = dar-se bem = = Je m'entends bien avec mes collègues. = Com avec. O contrário: s'entendre mal.
+V: justement = justamente, pelo contrário = = Tu es fatigué ? Non, justement ! = Depois de non, corrige a ideia do outro.
+V: qu'entendez-vous par là ? = o que quer dizer com isso? = = Libre ? Qu'entendez-vous par là ? = Forma cuidada. Com tu: qu'est-ce que tu entends par là ?
+V: si je comprends bien = se entendi bem = = Si je comprends bien, tout est à refaire. = Presente em francês, passado em português.
+V: vouloir dire = querer dizer = = Que veut dire ce mot ? = Vale para palavras e para pessoas.
+V: en d'autres termes = em outros termos = = En d'autres termes, c'est non. = Mais formal que autrement dit.
+V: atterrir = pousar, aterrissar = = L'avion a atterri à l'heure. = Contrário: décoller.
+V: dans l'ensemble = no geral = = Dans l'ensemble, je suis content. = Anuncia muitas vezes um porém.
+V: gêner = incomodar = = Le bruit me gêne. = Être gêné também é estar sem graça.
+V: relire = reler, revisar = = Relis ton texte avant de l'envoyer. = Revisar um texto: relire ou corriger.
+M: Pourquoi Léa ___ quitté son poste ? = a-t-elle / a-elle / est-elle / a-t-il = Entre a vogal e elle entra o -t-. Quitter usa avoir.
+M: Votre frère ___ français ? = parle-t-il / parle-il / parles-t-il / parle-t-ils = Parle termina em vogal: parle-t-il.
+M: ___ pensez-vous de cette idée ? = Que / Quoi / Qu'est-ce que / Quel = Com inversão, que. Quoi não abre a pergunta.
+M: Je ne connais pas ce mot. Qu'est-ce qu'il ___ ? = veut dire / va dire / dit que / signifie que = Vouloir dire: significar.
+M: ___-je vous poser une dernière question ? = Puis / Peux / Peut / Pouvez = Com je invertido, a forma é puis-je.
+X: Combien de temps êtes-[vous] resté là-bas ? = uma palavra = O pronome segue o auxiliar.
+X: Où Karim a-t-[il] appris le russe ? = uma palavra = O pronome repete o sujeito Karim.
+X: Nous nous [entendons] très bien, tous les deux. = s'entendre, presente = S'entendre bien: dar-se bem.
+X: Si je [comprends] bien, le projet est annulé. = comprendre, presente = Je comprends, com s mudo.
+X: C'est compliqué ? Qu'entendez-vous [par] là ? = uma palavra = Fórmula fixa: par là.
+S: A-t-il accepté ? / Il a accepté ? / As-tu accepté ? = Na inversão, ouve-se o t de ligação antes de il.
+O: Por que o senhor aceitou esse trabalho? = pourquoi avez-vous accepté ce travail = Auxiliar, hífen, vous, particípio.
+O: Se entendi bem, você vai voltar. = si je comprends bien, tu vas revenir = Si je comprends bien, no presente.
+O: Eu me dou bem com minha irmã. = je m'entends bien avec ma sœur = S'entendre avec.
+C: qu'entendez-vous par là = Qu'entendez-vous par là ? Là leva acento grave.
+C: le plus dur a été le retour = O r final de dur e de retour soa.
+I2: Depois de ler o texto da entrevista, Hugo deixa um recado para a jornalista.
+D2: Hugo: Bonjour, c'est Hugo. J'ai bien reçu le texte de l'interview, merci. Dans l'ensemble, il est très fidèle. = Bom dia, aqui é o Hugo. Recebi o texto da entrevista, obrigado. No geral, está bem fiel.
+D2: Hugo: J'ai quand même deux petites corrections. D'abord, vous écrivez que nous étions trente. C'était treize ! Au téléphone, ça se ressemble. = Mesmo assim, tenho duas pequenas correções. Primeiro, você escreve que éramos trinta. Eram treze! Por telefone, soa parecido.
+D2: Hugo: Ensuite, vous me faites dire que je déteste les supermarchés. Ce n'est pas tout à fait ce que je voulais dire. = Depois, você me faz dizer que detesto supermercados. Não é bem o que eu queria dizer.
+D2: Hugo: Ce qui m'a gêné, c'est le bruit, après des mois de silence. Maintenant, j'y vais le lundi matin, et tout va bien. = O que me incomodou foi o barulho, depois de meses de silêncio. Agora vou às segundas de manhã, e está tudo bem.
+D2: Hugo: Enfin, si c'est possible, j'aimerais relire le titre avant la publication. Ma mère va l'accrocher dans son salon ! = Por fim, se for possível, eu gostaria de reler o título antes da publicação. Minha mãe vai pendurar na sala dela!
+D2: Hugo: Vous pouvez me rappeler jusqu'à dix-huit heures. Après, c'est l'heure du bain de ma fille. Merci ! = Pode me ligar até as dezoito horas. Depois, é hora do banho da minha filha. Obrigado!
+Q2: Que número estava errado no texto? = O de pessoas na base / O de meses da missão / O da página / O do telefone = Vous écrivez que nous étions trente. C'était treize.
+Q2: O que Hugo pensa do texto? = É bom, com dois pontos a corrigir / Está cheio de erros / É perfeito / É longo demais = Dans l'ensemble, il est très fidèle. J'ai quand même deux petites corrections.
+Q2: Que veut-il vérifier avant la publication ? = Le titre / La photo / La date / Le nom de sa fille = J'aimerais relire le titre avant la publication.
+P: Você vai entrevistar um médico de um navio. Escreva quatro perguntas em registro cuidado, com inversão. = Pourquoi avez-vous choisi ce métier ? Combien de personnes soignez-vous chaque jour ? Avez-vous déjà eu peur en mer ? Que pensez-vous de la vie à bord ? = Fez pelo menos duas inversões:-(vous|t-il|t-elle|il|elle|t-on|on|je).*-(vous|t-il|t-elle|il|elle|t-on|on|je) ; Usou uma palavra interrogativa:pourquoi|comment|combien|quand|ou|que|quel|qui ; Tratou de vous:vous = Pourquoi avez-vous… ? Combien… ? Que pensez-vous de… ?
+P: O médico responde: « Ici, je ne suis jamais seul, et je suis toujours seul. » Reformule para conferir se entendeu e peça mais detalhes. = Si je comprends bien, il y a toujours du monde autour de vous, mais vous n'avez pas de collègue avec qui parler. Qu'entendez-vous par toujours seul ? Pourriez-vous nous donner un exemple ? = Reformulou:si je comprends|voulez dire|en d'autres termes|autrement dit|donc ; Pediu detalhes:entendez-vous|pourriez-vous|pouvez-vous|exemple|expliquer|preciser|comment|pourquoi = Si je comprends bien… Pourriez-vous… ?
+L: Qu'entendez-vous par là ? = O que quer dizer com isso?
+L: Si je comprends bien, vous repartez demain. = Se entendi bem, você parte de novo amanhã.
+L: Puis-je vous poser une question ? = Posso lhe fazer uma pergunta?
+
+@B1-6-4|Chiffres à l'appui|Porcentagens e tendências: augmenter de, la moitié, un sur trois|comentar números e perceber quando um gráfico engana|ler
+I: Leia a reportagem sobre as bibliotecas de Valbourg, uma cidade imaginária.
+D: Article: À Valbourg, on disait que les bibliothèques allaient mourir. Les chiffres de cette année racontent une autre histoire. = Em Valbourg, dizia-se que as bibliotecas iam morrer. Os números deste ano contam outra história.
+D: Article: Le nombre de visiteurs a augmenté de vingt pour cent : il est passé de cinquante mille à soixante mille. = O número de visitantes aumentou vinte por cento: passou de cinquenta mil para sessenta mil.
+D: Article: Pourtant, on emprunte légèrement moins de livres. Un visiteur sur trois repart même les mains vides. = No entanto, os empréstimos de livros caíram ligeiramente. Um em cada três visitantes até vai embora de mãos vazias.
+D: Article: Que viennent-ils donc faire ? La moitié d'entre eux travaillent au calme, un quart suivent un atelier, et les autres discutent ou se réchauffent. = Então o que eles vão fazer lá? Metade deles trabalha em silêncio, um quarto participa de uma oficina, e os outros conversam ou se aquecem.
+D: Article: La plus forte hausse concerne les plus de soixante-cinq ans : leur nombre a doublé depuis l'ouverture d'un café au rez-de-chaussée. = A maior alta é a dos maiores de sessenta e cinco anos: o número deles dobrou desde a abertura de um café no térreo.
+D: Article: Près de neuf visiteurs sur dix se disent satisfaits. Leur principal reproche ? Il n'y a pas assez de prises électriques. = Quase nove em cada dez visitantes se dizem satisfeitos. A principal queixa? Não há tomadas suficientes.
+Q: Qual frase resume a reportagem? = Há mais visitantes, mas um pouco menos empréstimos / Há menos visitantes e menos empréstimos / Há mais visitantes e mais empréstimos / Há menos visitantes, mas mais empréstimos = Le nombre de visiteurs a augmenté… on emprunte légèrement moins de livres.
+Q: O que atraiu os mais velhos? = A abertura de um café / As oficinas gratuitas / O aquecimento / As novas tomadas = Leur nombre a doublé depuis l'ouverture d'un café.
+Q: De quoi les visiteurs se plaignent-ils surtout ? = Du manque de prises / Du bruit / Du manque de livres / Des horaires = Leur principal reproche ? Il n'y a pas assez de prises électriques.
+G: Fazer os números falarem
+T: A variação pede de: augmenter de vingt pour cent, baisser de deux degrés. O português dispensa a preposição, e o brasileiro costuma esquecê-la. O ponto de partida e o de chegada pedem de e à: passer de cinquante à soixante.
+T: Augmenter à não existe para o resultado. Diga atteindre: le prix a atteint dix euros.
+T: Um em cada três é un sur trois: un visiteur sur trois part sans livre, verbo no singular. Com la moitié de e um nome plural, o verbo vai em geral para o plural: la moitié des clients sont contents.
+R: Evolução|sobe:le prix augmente de dix pour cent|desce:le chiffre baisse légèrement|de um a outro:on passe de deux à quatre|dobra:les ventes ont doublé|fica igual:le nombre reste stable
+R: Partes do todo|metade:la moitié des élèves|um terço:un tiers des élèves|um quarto:un quart des élèves|três quartos:les trois quarts des élèves|um em cada dez:un élève sur dix|noventa por cento:quatre-vingt-dix pour cent des élèves
+N: O francês escreve 2,5 com vírgula, e lê deux virgule cinq. Diante do sinal de porcentagem, a tipografia francesa pede um espaço: 20 %.
+V: passer de… à… = passar de… para… = = Le prix est passé de dix à douze euros. = Com être neste sentido. À, e não pour.
+V: augmenter de = aumentar (tanto) = = Le loyer a augmenté de cinq pour cent. = O de introduz a diferença.
+V: une hausse = uma alta, um aumento = = Une hausse des prix. = Contrário: une baisse.
+V: légèrement = ligeiramente = = Le chiffre a légèrement baissé. = Fica entre o auxiliar e o particípio.
+V: un tiers = um terço = = Un tiers des places est libre. = O s não soa. Les deux tiers: dois terços.
+V: un quart = um quarto (1/4) = = Un quart du budget. = Cômodo da casa é une chambre.
+V: près de = quase, perto de = = Près de mille personnes sont venues. = Com número, quer dizer um pouco menos.
+V: doubler = dobrar = = Le prix a doublé en un an. = Na estrada, é ultrapassar.
+V: en moyenne = em média = = Je dors sept heures en moyenne. = La moyenne é também a média da escola.
+V: une courbe = uma curva (de gráfico) = = La courbe monte très vite. = Curva da estrada é un virage.
+V: trompeur = enganoso = = Ce titre est trompeur. = Feminino: trompeuse. Mesma família de se tromper.
+V: cela dit = dito isso, mesmo assim = = C'est cher. Cela dit, c'est solide. = Introduz uma ressalva.
+M: En un an, les prix ont augmenté ___ dix pour cent. = de / à / en / par = A variação vem com de.
+M: Le nombre d'élèves est passé de vingt ___ trente. = à / pour / jusque / en = Passer de… à…
+M: Un Français ___ quatre vit dans cette situation. = sur / en / de / par = Un sur quatre: um em cada quatre.
+M: La ___ des étudiants, soit cinquante pour cent, habitent chez leurs parents. = moitié / demie / demi / milieu = Metade de um grupo: la moitié.
+M: Mille billets, puis deux mille : les ventes ont ___. = doublé / baissé / passé / moyenne = De mil a dois mil: doublé.
+X: Le nombre de visiteurs a baissé [de] cinq pour cent. = uma palavra = Baisser de, como augmenter de.
+X: Une personne [sur] deux a répondu oui. = uma palavra = Une sur deux: uma em cada duas.
+X: Vingt-cinq pour cent, c'est un [quart]. = fração = Un quart: a quarta parte.
+X: Les ventes sont [passées] de cent à deux cents. = passer, passé composé = Com être, concorda com ventes: passées.
+X: En [moyenne], je bois trois cafés par jour. = em média = Expressão fixa: en moyenne.
+O: O preço dobrou em dois anos. = le prix a doublé en deux ans = En indica o tempo que levou.
+O: Um em cada três estudantes trabalha. = un étudiant sur trois travaille = Verbo no singular.
+O: O número de clientes caiu dez por cento. = le nombre de clients a baissé de dix pour cent = O de antes da porcentagem é obrigatório.
+C: la moitié des visiteurs sont satisfaits = Moitié termina em -ié. Satisfaits, com ts mudos.
+C: les prix ont légèrement augmenté = Les prix ont: faz a ligação com z.
+I2: Thomas lê o jornal do bairro e se assusta com uma manchete.
+D2: Thomas: Écoute ça : les vols de vélos ont doublé dans notre quartier en un an ! = Escuta isso: os roubos de bicicleta dobraram no nosso bairro em um ano!
+D2: Inès: Doublé ? Ça fait combien, exactement ? = Dobraram? Dá quanto, exatamente?
+D2: Thomas: Attends, c'est écrit en tout petit… Ils sont passés de deux à quatre. = Espera, está escrito bem pequenininho… Passaram de dois para quatro.
+D2: Inès: Donc deux vélos de plus, pour huit mille habitants. Ce n'est pas vraiment une catastrophe. = Então são duas bicicletas a mais, para oito mil moradores. Não é bem uma catástrofe.
+D2: Thomas: D'accord, mais regarde la courbe : elle monte à toute vitesse ! = Certo, mas olha a curva: ela sobe a toda velocidade!
+D2: Inès: Normal, l'axe s'arrête à quatre. S'il allait jusqu'à cent, elle serait presque plate. = Normal, o eixo para em quatro. Se fosse até cem, ela seria quase plana.
+D2: Thomas: Alors, le titre est faux ? = Então a manchete é falsa?
+D2: Inès: Non, il est exact, mais trompeur. Cela dit, achète un bon antivol : le quatrième vélo, c'était le mien. = Não, é exata, mas enganosa. Dito isso, compre uma boa tranca: a quarta bicicleta era a minha.
+Q2: Por que a curva impressiona tanto? = O eixo do gráfico é muito curto / Os números estão errados / Faltam anos no gráfico / O gráfico mistura dois bairros = L'axe s'arrête à quatre.
+Q2: O que Inès acha da manchete? = É verdadeira, mas dá uma impressão errada / É falsa / É clara e útil / É antiga = Il est exact, mais trompeur.
+Q2: Qu'est-ce qu'on apprend à la fin ? = On a volé le vélo d'Inès / Thomas a perdu son antivol / Inès n'a pas de vélo / Le voleur a été arrêté = Le quatrième vélo, c'était le mien.
+P: Comente estes dados de uma pesquisa imaginária: em 2015, 30 alunos iam a pé para a escola, e hoje são 60. Um aluno em cada quatro ainda vai de carro. = Le nombre d'élèves qui vont à l'école à pied a doublé : il est passé de trente à soixante. Cela dit, un élève sur quatre vient encore en voiture. = Descreveu a evolução:double|augmente|hausse|passe|deux fois plus ; Deu a proporção:sur quatre|sur 4|un quart|vingt-cinq|25 ; Ligou as ideias:cela dit|mais|pourtant|cependant|en revanche|par contre|toutefois = Le nombre de… a doublé : il est passé de… à… Cela dit…
+P: Descreva em números a sua semana: sono, estudo, tela, transporte. Compare com o ano passado. = En moyenne, je dors six heures par nuit. Je passe un tiers de ma journée à l'hôpital. Par rapport à l'année dernière, mon temps d'écran a baissé d'une heure par jour. = Usou uma média ou fração:en moyenne|moitie|tiers|quart|sur (deux|trois|quatre|cinq|sept|dix)|pour cent ; Comparou:plus|moins|autant|augmente|baisse|double|rapport a|qu'avant = En moyenne… Par rapport à l'année dernière…
+L: Le prix a augmenté de dix pour cent. = O preço aumentou dez por cento.
+L: Un visiteur sur trois repart les mains vides. = Um em cada três visitantes vai embora de mãos vazias.
+L: Le titre est exact, mais trompeur. = A manchete é exata, mas enganosa.
+
+@B1-6-5|Demain, les robots ?|O que já terá acontecido: futur antérieur com dès que, une fois que|falar do que estará terminado antes de outro fato futuro
+I: Nadia, dona de um restaurante, apresenta a Paul seu novo funcionário.
+D: Paul: C'est quoi, cette machine entre les tables ? = Que máquina é essa entre as mesas?
+D: Nadia: Mon nouveau serveur ! Il apporte les plats et ne demande jamais de pause. = Meu novo garçom! Ele traz os pratos e nunca pede pausa.
+D: Paul: Et Julien, il est au courant ? Il travaille ici depuis dix ans ! = E o Julien, está sabendo? Ele trabalha aqui há dez anos!
+D: Nadia: Bien sûr. Une fois que le robot aura appris le plan de la salle, Julien aura enfin le temps de parler aux clients. = Claro. Quando o robô tiver aprendido a planta do salão, o Julien finalmente vai ter tempo de conversar com os clientes.
+D: Paul: Et quand tu auras fini de payer la machine, tu garderas encore Julien ? = E quando você tiver terminado de pagar a máquina, ainda vai ficar com o Julien?
+D: Nadia: Évidemment ! Dans un an, le robot aura fait des centaines de kilomètres, mais il n'aura fait rire personne. = É claro! Daqui a um ano, o robô terá andado centenas de quilômetros, mas não terá feito ninguém rir.
+D: Paul: Euh… Nadia ? Il fonce vers nous avec deux soupes. = Hum… Nadia? Ele está vindo com tudo para cima da gente com duas sopas.
+D: Nadia: Encore ! Julien, dès que tu auras débarrassé la table six, viens le débrancher ! = De novo! Julien, assim que tiver tirado a mesa seis, venha desligá-lo da tomada!
+Q: O que vai mudar para Julien, segundo Nadia? = Terá mais tempo para os clientes / Vai trabalhar menos dias / Vai cuidar da cozinha / Perderá o emprego em um ano = Julien aura enfin le temps de parler aux clients.
+Q: Que limite do robô Nadia reconhece? = Não faz ninguém rir / É lento / Custa caro para manter / Não entende os pedidos = Il n'aura fait rire personne.
+Q: Pourquoi Nadia appelle-t-elle Julien à la fin ? = Pour arrêter le robot / Pour servir les soupes / Pour nettoyer la salle / Pour lui annoncer la nouvelle = Viens le débrancher ! O robô vinha na direção deles com duas sopas.
+G: Futur antérieur
+T: Avoir ou être no futuro + particípio: j'aurai fini, je serai parti. Corresponde ao nosso terei terminado e também ao quando eu tiver terminado.
+T: Primeiro uso: uma ação futura acaba antes de outra. Quand tu auras fini, tu m'appelleras. O português usa aí o futuro do subjuntivo. O francês não tem esse tempo, e depois de quand, dès que, aussitôt que e une fois que usa o futuro do indicativo.
+T: Segundo uso: algo estará concluído até uma data. Dans un an, il aura appris à cuisiner. A escolha entre avoir e être é a mesma do passé composé.
+R: Com avoir: finir|je:aurai fini|tu:auras fini|il, elle, on:aura fini|nous:aurons fini|vous:aurez fini|ils, elles:auront fini
+R: Com être: rentrer|eu:je serai rentré|ela:elle sera rentrée|nós:nous serons rentrés|elas:elles seront rentrées
+N: Na conversa, o futur antérieur também serve para supor: il n'est pas là ? Il aura oublié ! Ele deve ter esquecido.
+V: être au courant = estar sabendo, a par = = Tu es au courant de la nouvelle ? = Mettre au courant: avisar, inteirar.
+V: une fois que = depois que, uma vez que = = Une fois que tu auras compris, ce sera facile. = Nunca subjuntivo.
+V: dès que = assim que = = Je t'appelle dès que j'arrive. = Sinônimo mais cuidado: aussitôt que.
+V: débarrasser la table = tirar a mesa = = Qui débarrasse la table ce soir ? = Pôr a mesa: mettre la table.
+V: débrancher = tirar da tomada = = Débranche l'ordinateur, il chauffe. = Contrário: brancher.
+V: foncer = ir com tudo, disparar = = La voiture fonçait vers le mur. = Informal: vas-y, fonce ! Vai fundo!
+V: faire rire = fazer rir = = Ce film m'a fait rire. = Faire + infinitivo: os dois verbos ficam juntos.
+V: d'ici là = até lá = = On se voit lundi ; d'ici là, repose-toi. = Com data: d'ici lundi.
+V: tant mieux = melhor assim, que bom = = Tu viens ? Tant mieux ! = Contrário: tant pis.
+V: confier = confiar, entregar = = Je te confie mes clés. = Confiar em alguém é faire confiance à.
+V: un balai = uma vassoura = = Passe le balai dans la cuisine. = Le ballet, a dança, soa igual.
+V: prendre de la valeur = valorizar-se = = Cette maison a pris de la valeur. = Contrário: perdre de la valeur.
+M: Dès que tu ___ tes devoirs, on sortira. = auras fini / as fini / finisses / aies fini = Anterior a um futuro: futur antérieur.
+M: Une fois qu'elle ___ arrivée, nous commencerons. = sera / aura / soit / ait = Arriver usa être: sera arrivée.
+M: Quand nous ___ mangé, je ferai la vaisselle. = aurons / serons / ayons / avons = Manger usa avoir, aqui no futuro: aurons.
+M: Dans dix ans, on ___ inventé autre chose. = aura / a / avait / sera = Concluído até uma data futura: aura inventé.
+M: Quand tu ___ à Paris l'été prochain, tu verras la tour. = iras / ailles / allais / irais = Quand + futuro: iras. Não há subjuntivo aqui.
+X: Je te rendrai ton livre dès que je l'[aurai] lu. = avoir = Aurai lu: ação que termina antes de devolver.
+X: Quand ils seront [partis], nous dormirons enfin. = partir = Com être, concorda com ils.
+X: Une [fois] que tu auras signé, ce sera trop tard. = uma palavra = Une fois que.
+X: Demain, à minuit, elle [sera] déjà rentrée. = être, futuro = Rentrer usa être: sera rentrée.
+X: D'ici juin, nous aurons [appris] trois cents mots. = apprendre = Particípio de apprendre: appris.
+S: Dès que tu auras fini. / Dès que tu as fini. / Dès que tu finiras. = Auras tem duas sílabas: ô-rá.
+O: Eu te ligo assim que tiver terminado. = je t'appellerai dès que j'aurai fini = Futuro e futur antérieur.
+O: Quando você chegar, ele já terá saído. = quand tu arriveras, il sera déjà parti = Partir usa être.
+O: O robô não fez ninguém rir. = le robot n'a fait rire personne = Personne vai depois do infinitivo.
+C: quand tu auras fini, appelle-moi = Auras fini: auras com s mudo, fini sem t.
+C: il est au courant de tout = Au courant se escreve em duas palavras.
+I2: LER Uma cronista escreve uma carta para si mesma, a ser aberta daqui a vinte anos.
+D2: Narratrice: Chère moi, quand tu liras cette lettre, vingt ans auront passé. J'espère que tu auras gardé ton humour et tes genoux. = Querida eu, quando você ler esta carta, vinte anos terão passado. Espero que tenha conservado o humor e os joelhos.
+D2: Narratrice: On me promet qu'à ton époque, des robots feront le ménage. Garde quand même mon balai : il aura peut-être pris de la valeur. = Me prometem que, na sua época, robôs farão a faxina. Mesmo assim, guarde minha vassoura: talvez ela tenha se valorizado.
+D2: Narratrice: Les voitures, dit-on, se conduiront toutes seules. Auras-tu enfin passé ton permis, ou auras-tu attendu assez longtemps pour ne plus en avoir besoin ? = Dizem que os carros vão andar sozinhos. Você terá enfim tirado a carteira, ou terá esperado o bastante para não precisar mais dela?
+D2: Narratrice: Ce ne sont pas les machines qui m'inquiètent. C'est l'idée que tu leur auras confié tout ce que tu aimais : choisir un livre, te perdre en ville, écrire à la main. = Não são as máquinas que me preocupam. É a ideia de que você terá entregado a elas tudo o que amava: escolher um livro, se perder na cidade, escrever à mão.
+D2: Narratrice: Alors, dès que tu auras fini de lire, éteins tout et va marcher sans téléphone. Si tu te perds, tant mieux. = Então, assim que terminar de ler, desligue tudo e vá caminhar sem telefone. Se você se perder, melhor ainda.
+D2: Narratrice: Et réponds-moi. Je sais, c'est impossible. Mais d'ici là, on aura sûrement inventé quelque chose. = E me responda. Eu sei, é impossível. Mas até lá, com certeza já terão inventado alguma coisa.
+Q2: O que preocupa a autora? = Que ela deixe as máquinas fazerem o que gosta de fazer / Que os robôs tirem empregos / Que os carros causem acidentes / Que ninguém leia mais livros = L'idée que tu leur auras confié tout ce que tu aimais.
+Q2: Pourquoi faut-il garder le balai ? = Il vaudra peut-être cher / Les robots tomberont en panne / C'est un cadeau de famille / Il est plus efficace = Il aura peut-être pris de la valeur.
+Q2: O que se deduz sobre a autora hoje? = Ela não dirige / Ela detesta tecnologia / Ela não tem telefone / Ela mora no campo = Auras-tu enfin passé ton permis ? Se pergunta, é porque ainda não tirou a carteira.
+P: Escreva três coisas que você terá feito até o fim da faculdade. = Avant la fin de mes études, j'aurai appris le français. J'aurai voyagé en Europe avec mes amis. Et je serai devenu un bon médecin, j'espère ! = Usou o futur antérieur:(aurai|serai) (\w+ )?\w+(e|i|u|s|t)\b ; Usou mais de uma vez:(aurai|serai).*(aurai|serai|aura|sera|aurons|serons) = Avant la fin de mes études, j'aurai… et je serai…
+P: Um amigo sempre adia tudo. Combine com ele o que vocês farão assim que ele tiver terminado o trabalho. = Dès que tu auras fini ton dossier, on ira au cinéma. Et une fois que tu l'auras envoyé, ne le relis plus ! = Usou dès que, quand ou une fois que:des que|une fois que|quand|aussitot que ; Usou o futur antérieur:(auras|seras) (\w+ )?\w+ ; Propôs algo:on (ira|va|pourra|fera|mangera|sortira|\w+ra)|nous \w+rons|tu \w+ras = Dès que tu auras fini… on ira…
+L: Dès que tu auras fini, appelle-moi. = Assim que tiver terminado, me ligue.
+L: Dans vingt ans, on aura inventé autre chose. = Daqui a vinte anos, já terão inventado outra coisa.
+L: Tu es au courant de la nouvelle ? = Você está sabendo da novidade?
+
+@B1-6-6|Le casque miracle|Missão do bloco 6: verificar uma promessa|ler um anúncio com senso crítico, fazer perguntas e escrever um alerta|missao,ler
+I: Leia a página de um produto que promete ensinar línguas durante o sono.
+D: Annonce: Et si vous appreniez une langue en dormant ? Avec notre casque de nuit, c'est enfin possible. = E se você aprendesse uma língua dormindo? Com nosso fone noturno, isso finalmente é possível.
+D: Annonce: Grâce à ses écouteurs très fins, dans lesquels une voix douce répète mille phrases par nuit, votre cerveau travaille pendant que vous vous reposez. = Graças aos seus alto-falantes bem finos, nos quais uma voz suave repete mil frases por noite, seu cérebro trabalha enquanto você descansa.
+D: Annonce: Neuf utilisateurs sur dix se disent satisfaits dès la première semaine. = Nove em cada dez usuários se dizem satisfeitos já na primeira semana.
+D: Annonce: Une étude menée par un grand laboratoire prouve que la mémoire progresse de quarante pour cent. = Um estudo conduzido por um grande laboratório prova que a memória melhora quarenta por cento.
+D: Annonce: Une fois que vous aurez terminé le programme de trente nuits, vous parlerez sans accent et sans effort. = Depois que tiver terminado o programa de trinta noites, você falará sem sotaque e sem esforço.
+D: Annonce: Attention, il ne reste que douze casques à ce prix ! Offre valable jusqu'à minuit. = Atenção, restam só doze fones a este preço! Oferta válida até a meia-noite.
+D: Annonce: En petits caractères : enquête réalisée auprès de dix clients. Pour de meilleurs résultats, il est conseillé de suivre aussi des cours pendant la journée. = Em letras miúdas: pesquisa feita com dez clientes. Para melhores resultados, recomenda-se também fazer aulas durante o dia.
+Q: Quantas pessoas ficaram satisfeitas, na prática? = Nove / Noventa / Quarenta / Mil = Neuf sur dix, e a pesquisa ouviu só dix clients.
+Q: O que as letras miúdas revelam? = O fone sozinho não basta / A oferta já acabou / O estudo foi cancelado / O fone não pode ser devolvido = Il est conseillé de suivre aussi des cours pendant la journée.
+Q: Comment l'annonce pousse-t-elle à acheter vite ? = Elle dit que le stock et le temps sont limités / Elle offre un deuxième casque / Elle promet de rembourser / Elle annonce une hausse des prix = Il ne reste que douze casques… jusqu'à minuit.
+G: Examinar uma promessa
+T: Quatro perguntas desmontam a maioria dos anúncios: Qui le dit ? Auprès de combien de personnes ? Qui a vérifié ? Qu'est-ce qu'on me cache ? Junte a elas as ferramentas do bloco: douter que, a inversão, un sur dix, grâce auquel, une fois que.
+T: Para alertar sem acusar, descreva o que falta: l'annonce ne cite aucune source, on ne sait pas qui a mené l'étude. Assim você critica fatos, e não pessoas.
+T: O porcentual sem ponto de partida não informa: quarante pour cent de plus, mais par rapport à quoi ? É a melhor pergunta para fazer a um anúncio.
+R: Caixa de ferramentas|duvidar:je doute que ce soit efficace|boato:il paraît que ça marche|perguntar:qui a mené cette étude ?|reformular:si je comprends bien|proporção:neuf clients sur dix|depois que:une fois que vous aurez payé
+N: Un casque é o fone que cobre as orelhas, e também o capacete da moto. Os fones pequenos são des écouteurs.
+V: un casque = um fone de ouvido, um capacete = = Mets ton casque, je travaille. = O contexto decide.
+V: des écouteurs = fones pequenos = = J'ai perdu mes écouteurs dans le bus. = Quase sempre no plural.
+V: sans effort = sem esforço = = On n'apprend rien sans effort. = Sem artigo depois de sans.
+V: prouver = provar, comprovar = = Cela ne prouve rien. = Provar comida é goûter, e roupa, essayer.
+V: mener une étude = conduzir um estudo = = L'équipe a mené une étude sur le sommeil. = Mener também é levar.
+V: auprès de = junto a, com = = Une enquête auprès de mille jeunes. = Forma usual para dizer quem respondeu.
+V: se reposer = descansar = = Repose-toi un peu. = É a palavra do dia a dia, sem o tom literário de repousar.
+V: en petits caractères = em letras miúdas = = Lisez ce qui est écrit en petits caractères. = Caractère também é o temperamento.
+V: valable = válido = = Mon billet est valable un mois. = Também um argumento: une raison valable.
+V: ouvert d'esprit = de mente aberta = = Mes parents sont très ouverts d'esprit. = Só ouvert varia.
+V: rembourser = reembolsar = = Le magasin m'a remboursé. = Un remboursement: um reembolso.
+V: mettre en doute = pôr em dúvida = = Personne ne met en doute son talent. = Mais formal que douter de.
+M: Je doute que ce casque ___ mes nuits plus utiles. = rende / rend / rendra / rendre = Douter que pede subjuntivo: rende.
+M: Le produit ___ on parle partout n'a jamais été testé. = dont / que / auquel / lequel = Parler de: dont.
+M: Qui a ___ cette étude ? Personne ne le sait. = mené / fait que / tenu / porté = Mener une étude. Tenir e porter não combinam com étude.
+M: L'enquête a été réalisée ___ dix clients seulement. = auprès de / près / envers / depuis = Auprès de indica quem foi ouvido.
+M: Une fois que vous ___ votre argent, vous découvrirez les petits caractères. = aurez dépensé / avez dépensé / ayez dépensé / dépensiez = Antes de outro futuro: futur antérieur.
+X: Neuf clients [sur] dix sont contents. = uma palavra = Nove em cada dez: neuf sur dix.
+X: Selon l'annonce, la mémoire progresse [de] quarante pour cent. = uma palavra = A variação pede de.
+X: L'étude a-t-[elle] été publiée ? = uma palavra = O pronome repete étude, feminino.
+X: On ne m'a jamais [remboursé] ! = rembourser = Particípio com avoir. Objeto: eu, no masculino.
+X: Je ne suis pas sûr que ce produit [soit] efficace. = être = Certeza negada: subjuntivo.
+S: Ils sont ouverts d'esprit. / Il est ouvert d'esprit. / Ils ont ouvert l'esprit. = Ils sont, com o som de s, indica plural.
+O: Ninguém verificou esses números. = personne n'a vérifié ces chiffres = Personne sujeito + ne.
+O: Restam apenas doze fones a este preço. = il ne reste que douze casques à ce prix = Ne… que: apenas.
+O: Quem conduziu este estudo? = qui a mené cette étude = Étude é feminino: cette.
+C: l'offre est valable jusqu'à minuit = Jusqu'à: apóstrofo e acento grave.
+C: on n'apprend rien sans effort = On n'apprend: o n' quase não se ouve, mas se escreve.
+I2: Uma jornalista entrevista a diretora da empresa do anúncio.
+D2: Journaliste: Vous affirmez que la mémoire progresse de quarante pour cent. Quel laboratoire a mené cette étude ? = A senhora afirma que a memória melhora quarenta por cento. Que laboratório conduziu esse estudo?
+D2: Directrice: Un laboratoire très sérieux, dont je ne peux pas donner le nom. = Um laboratório muito sério, cujo nome não posso dar.
+D2: Journaliste: L'étude a-t-elle été publiée ? = O estudo foi publicado?
+D2: Directrice: Elle le sera dès que nous aurons trouvé une revue… comment dire… ouverte d'esprit. = Será, assim que tivermos achado uma revista… como dizer… de mente aberta.
+D2: Journaliste: Si je comprends bien, personne d'extérieur n'a vérifié vos chiffres. = Se entendi bem, ninguém de fora verificou os seus números.
+D2: Directrice: Si, nos clients ! Et ils dorment très bien. = Verificaram, sim: nossos clientes! E dormem muito bem.
+D2: Journaliste: Je n'en doute pas. Mais apprennent-ils quelque chose ? = Não duvido. Mas eles aprendem alguma coisa?
+D2: Directrice: Il paraît qu'un monsieur de Lille rêve en espagnol. = Dizem que um senhor de Lille sonha em espanhol.
+Q2: Por que o estudo não foi publicado? = Nenhuma revista o aceitou até agora / Ele ainda não terminou / O laboratório proibiu / A empresa mudou de nome = Dès que nous aurons trouvé une revue… Ou seja, ainda não acharam nenhuma.
+Q2: Como a diretora responde sobre a aprendizagem? = Com um caso que ela ouviu contar / Com os números do estudo / Com o depoimento da filha / Com um pedido de desculpas = Il paraît qu'un monsieur de Lille… É um boato, e não uma prova.
+Q2: Qu'est-ce que la directrice refuse de dire ? = Le nom du laboratoire / Le prix du casque / Le nombre de clients / La date de l'étude = Dont je ne peux pas donner le nom.
+P: Escreva à empresa um e-mail curto com três perguntas sobre o estudo, em registro cuidado. = Bonjour, votre produit m'intéresse, mais j'ai quelques questions. Qui a mené votre étude ? Auprès de combien de personnes a-t-elle été réalisée ? Où pourrais-je la lire ? Cordialement, Léo. = Saudou e se despediu:(bonjour|madame|monsieur).*(cordialement|merci|salutations) ; Perguntou sobre o estudo:etude|enquete|resultat|chiffre|laboratoire ; Usou uma pergunta cuidada:-(vous|je|t-elle|t-il|elle|il)|qui a|quel = Bonjour… Qui a mené… ? Combien de personnes… ? Cordialement
+P: Escreva um alerta para os amigos, em quatro ou cinco frases: o que o anúncio promete, o que ele esconde e o que você aconselha. = L'annonce promet qu'on apprendra une langue en dormant. Je doute que ce soit vrai : l'enquête a été réalisée auprès de dix clients seulement, et personne n'a vérifié les chiffres. En plus, il faut aussi suivre des cours ! Méfiez-vous et n'achetez rien avant d'avoir vérifié. = Disse o que promete:promet|annonce|affirme|dit qu ; Mostrou o que falta ou está escondido:seulement|personne|aucun|dix clients|petits caracteres|cours|source|ne \w+ que|pas ; Duvidou:doute|pas sur|pas certain|ne crois pas|ne pense pas|trompeu|louche ; Aconselhou:mefi|verifi|n'achet|attention|il faut|il vaut mieux|conseille|attend = L'annonce promet que… Je doute que… Méfiez-vous…
+P: Imagine o contrário: um objeto simples que realmente ajuda a aprender línguas. Descreva como ele funciona. = C'est un petit carnet grâce auquel je retiens dix mots par semaine. Il permet de noter une phrase, pas seulement un mot. Une fois que j'aurai rempli toutes les pages, je le relirai. = Apresentou o objeto:c'est un|il s'agit d|j'ai invente|j'utilise ; Disse o que ele permite:permet|sert|grace a|grace auquel ; Deu um detalhe de uso:quand|chaque|par (jour|semaine)|une fois que|des que|tous les = C'est un… grâce auquel… Il permet de…
+L: Personne n'a vérifié vos chiffres. = Ninguém verificou os seus números.
+L: Qui a mené cette étude ? = Quem conduziu este estudo?
+L: On n'apprend rien sans effort. = Não se aprende nada sem esforço.

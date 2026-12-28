@@ -1,0 +1,403 @@
+# B1, bloco 8: cidadania e planeta
+
+@B1-8-1|Consommer autrement|Restringir e trocar: ne… que, seul, au lieu de|propor uma alternativa a uma compra e falar dos seus hábitos
+I: A cafeteira de Hugo parou de funcionar, e ele já quer comprar outra. Léa tem uma ideia.
+D: Hugo: Ma cafetière est morte ! J'en commande une neuve tout de suite, il n'en reste que deux en stock. = Minha cafeteira morreu! Vou encomendar uma nova agora mesmo, só restam duas no estoque.
+D: Léa: Attends ! Au lieu d'en acheter une autre, pourquoi tu ne fais pas réparer celle-ci ? = Espera! Em vez de comprar outra, por que você não manda consertar esta?
+D: Hugo: Parce que ça coûte aussi cher que du neuf. = Porque sai tão caro quanto uma nova.
+D: Léa: Pas à l'atelier du quartier. Des bénévoles t'aident, et tu ne paies que les pièces. = Não na oficina do bairro. Voluntários te ajudam, e você só paga as peças.
+D: Hugo: Oui, mais moi, je n'ai que le samedi matin de libre. = Sim, mas eu só tenho o sábado de manhã livre.
+D: Léa: Ça tombe bien, c'est leur seul jour d'ouverture ! = Que coincidência boa, é o único dia em que eles abrem!
+D: Hugo: Bon. Mais s'ils n'arrivent pas à la réparer, tu m'offres le café pendant un mois. = Tá bom. Mas se não conseguirem consertar, você me paga o café por um mês.
+D: Léa: Marché conclu ! Au fait, elle est tombée en panne comment ? = Fechado! Aliás, como foi que ela quebrou?
+D: Hugo: D'un seul coup, ce matin, quand j'ai passé l'aspirateur. = De uma hora para outra, hoje de manhã, quando passei o aspirador.
+D: Léa: Hugo… regarde la prise. Elle n'est même pas branchée ! = Hugo… olha a tomada. Ela nem está ligada!
+Q: O que se paga na oficina do bairro? = Só as peças / Só o trabalho / Uma taxa por mês / Absolutamente nada = Tu ne paies que les pièces.
+Q: O que aconteceu de fato com a cafeteira? = Hugo a tirou da tomada / Uma peça quebrou / Léa a usou mal / Ela já era velha = Elle n'est même pas branchée. Ele tinha passado o aspirador na mesma tomada.
+Q: Pourquoi le samedi matin convient-il à Hugo ? = C'est son seul moment libre / L'atelier est moins cher ce jour-là / Léa peut l'accompagner / Il travaille tout près = Je n'ai que le samedi matin de libre.
+G: Só: ne… que, seulement, seul
+T: Ne… que quer dizer só, e não nega nada: je ne bois que du thé, só bebo chá. Por isso o artigo não muda para de, como mudaria depois de pas: je ne bois pas de thé.
+T: O que vem logo antes da palavra restringida, e a posição muda o sentido. Je n'achète des fruits que le samedi: só no sábado. Le samedi, je n'achète que des fruits: só frutas.
+T: Seulement diz o mesmo sem mexer no verbo e é comum na fala. Para restringir o sujeito, use seul no começo: seule Léa a compris, ou il n'y a que Léa qui a compris.
+T: Au lieu de + infinitivo ou substantivo propõe a troca: au lieu de jeter, répare.
+R: Restringir|a quantidade:je n'ai que dix euros|o dia:je ne viens que le lundi|a ação:il ne fait que dormir|o sujeito:seule ma sœur est venue|sem ne:j'ai seulement dix euros
+N: Na fala rápida, o ne cai e fica só o que: j'ai que dix euros. Escute bem esse que. Sem ele, a frase diria outra coisa.
+V: au lieu de = em vez de = = Marche, au lieu de prendre la voiture. = Com infinitivo ou nome.
+V: faire réparer = mandar consertar = = Je fais réparer mon vélo. = Faire + infinitivo: outra pessoa faz o trabalho.
+V: une pièce = uma peça = = Il manque une pièce. = Também cômodo, moeda e peça de teatro.
+V: ça tombe bien = que coincidência boa, veio a calhar = = Tu es libre ? Ça tombe bien ! = Contrário: ça tombe mal.
+V: marché conclu = negócio fechado = = Dix euros ? Marché conclu ! = Le marché é o mercado e também o negócio.
+V: tomber en panne = enguiçar, quebrar = = La voiture est tombée en panne. = Para máquinas. Com être no passado.
+V: neuf = novo em folha = = Mon téléphone est neuf. = Feminino: neuve. Nouveau é novo para mim, não necessariamente sem uso.
+V: d'occasion = de segunda mão = = J'achète des livres d'occasion. = Cuidado: une occasion é também uma oportunidade.
+V: dépenser = gastar = = J'ai trop dépensé ce mois-ci. = Para dinheiro e energia. Gastar tempo é passer du temps.
+V: un échec = um fracasso = = Ce n'est pas un échec, c'est une leçon. = No plural, les échecs é também o xadrez.
+V: se décoller = descolar = = La semelle s'est décollée. = O avião que decola: il décolle.
+V: une prise = uma tomada = = La prise est derrière le canapé. = De prendre: pris, prise.
+M: Je suis végétarien, je ne mange ___ des légumes, des œufs et du fromage. = que / pas / plus / jamais = Restrição: ne… que, e o artigo des fica.
+M: ___ jeter ce pantalon, donne-le. = Au lieu de / Sans / Malgré / Au lieu = Troca de uma ação por outra: au lieu de.
+M: Il ne reste ___ une place dans le train. = qu' / pas / seulement / de = Só resta um lugar: il ne reste qu'une place.
+M: ___ Nadia connaît la réponse, les autres l'ignorent. = Seule / Seulement que / Seul / Que = Restringe o sujeito e concorda com Nadia.
+M: Je fais ___ mes chaussures chez le cordonnier du coin. = réparer / réparé / réparées / à réparer = Faire + infinitivo: mandar consertar.
+X: Désolé, je n'ai [que] cinq minutes. = só = Ne… que.
+X: Prends le train au [lieu] de prendre l'avion. = uma palavra = Au lieu de: em vez de.
+X: Ma voiture est tombée en [panne] sur l'autoroute. = enguiçar = Tomber en panne.
+X: Ce vélo n'est pas neuf, je l'ai acheté d'[occasion]. = de segunda mão = D'occasion, com apóstrofo.
+X: Tu cherches un appartement ? Ça [tombe] bien, le mien est libre ! = tomber = Ça tombe bien: que coincidência boa.
+S: Il ne reste que deux places. / Il reste encore deux places. / Il ne reste plus de place. = Ne… que restringe. Plus de place: acabou.
+O: Eu só tenho dez euros. = je n'ai que dix euros = Ne… que em volta do verbo.
+O: Mande consertar, em vez de comprar outro. = fais-le réparer au lieu d'en acheter un autre = Faire réparer, au lieu de.
+O: Só gastamos a metade. = nous n'avons dépensé que la moitié = No passado, que vem depois do particípio.
+C: il n'en reste que deux = N'en: ouve-se um só som, nan.
+C: ça tombe bien, je suis libre = Tombe: o b soa, o e não.
+I2: LER Uma revista conta a experiência de Nadia, que passou um ano sem comprar nada novo.
+D2: Article: Pendant un an, Nadia n'a acheté que des objets d'occasion. Seules exceptions : la nourriture, les médicaments et les sous-vêtements. = Durante um ano, Nadia só comprou objetos usados. Únicas exceções: comida, remédios e roupa íntima.
+D2: Article: Les débuts ont été difficiles. Au lieu de commander un manteau en deux minutes, elle a dû chercher pendant trois semaines. = O começo foi difícil. Em vez de encomendar um casaco em dois minutos, teve que procurar por três semanas.
+D2: Article: Mais une fois les premières habitudes prises, elle a gagné du temps : le soir, elle ne regardait plus les sites de vente. = Mas, depois de criados os primeiros hábitos, ela ganhou tempo: à noite, não olhava mais os sites de compras.
+D2: Article: Elle a dépensé deux fois moins que l'année précédente. Avec cet argent, elle est partie une semaine à la montagne. = Gastou a metade do que tinha gastado no ano anterior. Com esse dinheiro, passou uma semana na montanha.
+D2: Article: C'est là qu'elle a connu son seul véritable échec : la semelle de ses chaussures d'occasion s'est décollée pendant une randonnée. = Foi lá que teve seu único fracasso de verdade: a sola do calçado usado descolou durante uma caminhada.
+D2: Article: L'expérience est terminée, mais Nadia garde une règle : attendre dix jours avant chaque achat. Le plus souvent, dit-elle, l'envie disparaît toute seule. = A experiência terminou, mas Nadia mantém uma regra: esperar dez dias antes de cada compra. Na maioria das vezes, diz ela, a vontade desaparece sozinha.
+Q2: O que Nadia podia comprar novo? = Remédios / Livros / Sapatos / Casacos = La nourriture, les médicaments et les sous-vêtements.
+Q2: Que regra ela mantém hoje? = Esperar antes de comprar / Comprar só pela internet / Gastar a metade do salário / Trocar roupas com amigas = Attendre dix jours avant chaque achat.
+Q2: Qu'est-ce qui n'a pas marché ? = Les chaussures d'occasion / Le voyage en train / Le manteau trouvé en ligne / La règle des dix jours = La semelle s'est décollée pendant une randonnée.
+P: Um amigo quer trocar de celular, embora o dele funcione. Proponha uma alternativa e diga como você mesmo faz. = Au lieu d'acheter un téléphone neuf, fais réparer le tien : tu ne paieras que la batterie. Moi, je n'achète que des appareils d'occasion, et je suis très content. = Propôs a troca:au lieu d|plutot|pourquoi (tu )?ne|a ta place|tu (pourrais|devrais) ; Restringiu com ne… que ou seulement:(ne|n') ?\w+ (\w+ )?(que|qu')|seulement|seul ; Falou de si:moi|\bj'|\bje\b = Au lieu d'acheter… Tu ne paieras que… Moi, je…
+P: Imagine um mês sem compras desnecessárias. O que você ainda compraria, o que faria no lugar das compras e o que seria difícil? = Pendant un mois, je n'achèterais que de la nourriture et des médicaments. Au lieu de commander des repas, je cuisinerais avec mes amis. Le plus difficile, ce serait de ne pas acheter de livres. = Disse o que compraria:achet|paier ; Trocou um hábito por outro:au lieu d|plutot que|a la place ; Reconheceu a dificuldade:difficile|dur|du mal|manqu|complique = Je n'achèterais que… Au lieu de… Le plus difficile, ce serait…
+L: Je n'ai que dix euros sur moi. = Só tenho dez euros comigo.
+L: Au lieu de jeter, fais réparer. = Em vez de jogar fora, mande consertar.
+L: Ça tombe bien, c'est ouvert ! = Que bom, está aberto!
+
+@B1-8-2|La ville de demain|Propor mudanças: il faudrait que e os subjuntivos irregulares|defender uma ideia para o bairro numa reunião pública
+I: Moradores se reúnem para decidir o futuro de uma velha estação de trem abandonada.
+D: Directrice: Bonsoir à tous. La ville vient de racheter l'ancienne gare, et nous voulons connaître vos idées. = Boa noite a todos. A prefeitura acaba de comprar a antiga estação, e queremos conhecer as ideias de vocês.
+D: Karim: Il faudrait qu'on puisse y faire du sport. Quand il pleut, les jeunes n'ont aucun endroit où aller. = Seria preciso que desse para praticar esporte lá. Quando chove, os jovens não têm nenhum lugar para ir.
+D: Claire: Moi, j'aimerais qu'il y ait un jardin. Dans ce quartier, il n'y a que du béton ! = Eu gostaria que houvesse um jardim. Neste bairro só tem concreto!
+D: Marc: Avant de rêver, il faudrait que nous sachions combien tout ça va coûter. = Antes de sonhar, seria preciso que soubéssemos quanto tudo isso vai custar.
+D: Directrice: Justement, le budget ne permet qu'un seul projet. = Pois é, o orçamento só permite um projeto.
+D: Claire: Et si on mettait le jardin sur le toit du gymnase ? = E se a gente pusesse o jardim no telhado do ginásio?
+D: Marc: Ça, c'est malin. Mais il faudra que quelqu'un veuille bien s'en occuper, de ce jardin. = Essa é uma ideia esperta. Mas vai ser preciso que alguém queira cuidar desse jardim.
+D: Directrice: Vous, par exemple ? Vous étiez jardinier, je crois. = O senhor, por exemplo? O senhor era jardineiro, acho.
+D: Marc: Je suis à la retraite, madame ! Enfin… disons le mardi matin. = Estou aposentado, minha senhora! Bem… digamos, na terça de manhã.
+Q: Por que Claire quer um jardim? = Falta verde no bairro / Os jovens pedem um / Custa menos que um ginásio / Ela era jardineira = Dans ce quartier, il n'y a que du béton.
+Q: Como as duas ideias acabam combinadas? = Com o jardim em cima do ginásio / Com o ginásio ao lado do jardim / Com um projeto por ano / Com o jardim dentro da estação = Et si on mettait le jardin sur le toit du gymnase ?
+Q: Que finit par accepter Marc ? = D'aider une fois par semaine / De payer une partie du projet / De renoncer au jardin / De former les jeunes au sport = Disons le mardi matin.
+G: Il faudrait que + subjuntivo irregular
+T: Il faut que cobra, il faudrait que propõe. Em reunião, a segunda forma abre a conversa: il faudrait que la ville agisse. Também servem j'aimerais que, je voudrais que, ce serait bien que.
+T: O português diz seria preciso que houvesse, com o verbo no passado. Em francês o subjuntivo fica no presente: il faudrait qu'il y ait. Não procure a forma equivalente a houvesse.
+T: Pouvoir, savoir e faire guardam o mesmo radical em todas as pessoas: que je puisse, que nous sachions, que vous fassiez. Vouloir e aller mudam com nous e vous: que je veuille, que nous voulions, que j'aille, que nous allions.
+R: Subjuntivo de vouloir|je:veuille|tu:veuilles|il, elle, on:veuille|nous:voulions|vous:vouliez|ils, elles:veuillent
+R: Outros irregulares|haver:qu'il y ait|saber:que nous sachions|poder:que vous puissiez|chover:qu'il pleuve|valer:que ça vaille la peine|ir:que nous allions
+N: Veuillez vem de vouloir e é um pedido formal, comum em cartas e anúncios: veuillez patienter, queira aguardar.
+V: racheter = comprar (de alguém), comprar de novo = = La ville a racheté l'usine. = Vale para prédio ou empresa que troca de dono.
+V: un endroit = um lugar = = Je connais un endroit calme. = Place é assento, vaga ou praça. Lugar em geral é endroit.
+V: le béton = o concreto = = Un mur en béton. = Asfalto da rua: le bitume.
+V: un gymnase = um ginásio = = Le gymnase ferme à vingt et une heures. = Academia de musculação: une salle de sport.
+V: un toit = um telhado, um teto = = Il y a des plantes sur le toit. = O teto visto de dentro: le plafond.
+V: malin = esperto, sagaz = = C'est malin, ton système ! = Feminino: maligne. Dito com ironia, critica.
+V: s'occuper de = cuidar de, encarregar-se de = = Je m'occupe du jardin. = Je m'en occupe: deixa comigo.
+V: être à la retraite = estar aposentado = = Mon père est à la retraite. = Aposentar-se: prendre sa retraite.
+V: arroser = regar = = Il faut arroser les fleurs le soir. = Informal: arroser une réussite é comemorar bebendo.
+V: craindre que = recear que = = Je crains qu'il pleuve. = Subjuntivo. Mais formal que avoir peur que.
+V: entretenir = manter, conservar = = Entretenir un jardin demande du temps. = Conjuga como tenir. L'entretien: a manutenção, e também a entrevista.
+V: former = formar, treinar = = Elle forme les nouveaux employés. = Une formation: um curso, um treinamento.
+M: Il faudrait que nous ___ nous asseoir quelque part. = puissions / pouvons / pourrions / pouvions = Pouvoir: que nous puissions.
+M: J'aimerais qu'il y ___ plus d'arbres. = ait / a / aurait / soit = Il y a, no subjuntivo: qu'il y ait.
+M: Ce serait bien que vous ___ à la réunion. = alliez / allez / irez / aillez = Com vous, aller retoma o radical all-.
+M: Je doute que ça ___ la peine d'attendre. = vaille / vaut / vaudra / valoir = Valoir la peine: que ça vaille.
+M: Il faudra que quelqu'un ___ bien nous aider. = veuille / veut / voudra / voulait = Vouloir bien: aceitar. Subjuntivo: veuille.
+X: Il faudrait que tout le monde [sache] la vérité. = savoir = Que tout le monde sache, no singular.
+X: Je ne crois pas qu'il [pleuve] demain. = pleuvoir = Que + il: pleuve.
+X: J'aimerais que les bus [soient] plus nombreux. = être = Que les bus soient.
+X: Il faudrait que la mairie [fasse] quelque chose. = faire = Que la mairie fasse.
+X: Tu peux partir, je m'[occupe] de tout. = s'occuper = Je m'occupe de.
+O: Seria preciso que houvesse mais árvores. = il faudrait qu'il y ait plus d'arbres = Subjuntivo presente, onde o português diz houvesse.
+O: Os jovens não têm nenhum lugar para ir. = les jeunes n'ont aucun endroit où aller = Aucun no singular. Où + infinitivo.
+O: Vale a pena experimentar. = ça vaut la peine d'essayer = Valoir la peine de + infinitivo.
+C: il faudrait qu'on puisse y faire du sport = Puisse, com ss. Pouce é o polegar.
+C: je m'occupe du jardin sur le toit = Toit: o t final é mudo.
+I2: Dez anos depois, uma guia conduz visitantes pela mesma estação.
+D2: Guide: Bienvenue à la Gare verte ! Il y a dix ans, ce bâtiment était vide, et la pluie tombait à l'intérieur. = Bem-vindos à Gare verte! Há dez anos, este prédio estava vazio, e chovia lá dentro.
+D2: Guide: Les habitants voulaient que tout le monde puisse en profiter. Ils ont obtenu un gymnase au rez-de-chaussée et un jardin sur le toit. = Os moradores queriam que todo mundo pudesse aproveitar. Conseguiram um ginásio no térreo e um jardim no telhado.
+D2: Guide: L'eau de pluie est récupérée : elle sert à arroser les légumes et à nettoyer les sols. = A água da chuva é reaproveitada: serve para regar os legumes e limpar o chão.
+D2: Guide: Au début, les voisins craignaient qu'il y ait trop de bruit. C'est pourquoi le gymnase ferme à vingt et une heures. = No começo, os vizinhos receavam que houvesse barulho demais. Por isso o ginásio fecha às vinte e uma horas.
+D2: Guide: Il a aussi fallu former des bénévoles pour entretenir les plantes. Un jardinier à la retraite s'en est chargé. = Também foi preciso treinar voluntários para cuidar das plantas. Um jardineiro aposentado se encarregou disso.
+D2: Guide: Vous allez le rencontrer là-haut. Il ne devait venir que le mardi matin… et il est là tous les jours ! = Vocês vão conhecê-lo lá em cima. Ele só viria às terças de manhã… e está lá todos os dias!
+Q2: Por que o ginásio fecha às nove da noite? = Para não incomodar os vizinhos / Para economizar energia / Porque faltam funcionários / Porque o jardim fecha antes = Les voisins craignaient qu'il y ait trop de bruit.
+Q2: Para que serve a água da chuva? = Para a horta e a limpeza / Para os chuveiros / Para o aquecimento / Para uma fonte = Arroser les légumes et nettoyer les sols.
+Q2: Qu'est-ce qui montre que Marc aime ce jardin ? = Il y vient bien plus que prévu / Il l'a payé lui-même / Il refuse d'être aidé / Il habite juste à côté = Il ne devait venir que le mardi matin, et il est là tous les jours.
+P: Um prédio está abandonado no seu bairro. Fale na reunião: problema, duas propostas e uma preocupação. = Dans mon quartier, il n'y a aucun endroit pour étudier le soir. Il faudrait qu'on puisse transformer ce bâtiment en bibliothèque. J'aimerais aussi qu'il y ait un petit café. Mais je crains que ça coûte cher : il faut que la ville nous aide. = Descreveu o problema:il n'y a (pas|aucun|que|plus)|manque|probleme|abandonne|vide ; Fez uma proposta com que:(faudrait|aimerais|voudrais|serait bien|faut|souhaite\w*) (aussi )?qu ; Fez a segunda proposta:aussi|en plus|et si on|ensuite|de plus|(faudrait|aimerais|voudrais).*(faudrait|aimerais|voudrais) ; Mostrou uma preocupação:crain|peur|cher|cout|bruit|budget|inquiet|risque = Dans mon quartier… Il faudrait que… J'aimerais aussi que… Je crains que…
+P: Como será a sua cidade ideal daqui a vinte anos? Escreva quatro desejos. = Je voudrais que tout le monde puisse aller au travail à vélo. J'aimerais qu'il y ait des arbres dans toutes les rues. Il faudrait que les bus soient gratuits et que les gens aient le temps de se parler. = Usou o subjuntivo:puisse|ait\b|aient|soi(t|ent)|fass|aill|sach|veuill|vaill|dispos ; Variou a abertura:(voudrais|aimerais|faudrait|serait bien|souhaite).*(voudrais|aimerais|faudrait|serait bien|souhaite) ; Falou de aspectos da cidade:rue|bus|velo|voiture|arbre|parc|ecole|logement|loyer|bruit|air|hopita|quartier|place|metro|securite = Je voudrais que… J'aimerais qu'il y ait… Il faudrait que…
+L: Il faudrait qu'il y ait plus d'arbres. = Seria preciso que houvesse mais árvores.
+L: Ne vous inquiétez pas, je m'en occupe. = Não se preocupe, eu cuido disso.
+L: Je crains que ce soit trop cher. = Receio que seja caro demais.
+
+@B1-8-3|Lettre au maire|A carta formal: expor, reivindicar, se despedir|escrever uma carta firme e educada a uma autoridade|ler
+I: Leia a carta que uma moradora enviou à prefeitura.
+D: Sophie: Monsieur le Maire, je me permets de vous écrire au nom des habitants de la rue des Tilleuls, où je vis depuis douze ans. = Senhor Prefeito, tomo a liberdade de lhe escrever em nome dos moradores da rua des Tilleuls, onde moro há doze anos.
+D: Sophie: Depuis que le passage piéton a été supprimé, en janvier, il est devenu dangereux de traverser devant l'école. = Desde que a faixa de pedestres foi retirada, em janeiro, ficou perigoso atravessar em frente à escola.
+D: Sophie: Les voitures y roulent très vite. En mars, deux enfants ont failli être renversés. = Os carros passam muito rápido ali. Em março, duas crianças quase foram atropeladas.
+D: Sophie: Nous avons signalé ce problème à vos services à trois reprises, sans obtenir de réponse. = Comunicamos esse problema aos seus serviços três vezes, sem obter resposta.
+D: Sophie: C'est pourquoi nous demandons que le passage soit rétabli avant la rentrée et que la vitesse soit limitée à trente kilomètres à l'heure. = Por isso pedimos que a faixa seja refeita antes da volta às aulas e que a velocidade seja limitada a trinta quilômetros por hora.
+D: Sophie: Vous trouverez ci-joint une pétition signée par cent quarante riverains, que nous serions heureux de vous présenter. = Segue em anexo um abaixo-assinado com cento e quarenta moradores da rua, que teríamos prazer em lhe apresentar.
+D: Sophie: Dans l'attente de votre réponse, je vous prie d'agréer, Monsieur le Maire, l'expression de ma considération distinguée. = No aguardo de sua resposta, queira aceitar, Senhor Prefeito, a expressão da minha distinta consideração.
+Q: O que aconteceu em março? = Duas crianças quase foram atropeladas / Duas crianças ficaram feridas / A faixa foi retirada / A prefeitura recusou o pedido = Deux enfants ont failli être renversés. Faillir indica que não chegou a acontecer.
+Q: O que os moradores pedem? = Faixa de volta e velocidade menor / Um semáforo e uma lombada / O fim dos carros na rua / Um guarda em frente à escola = Que le passage soit rétabli… et que la vitesse soit limitée.
+Q: Quelle phrase contient un reproche discret ? = Celle qui dit que personne n'a répondu / Celle qui présente la pétition / Celle qui dit depuis quand elle habite là / Celle qui termine la lettre = À trois reprises, sans obtenir de réponse.
+G: A carta que pede e convence
+T: A ordem ajuda o leitor: quem escreve, o problema, as provas, o pedido e o fecho. Um pedido claro cabe numa frase com c'est pourquoi: c'est pourquoi nous demandons que…
+T: Demander que pede subjuntivo, como em português: nous demandons que la rue soit fermée. Se o pedido é para a própria pessoa, demander à + infinitivo: je demande à être reçu.
+T: Faillir + infinitivo conta o que quase aconteceu: j'ai failli tomber, quase caí. Só se usa no passado, com avoir, e não leva preposição.
+R: Partes da carta|apresentar-se:je me permets de vous écrire au nom de|problema:depuis janvier, il est devenu dangereux de|provar:nous avons signalé ce problème à trois reprises|pedir:c'est pourquoi nous demandons que|anexar:vous trouverez ci-joint
+R: Quase|quase caí:j'ai failli tomber|quase perdeu o trem:elle a failli rater le train|quase desistimos:nous avons failli abandonner
+N: No fecho, repete-se o tratamento da abertura: se você começou com Monsieur le Maire, use-o de novo. Para uma mulher, Madame la Maire é hoje muito usado, ao lado de Madame le Maire.
+V: au nom de = em nome de = = Je parle au nom du groupe. = Nom também é o sobrenome.
+V: se permettre de = tomar a liberdade de = = Je me permets de vous appeler. = Abre com cortesia um contato que o outro não esperava.
+V: un passage piéton = uma faixa de pedestres = = Traversez sur le passage piéton. = Un piéton: um pedestre.
+V: faillir = quase (fazer algo) = = J'ai failli oublier ! = Seguido direto do infinitivo.
+V: renverser = atropelar, derrubar = = Il s'est fait renverser par une moto. = Também derramar: renverser son café.
+V: signaler = comunicar, reportar = = J'ai signalé la panne. = É o nosso reportar um problema.
+V: à trois reprises = por três vezes = = Il a appelé à trois reprises. = Forma escrita de trois fois.
+V: ci-joint = em anexo = = Vous trouverez ci-joint mon dossier. = Neste lugar da frase, não varia.
+V: un riverain = um morador da rua, um vizinho do local = = L'accès est réservé aux riverains. = Aparece nas placas de trânsito. Feminino: une riveraine.
+V: la rentrée = a volta às aulas = = On se revoit à la rentrée. = Na França, em setembro. Marca o recomeço do ano para todos.
+V: en ce qui concerne = no que diz respeito a = = En ce qui concerne le prix, on verra. = Seguido direto do nome, sem preposição.
+V: par écrit = por escrito = = Confirmez-le-moi par écrit. = Oralmente: à l'oral, de vive voix.
+M: Nous demandons que la rue ___ fermée le dimanche. = soit / est / sera / serait = Demander que pede subjuntivo.
+M: Ouf ! J'ai ___ tomber dans l'escalier. = failli / presque / failli de / manqué = Faillir + infinitivo, sem preposição. Presque pediria j'ai presque tombé, que não se diz.
+M: Je me permets ___ vous contacter au sujet de mon dossier. = de / à / pour / que = Se permettre de + infinitivo.
+M: Vous trouverez ___ une copie de ma demande. = ci-joint / en joint / joindre / ci-jointes = Fórmula fixa, invariável antes do nome.
+M: En ce qui ___ la date, rien n'est décidé. = concerne / concernent / concerner / regarde à = En ce qui concerne: fórmula fixa no singular.
+X: J'ai [failli] rater mon avion, il ne restait que deux minutes ! = quase: faillir = J'ai failli + infinitivo.
+X: Nous demandons que ces travaux [soient] terminés avant l'hiver. = être = Subjuntivo plural: soient.
+X: Je vous écris [au] nom de toute la classe. = à + le = Au nom de: em nome de.
+X: Je vous [prie] d'agréer, Madame, mes salutations distinguées. = prier = Je vous prie de: peço que.
+X: Pouvez-vous me le confirmer [par] écrit ? = uma palavra = Par écrit: por escrito.
+O: Quase esqueci o encontro. = j'ai failli oublier le rendez-vous = Faillir no passado + infinitivo.
+O: Tomo a liberdade de lhe escrever. = je me permets de vous écrire = Se permettre de.
+O: Pedimos que a velocidade seja limitada. = nous demandons que la vitesse soit limitée = Demander que + subjuntivo.
+C: vous trouverez ci-joint une pétition = Ci-joint, com hífen e sem e, mesmo antes de um feminino.
+C: j'ai failli rater le bus = Failli: -ill- soa como i de iogurte.
+I2: Algumas semanas depois, um agente da prefeitura liga para a autora da carta.
+D2: Agent: Bonjour, madame. Je vous appelle au sujet de votre lettre sur la rue des Tilleuls. = Bom dia, senhora. Estou ligando sobre a sua carta a respeito da rua des Tilleuls.
+D2: Sophie: Enfin ! Nous commencions à perdre espoir. = Até que enfim! Estávamos começando a perder a esperança.
+D2: Agent: Je vous présente nos excuses. Vos premiers courriers sont arrivés au mauvais service. = Peço desculpas em nosso nome. Suas primeiras cartas foram parar no setor errado.
+D2: Sophie: Et pour le passage piéton, qu'avez-vous décidé ? = E quanto à faixa de pedestres, o que decidiram?
+D2: Agent: Il sera repeint pendant les vacances d'été. En ce qui concerne la vitesse, il faut attendre le vote de septembre. = Vai ser repintada durante as férias de verão. No que diz respeito à velocidade, é preciso esperar a votação de setembro.
+D2: Sophie: Septembre, c'est déjà la rentrée. Que fait-on en attendant ? = Setembro já é a volta às aulas. O que se faz até lá?
+D2: Agent: Un agent sera présent devant l'école, matin et soir. = Um agente estará em frente à escola, de manhã e à tarde.
+D2: Sophie: Très bien. Pourriez-vous me le confirmer par écrit ? = Muito bem. O senhor poderia me confirmar isso por escrito?
+Q2: Por que as primeiras cartas ficaram sem resposta? = Foram para o setor errado / Se perderam no correio / Não estavam assinadas / Chegaram nas férias = Vos premiers courriers sont arrivés au mauvais service.
+Q2: O que ainda não está decidido? = O limite de velocidade / A faixa de pedestres / A presença de um agente / A data da pintura = En ce qui concerne la vitesse, il faut attendre le vote de septembre.
+Q2: Que demande Sophie à la fin ? = Une confirmation écrite / Un rendez-vous avec le maire / Une date plus proche / Des excuses officielles = Pourriez-vous me le confirmer par écrit ?
+P: Escreva ao prefeito uma carta curta sobre um problema da sua rua: apresentação, problema, prova, pedido e fecho. = Monsieur le Maire, je me permets de vous écrire au nom des habitants de ma rue. Depuis trois mois, les lampes ne marchent plus. La semaine dernière, une voisine a failli tomber. Nous avons déjà signalé ce problème à deux reprises. C'est pourquoi nous demandons que les lampes soient réparées avant l'hiver. Dans l'attente de votre réponse, je vous prie d'agréer, Monsieur le Maire, mes salutations distinguées. = Abriu com o tratamento certo:(monsieur|madame) l[ea] maire ; Explicou o problema:depuis|probleme|dangereu|bruit|ne \w+ (plus|pas) ; Deu uma prova ou um fato:signale|failli|semaine|mois|reprise|fois|petition|photo ; Fez um pedido claro:demand\w+ (que|de|a|une?)|souhait|il faudrait|pourriez ; Fechou formalmente:agreer|salutations|cordialement|consideration = Monsieur le Maire, je me permets de… Depuis… C'est pourquoi nous demandons que… Je vous prie d'agréer…
+P: Conte a um amigo, em tom informal, um acidente que quase aconteceu. = Tu ne vas pas me croire : hier, j'ai failli me faire renverser ! Je traversais sur le passage piéton, et une moto est arrivée à toute vitesse. Heureusement, une dame m'a tiré par le bras. = Usou faillir:failli ; Pintou a cena no imparfait:\w+(ais|ait|ions|aient)\b ; Contou como terminou:heureusement|finalement|ouf|mais|alors|du coup = Hier, j'ai failli… Je… quand… Heureusement…
+L: J'ai failli rater mon train. = Quase perdi meu trem.
+L: Je me permets de vous écrire. = Tomo a liberdade de lhe escrever.
+L: Pourriez-vous me le confirmer par écrit ? = Poderia me confirmar isso por escrito?
+
+@B1-8-4|Un débat au café|Interromper, retomar, ceder em parte|participar de um debate sem perder a palavra nem o amigo
+I: Num café, três amigos descobrem um cartaz: ali, o celular fica guardado na entrada.
+D: Léa: Vous avez vu ? Ici, on laisse son téléphone dans une boîte à l'entrée. Je trouve ça génial ! = Vocês viram? Aqui a gente deixa o celular numa caixa na entrada. Acho genial!
+D: Antoine: Génial ? Franchement, on n'est plus à l'école ! Moi, je… = Genial? Francamente, a gente não está mais na escola! Eu…
+D: Léa: Laisse-moi finir ! Regarde autour de toi : les gens se parlent. = Me deixa terminar! Olha em volta: as pessoas estão conversando.
+D: Thomas: Là-dessus, je te rejoins. Par contre, si ma fille a de la fièvre, il faut que la crèche puisse me joindre. = Nisso eu concordo com você. Por outro lado, se minha filha tiver febre, a creche precisa conseguir falar comigo.
+D: Antoine: Voilà, c'est exactement ce que je voulais dire ! = Pois é, era exatamente o que eu queria dizer!
+D: Léa: Pas du tout ! Toi, tu parlais de liberté. Thomas parle d'urgence, ce n'est pas la même chose. = De jeito nenhum! Você estava falando de liberdade. O Thomas fala de emergência, não é a mesma coisa.
+D: Antoine: Bon, admettons. Mais pour en revenir à la boîte, pourquoi ne pas garder son téléphone éteint, dans sa poche ? = Bom, vá lá. Mas voltando à caixa, por que não ficar com o celular desligado, no bolso?
+D: Léa: Parce que personne ne résiste. D'ailleurs, qu'est-ce que tu caches sous la table ? = Porque ninguém resiste. Aliás, o que você está escondendo debaixo da mesa?
+D: Antoine: Rien ! Je… je vérifiais l'heure. = Nada! Eu… estava conferindo a hora.
+Q: Qual é a ressalva de Thomas? = Ele precisa ser encontrado numa emergência / Ele usa o celular no trabalho / Ele acha a caixa pouco segura / Ele não gosta de proibições = Si ma fille a de la fièvre, il faut que la crèche puisse me joindre.
+Q: O que Antoine propõe? = Manter o aparelho desligado no bolso / Trocar de café / Deixar só o som desligado / Guardar a caixa na mesa = Pourquoi ne pas garder son téléphone éteint, dans sa poche ?
+Q: Pourquoi la fin donne-t-elle raison à Léa ? = Antoine a gardé son téléphone et l'utilise en cachette / Thomas reçoit un appel de la crèche / Antoine s'excuse et change d'avis / Tout le monde regarde l'heure = Personne ne résiste. Qu'est-ce que tu caches sous la table ?
+G: Entrar na conversa, ficar nela
+T: Interromper é comum numa conversa animada, mas pede uma fórmula: attends, je peux dire un mot ? Num debate formal, permettez-moi de vous interrompre.
+T: Para não perder a vez: laisse-moi finir, je n'ai pas terminé. Para voltar ao assunto: pour en revenir à, comme je le disais.
+T: Concordar com um ponto só torna você mais convincente. Là-dessus, je te rejoins aceita um pedaço. Admettons aceita só para continuar a discussão, e o outro entende que você ainda não está convencido.
+R: Entre amigos|interromper:attends, je peux dire un mot ?|manter a vez:laisse-moi finir|concordar em parte:là-dessus, je te rejoins|discordar:pas du tout|retomar:pour en revenir à
+R: Em público|interromper:permettez-moi de vous interrompre|manter a vez:laissez-moi terminer, je vous prie|concordar em parte:je vous rejoins sur ce point|discordar:je ne partage pas votre avis|retomar:revenons à la question
+N: Par contre vale na conversa e no e-mail comum. Em texto formal, muitos preferem en revanche. E d'ailleurs acrescenta um argumento, como o nosso aliás.
+V: laisse-moi finir = me deixa terminar = = Laisse-moi finir ma phrase ! = Com vous: laissez-moi finir.
+V: là-dessus = nisso, sobre esse ponto = = Là-dessus, on est d'accord. = Também sentido físico: em cima disso.
+V: rejoindre quelqu'un = encontrar alguém, concordar com alguém = = Je vous rejoins sur ce point. = Je te rejoins au café: te encontro no café.
+V: joindre quelqu'un = conseguir contato com alguém = = Je n'arrive pas à la joindre. = Por telefone ou mensagem. Não confunda com rejoindre.
+V: admettons = digamos que sim, vá lá = = Admettons. Et après ? = De admettre: admitir.
+V: pour en revenir à = voltando a = = Pour en revenir au prix, c'est trop cher. = À + le: au.
+V: cacher = esconder = = Il me cache quelque chose. = En cachette: às escondidas.
+V: résister à = resistir a = = Je ne résiste jamais au chocolat. = Mesma preposição que em português.
+V: un obstacle = um obstáculo = = Le prix reste un obstacle. = O s soa.
+V: suffire = bastar = = L'argent ne suffit pas. = Ça suffit ! Chega!
+V: rapporter = render, trazer de volta = = Ce travail rapporte peu. = Também contar o que se ouviu.
+V: faire le bilan = fazer o balanço = = On fera le bilan en juin. = Un bilan de santé: um check-up.
+M: ___, je te rejoins : le café est trop cher. = Là-dessus / Dessous / Là-bas / Au-dessus = Là-dessus: nesse ponto.
+M: Attends, laisse-moi ___ ! = finir / fini / finis / de finir = Laisser + infinitivo, sem preposição.
+M: Pour en revenir ___ projet, qui s'en occupe ? = au / à / du / le = Revenir à + le projet: au projet.
+M: J'ai appelé trois fois, mais je n'arrive pas à te ___. = joindre / rejoindre / ajouter / rencontrer = Joindre: falar por telefone. Rejoindre seria ir ao encontro.
+M: Permettez-moi ___ vous interrompre. = de / à / que / pour = Permettre à alguém de fazer.
+X: Bon, [admettons]. Mais qui va payer ? = admettre, com nous = Imperativo usado como vá lá.
+X: Il y a du soleil. Par [contre], il fait très froid. = uma palavra = Par contre: por outro lado.
+X: Une bonne idée ne [suffit] pas, il faut aussi du temps. = suffire = Suffire: bastar.
+X: Je ne suis pas d'accord sur tout, mais je vous [rejoins] sur ce point. = rejoindre = Rejoindre: concordar com alguém.
+X: Il n'aime pas cette ville. D'[ailleurs], il n'y reste jamais longtemps. = aliás = D'ailleurs reforça o argumento.
+O: Me deixe terminar minha frase. = laisse-moi finir ma phrase = Laisser + infinitivo.
+O: Nesse ponto, eu concordo com você. = là-dessus, je suis d'accord avec toi = Être d'accord avec.
+O: Não consigo falar com ela por telefone. = je n'arrive pas à la joindre au téléphone = Arriver à, joindre.
+C: laisse-moi finir ma phrase = Laisse-moi leva hífen.
+C: pour en revenir à la question = En revenir: ouve-se a nasal de en antes do r.
+I2: No rádio, um debate sobre a entrada gratuita nos museus de uma cidade.
+D2: Journaliste: Madame la directrice, la gratuité totale des musées, vous y croyez ? = Senhora diretora, acredita na gratuidade total dos museus?
+D2: Directrice: C'est une belle idée, mais elle ne suffit pas. Beaucoup de gens pensent que le musée n'est pas fait pour eux. = É uma bela ideia, mas não basta. Muita gente pensa que museu não é para eles.
+D2: Julien: Permettez-moi de vous interrompre. Pour une famille de cinq personnes, le prix reste le premier obstacle ! = Permita que eu a interrompa. Para uma família de cinco pessoas, o preço continua sendo o primeiro obstáculo!
+D2: Directrice: Je ne dis pas le contraire. Je dis qu'il faut aussi aller chercher le public, dans les écoles et sur les marchés. = Não digo o contrário. Digo que também é preciso ir buscar o público, nas escolas e nas feiras.
+D2: Julien: D'accord, mais avec quel argent, si les billets ne rapportent plus rien ? = Certo, mas com que dinheiro, se os ingressos não rendem mais nada?
+D2: Journaliste: Attendez, Julien, vous étiez pour la gratuité il y a une minute ! = Espere, Julien, você era a favor da gratuidade há um minuto!
+D2: Julien: Je le suis toujours. Mais j'admets que c'est plus compliqué que je ne le pensais. = Continuo sendo. Mas admito que é mais complicado do que eu pensava.
+D2: Directrice: Alors, commençons par une soirée gratuite par semaine, et faisons le bilan dans un an. = Então vamos começar com uma noite gratuita por semana e fazer o balanço daqui a um ano.
+Q2: O que a diretora acha da gratuidade total? = Boa, mas insuficiente / Injusta / Impossível / Suficiente = C'est une belle idée, mais elle ne suffit pas.
+Q2: Que dúvida o próprio Julien levanta? = De onde virá o dinheiro / Quem vai querer entrar / Quais museus escolher / Quando começar = Avec quel argent, si les billets ne rapportent plus rien ?
+Q2: Comment la directrice conclut-elle ? = Par un essai limité / Par un refus / Par une question / Par la gratuité immédiate = Une soirée gratuite par semaine, et le bilan dans un an.
+P: Seu amigo diz: « Il faudrait interdire les téléphones au restaurant ! » Escreva a sua resposta: concorde com um ponto, discorde de outro e proponha um meio-termo. = Là-dessus, je te rejoins : c'est triste, une table où personne ne parle. Par contre, je ne suis pas d'accord pour tout interdire, parce qu'il peut y avoir une urgence. On pourrait simplement couper le son. = Concordou em parte:rejoins|d'accord|raison|c'est vrai|admet ; Discordou:par contre|mais|pas d'accord|en revanche|cependant|pourtant ; Deu uma razão:parce qu|car|urgence|si |puisqu ; Propôs um meio-termo:pourrait|pourquoi ne pas|il suffi|propose|et si|au lieu|il faudrait = Là-dessus, je te rejoins. Par contre… On pourrait…
+P: Escreva um pequeno debate de seis falas entre dois amigos sobre um tema à sua escolha. Alguém interrompe, alguém retoma o assunto. = Je trouve que les examens sont inutiles. Attends, je peux dire un mot ? Laisse-moi finir ! Ils ne mesurent que la mémoire. Admettons, mais comment savoir si un médecin est prêt ? Pour en revenir aux examens, on pourrait faire plus de pratique. = Interrompeu ou defendeu a vez:attends|laisse|interromp|dire un mot|pas termine|pas fini ; Cedeu um pouco:admettons|rejoins|d'accord|c'est vrai|raison ; Retomou o assunto:pour en revenir|revenons|comme je (le )?disais ; Deu opinião:trouve|pense|avis|crois|selon = Je trouve que… Attends… Laisse-moi finir… Pour en revenir à…
+L: Laisse-moi finir, s'il te plaît ! = Me deixa terminar, por favor!
+L: Là-dessus, je te rejoins. = Nisso eu concordo com você.
+L: Pour en revenir à la question du prix… = Voltando à questão do preço…
+
+@B1-8-5|Structurer un exposé|Anunciar um plano, encadear, concluir|apresentar um tema curto diante de um público
+I: Thomas faz uma apresentação diante da turma.
+D: Thomas: Bonjour à tous. Mon exposé porte sur un problème dont on parle peu : le bruit en ville. = Bom dia a todos. Minha apresentação trata de um problema de que se fala pouco: o barulho na cidade.
+D: Thomas: Je l'ai divisé en trois parties. Je décrirai d'abord la situation, ensuite ses effets, et enfin quelques solutions. = Eu a dividi em três partes. Vou descrever primeiro a situação, depois os efeitos e, por fim, algumas soluções.
+D: Thomas: Commençons par la situation. J'ai interrogé quarante habitants de mon quartier : plus de la moitié sont réveillés par le bruit au moins une fois par semaine. = Vamos começar pela situação. Entrevistei quarenta moradores do meu bairro: mais da metade é acordada pelo barulho pelo menos uma vez por semana.
+D: Thomas: Contrairement à ce que je croyais, ce ne sont pas les voitures qui les gênent le plus, mais les livraisons à cinq heures du matin. = Ao contrário do que eu achava, o que mais incomoda não são os carros, mas as entregas às cinco da manhã.
+D: Thomas: Passons maintenant aux effets. Quand on dort mal, on est moins attentif, plus nerveux et moins patient avec les autres. = Passemos agora aos efeitos. Quem dorme mal fica menos atento, mais nervoso e menos paciente com os outros.
+D: Thomas: J'en arrive aux solutions. On pourrait, par exemple, retarder les livraisons de deux heures. = Chego às soluções. Seria possível, por exemplo, atrasar as entregas em duas horas.
+D: Thomas: Pour conclure, je dirais que le silence n'est pas un luxe : c'est une question de santé. = Para concluir, eu diria que o silêncio não é um luxo: é uma questão de saúde.
+D: Thomas: Je vous remercie de votre attention. Avez-vous des questions ? = Agradeço a atenção de vocês. Têm perguntas?
+Q: O que surpreendeu Thomas na pesquisa? = As entregas incomodam mais que os carros / Quase ninguém reclama do barulho / Os carros são a principal queixa / O barulho começa à meia-noite = Contrairement à ce que je croyais, ce ne sont pas les voitures…
+Q: Que solução ele propõe? = Entregas mais tarde / Janelas melhores / Menos carros no centro / Multas para os moradores = Retarder les livraisons de deux heures: das cinco para as sete.
+Q: Dans quel ordre présente-t-il ses idées ? = Situation, effets, solutions / Effets, situation, solutions / Solutions, situation, effets / Situation, solutions, effets = D'abord la situation, ensuite ses effets, et enfin quelques solutions.
+G: Um plano que se ouve
+T: Quem escuta não pode voltar a página, então anuncie o plano logo depois do tema: je parlerai d'abord de…, ensuite de…, et enfin de… Três partes bastam para cinco minutos.
+T: Marque cada mudança de parte com uma frase inteira: commençons par, passons maintenant à, j'en arrive à. O imperativo com nous leva o público com você.
+T: A conclusão responde ao tema e pode abrir para uma pergunta. Não traga argumento novo nela. Pour conclure, je dirais que… soa modesto e firme ao mesmo tempo.
+R: Do começo ao fim|tema:mon exposé porte sur|plano:je l'ai divisé en trois parties|primeira parte:commençons par|transição:passons maintenant à|última parte:j'en arrive à|conclusão:pour conclure, je dirais que
+R: Ordenar ideias|primeiro:d'abord|depois:ensuite|além disso:de plus|por fim:enfin|resumindo:en résumé
+N: Enfin e finalement são diferentes. Enfin fecha uma lista. Finalement indica o resultado depois de uma mudança: finalement, on est restés. E remercier pede de: je vous remercie de votre attention.
+V: porter sur = tratar de, ter como tema = = Le film porte sur l'exil. = Para texto, aula, debate e pesquisa.
+V: diviser en = dividir em = = J'ai divisé le texte en deux. = Divisar com o olhar é distinguer.
+V: interroger = entrevistar, interrogar = = Elle a interrogé dix clients. = Une interrogation: uma prova curta na escola.
+V: contrairement à = ao contrário de = = Contrairement à moi, il adore l'hiver. = Contrairement à ce que je croyais: ao contrário do que eu achava.
+V: une livraison = uma entrega = = La livraison est gratuite. = Verbo: livrer.
+V: retarder = atrasar, adiar = = La pluie a retardé le match. = Alguém atrasado: en retard.
+V: j'en arrive à = chego agora a = = J'en arrive à ma question. = Usado para anunciar o ponto principal.
+V: pour conclure = para concluir = = Pour conclure, je citerai un exemple. = Em carta, para terminar um pedido, prefira o fecho formal.
+V: perdre le fil = perder o fio da meada = = Pardon, j'ai perdu le fil. = Le fil: o fio, o l soa.
+V: par cœur = de cor = = Je connais ce poème par cœur. = Decorar um texto: apprendre par cœur.
+V: un mot-clé = uma palavra-chave = = Notez seulement les mots-clés. = Clé também se escreve clef.
+V: remarquer = notar = = Personne n'a remarqué l'erreur. = Falso amigo de remarcar, que é reporter ou déplacer.
+M: Mon exposé porte ___ l'histoire du quartier. = sur / de / à / pour = Porter sur: tratar de.
+M: ___ maintenant à la deuxième partie. = Passons / Passer / Passions / Passant = Imperativo com nous.
+M: Je vous remercie ___ votre attention. = de / à / par / avec = Remercier de + nome.
+M: J'ai divisé mon travail ___ deux parties. = en / dans / à / sur = Diviser en.
+M: ___, je dirais que ce projet mérite notre soutien. = Pour conclure / Conclure / En concluant que / Au finalement = Pour conclure introduz a última ideia.
+X: [Commençons] par un exemple simple. = commencer, imperativo com nous = Cedilha antes de o: commençons.
+X: Contrairement [à] ce que je pensais, c'est facile. = uma palavra = Contrairement à.
+X: J'en [arrive] à mon dernier point. = arriver = J'en arrive à: chego a.
+X: Il a appris son texte par [cœur|coeur]. = de cor = Par cœur, sem artigo.
+X: Excusez-moi, j'ai perdu le [fil]. = fio = Perdre le fil: perder o raciocínio.
+O: Minha apresentação trata do sono. = mon exposé porte sur le sommeil = Porter sur + artigo.
+O: Passemos agora às soluções. = passons maintenant aux solutions = À + les: aux.
+O: Ninguém notou meu erro. = personne n'a remarqué mon erreur = Erreur é feminino, mas começa por vogal: mon.
+C: je vous remercie de votre attention = Remercie: o e final não soa.
+C: commençons par la première partie = Commençons tem cedilha antes de o.
+I2: Depois da aula, o professor comenta a apresentação com Thomas.
+D2: Professeur: Votre plan était très clair, on vous suivait sans effort. = Seu plano estava muito claro, dava para acompanhar sem esforço.
+D2: Thomas: Merci. J'étais tellement nerveux que j'ai oublié un exemple. = Obrigado. Eu estava tão nervoso que esqueci um exemplo.
+D2: Professeur: Personne ne l'a remarqué. En revanche, vous avez lu vos notes pendant toute l'introduction. = Ninguém notou. Por outro lado, você leu as anotações durante toda a introdução.
+D2: Thomas: Je sais, j'avais peur de perdre le fil. = Eu sei, estava com medo de perder o fio da meada.
+D2: Professeur: Apprenez l'introduction par cœur et ne notez que des mots-clés pour la suite. Comme ça, vous regarderez le public. = Decore a introdução e anote só palavras-chave para o resto. Assim, você vai olhar para o público.
+D2: Thomas: D'accord. Et la conclusion ? = Certo. E a conclusão?
+D2: Professeur: Un peu courte. Vous pourriez finir par une question qui fait réfléchir. = Um pouco curta. Você poderia terminar com uma pergunta que faça pensar.
+D2: Thomas: Comme : et vous, quand avez-vous entendu le silence pour la dernière fois ? = Por exemplo: e vocês, quando ouviram o silêncio pela última vez?
+Q2: Qual foi o principal defeito, segundo o professor? = Ler a introdução / Esquecer um exemplo / Falar rápido demais / Ter um plano confuso = Vous avez lu vos notes pendant toute l'introduction.
+Q2: Como Thomas deve preparar as anotações? = Só com palavras-chave / Com o texto inteiro / Sem nada escrito / Com frases curtas de cor = Ne notez que des mots-clés pour la suite.
+Q2: Comment pourrait-il améliorer la fin ? = En posant une question au public / En ajoutant un exemple / En répétant son plan / En remerciant plus longtemps = Finir par une question qui fait réfléchir.
+P: Escreva a abertura de uma apresentação sobre um tema de que você gosta: saudação, tema, plano em três partes e a transição para a primeira. = Bonjour à tous. Mon exposé porte sur le café au Brésil. Je l'ai divisé en trois parties : je parlerai d'abord de son histoire, ensuite de sa préparation, et enfin de sa place dans nos familles. Commençons par l'histoire. = Apresentou o tema:porte sur|parler de|parlerai|sujet|theme|presenter ; Anunciou o plano:d'abord|premierement|trois parties|en premier ; Ligou as partes:ensuite|puis|deuxiemement ; Fechou a lista:enfin|troisiemement|pour finir|pour conclure ; Entrou na primeira parte:commencons|commencer par|je commence = Mon exposé porte sur… D'abord… ensuite… enfin… Commençons par…
+P: Escreva a conclusão da mesma apresentação, com uma frase de síntese, uma pergunta ao público e um agradecimento. = Pour conclure, je dirais que le café est bien plus qu'une boisson : c'est une façon d'accueillir les autres. Et vous, avec qui aimez-vous prendre un café ? Je vous remercie de votre attention. = Anunciou o fim:pour conclure|en conclusion|en resume|pour finir|en somme ; Fez uma pergunta ao público:et vous|vous |-vous|quand|pourquoi|comment ; Agradeceu:merci|remercie = Pour conclure, je dirais que… Et vous… ? Je vous remercie de…
+L: Mon exposé porte sur le bruit en ville. = Minha apresentação trata do barulho na cidade.
+L: Passons maintenant à la deuxième partie. = Passemos agora à segunda parte.
+L: Je vous remercie de votre attention. = Agradeço a atenção de vocês.
+
+@B1-8-6|Épreuve finale B1|Prova do nível, no formato do DELF B1|mostrar que você compreende, escreve e argumenta no nível B1|prova
+I: Compreensão oral. Uma jornalista visita Brézac, uma aldeia fictícia que reabriu sua mercearia. Leia as perguntas antes de ouvir.
+D: Journaliste: Il y a trois ans, la dernière épicerie de Brézac, quatre cents habitants, a fermé. Aujourd'hui, elle a rouvert. Claire, racontez-nous. = Há três anos, a última mercearia de Brézac, quatrocentos habitantes, fechou. Hoje, ela está aberta de novo. Claire, conte para nós.
+D: Claire: Au départ, nous cherchions quelqu'un pour la reprendre. Comme personne ne s'est présenté, nous avons décidé de la gérer nous-mêmes. = No começo, procurávamos alguém para assumir o negócio. Como ninguém apareceu, decidimos administrá-la nós mesmos.
+D: Journaliste: Nous, c'est-à-dire ? = Nós, quer dizer, quem?
+D: Claire: Soixante familles. Chacune a prêté cent euros et tient la caisse deux heures par mois. = Sessenta famílias. Cada uma emprestou cem euros e fica no caixa duas horas por mês.
+D: Journaliste: Vous n'avez donc aucun salarié ? = Então vocês não têm nenhum funcionário?
+D: Claire: Si, un seul, depuis janvier : Marc, qui s'occupe des commandes. Sans lui, nous aurions abandonné, car les bénévoles étaient épuisés. = Temos, sim, um só, desde janeiro: o Marc, que cuida dos pedidos. Sem ele, teríamos desistido, porque os voluntários estavam esgotados.
+D: Journaliste: Vos prix sont-ils plus élevés qu'au supermarché ? = Os preços de vocês são mais altos que no supermercado?
+D: Claire: Un peu, pour les conserves. En revanche, les légumes viennent de trois fermes voisines et coûtent souvent moins cher. = Um pouco, no caso das conservas. Já os legumes vêm de três fazendas vizinhas e muitas vezes custam menos.
+D: Journaliste: Et qu'est-ce qui a le plus changé dans le village ? = E o que mais mudou na aldeia?
+D: Claire: Les rencontres ! Avant, on se croisait en voiture. Depuis que nous avons ajouté deux tables et du café, certains restent une heure pour acheter un citron. = Os encontros! Antes, a gente se cruzava de carro. Desde que pusemos duas mesas e café, tem gente que fica uma hora para comprar um limão.
+Q: Pourquoi les habitants gèrent-ils eux-mêmes l'épicerie ? = Personne ne voulait la reprendre / Le propriétaire leur a donné le magasin / Le supermarché a fermé / La mairie le leur a demandé = Comme personne ne s'est présenté, nous avons décidé de la gérer nous-mêmes.
+Q: Que fait chaque famille ? = Elle travaille deux heures par mois / Elle donne cent euros par mois / Elle cultive des légumes / Elle passe les commandes = Chacune… tient la caisse deux heures par mois. Os cem euros foram um empréstimo.
+Q: Quel est le rôle de Marc ? = Il gère les commandes et il est payé / Il est bénévole à la caisse / Il représente les trois fermes / Il a prêté l'argent = Un seul salarié… Marc, qui s'occupe des commandes.
+Q: Que se serait-il passé sans Marc ? = Le projet se serait arrêté / Les prix auraient augmenté / Les fermes auraient refusé de vendre / Il y aurait eu plus de bénévoles = Sans lui, nous aurions abandonné.
+Q: Qu'est-ce qui est souvent moins cher à l'épicerie ? = Les légumes / Les conserves / Le café / Tous les produits = Les légumes viennent de trois fermes voisines et coûtent souvent moins cher.
+Q: Pour Claire, quel est le principal changement ? = Les habitants se parlent davantage / Les gens utilisent moins la voiture / Le village attire des touristes / Les familles mangent mieux = Les rencontres ! Avant, on se croisait en voiture.
+G: Estratégias para o DELF B1
+T: A prova tem quatro partes, cada uma valendo 25 pontos: compreensão oral, compreensão escrita, produção escrita e produção oral. Para passar, é preciso somar 50 em 100, com pelo menos 5 em cada parte.
+T: Na escuta, leia as perguntas antes e sublinhe a palavra interrogativa. As respostas costumam vir na ordem do áudio. Desconfie da alternativa que repete uma palavra ouvida e muda o sentido: cem euros emprestados não são cem euros por mês.
+T: Na escrita, você tem 45 minutos para um texto de pelo menos 160 palavras em que expõe sua opinião. Reserve dez minutos para o plano e cinco para reler: concordâncias, tempos verbais e acentos.
+T: No oral, há uma conversa sobre você, uma situação a resolver com o examinador e uma opinião a partir de um texto curto. Se travar, reformule: ce que je veux dire, c'est que… Uma pausa curta não tira pontos. O silêncio longo atrapalha mais que um erro.
+R: Plano para dar opinião|abrir:de nos jours, on parle beaucoup de|posição:à mon avis|razão:d'abord, parce que|exemplo:par exemple, dans ma ville|concessão:certes, … mais|fechar:c'est pourquoi je pense que
+R: Reler em cinco minutos|gênero e número:les maisons sont grandes|passado:elle est partie, nous avons fini|depois de si:si j'avais|depois de il faut que:que je sois|pequenas palavras:à, de, y, en
+N: No texto, conte as palavras à francesa: c'est-à-dire conta como uma só, e j'ai também. O regulamento considera palavra o que fica entre dois espaços.
+V: reprendre un commerce = assumir um negócio = = Sa fille a repris le commerce. = Reprendre também é retomar.
+V: un salarié = um funcionário, um assalariado = = L'entreprise compte vingt salariés. = Feminino: une salariée.
+V: être épuisé = estar esgotado = = Après la garde, j'étais épuisé. = Mais forte que fatigué. Livro esgotado: un livre épuisé.
+V: se croiser = cruzar-se = = On se croise parfois dans l'escalier. = Croiser quelqu'un: encontrar por acaso.
+V: tenir la caisse = ficar no caixa = = Il tient la caisse le samedi. = Tenir também é administrar: tenir un hôtel.
+V: les horaires = o horário (de trabalho, de abertura) = = Mes horaires changent chaque semaine. = No plural neste sentido.
+V: une baisse de salaire = uma redução de salário = = Ils ont refusé la baisse de salaire. = Contrário: une augmentation.
+V: convaincre = convencer = = Elle m'a convaincu de venir. = Particípio: convaincu. O c final de vainc não soa.
+V: une candidature = uma candidatura = = Ils ont reçu cent candidatures. = Poser sa candidature: candidatar-se.
+V: partager l'enthousiasme de = partilhar do entusiasmo de = = Je ne partage pas ton enthousiasme. = Discordância muito cortês.
+V: dépendre de = depender de = = La réussite dépend de nous. = De, como em português.
+V: la façon dont = a maneira como = = J'aime la façon dont il explique. = Dont, e não comme.
+M: Quand je suis arrivé à la gare, le train ___ déjà parti. = était / a / est / avait = Anterior a outro passado, com être: était parti.
+M: Si j'avais plus de temps, je ___ du piano. = ferais / ferai / faisais / fasse = Si + imparfait, condicional.
+M: Il faut que nous ___ une décision ce soir. = prenions / prenons / prendrons / prenons-nous = Il faut que + subjuntivo: prenions.
+M: Voilà le collègue ___ je t'ai parlé hier. = dont / que / qui / lequel = Parler de: dont.
+M: Bien qu'il ___ malade, il est venu travailler. = soit / est / était / serait = Bien que pede subjuntivo.
+M: Tu as téléphoné à tes parents ? Oui, je ___ ai téléphoné hier. = leur / les / lui / y = Téléphoner à + pessoas: leur.
+M: Dès que j'___ fini, je t'appellerai. = aurai / ai / avais / aie = Ação futura anterior a outra: aurai fini.
+M: Elle m'a demandé ___ je faisais ce week-end. = ce que / qu'est-ce que / que / quoi = Pergunta indireta: ce que.
+X: Les photos que j'ai [prises] hier sont superbes. = prendre = O objeto photos vem antes de avoir: prises.
+X: Si tu m'avais prévenu, j'[aurais] pu t'aider. = avoir = Si + plus-que-parfait, condicional passado.
+X: Mes grands-parents me [manquent] beaucoup. = manquer, presente = O sujeito é mes grands-parents.
+X: Elle s'attend à ce que tu [viennes]. = venir = S'attendre à ce que pede subjuntivo.
+X: Il apprend l'allemand en [regardant] des séries. = regarder = Gérondif: en + -ant.
+X: Tu penses souvent à ton avenir ? Oui, j'[y] pense tous les jours. = uma palavra = Penser à alguma coisa: y.
+X: La réunion a [été] reportée à jeudi. = être = Voz passiva no passé composé: a été reportée.
+X: Il a beaucoup neigé, c'est [pourquoi] les routes sont fermées. = uma palavra = Consequência: c'est pourquoi.
+O: Eu não esperava que ele ganhasse. = je ne m'attendais pas à ce qu'il gagne = S'attendre à ce que + subjuntivo presente.
+O: Por mais que eu explique, ele não entende. = j'ai beau lui expliquer, il ne comprend pas = Avoir beau + infinitivo.
+O: É o livro de que mais gostei. = c'est le livre que j'ai préféré = Préférer tem objeto direto: que.
+C: si j'avais su, je serais venu plus tôt = Su e venu sem acento. Plus tôt, em duas palavras.
+C: les lettres que j'ai écrites sont sur la table = Écrites concorda com lettres. O t se ouve.
+I2: LER Compreensão escrita. Leia o artigo sobre uma empresa que mudou seus horários.
+D2: Article: Depuis un an, les quarante employés d'une fabrique de meubles travaillent quatre jours par semaine, sans baisse de salaire. En revanche, leurs journées durent une heure de plus. = Há um ano, os quarenta empregados de uma fábrica de móveis trabalham quatro dias por semana, sem redução de salário. Em compensação, suas jornadas duram uma hora a mais.
+D2: Article: Le directeur se dit convaincu : les absences ont diminué d'un tiers, et il reçoit deux fois plus de candidatures qu'avant. = O diretor se diz convencido: as faltas diminuíram um terço, e ele recebe o dobro de candidaturas de antes.
+D2: Article: Tous les salariés ne partagent pas son enthousiasme. Chloé, mère de deux enfants, apprécie son vendredi libre, mais regrette de ne plus pouvoir aller les chercher à l'école les autres jours. = Nem todos os funcionários partilham do seu entusiasmo. Chloé, mãe de dois filhos, aprecia a sexta livre, mas lamenta não poder mais buscá-los na escola nos outros dias.
+D2: Article: Dans l'atelier, certains trouvent le rythme trop dur, car on a supprimé une pause pour gagner du temps. = Na oficina, alguns acham o ritmo puxado demais, porque cortaram uma pausa para ganhar tempo.
+D2: Article: Selon une chercheuse qui a suivi l'expérience, la réussite dépend moins du nombre de jours que de la façon dont le travail est organisé. = Segundo uma pesquisadora que acompanhou a experiência, o sucesso depende menos do número de dias que da maneira como o trabalho é organizado.
+D2: Article: Les salariés voteront en juin. Si la majorité le souhaite, chacun pourra alors choisir entre deux horaires. = Os funcionários vão votar em junho. Se a maioria quiser, cada um poderá então escolher entre dois horários.
+Q2: Qu'est-ce qui a changé pour les employés ? = Ils travaillent moins de jours, mais plus longtemps chaque jour / Ils travaillent moins et gagnent moins / Ils travaillent plus et gagnent plus / Ils travaillent chez eux un jour par semaine = Quatre jours par semaine, sans baisse de salaire… une heure de plus.
+Q2: Que pense Chloé ? = Elle voit un avantage et un inconvénient / Elle est tout à fait contre / Elle est tout à fait pour / Elle préfère attendre le vote pour se décider = Apprécie son vendredi libre, mais regrette de ne plus pouvoir aller les chercher à l'école.
+Q2: Pour la chercheuse, qu'est-ce qui compte le plus ? = L'organisation du travail / Le nombre de jours travaillés / Le montant du salaire / Le choix du jour libre = La réussite dépend moins du nombre de jours que de la façon dont le travail est organisé.
+Q2: Que peut-il se passer après le vote ? = Chaque salarié pourrait choisir son horaire / L'atelier pourrait fermer le vendredi / Tous reviendraient forcément à cinq jours / Les salaires pourraient baisser = Si la majorité le souhaite, chacun pourra alors choisir entre deux horaires.
+P: Produção escrita guiada. Um site francês pergunta: « Faut-il travailler quatre jours par semaine ? » Dê sua opinião em cerca de 160 palavras, com duas razões, um exemplo e uma ressalva. = De nos jours, on parle beaucoup de la semaine de quatre jours. À mon avis, c'est une bonne idée, à condition que le travail soit bien organisé. D'abord, les gens se reposent mieux. Quand on dort assez, on fait moins d'erreurs et on est plus patient avec les autres. Ensuite, un jour libre permet de s'occuper de ses enfants, d'apprendre quelque chose ou simplement de voir ses amis. Par exemple, ma sœur travaille quatre jours depuis janvier. Elle a commencé des cours de théâtre et elle n'a jamais été aussi heureuse. Certes, ce système ne convient pas à tous les métiers. Dans un hôpital, il faut que quelqu'un soit présent tous les jours, et des journées plus longues peuvent être dangereuses. Il faudrait donc que chaque équipe puisse choisir ses horaires. En conclusion, je suis pour la semaine de quatre jours, mais je crains qu'elle devienne un piège si l'on garde la même quantité de travail. Travailler moins, oui, mais pas courir plus ! = Deu a posição:a mon avis|je pense|je suis (pour|contre|favorable|oppose)|selon moi|je trouve|je crois ; Organizou as razões:d'abord|premierement|ensuite|de plus|en plus|deuxiemement ; Deu um exemplo:par exemple|depuis|connais|mon (pere|frere|ami|oncle|voisin)|ma (mere|soeur|voisine|tante)|dans (mon|ma|un|une) ; Fez uma ressalva:certes|c'est vrai|mais|cependant|pourtant|toutefois|bien qu|meme si ; Concluiu:en conclusion|pour conclure|c'est pourquoi|donc|finalement|en somme = De nos jours… À mon avis… D'abord… Ensuite… Par exemple… Certes… En conclusion…
+P: Mensagem formal. Você se inscreveu num curso de francês em Lyon, mas recebeu a confirmação com as datas erradas. Escreva à escola: situação, pedido de correção, uma pergunta e fecho. = Madame, Monsieur, je me suis inscrit à votre cours intensif de juillet. J'ai reçu hier votre confirmation, mais les dates ne sont pas correctes : j'avais choisi la période du 5 au 23 juillet, et vous m'avez inscrit au mois d'août. Pourriez-vous corriger cette erreur et m'envoyer une nouvelle confirmation ? J'aimerais également savoir si le logement est compris dans le prix. Dans l'attente de votre réponse, je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées. Léo Silva = Usou o tratamento formal:(madame|monsieur) ; Explicou o erro:date|erreur|correct|juillet|aout|semaine|confirmation ; Pediu a correção com cortesia:pourriez|pouvez-vous|serait-il|je vous (prie|remercie|serais)|je souhaite|merci de|j'aimerais ; Fez uma pergunta:savoir (si|quand|ou|comment|combien|quel)|est-ce que|quel|combien|-vous|-il ; Fechou formalmente:salutations|cordialement|agreer = Madame, Monsieur, je me suis inscrit… Pourriez-vous… ? J'aimerais savoir si… Je vous prie d'agréer…
+P: Produção oral, tomada de posição. Leia: « Dans certains villages, les habitants gèrent eux-mêmes l'épicerie, la poste ou le café. » Diga qual é o tema, dê sua opinião, conte um exemplo e responda a uma possível objeção. = Ce texte parle de villages où les habitants remplacent les commerces qui ont disparu. Je trouve cette initiative très positive, parce qu'elle crée des liens. Dans mon quartier, par exemple, des voisins s'occupent d'une petite bibliothèque, et tout le monde se connaît maintenant. On peut dire que ce n'est pas le rôle des habitants. C'est vrai, mais au lieu d'attendre, ils ont agi. Pour conclure, je pense que la mairie devrait les aider davantage. = Apresentou o tema:texte|document|article|il s'agit d|parle d|sujet|question ; Deu opinião com razão:(trouve|pense|avis|crois|pour moi|selon moi).*(parce qu|car|puisqu|grace a|permet|cree) ; Contou um exemplo:exemple|dans (mon|ma)|chez (moi|nous)|connais|j'ai vu ; Respondeu a uma objeção:mais|c'est vrai|certes|cependant|pourtant|meme si|bien qu = Ce texte parle de… Je trouve que… parce que… Par exemple… C'est vrai que…, mais…
+L: Je ne partage pas tout à fait votre enthousiasme. = Não partilho totalmente do seu entusiasmo.
+L: Si nous avions attendu, l'épicerie n'existerait plus. = Se tivéssemos esperado, a mercearia não existiria mais.
+L: Ce que je veux dire, c'est que ça dépend de nous. = O que eu quero dizer é que depende de nós.

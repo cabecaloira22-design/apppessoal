@@ -1,0 +1,333 @@
+@A2-4-3|Se remettre au sport|Esporte e corpo: depuis que, recommencer à, essayer de|falar da sua volta ao esporte, das dores e dos próximos objetivos
+I: Léa encontra o vizinho Julien na escada do prédio, vermelho e sem fôlego.
+D: Léa: Ça va, Julien ? Tu es tout essoufflé ! = Tudo bem, Julien? Você está sem fôlego!
+D: Julien: J'essaie de courir. J'ai recommencé à faire du sport lundi. = Estou tentando correr. Voltei a fazer esporte na segunda.
+D: Léa: Bravo ! Et tu cours tous les jours ? = Parabéns! E você corre todo dia?
+D: Julien: Oui, et depuis que je cours, j'ai mal partout : aux genoux, au dos, aux épaules. = Corro, e desde que comecei, tudo dói: os joelhos, as costas, os ombros.
+D: Léa: Tu en fais trop ! Cours un jour sur deux, et n'oublie pas de t'étirer. = Você está exagerando! Corra dia sim, dia não, e não esqueça de se alongar.
+D: Julien: Impossible, j'ai une course de dix kilomètres dans trois semaines. = Impossível, tenho uma corrida de dez quilômetros daqui a três semanas.
+D: Léa: Déjà ? Mais pourquoi tu t'es inscrit ? = Já? Mas por que você se inscreveu?
+D: Julien: J'ai fait un pari avec mon frère. Le perdant fait la vaisselle pendant un an. = Fiz uma aposta com meu irmão. Quem perder lava a louça durante um ano.
+D: Léa: Alors, achète des gants ! = Então compre umas luvas!
+Q: Quando Julien voltou ao esporte? = Na segunda / Há três semanas / Há um ano / No fim de semana = J'ai recommencé à faire du sport lundi. Três semanas é o que falta para a corrida.
+Q: O que Léa aconselha? = Correr em dias alternados e se alongar / Parar até as dores passarem / Trocar a corrida pela natação / Procurar um treinador = Cours un jour sur deux, et n'oublie pas de t'étirer.
+Q: Por que Julien se inscreveu na corrida? = Por causa de uma aposta com o irmão / Por recomendação do médico / Para acompanhar Léa / Para perder peso = J'ai fait un pari avec mon frère.
+Q: O que Léa quer dizer com a última frase? = Que ele vai perder / Que vai fazer frio na corrida / Que ele precisa de equipamento / Que ele deve treinar boxe = As luvas são para lavar louça, o castigo de quem perder.
+G: À ou de antes do infinitivo
+T: Cada verbo pede sua preposição, e é preciso decorar os dois juntos. Para começar e continuar, à: commencer à, recommencer à, se mettre à. Para tentar, parar e esquecer, de: essayer de, arrêter de, oublier de.
+T: O português diz tento correr, sem nada no meio. O francês exige a preposição: j'essaie de courir.
+T: Depuis vem antes de um nome ou de um tempo: depuis lundi. Se depois vem uma frase com verbo, use depuis que: depuis que je cours, je dors mieux. O presente mostra que a situação continua.
+T: A parte do corpo que dói leva à e artigo, sem possessivo: j'ai mal au dos, j'ai mal à l'épaule, j'ai mal aux genoux.
+R: Verbo e preposição|começar a:commencer à courir|voltar a:recommencer à nager|tentar:essayer de dormir|parar de:arrêter de fumer|esquecer de:oublier de boire
+R: Onde dói|costas:j'ai mal au dos|perna:j'ai mal à la jambe|ombro:j'ai mal à l'épaule|joelhos:j'ai mal aux genoux
+N: Sur mede a frequência: un jour sur deux é dia sim, dia não; une fois sur trois é uma em cada três vezes. E para o esporte em geral, faire du sport, com du.
+V: se remettre à = voltar a, retomar = = Je me suis remis au français. = Antes de verbo: se remettre à courir.
+V: courir = correr = = Elle court dix kilomètres. = Presente: je cours, il court. Particípio: couru.
+V: essoufflé = sem fôlego = = Je suis essoufflé dans l'escalier. = Vem de souffle, o fôlego. Dois f nas duas palavras.
+V: s'étirer = alongar-se = = Étire-toi après la course. = O gato que se espreguiça também s'étire.
+V: s'entraîner = treinar = = Ils s'entraînent le mardi soir. = O treino é l'entraînement. Le train é o trem.
+V: l'épaule = o ombro = = Je me suis fait mal à l'épaule. = Palavra feminina: une épaule.
+V: le dos = as costas = = J'ai mal au dos. = Singular em francês. O s não soa.
+V: un jour sur deux = dia sim, dia não = = Je nage un jour sur deux. = Com semanas: une semaine sur deux.
+V: être en forme = estar em forma, bem-disposto = = Tu es en forme, ce matin ! = Também indica energia, sem falar de esporte.
+V: s'inscrire à = inscrever-se em = = Je me suis inscrit à un cours de yoga. = Conjuga como écrire: je m'inscris.
+V: faire un pari = fazer uma aposta = = On a fait un pari. = O verbo é parier: je parie que tu vas gagner.
+V: la natation = a natação = = Je fais de la natation le jeudi. = O verbo é nager.
+M: J'essaie ___ dormir huit heures. = de / à / pour / que = Essayer de + infinitivo.
+M: ___ je nage, je dors mieux. = Depuis que / Depuis / Pendant / Il y a que = Depois vem uma frase com verbo: depuis que.
+M: Elle a recommencé ___ courir après son opération. = à / pour / en / par = Recommencer à + infinitivo.
+M: J'ai mal ___ dos depuis hier. = au / dans le / à mon / le = Avoir mal à + artigo. À e le se juntam em au.
+M: Mon frère fait ___ natation. = de la / la / à la / du = Faire de + esporte. Natation é feminino.
+X: Je me suis [inscrit] au club de tennis. = s'inscrire = Particípio como écrit: inscrit.
+X: Mon voisin fait [du] vélo un jour sur deux. = uma palavra = Faire de + le vélo: du.
+X: Elle a mal [aux] genoux. = uma palavra = À + les: aux.
+X: Depuis que nous [marchons] le matin, nous sommes en forme. = marcher, presente = O hábito continua hoje: presente.
+X: N'oublie pas [de] boire de l'eau. = uma palavra = Oublier de + infinitivo.
+S: J'ai mal au dos. / J'ai mal aux dents. / J'ai mal aux doigts. = Au e aux soam iguais aqui. O que muda é a palavra: dos em ô, dents nasal, doigts em uá.
+S: Il court tous les jours. / Il courait tous les jours. / Il court tous les deux jours. = Court tem uma sílaba, courait tem duas.
+O: Tento correr duas vezes por semana. = j'essaie de courir deux fois par semaine = Essayer de. Por semana é par semaine.
+O: Desde que nado, não tenho mais dor. = depuis que je nage je n'ai plus mal = Depuis que + presente.
+O: Ela voltou a fazer esporte. = elle a recommencé à faire du sport = Recommencer à + infinitivo.
+C: il a mal aux épaules = Aux épaules tem ligação com som de z.
+C: j'essaie de courir plus vite = J'essaie soa como j'essai, com e mudo no fim.
+I2: Antoine é professor de ginástica e apresenta a primeira aula em vídeo.
+D2: Antoine: Bonjour à tous ! Vous n'avez pas fait de sport depuis longtemps ? Ce cours est pour vous. = Bom dia a todos! Faz tempo que vocês não praticam esporte? Esta aula é para vocês.
+D2: Antoine: On commence doucement, avec cinq minutes de marche sur place. = Começamos devagar, com cinco minutos de marcha no lugar.
+D2: Antoine: Pliez un peu les genoux et gardez le dos droit. = Dobrem um pouco os joelhos e mantenham as costas retas.
+D2: Antoine: Maintenant, levez les bras et essayez de respirer lentement. = Agora levantem os braços e tentem respirar devagar.
+D2: Antoine: Vous avez mal à l'épaule ? Alors, gardez les bras en bas. = Estão com dor no ombro? Então mantenham os braços embaixo.
+D2: Antoine: Depuis que je donne ce cours, personne n'a abandonné, même pas mon père ! = Desde que dou esta aula, ninguém desistiu, nem meu pai!
+D2: Antoine: On se retrouve jeudi. D'ici là, marchez vingt minutes par jour. = A gente se encontra na quinta. Até lá, caminhem vinte minutos por dia.
+Q2: Para quem é a aula? = Quem está parado há muito tempo / Quem se prepara para uma competição / Quem se recupera de uma cirurgia / Quem já treina toda semana = Vous n'avez pas fait de sport depuis longtemps ?
+Q2: O que deve fazer quem tem dor no ombro? = Manter os braços embaixo / Interromper a aula / Levantar um braço só / Dobrar mais os joelhos = Alors, gardez les bras en bas.
+Q2: Qual é a tarefa até quinta? = Caminhar vinte minutos por dia / Repetir a aula todo dia / Caminhar cinco minutos por dia / Descansar = D'ici là, marchez vingt minutes par jour.
+P: Conte sua relação com o esporte: o que você faz ou voltou a fazer, com que frequência, desde quando, e algo que tenta melhorar. = Je me suis remis à la natation en janvier. Je nage un jour sur deux. Depuis que je fais du sport, je dors mieux, mais j'ai parfois mal aux épaules. J'essaie de m'étirer après chaque séance. = Falou de um esporte:nage|natation|cour(s|ir|t|u)|sport|velo|foot|musculation|marche|yoga|tennis|danse ; Disse a frequência ou desde quando:depuis|sur deux|fois par|tous les|chaque|souvent ; Usou um verbo com à ou de:(essaie|essaye|essayer|arrete|oublie) (de\b|d')|(commence|recommence|remis|mis|continue) (a\b|au\b) = Je me suis remis à… Depuis que je…, je… J'essaie de…
+L: J'ai recommencé à faire du sport lundi. = Voltei a fazer esporte na segunda.
+L: Depuis que je cours, j'ai mal partout. = Desde que corro, tudo dói.
+L: Cours un jour sur deux, et n'oublie pas de t'étirer. = Corra dia sim, dia não, e não esqueça de se alongar.
+
+@A2-4-4|Chez le médecin|Consulta: ça me fait mal, en com quantidade, a receita|explicar uma dor numa consulta e entender como tomar um remédio
+I: Nadia está com dor há alguns dias e finalmente vai ao médico.
+D: Docteur: Bonjour madame. Qu'est-ce qui vous amène ? = Bom dia, senhora. O que a traz aqui?
+D: Nadia: J'ai mal au ventre depuis trois jours, surtout après les repas. = Estou com dor de barriga há três dias, principalmente depois das refeições.
+D: Docteur: Allongez-vous, s'il vous plaît. Quand j'appuie ici, ça vous fait mal ? = Deite-se, por favor. Quando aperto aqui, dói?
+D: Nadia: Aïe ! Oui, là, ça me fait très mal. = Ai! Sim, aí dói muito.
+D: Docteur: Vous prenez des médicaments en ce moment ? = A senhora está tomando algum remédio?
+D: Nadia: Oui, contre le mal de tête. J'en prends quatre ou cinq par jour. = Sim, para dor de cabeça. Tomo quatro ou cinco por dia.
+D: Docteur: Voilà le problème : ils vous irritent l'estomac. N'en prenez plus. = Aí está o problema: eles irritam seu estômago. Não tome mais.
+D: Nadia: D'accord. Et qu'est-ce que je fais pour mon ventre ? = Está bem. E o que eu faço com a barriga?
+D: Docteur: Je vous fais une ordonnance : un comprimé le matin, à jeun, pendant une semaine. = Vou lhe dar uma receita: um comprimido de manhã, em jejum, durante uma semana.
+Q: Quando a dor de Nadia piora? = Depois de comer / Em jejum / Quando ela se deita / Durante a noite = Surtout après les repas.
+Q: Segundo o médico, o que causa a dor? = Os remédios para dor de cabeça / Algo que ela comeu / A falta de água / O estresse no trabalho = Ils vous irritent l'estomac.
+Q: Quando ela deve tomar o novo comprimido? = De manhã, antes de comer / De manhã, depois do café / À noite, antes de dormir / Só quando doer = Un comprimé le matin, à jeun.
+G: Dói em mim, e quantos eu tomo
+T: Avoir mal à parte da pessoa: j'ai mal au ventre. Faire mal parte daquilo que dói ou que causa a dor: mon genou me fait mal, cette lumière me fait mal aux yeux.
+T: Com faire mal, quem sente é objeto indireto: ça me fait mal, ça lui fait mal, ça leur fait mal. E o verbo concorda com o que dói: mes pieds me font mal.
+T: Quando você diz uma quantidade sem repetir o nome, o en é obrigatório. Tomo dois é j'en prends deux. No passado, ele fica antes do auxiliar: j'en ai pris deux.
+R: Faire mal|em mim:ça me fait mal|no senhor:ça vous fait mal|nele ou nela:ça lui fait mal|no plural:mes pieds me font mal
+R: En com quantidade|presente:j'en prends deux|passado:j'en ai pris deux|negação:je n'en prends plus|ordem negativa:n'en prenez plus
+N: Falso amigo: a receita do médico é l'ordonnance, e la recette é a da cozinha. Ao falar com o médico, diga docteur, sem o sobrenome.
+V: le ventre = a barriga = = J'ai mal au ventre. = O estômago, como órgão, é l'estomac, com c mudo.
+V: faire mal à = doer, machucar = = Mes chaussures me font mal. = Ça fait mal ? é a pergunta mais comum.
+V: s'allonger = deitar-se = = Allongez-vous sur le dos. = Deitar por um momento. Ir dormir é se coucher.
+V: appuyer sur = apertar = = Appuyez sur le bouton. = O y vira i: j'appuie.
+V: une ordonnance = uma receita médica = = Il faut une ordonnance pour ce sirop. = Com sur ordonnance, o cartaz avisa: só com receita.
+V: un comprimé = um comprimido = = Prenez un comprimé après le repas. = Remédio líquido para tosse: le sirop.
+V: à jeun = em jejum = = Venez à jeun pour la prise de sang. = Jeun rima com brun, com vogal nasal.
+V: la douleur = a dor = = La douleur est plus forte le soir. = Feminina, como em português. O adjetivo é douloureux, dolorido.
+V: guérir = curar-se, sarar = = Il a guéri en trois jours. = Serve para curar alguém e para sarar.
+V: être enrhumé = estar resfriado = = Je suis enrhumé depuis lundi. = Un rhume é um resfriado. Gripe é la grippe.
+V: avoir la tête qui tourne = estar tonto = = J'ai la tête qui tourne. = Ao pé da letra, a cabeça que gira.
+V: une piqûre = uma injeção, uma picada = = L'infirmière m'a fait une piqûre. = Picada de inseto também: une piqûre de moustique.
+M: Mes yeux me ___ mal. = font / fait / ont / sont = O verbo concorda com mes yeux: font.
+M: Des comprimés ? Vous ___ prenez combien par jour ? = en / les / leur / y = Pergunta de quantidade: en.
+M: Cette lumière ___ fait mal aux yeux. = me / moi / mon / je = Pronome antes do verbo: me fait mal.
+M: Le docteur m'a donné une ___ pour la pharmacie. = ordonnance / recette / récépissé / prescrite = Recette é receita de cozinha.
+M: J'ai ___ ventre depuis ce matin. = mal au / mal le / mal de / mal dans = Avoir mal à + le ventre: au.
+X: Le soir, mes pieds me [font] mal. = faire = Mes pieds, plural: font.
+X: J'ai pris deux comprimés hier, et j'en ai [pris] un ce matin. = prendre = Passado composto com en: j'en ai pris.
+X: Mon fils tousse beaucoup, et sa gorge [lui] fait mal. = uma palavra = A ele: lui.
+X: Des oranges ? Achètes-[en] un kilo. = uma palavra = Un kilo é quantidade: en.
+X: [Allongez]-vous ici, madame. = s'allonger, com vous = Imperativo: o vous vai para depois, com hífen.
+S: Ça me fait mal. / Ça vous fait mal. / Ça lui fait mal. = O pronome diz quem sente a dor.
+S: J'en prends deux. / J'en prends douze. / J'en ai pris deux. = Deux tem vogal de lábios arredondados, douze tem u e termina em z.
+O: Meus pés estão doendo. = mes pieds me font mal = Em francês, diz-se quem sente: me.
+O: Já tomei dois esta manhã. = j'en ai déjà pris deux ce matin = En antes do auxiliar, déjà antes do particípio.
+O: Não tome mais de três por dia. (com vous) = n'en prenez pas plus de trois par jour = Negação: en antes do verbo.
+C: j'ai la tête qui tourne = Tête com circunflexo. Qui, porque vem um verbo.
+C: vous avez mal depuis quand = Quand tem d mudo no fim da frase.
+I2: Hugo está na farmácia com a receita da filha.
+D2: Vendeuse: Voilà, monsieur. Le sirop, c'est pour vous ? = Aqui está, senhor. O xarope é para o senhor?
+D2: Hugo: Non, c'est pour ma fille. Elle tousse surtout la nuit. = Não, é para minha filha. Ela tosse principalmente à noite.
+D2: Vendeuse: Donnez-lui une cuillère matin et soir, pendant cinq jours. = Dê a ela uma colher de manhã e à noite, durante cinco dias.
+D2: Hugo: Et s'il en reste après ? = E se sobrar depois?
+D2: Vendeuse: Rapportez-le ici, il ne faut pas le garder. = Traga de volta para cá, não se deve guardar.
+D2: Hugo: D'accord. Et moi, j'ai mal à la gorge depuis ce matin. = Está bem. E eu estou com dor de garganta desde hoje cedo.
+D2: Vendeuse: Prenez ces pastilles au miel, mais n'en prenez pas plus de six par jour. = Leve estas pastilhas de mel, mas não tome mais de seis por dia.
+D2: Hugo: Au miel ? Alors, donnez-moi deux boîtes ! = De mel? Então me dê duas caixas!
+Q2: O que fazer com o xarope que sobrar? = Devolver à farmácia / Guardar na geladeira / Jogar no lixo / Dar até acabar = Rapportez-le ici, il ne faut pas le garder.
+Q2: Quantas pastilhas Hugo pode tomar por dia? = No máximo seis / No máximo duas / No máximo cinco / Quantas quiser = N'en prenez pas plus de six par jour.
+P: Você está numa consulta na França. Diga onde dói, desde quando, o que já tomou e em que quantidade, e faça uma pergunta ao médico. = Bonjour docteur. J'ai mal à la gorge depuis deux jours, et mes oreilles me font mal. J'ai pris un comprimé hier, et j'en ai pris un autre ce matin. Est-ce que je peux travailler demain ? = Disse onde dói:mal (a|au|aux)\b|f(ait|ont) mal|douleur ; Disse desde quando:depuis ; Disse o que tomou, com quantidade:pris (un|une|deux|trois|quatre|du|des|de)\b|\ben (prends|ai)\b ; Fez uma pergunta:est-ce que|qu'est-ce|je peux|je dois|combien|quand = J'ai mal à… depuis… J'en ai pris… Est-ce que je peux… ?
+L: Quand j'appuie ici, ça vous fait mal ? = Quando aperto aqui, dói?
+L: J'en prends quatre ou cinq par jour. = Tomo quatro ou cinco por dia.
+L: Un comprimé le matin, à jeun. = Um comprimido de manhã, em jejum.
+
+@A2-4-5|Manger mieux|Hábitos: de plus en plus, de moins en moins, il vaut mieux|comparar seus hábitos de antes e de agora e dar um conselho
+I: Emma e o colega Antoine almoçam na copa da empresa.
+D: Emma: Tu as apporté ton déjeuner ? C'est nouveau, ça ! = Trouxe seu almoço? Isso é novidade!
+D: Antoine: J'en avais assez des sandwichs. Je mange de moins en moins dehors. = Cansei de sanduíche. Estou comendo cada vez menos fora.
+D: Emma: Et tu cuisines tous les soirs ? = E você cozinha toda noite?
+D: Antoine: Non, seulement le dimanche. Je prépare cinq repas et je les mets au congélateur. = Não, só no domingo. Preparo cinco refeições e ponho no congelador.
+D: Emma: Moi, je saute souvent le petit-déjeuner, et à onze heures, je mange des biscuits. = Eu muitas vezes pulo o café da manhã, e às onze como biscoito.
+D: Antoine: Il vaut mieux manger quelque chose le matin, même un fruit. = É melhor comer alguma coisa de manhã, nem que seja uma fruta.
+D: Emma: Facile à dire ! J'ai de plus en plus de mal à me lever. = Falar é fácil! Tenho cada vez mais dificuldade para levantar.
+D: Antoine: Alors, prépare tout la veille. = Então prepare tudo na véspera.
+D: Emma: Bonne idée. Et dans ta boîte, là, il y en a assez pour deux ? = Boa ideia. E aí na sua marmita, tem o bastante para dois?
+Q: Quando Antoine cozinha? = Uma vez por semana / Toda noite / Na véspera de cada almoço / Todo dia de manhã = Seulement le dimanche. Je prépare cinq repas.
+Q: Por que Emma pula o café da manhã? = Tem dificuldade para levantar / Quer emagrecer / Não sente fome cedo / Prefere almoçar mais = J'ai de plus en plus de mal à me lever.
+Q: O que Emma quer com a última pergunta? = Comer da comida de Antoine / Pedir a receita / Convidar outro colega / Saber quanto ele gasta = Il y en a assez pour deux ?
+G: Cada vez mais, cada vez menos, é melhor
+T: Cada vez mais é de plus en plus, e cada vez menos é de moins en moins. A tradução ao pé da letra, com chaque fois, não funciona aqui.
+T: Com adjetivo, vem antes: de plus en plus cher. Com verbo, vem depois: je cuisine de plus en plus. Com substantivo, pede mais um de: de moins en moins de viande.
+T: Il vaut mieux + infinitivo é o nosso é melhor, mais vale. Vem do verbo valoir. Na negação, ne pas fica junto, antes do infinitivo: il vaut mieux ne pas manger trop tard.
+R: Evolução|com adjetivo:de plus en plus cher|com verbo:je cuisine de plus en plus|com substantivo:de moins en moins de viande|melhora:de mieux en mieux|piora:de pire en pire
+R: Il vaut mieux|afirmar:il vaut mieux dormir|negar:il vaut mieux ne pas attendre|a alguém:tu ferais mieux de dormir
+N: Na França, as refeições são le petit-déjeuner, le déjeuner e le dîner. No Québec, na Bélgica e na Suíça, você vai ouvir le déjeuner de manhã, le dîner ao meio-dia e le souper à noite.
+V: de plus en plus = cada vez mais = = Il fait de plus en plus chaud. = O s do primeiro plus liga com en e soa z.
+V: de moins en moins = cada vez menos = = Je mange de moins en moins de sucre. = Também com ligação: moins en, som de z.
+V: il vaut mieux = é melhor, mais vale = = Il vaut mieux partir maintenant. = Cuidado para não trocar por il faut, que é obrigação.
+V: sauter un repas = pular uma refeição = = Elle saute souvent le dîner. = Sauter é pular, em todos os sentidos.
+V: la veille = a véspera, o dia anterior = = Je prépare mon sac la veille. = O contrário: le lendemain.
+V: le congélateur = o congelador = = Il y a du pain au congélateur. = Comida congelada, no mercado: les surgelés.
+V: avoir du mal à = ter dificuldade para = = J'ai du mal à me concentrer. = Nada a ver com dor, apesar do mal.
+V: en avoir assez de = estar cansado de, estar farto de = = J'en ai assez du bruit. = Serve antes de nome e de infinitivo.
+V: équilibré = equilibrado = = Un repas équilibré, c'est simple. = Vem de l'équilibre.
+V: grignoter = beliscar, comer entre as refeições = = Je grignote devant la télé. = Lembra o rato que rói aos pouquinhos.
+V: éviter de = evitar = = Évite de manger trop vite. = Antes de infinitivo, precisa do de.
+V: fait maison = caseiro = = Le dessert est fait maison. = Comum nos cardápios.
+M: Le café est ___ cher. = de plus en plus / chaque fois plus / plus en plus / chaque plus = Cada vez mais: de plus en plus.
+M: Je bois de moins en moins ___ sodas. = de / des / les / du = Com substantivo, mais um de.
+M: Il est tard, il vaut mieux ___. = partir / partez / de partir / que partir = Il vaut mieux + infinitivo, sem preposição.
+M: Il vaut mieux ___ trop tard. = ne pas manger / ne manger pas / pas de manger / non manger = Ne pas fica junto antes do infinitivo.
+M: J'ai du mal ___ digérer le lait. = à / de / pour / en = Avoir du mal à + infinitivo.
+X: Bravo ! Tu parles français de mieux en [mieux]. = uma palavra = Melhora: de mieux en mieux.
+X: Il [vaut] mieux attendre demain. = valoir, presente = Il vaut mieux.
+X: J'évite [de] manger après vingt-deux heures. = uma palavra = Éviter de + infinitivo.
+X: Je n'ai pas le temps, alors je [saute] souvent le déjeuner. = pular = Sauter un repas.
+X: Les gens mangent de moins en [moins] de viande. = uma palavra = De moins en moins de + substantivo.
+S: Il mange de plus en plus. / Il mange de moins en moins. / Il mange un peu plus. = Moins tem vogal nasal. Un peu plus não repete nada.
+S: Il vaut mieux partir. / Il veut bien partir. / Il va bientôt partir. = Vaut tem som de ô, veut tem lábios arredondados, va tem a.
+O: Cozinho cada vez menos durante a semana. = je cuisine de moins en moins pendant la semaine = Com verbo, de moins en moins vem depois.
+O: É melhor não pular o café da manhã. = il vaut mieux ne pas sauter le petit-déjeuner = Ne pas junto, antes do infinitivo.
+O: Tenho dificuldade para cozinhar à noite. = j'ai du mal à cuisiner le soir = Avoir du mal à. À noite é le soir, sem preposição.
+C: il vaut mieux manger lentement = Vaut termina em t mudo, mieux em x mudo.
+C: les fruits sont de plus en plus chers = Chers tem s, que não soa.
+I2: LER Artigo do jornal de um bairro sobre um grupo de vizinhos.
+D2: Article: Rue des Lilas, les voisins cuisinent ensemble un jeudi sur deux. = Na rue des Lilas, os vizinhos cozinham juntos a cada duas quintas-feiras.
+D2: Article: Au début, ils étaient quatre. Aujourd'hui, ils sont trente, et de plus en plus d'étudiants participent. = No começo eram quatro. Hoje são trinta, e cada vez mais estudantes participam.
+D2: Article: Chacun apporte un légume, et le groupe décide du menu sur place. = Cada um leva um legume, e o grupo decide o cardápio na hora.
+D2: Article: Paulette, soixante-dix-huit ans, avait du mal à manger seule. Maintenant, elle apprend aux jeunes à faire la soupe. = Paulette, setenta e oito anos, tinha dificuldade de comer sozinha. Agora ensina os jovens a fazer sopa.
+D2: Article: Les étudiants, eux, lui montrent des recettes très épicées, et elle les aime de plus en plus. = Já os estudantes lhe mostram receitas bem apimentadas, e ela gosta delas cada vez mais.
+D2: Article: Un conseil : il vaut mieux arriver tôt, parce que la salle est petite. Le groupe cherche une cuisine plus grande. = Um conselho: é melhor chegar cedo, porque a sala é pequena. O grupo procura uma cozinha maior.
+Q2: Com que frequência o grupo se encontra? = Quinta sim, quinta não / Toda quinta / Duas vezes por semana / Uma vez por mês = Un jeudi sur deux.
+Q2: Como o cardápio é escolhido? = Na hora, conforme o que cada um leva / Por votação na véspera / Paulette decide / Cada um cozinha seu prato = Le groupe décide du menu sur place.
+Q2: Que dificuldade o grupo tem hoje? = Falta de espaço / Falta de jovens / Falta de dinheiro / Reclamações dos vizinhos = La salle est petite. Le groupe cherche une cuisine plus grande.
+P: Conte como sua alimentação está mudando: algo que aumenta, algo que diminui, uma dificuldade e um conselho para quem estuda o dia todo. = Je mange de plus en plus de légumes et de moins en moins de viande. J'ai du mal à prendre un petit-déjeuner équilibré. À mon avis, il vaut mieux cuisiner le dimanche pour toute la semaine. = Mostrou uma evolução:de (plus en plus|moins en moins|mieux en mieux) ; Falou de uma dificuldade:du mal a|difficile|pas le temps|probleme|saute|grignote ; Deu um conselho:il vaut mieux|il faut|devr(ais|iez|ait)|pourr(ais|iez)|evite = Je mange de plus en plus de… J'ai du mal à… Il vaut mieux…
+L: Il fait de plus en plus chaud. = Faz cada vez mais calor.
+L: Il vaut mieux manger quelque chose le matin. = É melhor comer alguma coisa de manhã.
+L: J'ai de plus en plus de mal à me lever. = Tenho cada vez mais dificuldade para levantar.
+
+@A2-4-6|Un dîner pour six|Missão do bloco 4: receber, cozinhar e resolver|organizar um jantar, lidar com imprevistos e dar instruções|missao
+I: Luc convidou amigos para jantar, mas duas horas antes liga para Chloé.
+D: Luc: Chloé, catastrophe ! Mes invités arrivent dans deux heures, et je me suis bloqué le dos. = Chloé, que desastre! Meus convidados chegam daqui a duas horas, e eu travei as costas.
+D: Chloé: Oh non ! Tu t'es remis au sport ? = Ah, não! Voltou a fazer esporte?
+D: Luc: Même pas ! J'ai sorti le plat du four, c'est tout. Ça me fait très mal. = Nem isso! Tirei a travessa do forno, só isso. Está doendo muito.
+D: Chloé: Allonge-toi, j'arrive. Et ton poulet, il est prêt ? = Deite, estou indo. E o seu frango, está pronto?
+D: Luc: Non, il n'est pas assez cuit. Il faut le remettre au four vingt minutes. = Não, ainda está cru por dentro. Precisa voltar ao forno por vinte minutos.
+D: Chloé: D'accord. Et pour le dessert ? = Está bem. E a sobremesa?
+D: Luc: J'ai fait une mousse, mais il y a six œufs dedans, et Inès est allergique aux œufs ! = Fiz uma musse, mas vão seis ovos nela, e a Inès é alérgica a ovo!
+D: Chloé: Alors, il vaut mieux servir des fruits. J'en achète en chemin. = Então é melhor servir frutas. Compro no caminho.
+D: Luc: Merci ! Mais ne prends pas de melon, Paul ne supporte pas ça. = Obrigado! Mas não compre melão, o Paul não suporta.
+Q: Como Luc machucou as costas? = Tirando a travessa do forno / Fazendo esporte / Carregando as compras / Arrumando a mesa = J'ai sorti le plat du four, c'est tout.
+Q: O que ainda falta fazer com o frango? = Assar mais um pouco / Pôr sal / Cortar em pedaços / Deixar esfriar = Il n'est pas assez cuit. Il faut le remettre au four.
+Q: Por que a musse é um problema? = Uma convidada não pode comer ovos / Paul não gosta de doce / Não há musse para todos / Ela não ficou firme = Inès est allergique aux œufs.
+Q: O que Chloé vai levar? = Frutas, menos melão / Um melão e outras frutas / Outra musse, sem ovos / Um remédio para as costas = J'en achète en chemin. E Luc avisa: ne prends pas de melon.
+G: Receber bem e resolver depressa
+T: Esta missão junta o bloco inteiro: a ordem com pronome (allonge-toi, remets-le au four), a quantidade (pas assez cuit, j'en achète), a dor (ça me fait mal) e o conselho (il vaut mieux).
+T: Para falar de restrições, há três graus. Je suis allergique aux œufs é questão de saúde. Je ne mange pas de viande é escolha ou regra. Je ne supporte pas le melon é gosto, ou o corpo que não aceita bem.
+T: Ne… pas de vale também com ordem: ne prends pas de melon. A negação troca un, du e des por de.
+R: Frases de quem recebe|perguntar antes:il y a des choses que tu ne manges pas ?|servir:sers-toi, il en reste|oferecer mais:tu en veux encore ?|recusar com jeito:non merci, c'était délicieux|brindar:à la tienne !
+N: Na França, chegar uns dez ou quinze minutos depois da hora marcada para um jantar em casa é bem aceito. Costuma-se levar algo: uma garrafa, flores ou uma sobremesa combinada antes.
+V: l'invité = o convidado = = Les invités arrivent à vingt heures. = Feminino: l'invitée. Convidar é inviter.
+V: être allergique à = ser alérgico a = = Je suis allergique au lait. = À + le, au; à + les, aux.
+V: se bloquer le dos = travar as costas = = Il s'est bloqué le dos. = O português também diz travar. Em francês, o possessivo some.
+V: prêt = pronto = = Le dîner est prêt ! = Feminino: prête, com t que soa.
+V: supporter = suportar, tolerar = = Je ne supporte pas le bruit. = Torcer por um time: soutenir une équipe.
+V: en chemin = no caminho = = Je suis en chemin. = Também: en route.
+V: faire les courses = fazer compras de mercado = = On fait les courses le samedi. = Comprar roupa e passear em lojas é faire du shopping.
+V: mettre la table = pôr a mesa = = Tu peux mettre la table ? = Particípio: j'ai mis la table.
+V: débarrasser la table = tirar a mesa = = On débarrasse et on prend le café ? = Na fala, sozinho basta: on débarrasse ?
+V: se servir = servir-se = = Servez-vous, il y en a assez. = Entre amigos: sers-toi.
+V: l'apéritif = o aperitivo antes da refeição = = On prend l'apéritif sur le balcon. = Na fala: l'apéro.
+V: tant mieux = ainda bem, melhor assim = = Il ne pleut plus ? Tant mieux ! = O contrário: tant pis.
+M: Inès est allergique ___ œufs. = aux / des / les / à = À + les: aux.
+M: Il y a encore de la salade, ___ ! = sers-toi / te sers / sers-te / toi sers = Depois do verbo, te vira toi.
+M: Le poisson est encore cru : ___ au four. = remets-le / le remets / remets-lui / remets-la = Ordem afirmativa, e poisson é masculino.
+M: Tu as mal au dos : il vaut mieux ___ cette table. = ne pas porter / ne porter pas / pas de porter / non porter = Ne pas junto antes do infinitivo.
+M: On n'a plus ___ pain, il faut en acheter. = de / du / un / le = Na negação, du vira de.
+X: Je n'ai pas [assez] d'assiettes pour tout le monde. = o bastante = Pas assez de + substantivo.
+X: Des tomates ? Il [en] reste trois dans le frigo. = uma palavra = Trois é quantidade: en.
+X: Depuis [que] Luc cuisine, tout le monde vient dîner. = uma palavra = Vem uma frase com verbo: depuis que.
+X: Elle a [mis] la table avant l'arrivée des invités. = mettre = Particípio de mettre: mis.
+X: Mes épaules me [font] mal. = faire = Mes épaules, plural: font.
+S: Tu en veux encore ? / Tu n'en veux plus ? / Tu viens encore ? = En é um som nasal curto, colado em veux.
+S: Remets-le au four. / Remets-les au four. / Il le remet au four. = Le e les mudam só a vogal. A terceira começa com il.
+O: Compre três no caminho. (com tu) = achètes-en trois en chemin = O s de achètes volta antes de en.
+O: Preciso fazer as compras antes das seis da tarde. = je dois faire les courses avant dix-huit heures = Faire les courses, com artigo.
+O: Meu irmão não suporta barulho. = mon frère ne supporte pas le bruit = O francês põe o artigo: le bruit.
+C: le dîner est prêt = Dîner e prêt levam circunflexo.
+C: sers-toi, il en reste = Em sers, o s final não soa.
+I2: No dia seguinte, Sophie deixa uma mensagem de voz para Luc.
+D2: Sophie: Coucou Luc ! Merci pour hier soir, ton poulet était vraiment délicieux. = Oi, Luc! Obrigada por ontem à noite, seu frango estava uma delícia.
+D2: Sophie: J'en ai pris trois fois, et ce matin, j'ai sauté le petit-déjeuner ! = Repeti duas vezes, e hoje pulei o café da manhã!
+D2: Sophie: Par contre, j'ai oublié mon écharpe chez toi, la bleue. = Só que esqueci meu cachecol na sua casa, o azul.
+D2: Sophie: Et ton dos, ça va mieux ? Essaie de marcher un peu aujourd'hui. = E as costas, melhoraram? Tente andar um pouco hoje.
+D2: Sophie: Si ça te fait encore mal lundi, appelle ton médecin, n'attends pas. = Se ainda doer na segunda, ligue para o seu médico, não espere.
+D2: Sophie: La prochaine fois, on fait ça chez moi. Envoie-moi ta recette ! = Da próxima vez, a gente faz isso lá em casa. Me mande sua receita!
+D2: Sophie: Mais explique bien, parce que je cuisine de pire en pire ! = Mas explique bem, porque eu cozinho cada vez pior!
+Q2: O que Sophie esqueceu? = O cachecol / O casaco / O guarda-chuva / O celular = J'ai oublié mon écharpe chez toi, la bleue.
+Q2: O que Luc deve fazer se a dor continuar na segunda? = Ligar para o médico / Caminhar um pouco / Ficar deitado / Esperar mais uns dias = Si ça te fait encore mal lundi, appelle ton médecin.
+Q2: Por que ela pede uma explicação detalhada da receita? = Ela não se considera boa cozinheira / Ela vai mudar os ingredientes / Ela tem uma alergia / Ela quer ensinar a mãe = Je cuisine de pire en pire !
+P: Convide seus amigos por mensagem para um jantar: dia, hora, o que você vai cozinhar, e pergunte sobre alergias ou coisas que eles não comem. = Salut à tous ! Vous voulez venir dîner chez moi samedi à vingt heures ? Je vais préparer un poulet au citron et une salade. Est-ce que quelqu'un est allergique ? Il y a des choses que vous ne mangez pas ? À samedi ! = Convidou:venir|viens|venez|invite ; Disse o dia e a hora:(lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche|demain|soir).*(heures?|\dh|midi) ; Disse o que vai cozinhar:prepar|cuisin|(vais|veux) faire|on mange|je fais ; Perguntou sobre restrições:allerg|ne mange|mangez pas|manges pas|supporte = Vous voulez venir… ? Je vais préparer… Quelqu'un est allergique… ?
+P: Você travou as costas e um amigo vai cozinhar no seu lugar. Dê três instruções, com pelo menos um pronome, e um conselho. = Le poulet est dans le frigo. Coupe-le en morceaux et mets-le au four pendant une heure. Ajoute du sel, mais n'en mets pas trop. Il vaut mieux goûter la sauce avant de servir. = Deu instruções:(coupe|mets|ajoute|melange|sors|prends|verse|fais|laisse|achete).*(coupe|mets|ajoute|melange|sors|prends|verse|fais|laisse|achete) ; Usou um pronome:-(le|la|les|en|moi)\b|\bn'en\b|\bne (le|la|les)\b ; Deu um conselho:il vaut mieux|n'oublie pas|attention|tu devrais|il faut|evite = Coupe-le… Mets-les… N'en mets pas trop. Il vaut mieux…
+P: Responda a Sophie: agradeça, diga como estão suas costas e combine a devolução do cachecol. = Coucou Sophie, merci pour ton message ! J'ai encore un peu mal au dos, mais ça va mieux. Ton écharpe est chez moi, je peux te l'apporter mardi. Je t'envoie la recette ce soir. = Agradeceu:merci ; Falou das costas:dos|mal|ca va mieux ; Falou do cachecol:echarpe|bleue = Merci pour… Ça va mieux, mais… Ton écharpe…
+L: Ne prends pas de melon, Paul ne supporte pas ça. = Não compre melão, o Paul não suporta.
+L: Sers-toi, il en reste. = Sirva-se, ainda tem.
+L: Il vaut mieux servir des fruits. = É melhor servir frutas.
+
+@A2-5-1|Petites annonces|Procurar apartamento: descrever um imóvel, donner sur|entender um anúncio de aluguel e fazer as perguntas certas
+I: Inès liga para Marc, dono de um apartamento anunciado na internet.
+D: Inès: Bonjour, j'appelle pour l'annonce du deux-pièces. Il est toujours libre ? = Bom dia, estou ligando por causa do anúncio do quarto e sala. Ainda está disponível?
+D: Marc: Oui, madame. Il fait trente-huit mètres carrés, au quatrième étage. = Está, sim, senhora. Tem trinta e oito metros quadrados, no quarto andar.
+D: Inès: Il y a un ascenseur ? = Tem elevador?
+D: Marc: Non, mais l'escalier est large, et le facteur monte tous les jours ! = Não, mas a escada é larga, e o carteiro sobe todo dia!
+D: Inès: Ah. Et les fenêtres donnent sur quoi ? = Ah. E as janelas dão para onde?
+D: Marc: Le salon donne sur un parc. La chambre donne sur la cour d'une école. = A sala dá para um parque. O quarto dá para o pátio de uma escola.
+D: Inès: Une école ? Donc, c'est bruyant. = Uma escola? Então é barulhento.
+D: Marc: Un peu, le matin. Mais le loyer est de six cents euros, charges comprises. = Um pouco, de manhã. Mas o aluguel é de seiscentos euros, com as despesas do prédio incluídas.
+D: Inès: Je voudrais le visiter, mais un jour d'école, s'il vous plaît ! = Gostaria de visitar, mas num dia de aula, por favor!
+Q: Para onde dá o quarto? = Para o pátio de uma escola / Para um parque / Para uma rua larga / Para uma escada = La chambre donne sur la cour d'une école. O parque é a vista da sala.
+Q: O que os seiscentos euros incluem? = O aluguel e as despesas do prédio / Só o aluguel / O aluguel e os móveis / O aluguel e a garagem = Six cents euros, charges comprises.
+Q: Por que Inès quer visitar num dia de aula? = Para saber quanto barulho há / Para conhecer a escola do filho / Porque trabalha no fim de semana / Porque o dono só pode de manhã = C'est bruyant. Ela quer ouvir o barulho antes de decidir.
+G: Descrever um imóvel
+T: Para a vista, use donner sur: la chambre donne sur la cour. É o nosso dar para, mas com sur.
+T: Para o tamanho, use faire, e não avoir: l'appartement fait trente mètres carrés. Para o andar, à: au quatrième étage. O térreo é le rez-de-chaussée, e le premier étage já é um andar acima.
+T: Un deux-pièces tem uma sala e um quarto. Cozinha e banheiro não entram na conta. Un studio tem um cômodo só.
+T: Os anúncios economizam letras. Leia a tabela em voz alta com a palavra inteira: num telefonema, ninguém diz as abreviações.
+R: Abreviações de anúncio|ch.:chambre|sdb:salle de bains|asc.:ascenseur|rdc:rez-de-chaussée|cc:charges comprises
+R: Perguntas para a visita|vista:les fenêtres donnent sur quoi ?|despesas:les charges sont comprises ?|calor:c'est quel type de chauffage ?|data:il est libre à partir de quand ?
+N: Quem aluga na França costuma pagar la caution, um depósito que é devolvido na saída se tudo estiver em ordem. Desconfie de quem pede dinheiro antes da visita.
+V: une annonce = um anúncio = = J'ai vu votre annonce sur Internet. = Petites annonces são os classificados.
+V: le loyer = o aluguel = = Je paie mon loyer le cinq. = O valor. O ato de alugar é la location.
+V: les charges = as despesas do prédio = = Les charges sont de cinquante euros. = Equivale ao nosso condomínio.
+V: un deux-pièces = um apartamento de quarto e sala = = Il cherche un deux-pièces au centre. = Un trois-pièces tem dois quartos e sala.
+V: donner sur = dar para = = Ma fenêtre donne sur la mer. = Só para vista e saída.
+V: la cour = o pátio = = Les enfants jouent dans la cour. = Não confunda com le cours, a aula. O som é o mesmo.
+V: l'ascenseur = o elevador = = L'ascenseur est en panne. = Repare no sc no meio.
+V: l'escalier = a escada = = Il a couru dans l'escalier. = Escada de mão é une échelle.
+V: le rez-de-chaussée = o térreo = = J'habite au rez-de-chaussée. = O z não soa: ré-de-chaussée.
+V: meublé = mobiliado = = Je cherche un studio meublé. = Vem de les meubles, os móveis.
+V: bruyant = barulhento = = Notre rue est très bruyante. = Barulho: le bruit.
+V: la caution = o depósito, a garantia = = La caution est d'un mois de loyer. = Falso amigo: cuidado é attention.
+M: La cuisine ___ sur un jardin. = donne / dit / arrive / fait = Vista: donner sur.
+M: L'appartement ___ cinquante mètres carrés. = fait / a / tient / est = Tamanho: faire.
+M: Nous habitons ___ troisième étage. = au / en / dans le / à = Andar: à + le, au.
+M: Je cherche un studio ___, avec un lit et une table. = meublé / meuble / meublée / mobilé = Adjetivo no masculino: meublé.
+M: Le loyer est de six cents euros, charges ___. = comprises / compris / comprendues / comprisses = Charges é feminino plural.
+X: Mes deux fenêtres [donnent] sur la rue. = donner = Mes fenêtres, plural: donnent.
+X: Six étages sans [ascenseur], c'est dur ! = elevador = Ascenseur, com sc.
+X: Ma chambre [fait] douze mètres carrés. = faire = Tamanho com faire.
+X: Le propriétaire demande un mois de loyer comme [caution]. = depósito de garantia = Caution, devolvida na saída.
+X: J'habite [au] cinquième étage. = uma palavra = À + le: au.
+S: Elle donne sur la cour. / Elle donne sur la rue. / Elle donnait sur la cour. = Cour tem som de u, rue tem o u francês, de lábios fechados.
+S: Il fait trente mètres. / Il fait treize mètres. / Il fait trois mètres. = Trente tem vogal nasal, treize termina em z.
+O: O quarto dá para uma rua barulhenta. = la chambre donne sur une rue bruyante = Donner sur. Bruyante concorda com rue.
+O: O apartamento fica no térreo. = l'appartement est au rez-de-chaussée = Au rez-de-chaussée, sem étage.
+O: O aluguel é de quinhentos euros por mês. = le loyer est de cinq cents euros par mois = Être de + valor.
+C: les charges sont comprises = O s de comprises entre vogais soa z.
+C: la chambre donne sur la cour = Cour, o pátio, sem s e sem t.
+I2: LER Três anúncios de um site de aluguel, com as abreviações já desenvolvidas.
+D2: Article: Annonce un. Studio meublé de vingt-deux mètres carrés, au rez-de-chaussée, sur cour. Très calme. = Anúncio um. Estúdio mobiliado de vinte e dois metros quadrados, no térreo, de frente para o pátio. Muito tranquilo.
+D2: Article: Libre tout de suite. Cinq cent vingt euros, charges comprises. Pas d'animaux. = Disponível imediatamente. Quinhentos e vinte euros, despesas incluídas. Não aceita animais.
+D2: Article: Annonce deux. Grand trois-pièces au sixième étage, sans ascenseur, avec vue sur la rivière. = Anúncio dois. Amplo apartamento de dois quartos no sexto andar, sem elevador, com vista para o rio.
+D2: Article: Non meublé. Neuf cents euros, plus quatre-vingts euros de charges. = Não mobiliado. Novecentos euros, mais oitenta euros de despesas do prédio.
+D2: Article: Annonce trois. Chambre dans un appartement partagé à quatre, avec jardin et garage à vélos. = Anúncio três. Quarto em apartamento dividido por quatro pessoas, com jardim e bicicletário.
+D2: Article: Trois cent quatre-vingts euros, Internet compris. Animaux acceptés. Fumeurs, s'abstenir. = Trezentos e oitenta euros, internet incluída. Aceita animais. Não aceita fumantes.
+Q2: Quanto se paga por mês, no total, no anúncio dois? = 980 euros / 900 euros / 820 euros / 1080 euros = Neuf cents euros, plus quatre-vingts euros de charges.
+Q2: Karim tem um cachorro e pouco dinheiro. Qual anúncio serve? = O três / O um / O dois = Animaux acceptés, e é o mais barato.
+Q2: Uma senhora com dor no joelho quer morar sozinha. Qual anúncio serve? = O um / O dois / O três = Au rez-de-chaussée. O dois não tem elevador, e o três é dividido.
+P: Escreva o anúncio da sua casa ou de um apartamento imaginário: tipo, tamanho, andar ou localização, um ponto forte e preço. = À louer : deux-pièces meublé de quarante mètres carrés, au troisième étage avec ascenseur. Le salon donne sur une rue calme, près de la fac. Loyer : six cents euros, charges comprises. Libre en mars. = Disse o tipo de imóvel:studio|pieces?|appartement|chambre|maison ; Disse o tamanho:metres?|m2|\d+ ?m\b ; Situou o imóvel:etage|rez-de-chaussee|donne|pres d|quartier|centre|vue ; Disse o preço:loyer|euros|charges|reais = À louer : … de … mètres carrés, au … étage. … donne sur… Loyer : …
+P: Agora ligue para um proprietário: apresente-se em uma frase e faça três perguntas sobre o apartamento. = Bonjour, je m'appelle Léo et j'appelle pour l'annonce du studio. Il donne sur quoi ? Est-ce que les charges sont comprises ? Je peux le visiter samedi ? = Disse por que liga:annonce|appelle pour|studio|appartement ; Perguntou sobre o imóvel:donne|charges|etage|ascenseur|meuble|chauffage|libre|loyer|caution|metres ; Propôs uma visita:visit|voir|venir = J'appelle pour… Il donne sur quoi ? Les charges sont… ? Je peux le visiter… ?
+L: La chambre donne sur la cour d'une école. = O quarto dá para o pátio de uma escola.
+L: Il fait trente-huit mètres carrés. = Tem trinta e oito metros quadrados.
+L: Le loyer est de six cents euros, charges comprises. = O aluguel é de seiscentos euros, com as despesas incluídas.

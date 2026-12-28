@@ -1,0 +1,261 @@
++e11-3
+Q: Como Antoine chegou ao trabalho? = De moto, com um colega / De trem / A pé / No próprio carro = J'ai pu venir grâce à un collègue qui a une moto.
+I2: LER Uma reportagem sobre a padaria de um vilarejo.
+D2: Article: À Vernay, un village de quatre cents habitants, la boulangerie avait fermé en janvier, car le boulanger prenait sa retraite et ne trouvait personne pour le remplacer. = Em Vernay, vilarejo de quatrocentos habitantes, a padaria tinha fechado em janeiro, pois o padeiro ia se aposentar e não achava ninguém para substituí-lo.
+D2: Article: Comme il fallait faire vingt kilomètres pour acheter une baguette, les habitants faisaient toutes leurs courses en ville. = Como era preciso rodar vinte quilômetros para comprar uma baguete, os moradores faziam todas as compras na cidade.
+D2: Article: Par conséquent, l'épicerie et le café ont perdu la moitié de leurs clients. = Como consequência, a mercearia e o café perderam metade dos clientes.
+D2: Article: En mars, trois voisins ont réagi. Grâce à une collecte, ils ont payé la formation d'une jeune boulangère, Emma Roussel. = Em março, três vizinhos reagiram. Graças a uma vaquinha, pagaram o curso de uma jovem padeira, Emma Roussel.
+D2: Article: Aujourd'hui, son pain est si bon qu'on vient de la ville pour en acheter. Résultat : le samedi, il faut faire la queue une demi-heure. = Hoje o pão dela é tão bom que vem gente da cidade para comprar. Resultado: no sábado, é preciso ficar meia hora na fila.
+D2: Article: « À cause de moi, tout le village se lève plus tôt », plaisante-t-elle. = "Por minha causa, o vilarejo inteiro acorda mais cedo", brinca ela.
+Q2: Por que a padaria tinha fechado? = Não havia substituto para o padeiro / Os clientes tinham sumido / O aluguel tinha subido / O padeiro foi trabalhar na cidade = Le boulanger prenait sa retraite et ne trouvait personne pour le remplacer.
+Q2: Que consequência o fechamento teve? = Outros comércios perderam clientes / O café também fechou / O pão ficou mais caro / Os moradores se mudaram = L'épicerie et le café ont perdu la moitié de leurs clients.
+Q2: Comment les trois voisins ont-ils payé la formation ? = Avec l'argent d'une collecte / Avec un prêt de la banque / Avec l'argent du café / Avec leurs économies = Grâce à une collecte, ils ont payé la formation.
+V: la collecte = a arrecadação, a vaquinha = = On a fait une collecte pour l'école. = De dinheiro, de roupas ou de sangue.
+V: faire la queue = ficar na fila = = On a fait la queue pendant une heure. = O começo da fila: la tête de la queue. Queue também é rabo.
+V: l'épicerie = a mercearia = = L'épicerie ferme à vingt heures. = De épice, tempero, especiaria.
+V: par conséquent = por conseguinte, portanto = = Il a neigé ; par conséquent, l'école est fermée. = Registro escrito. Na conversa: du coup, donc.
+V: être dû à = dever-se a = = Le retard est dû à la neige. = Acento só no masculino singular: dû, due, dus, dues.
+V: provoquer = provocar, causar = = La tempête a provoqué une panne. = O sujeito é a causa.
+V: plaisanter = brincar, fazer piada = = Je plaisante ! = Brincar, de criança, é jouer.
+M: Le retard est dû ___ un problème technique. = à / de / par / pour = Être dû à + substantivo.
+M: Il a plu toute la nuit, ___ la route est fermée. = c'est pourquoi / parce que / grâce à / à cause de = A segunda parte é a consequência: c'est pourquoi.
+M: ___ tu es là, aide-moi à porter cette table. = Puisque / C'est pourquoi / Grâce à / À cause de = Causa que os dois já conhecem, seguida de frase: puisque.
+X: Il est venu grâce [à] un ami. = uma palavra = Grâce à + substantivo.
+X: Il fait [si|tellement] froid que le lac a gelé. = tão, uma palavra = Si ou tellement + adjetivo + que.
+X: L'accident est dû [au] brouillard. = à + artigo = Brouillard é masculino: à + le vira au.
+S: Comme il pleut, on reste. / Quand il pleut, on reste. / S'il pleut, on reste. = Comme dá a causa. Quand é hábito, e si, condição.
+O: A tempestade causou um acidente. = la tempête a provoqué un accident = Provoquer é direto e usa avoir.
+O: O trem atrasou por causa da neve. = le train est en retard à cause de la neige = À cause de + substantivo com artigo.
+C: c'est à cause du mauvais temps = De + le vira du. O ps de temps não soa.
+L: Il fait si froid que le lac a gelé. = Está tão frio que o lago congelou.
+L: Je plaisante, bien sûr ! = Estou brincando, claro!
+
++e11-4
+Q: Por que Sophie desiste da ideia de parar de trabalhar? = Ficaria entediada / Precisa do salário / Gosta do chefe / Já é rica = Non, en fait, je m'ennuierais.
+I2: Chloé e Marc passam na frente de uma livraria.
+D2: Chloé: Marc, regarde : la librairie est à vendre ! Et si on l'achetait ? = Marc, olhe: a livraria está à venda! E se a gente comprasse?
+D2: Marc: Toi, libraire ? Tu passerais tes journées à lire au lieu de servir les clients ! = Você, livreira? Passaria o dia lendo em vez de atender os clientes!
+D2: Chloé: Et toi, tu ferais les comptes. Si on ouvrait un petit café au fond, les gens resteraient plus longtemps. = E você cuidaria das contas. Se a gente abrisse um cafezinho nos fundos, as pessoas ficariam mais tempo.
+D2: Marc: Avec quel argent ? On devrait vendre notre appartement ! = Com que dinheiro? A gente teria que vender o apartamento!
+D2: Chloé: On pourrait vivre au-dessus du magasin : il y a un logement. = A gente poderia morar em cima da loja: tem uma moradia.
+D2: Marc: Sans balcon ? Et où est-ce que je mettrais mes tomates ? = Sem sacada? E onde eu colocaria meus tomates?
+D2: Chloé: Si c'est ton seul problème, j'appelle le propriétaire demain ! = Se esse é o seu único problema, ligo para o proprietário amanhã!
+D2: Marc: Attends ! Si le toit est en bon état, on en parlera. = Espere! Se o telhado estiver em bom estado, a gente conversa.
+Q2: Onde os dois morariam? = Em cima da loja / No apartamento atual / Nos fundos do café / Na casa do proprietário = On pourrait vivre au-dessus du magasin.
+Q2: O que faria Marc aceitar conversar sobre a compra? = Um telhado em bom estado / Um preço mais baixo / Uma sacada para os tomates / Um empréstimo do banco = Si le toit est en bon état, on en parlera.
+V: à vendre = à venda = = Cette maison est à vendre. = Para alugar: à louer.
+V: la librairie = a livraria = = J'ai trouvé ce roman à la librairie. = O livreiro: le libraire. Biblioteca é la bibliothèque.
+V: faire les comptes = fazer as contas = = On fait les comptes à la fin du mois. = Le compte também é a conta no banco. A do restaurante é l'addition.
+V: au-dessus de = em cima de, acima de = = J'habite au-dessus d'un restaurant. = Sem contato. O contrário é au-dessous de.
+V: le logement = a moradia = = Je cherche un logement pour septembre. = Casa, apartamento ou quarto.
+V: le toit = o telhado = = Le chat est sur le toit. = O t final não soa.
+V: en bon état = em bom estado = = Je vends un vélo en bon état. = Sem artigo. O contrário: en mauvais état.
+M: Si nous ___ plus d'argent, nous achèterions cette maison. = avions / aurions / avons / aurons = Hipótese imaginária: si + imparfait.
+M: S'il ___ demain, on annulera le pique-nique. = pleut / pleuvra / pleuvait / pleuvrait = Hipótese possível: si + presente, e futuro na outra parte.
+M: Et si on ___ au cinéma ce soir ? = allait / irait / ira / aille = Convite: et si + imparfait.
+X: Si tu venais, je te [présenterais] mes amis. = présenter = Si + imparfait pede condicional: présenterais.
+X: Si je [pouvais], je vivrais au bord de la mer. = pouvoir = Depois de si, imparfait: pouvais.
+X: Qu'est-ce que tu [ferais] si tu étais invisible ? = faire = Condicional de faire: ferais.
+S: On vivrait à la mer. / On vivait à la mer. / On vivra à la mer. = Vivrait tem o r do condicional e termina em é aberto.
+O: E se a gente vendesse o carro? = et si on vendait la voiture = Convite ou sugestão: et si + imparfait.
+O: Você se entediaria sem trabalho. = tu t'ennuierais sans travail = Condicional de s'ennuyer, com i.
+C: si tu pouvais tu resterais = Depois de si, só -ais. Na outra parte, o r antes de -ais.
+L: Et si on ouvrait un café ? = E se a gente abrisse um café?
+L: Si je pouvais, je vivrais au bord de la mer. = Se eu pudesse, moraria à beira-mar.
+
++e11-5
+Q: Por que Claire depende do carro hoje? = Usa cadeira de rodas / Mora longe do centro / Tem uma loja / Trabalha à noite = Je suis en fauteuil roulant : sans voiture, je reste chez moi.
+I2: LER Meses depois, um jornal faz o balanço da experiência.
+D2: Article: Depuis six mois, les voitures n'entrent plus dans le centre le week-end. La mairie voulait faire un essai avant de prendre une décision. = Há seis meses os carros não entram mais no centro nos fins de semana. A prefeitura queria fazer um teste antes de tomar uma decisão.
+D2: Article: Premier résultat : l'air est plus pur, et les cafés ont vu leurs ventes augmenter. = Primeiro resultado: o ar está mais limpo, e os cafés viram suas vendas aumentarem.
+D2: Article: Les magasins de meubles, eux, se plaignent. « Personne ne rapporte une armoire en bus », résume un vendeur. = Já as lojas de móveis reclamam. "Ninguém leva um armário para casa de ônibus", resume um vendedor.
+D2: Article: Les personnes en fauteuil roulant ont obtenu des navettes gratuites, à condition de réserver la veille. Beaucoup trouvent ce délai trop long. = As pessoas em cadeira de rodas conseguiram vans gratuitas, com a condição de reservar na véspera. Muitas acham esse prazo longo demais.
+D2: Article: La mairie propose donc un compromis : autoriser les livraisons jusqu'à onze heures et doubler le nombre de navettes. Les habitants voteront en juin. = A prefeitura propõe então um meio-termo: autorizar as entregas até as onze horas e dobrar o número de vans. Os moradores votarão em junho.
+Q2: Quem ganhou com a experiência? = Os cafés / As lojas de móveis / Os motoristas de táxi / Os estacionamentos = Les cafés ont vu leurs ventes augmenter.
+Q2: Qual é a crítica às vans? = É preciso reservar no dia anterior / Custam caro / Andam lotadas / Param às onze horas = À condition de réserver la veille. Beaucoup trouvent ce délai trop long.
+Q2: Qui prendra la décision en juin ? = Les habitants / Le maire seul / Les commerçants / Les vendeurs de meubles = Les habitants voteront en juin.
+V: la navette = a van, o ônibus de traslado = = Une navette relie la gare à l'hôtel. = Vai e volta sempre no mesmo trajeto.
+V: la livraison = a entrega = = La livraison est gratuite. = O verbo: livrer.
+V: autoriser = autorizar, permitir = = Les chiens sont autorisés ici. = Autoriser quelqu'un à + infinitivo.
+V: le meuble = o móvel = = J'ai acheté un meuble pour la télé. = Mobiliado: meublé.
+V: le délai = o prazo = = Le délai de livraison est de trois jours. = Falso amigo do inglês delay. Atraso é le retard.
+V: obtenir = obter, conseguir = = Elle a obtenu une aide. = Conjuga como tenir: j'obtiens.
+V: d'un côté… de l'autre = de um lado… do outro = = D'un côté, c'est cher ; de l'autre, c'est utile. = Também d'un côté… d'un autre côté.
+M: La mairie a peur que les commerçants ___. = partent / partiront / partir / partaient = Avoir peur que pede subjuntivo: partent.
+M: ___, les cafés sont pleins ; de l'autre, les magasins de meubles perdent des clients. = D'un côté / D'abord / En plus / À moins = O par é d'un côté… de l'autre.
+M: Je suis pour, ___ les navettes soient gratuites. = à condition que / parce que / puisque / c'est pourquoi = Soient é subjuntivo, exigido por à condition que.
+M: Si les bus passaient plus souvent, je ___ ma voiture. = vendrais / vendrai / vendais / vends = Si + imparfait, condicional.
+X: Il faudrait que le centre [soit] plus calme. = être = Il faudrait que + subjuntivo.
+X: Les clients ne viennent plus à cause [des] travaux. = de + artigo = De + les vira des.
+X: Je suis [contre] cette idée : elle est injuste. = o contrário de pour = Ser contra: être contre, sem preposição.
+X: On [devrait] planter plus d'arbres. = devoir, condicional = Proposta suave, com on: devrait.
+S: Les livraisons sont autorisées. / La livraison est autorisée. / Les livraisons sont interdites. = Les e sont marcam o plural.
+O: É proibido entregar depois das onze. = il est interdit de livrer après onze heures = Interdit de + infinitivo.
+O: Nós precisamos de mais ônibus. = nous avons besoin de plus de bus = Avoir besoin de + plus de.
+C: je suis contre cette idée = Cette, com tt, porque idée é feminino.
+L: D'un côté, c'est cher ; de l'autre, c'est utile. = De um lado, é caro; do outro, é útil.
+L: Il faudrait que les bus soient gratuits. = Os ônibus deveriam ser gratuitos.
+
++e12-1
+Q: O que Chloé faz no trabalho atual? = Coordena uma equipe pequena / Dá aulas de direito / Cuida das contas / Faz entrevistas = Je gère maintenant une petite équipe.
+I2: LER Um site sobre carreiras conta a trajetória de Nadia.
+D2: Article: Il y a dix ans, Nadia Ferrand défendait des entreprises devant les tribunaux. Aujourd'hui, elle fabrique des chaises dans son atelier. = Há dez anos, Nadia Ferrand defendia empresas nos tribunais. Hoje, fabrica cadeiras na própria oficina.
+D2: Article: Elle a été avocate pendant huit ans. « Je gagnais bien ma vie, mais je ne dormais plus », se souvient-elle. = Ela foi advogada durante oito anos. "Eu ganhava bem, mas não dormia mais", lembra.
+D2: Article: Le déclic ? Une vieille table, réparée pendant ses vacances. Dès son retour, elle s'est inscrite à une formation de menuiserie. = O estalo? Uma mesa velha, consertada nas férias. Assim que voltou, ela se inscreveu num curso de marcenaria.
+D2: Article: Les premiers mois ont été difficiles : elle gagnait trois fois moins, et certains clients la prenaient pour la secrétaire. = Os primeiros meses foram difíceis: ela ganhava três vezes menos, e alguns clientes achavam que era a secretária.
+D2: Article: Depuis deux ans, elle est à son compte, et ses anciens collègues lui commandent des bureaux. = Há dois anos ela trabalha por conta própria, e os ex-colegas encomendam escrivaninhas dela.
+D2: Article: Son conseil pour un entretien : « Ne cachez pas vos changements, expliquez ce qu'ils vous ont appris. » = O conselho dela para uma entrevista: "Não escondam suas mudanças, expliquem o que elas ensinaram a vocês."
+Q2: O que levou Nadia a mudar de profissão? = O conserto de uma mesa / Uma demissão / O convite de um colega / A morte de um cliente = Le déclic ? Une vieille table, réparée pendant ses vacances.
+Q2: Qual foi uma dificuldade do começo? = A renda caiu muito / Ninguém comprava as cadeiras / Faltavam ferramentas / O curso era longe = Elle gagnait trois fois moins.
+Q2: Quel conseil Nadia donne-t-elle ? = Parler de ses changements / Cacher les périodes difficiles / Garder longtemps le même métier / Demander un bon salaire = Ne cachez pas vos changements, expliquez ce qu'ils vous ont appris.
+V: l'atelier = a oficina, o ateliê = = Il répare des vélos dans son atelier. = Para carros, a oficina é le garage.
+V: gagner sa vie = ganhar a vida, sustentar-se = = Elle gagne bien sa vie. = O possessivo muda: je gagne ma vie.
+V: le déclic = o estalo, o momento da virada = = J'ai eu un déclic pendant ce voyage. = Também o clique de um aparelho.
+V: être à son compte = trabalhar por conta própria = = Je suis à mon compte depuis un an. = Outra forma: être indépendant.
+V: l'entretien = a entrevista de emprego = = J'ai un entretien demain matin. = Na imprensa diz-se une interview. Também é manutenção.
+V: cacher = esconder = = Il ne m'a rien caché. = Falso amigo de achar. Se cacher: esconder-se.
+V: ancien = ex-, antigo = = Mon ancien chef m'a écrit. = Antes do nome, é ex. Depois, é antigo: un meuble ancien.
+M: Elle est à son compte ___ 2020, et elle adore ça. = depuis / pendant / il y a / dans = Começou e continua: depuis.
+M: Je commencerai mon stage ___ deux semaines. = dans / il y a / depuis / en = Daqui a duas semanas, no futuro: dans.
+M: J'ai du mal ___ parler de mes qualités. = à / de / pour / en = Avoir du mal à + infinitivo.
+X: J'ai rencontré mon associé il y [a] trois ans. = uma palavra = Ponto no passado: il y a.
+X: J'ai travaillé [pendant|durant] deux étés dans un hôtel. = durante = Duração terminada: pendant.
+X: Ça fait deux ans que je [suis] à mon compte. = être = Ainda continua: presente em francês, como em português.
+S: J'y travaille depuis un an. / J'y travaillais depuis un an. / J'y ai travaillé un an. = Travaille no presente: a pessoa continua lá.
+O: Ela trabalha por conta própria. = elle est à son compte = Expressão com être.
+O: Meu antigo chefe confia em mim. = mon ancien chef me fait confiance = Confiar em: faire confiance à.
+C: elle gagne bien sa vie = Gagne tem gn, com o som do nosso nh.
+L: Je suis à mon compte depuis deux ans. = Trabalho por conta própria há dois anos.
+L: Cette expérience m'a beaucoup appris. = Essa experiência me ensinou muito.
+
++e12-2
+Q: O que acontece com Emma quando lê gramática? = Pega no sono / Fica irritada / Esquece tudo / Toma muitas notas = Moi, je m'endors en lisant la grammaire.
+I2: No rádio, Luc conta como aprendeu a cozinhar.
+D2: Journaliste: Luc, il y a six mois, vous ne saviez pas cuire un œuf. Comment avez-vous fait ? = Luc, há seis meses o senhor não sabia cozinhar um ovo. Como fez?
+D2: Luc: J'ai commencé en ratant tout ! Mais on progresse en faisant des erreurs. = Comecei errando tudo! Mas a gente progride errando.
+D2: Journaliste: Vous avez suivi des cours ? = O senhor fez algum curso?
+D2: Luc: Non, j'ai appris en regardant ma grand-mère et en lui posant mille questions. = Não, aprendi observando minha avó e fazendo mil perguntas a ela.
+D2: Journaliste: Et il faut acheter beaucoup de matériel ? = E é preciso comprar muito equipamento?
+D2: Luc: Un bon couteau et une casserole suffisent. En achetant trop de choses, on perd de la place. = Uma boa faca e uma panela bastam. Comprando coisas demais, a gente perde espaço.
+D2: Journaliste: Un dernier conseil ? = Um último conselho?
+D2: Luc: Goûtez en cuisinant ! Un jour, j'ai servi un gâteau salé à dix invités. = Provem enquanto cozinham! Um dia, servi um bolo salgado a dez convidados.
+Q2: Como Luc aprendeu? = Observando e perguntando / Fazendo um curso / Lendo receitas / Vendo vídeos = J'ai appris en regardant ma grand-mère et en lui posant mille questions.
+Q2: Por que ele recomenda provar a comida? = Já serviu um bolo com sal / Já queimou um bolo / A avó sempre reclamava / Os convidados passaram fome = Un jour, j'ai servi un gâteau salé à dix invités.
+V: progresser = progredir = = J'ai progressé en lisant. = O progresso: le progrès.
+V: la casserole = a panela = = L'eau bout dans la casserole. = A panela comum, com cabo. Panela maior, com tampa, é le faitout ou la cocotte.
+V: le couteau = a faca = = Attention, le couteau coupe bien ! = Garfo é la fourchette, e colher, la cuillère.
+V: suffire = bastar = = Ça suffit ! = Il suffit de + infinitivo: basta.
+V: cuire = cozinhar, assar = = Le poulet cuit au four. = É a comida que cozinha. A pessoa: faire cuire ou cuisiner.
+V: la place = o espaço = = Il n'y a plus de place dans la valise. = Também lugar sentado e praça.
+V: suivre un cours = fazer um curso, uma aula = = Je suis un cours de français. = Je suis aqui vem de suivre, e não de être.
+M: Elle s'est fait des amis en ___ un cours de danse. = suivant / suivre / suivi / suivons = Gérondif de suivre: en suivant.
+M: Ne parle pas en ___ ! = mangeant / mangant / manger / mangé = Nous mangeons, en mangeant. O e conserva o som de j.
+M: Il est tombé ___ descendant l'escalier. = en / par / pour / à = Gérondif: en + -ant.
+X: En [prenant] le métro, tu gagneras du temps. = prendre = Nous prenons, en prenant.
+X: Il travaille tout en [finissant] ses études. = finir = Nous finissons, en finissant.
+X: Je suis en [train] de cuisiner, je te rappelle. = uma palavra = Ação em curso: être en train de.
+S: Il m'a répondu en riant. / Il m'a répondu en rentrant. / Il m'a répondu en criant. = En riant: rindo. Em criant há um c antes do r.
+O: A gente progride errando. = on progresse en faisant des erreurs = Fazer erros: faire des erreurs.
+O: Ela sempre cozinha cantando. = elle cuisine toujours en chantant = O advérbio fica depois do verbo.
+C: je téléphone en marchant = En e -ant têm o mesmo som nasal.
+L: On progresse en faisant des erreurs. = A gente progride errando.
+L: Goûtez en cuisinant ! = Provem enquanto cozinham!
+
++e12-3
+Q: Quantas vezes a reunião já tinha sido cancelada? = Duas / Uma / Três / Nenhuma = Elle a déjà été annulée deux fois.
+I2: LER Uma notícia de um jornal local.
+D2: Article: Le pont des Tanneurs, fermé depuis octobre, sera rouvert à la circulation lundi prochain. = A ponte des Tanneurs, fechada desde outubro, será reaberta ao trânsito na próxima segunda-feira.
+D2: Article: Il avait été endommagé par une crue, qui avait emporté une partie du trottoir. = Ela tinha sido danificada por uma cheia que levou parte da calçada.
+D2: Article: Les travaux devaient durer deux mois. Mais ils ont été interrompus plusieurs fois, car des os ont été découverts sous la route. = As obras deveriam durar dois meses. Mas foram interrompidas várias vezes, porque ossos foram descobertos debaixo da pista.
+D2: Article: Le terrain a été étudié par des archéologues. On imaginait un cimetière oublié ; c'était en réalité une ancienne boucherie. = O terreno foi estudado por arqueólogos. Imaginava-se um cemitério esquecido; era, na verdade, um antigo açougue.
+D2: Article: Les objets retrouvés seront exposés au musée de la ville. L'entrée sera offerte aux habitants du quartier, en remerciement de leur patience. = Os objetos encontrados serão expostos no museu da cidade. A entrada será gratuita para os moradores do bairro, em agradecimento pela paciência.
+Q2: O que danificou a ponte? = Uma cheia / Um caminhão / As escavações / O excesso de carros = Il avait été endommagé par une crue.
+Q2: Por que as obras demoraram mais que o previsto? = Acharam ossos debaixo da pista / Faltou dinheiro / Os operários entraram em greve / Choveu demais = Ils ont été interrompus plusieurs fois, car des os ont été découverts.
+Q2: Qu'est-ce qu'il y avait autrefois à cet endroit ? = Une boucherie / Un cimetière / Un musée / Une école = C'était en réalité une ancienne boucherie.
+V: les travaux = as obras = = La rue est fermée à cause des travaux. = Plural de le travail. Trabalho escolar é un devoir ou un exposé.
+V: endommager = danificar = = Le toit a été endommagé par le vent. = Palavra de notícia e de seguro. Na conversa: abîmer.
+V: la crue = a cheia do rio = = La crue a surpris les habitants. = A inundação que ela causa: l'inondation.
+V: interrompre = interromper = = Excusez-moi de vous interrompre. = Particípio: interrompu.
+V: l'os = o osso = = Le chien cache son os. = No singular, o s soa. No plural, les os, soa lezô.
+V: découvrir = descobrir = = J'ai découvert un bon café. = Particípio: découvert. Conjuga como ouvrir.
+V: le trottoir = a calçada = = Marche sur le trottoir ! = A pista, para os carros, é la chaussée.
+M: Le pont ___ rouvert lundi prochain. = sera / a été / était / aura = Passiva no futuro: être no futuro + particípio.
+M: Les deux voleurs ont été ___ par la police. = arrêtés / arrêté / arrêtées / arrêter = Na passiva, o particípio concorda: masculino plural.
+M: On m'___ volé mon vélo ! = a / est / ont / suis = On pede a terceira pessoa do singular: on m'a volé.
+X: Cette maison a [été] vendue en mai. = être = Passiva no passado: a été + particípio.
+X: Les travaux ont été [interrompus] hier. = interrompre = Concorda com travaux: interrompus.
+X: Les vainqueurs [seront] annoncés demain. = être = Demain pede futuro, e vainqueurs, plural: seront.
+S: Le pont sera fermé. / Le pont a été fermé. / Le pont est fermé. = Sera anuncia o futuro. A été conta o passado.
+O: A ponte foi fechada pela prefeitura. = le pont a été fermé par la mairie = Agente da passiva: par.
+O: Roubaram meu telefone. = on m'a volé mon téléphone = Sujeito indeterminado: on. À pessoa: m'.
+C: les travaux seront finis en mai = Finis com s: concorda com travaux.
+L: Le pont sera rouvert lundi prochain. = A ponte será reaberta na próxima segunda.
+L: On m'a volé mon vélo ! = Roubaram minha bicicleta!
+
++e12-4
+Q: O que Thomas critica em Inès? = Não ter avisado que o diretor viria / Ter chegado atrasada / Ter falado demais / Ter esquecido o texto = Tu aurais pu me prévenir que le directeur serait là !
+I2: Claire e Paul estão acampando debaixo de chuva.
+D2: Claire: On aurait dû vérifier la météo. Il pleut depuis ce matin ! = A gente deveria ter conferido a previsão. Está chovendo desde cedo!
+D2: Paul: Je l'avais vérifiée… mais pour la mauvaise ville. = Eu tinha conferido… mas a da cidade errada.
+D2: Claire: Tu aurais pu le dire avant ! On aurait mieux fait de rester à la maison. = Você poderia ter dito antes! Teria sido melhor ficar em casa.
+D2: Paul: J'avais peur que tu te fâches. Mais toi, tu n'aurais pas dû jeter l'emballage de la tente. = Tive medo de que você se zangasse. Mas você não deveria ter jogado fora a embalagem da barraca.
+D2: Claire: Pourquoi ? = Por quê?
+D2: Paul: Le mode d'emploi était dessus ! Si on l'avait gardé, la tente serait déjà montée. = O manual de instruções estava nela! Se a gente tivesse guardado, a barraca já estaria montada.
+D2: Claire: Tu as raison, je le reconnais. Heureusement, j'ai réservé un hôtel, au cas où ! = Você tem razão, reconheço. Ainda bem que reservei um hotel, por via das dúvidas!
+Q2: Qual foi o erro de Paul? = Olhou a previsão de outra cidade / Esqueceu de olhar a previsão / Jogou fora a embalagem / Não trouxe a barraca = Je l'avais vérifiée… mais pour la mauvaise ville.
+Q2: Por que a embalagem fazia falta? = Trazia as instruções de montagem / Protegia da chuva / Continha uma peça / Servia para devolver a barraca = Le mode d'emploi était dessus !
+V: vérifier = conferir, verificar = = Vérifie l'adresse avant de partir. = Mais usado que contrôler no dia a dia.
+V: se fâcher = zangar-se = = Ne te fâche pas, je plaisante ! = Com alguém, também romper: ils sont fâchés.
+V: l'emballage = a embalagem = = Garde l'emballage pour le renvoyer. = Masculino em francês: un emballage.
+V: le mode d'emploi = o manual de instruções = = Je n'ai pas lu le mode d'emploi. = Masculino. La mode, feminino, é a moda.
+V: reconnaître = reconhecer = = Je reconnais que j'ai eu tort. = Um erro, uma pessoa, uma voz. Particípio: reconnu.
+V: au cas où = por via das dúvidas = = Prends un pull, au cas où. = Seguido de frase, pede condicional: au cas où il pleuvrait.
+V: on aurait mieux fait de = teria sido melhor = = On aurait mieux fait de partir plus tôt. = Seguido de infinitivo.
+M: Vous ___ pu me téléphoner ! = auriez / seriez / êtes / étiez = Pouvoir usa avoir. Crítica: vous auriez pu.
+M: J'___ aimé visiter ce musée, mais il était fermé. = aurais / serais / ai / aurai = Desejo não realizado: j'aurais aimé.
+M: Si tu m'avais écouté, tu n'___ pas perdu tes clés. = aurais / avais / auras / as = Si + plus-que-parfait, condicional passado.
+X: Elle [serait] restée si tu l'avais invitée. = être = Rester usa être: elle serait restée.
+X: Si j'avais [su], j'aurais pris un parapluie. = savoir = Particípio de savoir: su.
+X: Nous n'aurions pas [dû] partir si tard. = devoir = Particípio com acento: dû.
+S: Elle serait venue. / Elle sera venue. / Elle était venue. = Serait termina em é aberto; sera, em a.
+O: Você não deveria ter dito isso. = tu n'aurais pas dû dire ça = Ne e pas abraçam o auxiliar.
+O: Nós teríamos preferido ficar. = nous aurions préféré rester = Condicional passado + infinitivo.
+C: tu aurais pu m'attendre = Pu, sem acento. O s de aurais pode se calar.
+L: On aurait dû vérifier la météo. = A gente deveria ter conferido a previsão.
+L: Tu n'aurais pas dû te fâcher. = Você não deveria ter se zangado.
+
++e12-5
+Q: Que tarefa faz parte da vaga? = Organizar eventos / Traduzir textos / Atender o telefone / Dar aulas = Animer les réseaux sociaux, rédiger une lettre mensuelle et organiser deux événements par an.
+I2: A diretora da associação liga para Julien, que se candidatou.
+D2: Directrice: Bonjour, je vous appelle au sujet de votre candidature. Vous avez cinq minutes ? = Bom dia, ligo a respeito da sua candidatura. O senhor tem cinco minutos?
+D2: Julien: Bien sûr, madame. Merci de votre appel. = Claro, senhora. Obrigado pela ligação.
+D2: Directrice: Votre profil est intéressant. Mais pourquoi avez-vous changé trois fois d'emploi en deux ans ? = Seu perfil é interessante. Mas por que o senhor mudou de emprego três vezes em dois anos?
+D2: Julien: C'étaient des remplacements. On m'a toujours proposé de prolonger mon contrat, mais je voulais finir ma licence. = Eram substituições. Sempre me propuseram prorrogar o contrato, mas eu queria terminar a graduação.
+D2: Directrice: Je comprends. Et vous n'avez jamais organisé d'événement ? = Entendo. E o senhor nunca organizou um evento?
+D2: Julien: Pas au travail, mais à l'université, j'ai créé un festival qui a attiré six cents personnes. = No trabalho, não, mas na universidade criei um festival que atraiu seiscentas pessoas.
+D2: Directrice: Il fallait l'écrire dans votre lettre ! Pourriez-vous passer nous voir jeudi à dix heures ? = O senhor devia ter escrito isso na carta! Poderia vir nos ver na quinta às dez?
+D2: Julien: Avec plaisir. Et j'apporterai les photos du festival ! = Com prazer. E vou levar as fotos do festival!
+Q2: Por que Julien mudou tanto de emprego? = Fazia substituições / Foi demitido várias vezes / Mudava de cidade / Buscava salários melhores = C'étaient des remplacements.
+Q2: O que ele tinha deixado de contar na carta? = A criação de um festival / O fim da graduação / A disponibilidade / Um problema com um chefe = Il fallait l'écrire dans votre lettre, diz ela, sobre o festival.
+Q2: Comment se termine l'appel ? = Par un rendez-vous / Par un refus / Par un contrat / Par une dispute = Pourriez-vous passer nous voir jeudi à dix heures ? Avec plaisir.
+V: au sujet de = a respeito de = = Je vous écris au sujet de votre annonce. = Outra forma: à propos de.
+V: prolonger = prorrogar, prolongar = = Mon contrat a été prolongé de six mois. = Com de + duração.
+V: le remplacement = a substituição temporária = = Elle fait un remplacement dans une école. = Quem faz: le remplaçant, la remplaçante.
+V: la licence = a graduação de três anos = = Il a une licence d'histoire. = Falso amigo: licença do trabalho é un congé, e carteira de motorista, le permis.
+V: attirer = atrair = = Le musée attire beaucoup de touristes. = Attirer l'attention: chamar a atenção.
+V: embaucher = contratar = = L'entreprise embauche dix personnes. = O contrário é licencier. Contratação: l'embauche.
+V: postuler à = candidatar-se a = = J'ai postulé à ce poste hier. = Diz-se também postuler pour un poste.
+M: Je vous écris ___ votre annonce. = au sujet de / à cause / suite de / selon de = A respeito de: au sujet de. Também existe suite à.
+M: J'ai travaillé dans un hôtel ___ deux étés. = pendant / depuis / il y a / dans = Período terminado: pendant.
+M: Le mois dernier, mon contrat ___ prolongé. = a été / sera / a eu / a = Passiva no passado: a été prolongé.
+M: Je me permets ___ vous contacter. = de / à / pour / en = Se permettre de + infinitivo: fórmula de e-mail formal.
+X: En [organisant] ce festival, j'ai appris à gérer une équipe. = organiser = Gérondif: en + -ant.
+X: [Pourriez]-vous me préciser la date de l'entretien ? = pouvoir, condicional = Pedido formal com vous.
+X: J'aurais [aimé] travailler avec vous, mais j'ai accepté un autre poste. = aimer = Condicional passado: recusa delicada.
+X: Je vous remercie [de] votre réponse rapide. = de ou à, uma das duas = Remercier de, ou pour, nunca à.
+S: Nous vous embauchons. / Nous vous embaucherons. / Nous vous avons embauché. = Embauchons é presente. No futuro, há um r antes do final.
+O: Eu me candidatei a duas vagas. = j'ai postulé à deux postes = Postuler usa avoir e não é reflexivo.
+O: Fico à sua disposição para uma entrevista. = je reste à votre disposition pour un entretien = Fórmula clássica de fim de e-mail.
+C: je me permets de vous écrire = O ts de permets não soa.
+L: Je vous appelle au sujet de votre annonce. = Ligo a respeito do seu anúncio.
+L: Pourriez-vous me préciser la date de l'entretien ? = Poderia me informar a data da entrevista?

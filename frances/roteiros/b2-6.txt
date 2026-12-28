@@ -1,0 +1,398 @@
+# B2, bloco 6: cultura e artes. Todos os filmes, livros, peças e artistas são inventados.
+
+@B2-6-1|Critique de film|Crítica de cinema: o adjetivo que muda de sentido conforme a posição|escrever uma crítica equilibrada, com elogio e ressalva|ler
+I: Avant d'acheter un billet, vous lisez la critique d'un film qui sort cette semaine.
+D: Article: Il y a des films qui crient et des films qui murmurent. La Dernière Traversée, second long métrage d'Irène Vasseur, appartient à la seconde famille. = Há filmes que gritam e filmes que sussurram. A Última Travessia, segundo longa de Irène Vasseur, pertence à segunda família.
+D: Article: L'histoire tiendrait sur un ticket de caisse. Un vieux capitaine conduit le bac qui relie les deux rives d'un fleuve. Dans huit jours, un pont ouvrira et le bateau partira à la casse. = A história caberia num recibo de supermercado. Um velho capitão conduz a balsa que liga as duas margens de um rio. Em uma semana, uma ponte será aberta e o barco irá para o ferro-velho.
+D: Article: On pouvait craindre une leçon de nostalgie. La réalisatrice l'évite avec une certaine malice : les passagers attendent le pont avec impatience, et le capitaine lui-même avoue que son bac a toujours été en retard. = Dava para temer uma aula de nostalgia. A diretora a evita com certa malícia: os passageiros esperam a ponte com impaciência, e o próprio capitão admite que sua balsa sempre atrasou.
+D: Article: Tout passe par de simples regards. Quand une femme seule monte à bord avec une valise vide, personne ne l'interroge. La réponse ne viendra qu'à la fin, et elle serre le cœur. = Tudo passa por simples olhares. Quando uma mulher sozinha embarca com uma mala vazia, ninguém lhe pergunta nada. A resposta só virá no fim, e dá um aperto no coração.
+D: Article: Dans le rôle principal, Bastien Corvol surprend. On le connaissait bavard et comique. Il joue ici un homme presque muet, et c'est dans ce silence qu'il trouve son meilleur rôle. = No papel principal, Bastien Corvol surpreende. Nós o conhecíamos falante e cômico. Aqui ele interpreta um homem quase mudo, e é nesse silêncio que encontra seu melhor papel.
+D: Article: Tout n'est pas réussi. La musique souligne des émotions que l'image suffisait à transmettre, et le personnage du fils, venu de la ville pour donner des leçons, reste un cliché. = Nem tudo dá certo. A música sublinha emoções que a imagem bastava para transmitir, e o personagem do filho, vindo da cidade para dar lições, não passa de um clichê.
+D: Article: Mais on pardonne beaucoup à un film qui sait finir. Le dernier plan dure trois minutes : le fleuve, le brouillard, un moteur qui s'éteint. Dans la salle, personne n'a bougé avant le retour de la lumière. = Mas se perdoa muito a um filme que sabe terminar. O último plano dura três minutos: o rio, a neblina, um motor que se apaga. Na sala, ninguém se mexeu até as luzes se acenderem.
+D: Article: À voir, donc, de préférence au cinéma et sans téléphone. C'est un petit film par son budget et un grand film par sa justesse. = Vale a pena ver, portanto, de preferência no cinema e sem celular. É um filme pequeno pelo orçamento e um grande filme pela precisão.
+Q: Comment la réalisatrice évite-t-elle la nostalgie ? = Elle montre que le bac n'avait rien de parfait / Elle supprime le personnage du capitaine / Elle situe l'histoire dans le futur / Elle fait détruire le pont = Les passagers sont impatients d'avoir le pont, et le bac a toujours été en retard.
+Q: Pourquoi le choix de l'acteur est-il inattendu ? = Il avait l'habitude de rôles bavards et drôles / Il n'avait jamais joué au cinéma / Il est trop jeune pour le rôle / Il est vraiment muet = On le connaissait bavard et comique.
+Q: Que reproche l'auteur à la musique ? = Elle insiste inutilement / Elle est trop discrète / Elle couvre les dialogues / Elle ressemble à celle d'un autre film = Elle souligne des émotions que l'image suffisait à transmettre.
+Q: Quel est l'avis général de la critique ? = Favorable malgré quelques défauts / Enthousiaste sans réserve / Sévère mais poli / Indécis = Tout n'est pas réussi, mais c'est un grand film par sa justesse.
+G: Un grand homme ou un homme grand ?
+T: Certains adjectifs changent de sens selon leur place. Après le nom, ils gardent leur sens concret : un homme grand mesure un mètre quatre-vingt-dix. Avant le nom, ils portent un jugement : un grand homme a marqué l'histoire.
+T: Le portugais connaît le même jeu avec um grande homem et um homem grande, um pobre homem et um homem pobre. Méfiez-vous surtout de ancien, propre et seul, qui surprennent davantage.
+T: La plupart des adjectifs de couleur, de forme et de nationalité restent après le nom : un film italien, une salle ronde.
+T: Devant un adjectif pluriel placé avant le nom, le français soigné remplace des par de : de simples regards, de longs silences.
+R: La place change le sens|avant, ex-:un ancien théâtre devenu parking|après, vieux:un théâtre ancien|avant, à moi:mes propres mots|après, pas sale:des mains propres|avant, unique:la seule spectatrice|après, sans compagnie:une spectatrice seule|avant, à plaindre:un pauvre garçon|après, sans argent:un garçon pauvre
+N: Celui qui tourne un film s'appelle un réalisateur, une réalisatrice. Le metteur en scène travaille surtout au théâtre, même si le mot s'emploie aussi au cinéma. Un directeur, lui, dirige une entreprise ou une école.
+V: un long métrage = um longa-metragem = = Son premier long métrage a été tourné en six semaines. = Le contraire est un court métrage.
+V: partir à la casse = ir para o ferro-velho = = Ma vieille voiture est partie à la casse. = De casser. Se dit de véhicules et de machines.
+V: serrer le cœur = dar um aperto no coração = = Cette scène m'a serré le cœur. = Émotion triste. On dit aussi avoir le cœur serré.
+V: un plan = um plano, um enquadramento = = Le film s'ouvre sur un plan de la mer. = Au cinéma. Un plan est aussi une carte de ville ou un projet.
+V: la justesse = a precisão, a verdade do tom = = Elle joue avec une grande justesse. = De juste. Ce n'est pas la justice.
+V: un navet = um filme muito ruim = = On a vu un navet, je me suis endormi. = Familier. Au sens propre, un légume.
+V: crever l'écran = roubar a cena = = Dans ce petit rôle, elle crève l'écran. = Se dit d'un acteur à la présence exceptionnelle.
+V: être à l'affiche = estar em cartaz = = Le film est encore à l'affiche. = Au théâtre comme au cinéma.
+V: tiré par les cheveux = forçado, pouco convincente = = La fin est tirée par les cheveux. = Se dit d'une explication ou d'une intrigue peu crédible.
+V: tomber à plat = não funcionar, não ter efeito = = Sa plaisanterie est tombée à plat. = Se dit d'un effet manqué.
+V: le jeu des acteurs = a atuação = = Le jeu des acteurs sauve le film. = On dit jouer un rôle.
+V: laisser de marbre = deixar indiferente = = Ce drame m'a laissé de marbre. = Froid comme la pierre. Le contraire : bouleverser.
+M: Elle travaille dans ___ : aujourd'hui, c'est une bibliothèque, mais on y fabriquait du pain. = une ancienne boulangerie / une boulangerie ancienne / une boulangerie propre / une propre boulangerie = Avant le nom, ancien signifie ex-.
+M: Je l'ai vu de ___, personne ne me l'a raconté. = mes propres yeux / mes yeux propres / mes seuls yeux propres / yeux propres = Avant le nom, propre insiste sur la possession.
+M: ___ ! Il a perdu son chien et sa clé le même jour. = Le pauvre homme / L'homme pauvre / Un homme pauvre / Homme pauvre = On le plaint : pauvre se place avant.
+M: Ce film ne m'a rien fait, il m'a laissé de ___. = marbre / pierre / glace / bois = L'expression fixée avec laisser est de marbre.
+M: Il fait dix minutes de film, mais tout le monde ne parle que de lui : il ___ l'écran. = crève / casse / coupe / tombe = Crever l'écran : s'imposer par sa présence.
+X: Le film est encore à l'[affiche] : on peut y aller ce soir. = un mot = Être à l'affiche : être projeté en ce moment.
+X: Cette explication est tirée par les [cheveux]. = un mot = L'image évoque quelque chose de forcé.
+X: Elle préfère [de] longs silences aux grands discours. = un mot = Des devient de avant un adjectif pluriel placé devant le nom.
+X: Dans la salle vide, j'étais la [seule] spectatrice. = seul, à la forme qui convient = Avant le nom : unique.
+X: La réalisatrice a [tourné] son film en vingt jours. = tourner = On tourne un film.
+O: Ele é um grande ator, mas não um ator grande. = c'est un grand acteur mais pas un acteur grand = Avant : le talent. Après : la taille.
+O: Essa cena me deu um aperto no coração. = cette scène m'a serré le cœur = La personne est exprimée par m', le cœur prend un article.
+O: O final é um pouco forçado. = la fin est un peu tirée par les cheveux = Fin est féminin : tirée.
+C: tout passe par de simples regards = De, et non des, devant l'adjectif simples.
+C: une femme seule monte à bord = Bord se prononce bor : le d est muet.
+I2: À la sortie de la séance, Emma et Karim donnent leur avis dans une émission locale.
+D2: Emma: Moi, je suis sortie en larmes. Cette valise vide, je vais y penser pendant des jours. = Eu saí chorando. Vou passar dias pensando naquela mala vazia.
+D2: Karim: Vraiment ? Moi, le film m'a laissé de marbre. J'ai regardé ma montre trois fois pendant le dernier plan. = Sério? O filme me deixou indiferente. Olhei o relógio três vezes durante o último plano.
+D2: Emma: Mais c'est justement là que tout se joue ! On entend le moteur s'éteindre, et on comprend qu'il ne redémarrera pas. = Mas é justamente aí que tudo acontece! A gente ouve o motor se apagar e entende que ele não vai ligar de novo.
+D2: Karim: J'avais compris au bout de dix secondes. Les cent soixante-dix autres étaient en trop. = Eu tinha entendido depois de dez segundos. Os outros cento e setenta estavam sobrando.
+D2: Emma: Et l'acteur, tu ne vas pas me dire qu'il joue mal ? = E o ator, você não vai me dizer que ele atua mal?
+D2: Karim: Non, lui, il crève l'écran. C'est bien pour ça que je lui en veux un peu : sans lui, je serais parti. = Não, ele rouba a cena. É por isso mesmo que fico um pouco bravo com ele: sem ele, eu teria ido embora.
+Q2: Pourquoi Karim s'est-il ennuyé ? = Le dernier plan est trop long à son goût / L'acteur joue mal / Il n'a pas compris la fin / Il avait déjà vu le film = Il avait compris au bout de dix secondes. Le reste était en trop.
+Q2: Sur quoi les deux spectateurs sont-ils d'accord ? = La qualité de l'acteur / L'émotion de la fin / La durée du film / Le sens de la valise = Karim reconnaît que l'acteur crève l'écran.
+P: Rédigez la critique d'un film réel ou inventé en huit phrases : présentez-le sans dévoiler la fin, louez un élément, critiquez-en un autre, concluez par un conseil. = Le Gardien de phare, premier long métrage d'une jeune réalisatrice, raconte une amitié entre un vieil homme et une enfant. L'histoire est simple, mais elle est filmée avec une grande justesse. L'actrice principale, âgée de neuf ans, crève l'écran. J'ai aussi aimé les longs silences et la lumière du matin. En revanche, la musique est envahissante. Une scène de tempête m'a paru tirée par les cheveux. Malgré ces défauts, le film serre le cœur sans être triste. Je le conseille à ceux qui n'ont pas peur de la lenteur. = Présenter le film:raconte|histoire|film|long metrage|suit|parle d ; Louer:justesse|creve|reussi|j'ai (aussi )?(aime|adore)|magnifique|brillant|touch|excellent|remarquable|beau|belle ; Critiquer:en revanche|cependant|mais|malgre|defaut|trop|dommage|regrett ; Conseiller:conseill|recommand|a voir|allez|courez|evitez|vaut = …raconte… avec une grande justesse. En revanche, … Je le conseille à…
+P: Un ami adore un film qui vous a laissé indifférent. Répondez-lui en trois phrases, avec honnêteté et sans le vexer. = Je comprends qu'il t'ait touché, et l'acteur est vraiment excellent. Moi, l'histoire m'a laissé de marbre, sans doute parce que j'avais deviné la fin. J'aimerais quand même que tu m'expliques ce qui t'a tant plu. = Reconnaître son avis:compren|je vois|c'est vrai|tu as raison|excellent|certes ; Dire votre avis:moi|laisse|ennuy|a mon avis|personnellement|je (n'ai|trouve|suis) ; Garder le dialogue:explique|dis-moi|j'aimerais|parle|raconte|la prochaine|on (pourrait|peut) = Je comprends que… Moi, il m'a laissé de marbre…
+L: Tout passe par de simples regards. = Tudo passa por simples olhares.
+L: Lui, il crève l'écran. = Ele rouba a cena.
+L: On pardonne beaucoup à un film qui sait finir. = Perdoa-se muito a um filme que sabe terminar.
+
+@B2-6-2|Au musée|Descrever um quadro: on voit bouger, on dirait que, laisser voir|descrever uma obra e interpretar sem afirmar demais
+I: Dans un musée, une guide arrête son groupe devant un tableau. Thomas et Léa sont au premier rang.
+D: Guide: Approchez-vous, sans franchir la ligne au sol. Voici La Lessive du matin, peinte par Adèle Rochebrune à la fin du dix-neuvième siècle. Avant que je parle, dites-moi ce que vous voyez. = Aproximem-se, sem ultrapassar a linha no chão. Este é A Roupa da Manhã, pintado por Adèle Rochebrune no fim do século dezenove. Antes que eu fale, me digam o que vocês veem.
+D: Thomas: Deux femmes en train d'étendre du linge dans une cour. Celle de gauche semble pressée. = Duas mulheres estendendo roupa num quintal. A da esquerda parece estar com pressa.
+D: Léa: Moi, je regarde surtout les draps. On les sent presque bouger. On dirait qu'il y a quelqu'un derrière. = Eu olho principalmente para os lençóis. Quase dá para sentir que se mexem. Parece que tem alguém atrás.
+D: Guide: Retenez bien cette phrase, Madame. Et la lumière, d'où vient-elle ? = Guarde bem essa frase. E a luz, de onde vem?
+D: Thomas: D'en haut, à droite. Elle laisse la femme de l'arrière-plan dans l'ombre. On devine à peine son visage. = De cima, à direita. Ela deixa a mulher do fundo na sombra. Mal dá para adivinhar o rosto dela.
+D: Guide: Exact. Pendant plus d'un siècle, on a cru à une simple scène de la vie quotidienne. Puis on a passé la toile aux rayons X avant de la restaurer. = Exato. Durante mais de um século, acreditou-se que era uma simples cena da vida cotidiana. Depois a tela passou por raios X antes de ser restaurada.
+D: Léa: Et alors ? = E aí?
+D: Guide: Sous le grand drap blanc, on a vu apparaître un homme assis, la tête dans les mains. L'artiste l'avait recouvert avec soin. = Debaixo do grande lençol branco, viu-se aparecer um homem sentado, com a cabeça entre as mãos. A artista o tinha coberto com cuidado.
+D: Thomas: On sait qui c'était ? = Sabe-se quem era?
+D: Guide: Non. Une lettre évoque un frère rentré malade d'un long voyage, mais rien ne confirme que ce soit lui. Méfiez-vous des guides qui ont réponse à tout. = Não. Uma carta menciona um irmão que voltou doente de uma longa viagem, mas nada confirma que seja ele. Desconfiem dos guias que têm resposta para tudo.
+D: Léa: Maintenant que vous l'avez dit, je ne vois plus que lui. = Agora que a senhora falou, só consigo ver ele.
+D: Guide: C'est le risque de mon métier. Restez donc une minute sans m'écouter, et regardez le tableau tel qu'elle a voulu nous le laisser. = É o risco da minha profissão. Então fiquem um minuto sem me ouvir e olhem o quadro tal como ela quis deixá-lo para nós.
+Q: Pourquoi la remarque de Léa est-elle importante ? = Elle correspond à un secret caché sous la peinture / Elle corrige une erreur de la guide / Elle permet de dater le tableau / Elle révèle le nom du modèle = On dirait qu'il y a quelqu'un derrière. Or les rayons X ont montré un homme sous le drap.
+Q: Comment l'homme a-t-il été découvert ? = Lors d'un examen précédant une restauration / Grâce à la lettre d'un parent / Parce que la peinture s'est effacée / En comparant deux tableaux = On a passé la toile aux rayons X avant de la restaurer.
+Q: Que dit la guide de l'identité de cet homme ? = Il existe une hypothèse non confirmée / C'est certainement le frère de l'artiste / C'est le mari de l'une des femmes / Personne n'a cherché à le savoir = Une lettre évoque un frère, mais rien ne confirme que ce soit lui.
+Q: Que propose-t-elle à la fin ? = De regarder l'œuvre en oubliant ses commentaires / De passer au tableau suivant / De lire la lettre / De voter pour une interprétation = Restez une minute sans m'écouter.
+G: Voir bouger, entendre rire, laisser deviner
+T: Après voir, regarder, entendre, écouter et sentir, l'infinitif montre l'action en train de se faire : on voit les draps bouger. Si le nom est remplacé par un pronom, il se place devant le premier verbe : on les voit bouger.
+T: On peut aussi employer une relative, qui insiste sur la personne : je vois une femme qui lit. Avec un pronom : je la vois qui lit. En portugais, on emploie souvent le gérondif, vejo uma mulher lendo. Je vois une femme lisant existe, mais reste littéraire.
+T: Pour interpréter sans affirmer, on dispose de on dirait, on devine, on a l'impression que, cela évoque. On dirait un orage, avec un nom. On dirait qu'il va pleuvoir, avec une phrase à l'indicatif.
+T: Situez toujours les éléments avant de les commenter : au premier plan, à l'arrière-plan, au centre, dans le coin supérieur gauche.
+R: Percevoir une action|avec un nom:on voit la mer avancer|avec un pronom:on la voit avancer|avec une relative:on voit un enfant qui court|suggérer:l'ombre laisse deviner un visage|comparer:on dirait une photographie
+R: Se repérer dans l'image|tout près:au premier plan|au fond:à l'arrière-plan|au milieu:au centre de la toile|sur le côté:sur la gauche|dans un angle:dans le coin supérieur droit
+N: Quand un peintre modifie son tableau en cours de route, la trace qu'il laisse s'appelle un repentir. Dans la langue courante, le mot signifie le regret d'une faute. Les Italiens disent pentimento.
+V: étendre le linge = estender a roupa = = On étend le linge au soleil. = Le linge, ce sont aussi les draps et les serviettes. Les vêtements qu'on porte sont des habits.
+V: franchir = ultrapassar, transpor = = Il a franchi la rivière à pied. = Une ligne, une porte, une étape.
+V: deviner = adivinhar, perceber vagamente = = On devine une silhouette dans la brume. = Entre voir et imaginer.
+V: l'arrière-plan = o plano de fundo = = Un village apparaît à l'arrière-plan. = Au sens figuré aussi : passer à l'arrière-plan.
+V: une toile = uma tela = = La toile mesure deux mètres. = La Toile, avec une majuscule, a longtemps désigné le web.
+V: à peine = mal, quase não = = On l'entend à peine. = Aussi à peine arrivé, il est reparti.
+V: tel que = tal como = = Montrez les faits tels qu'ils sont. = Tel s'accorde : telle que, tels que, telles que.
+V: une nature morte = uma natureza-morta = = Une nature morte avec trois citrons. = Au pluriel : des natures mortes.
+V: s'attarder sur = deter-se em = = Il s'attarde sur chaque détail. = De tard. S'attarder quelque part : y rester trop longtemps.
+V: être frappé par = ficar impressionado com = = J'ai été frappé par les couleurs. = Dans ce sens, aucune violence.
+V: une esquisse = um esboço = = On conserve trois esquisses du portrait. = Au figuré : l'esquisse d'un sourire.
+V: évoquer = lembrar, mencionar = = Ces tons évoquent l'automne. = Une image évoque une idée. Une personne évoque un sujet.
+M: Regarde les nuages : on les voit ___ vers nous. = avancer / avancent / avançant qui / avancés = Verbe de perception + infinitif.
+M: ___ une photographie, et pourtant c'est de l'huile. = On dirait / On dit / On disait / On a dit = On dirait + nom : cela ressemble à.
+M: Le brouillard est épais : on ___ à peine le clocher. = devine / imagine / raconte / ignore = Deviner, c'est distinguer vaguement.
+M: J'entends les voisins rire. Je ___. = les entends rire / entends les rire / leur entends rire / entends rire-les = Le pronom se place devant le verbe de perception.
+M: Il a peint la ville ___ elle était avant la guerre. = telle qu' / tel qu' / tels qu' / telle = Tel s'accorde avec ville, au féminin.
+X: On a vu un homme [apparaître|apparaitre] sous la peinture. = apparaître = Voir + nom + infinitif.
+X: On dirait qu'il [va] pleuvoir : le ciel est tout noir. = aller, au présent = On dirait que + indicatif.
+X: Les enfants chantent, tu [les] entends chanter ? = un pronom = Les, objet direct du verbe entendre.
+X: Au [premier] plan, tout près de nous, une fillette tient un oiseau. = un mot = Le contraire de l'arrière-plan.
+X: Je décris les choses [telles] qu'elles sont. = tel, à la forme qui convient = Accord avec choses, féminin pluriel.
+O: A gente vê a luz mudar pouco a pouco. = on voit la lumière changer peu à peu = Voir + nom + infinitif, sans préposition.
+O: Parece que tem alguém atrás da porta. = on dirait qu'il y a quelqu'un derrière la porte = On dirait que, puis l'indicatif.
+O: Mal dá para adivinhar o rosto dela. = on devine à peine son visage = À peine suit le verbe conjugué.
+C: on les sent presque bouger = Sent se prononce comme sans. Les renvoie aux draps.
+C: une silhouette apparaît à l'arrière-plan = Silhouette a un h muet et deux t. Arrière-plan prend un trait d'union.
+I2: Dans la salle d'art contemporain, Luc rejoint Inès devant un cadre vide.
+D2: Luc: Trente minutes de queue pour un cadre vide. Mon neveu de six ans en fait autant. = Trinta minutos de fila por uma moldura vazia. Meu sobrinho de seis anos faz igual.
+D2: Inès: Tu as lu le petit panneau, au moins ? = Você pelo menos leu a plaquinha?
+D2: Luc: Non. Si une œuvre a besoin d'un mode d'emploi, c'est qu'elle est ratée. = Não. Se uma obra precisa de manual de instruções, é porque deu errado.
+D2: Inès: Elle s'appelle Le Cambriolage. L'artiste a demandé à un gardien de décrire de mémoire un tableau volé. Écoute, sa voix sort du mur. = Ela se chama O Roubo. O artista pediu a um vigia que descrevesse de memória um quadro roubado. Escute, a voz dele sai da parede.
+D2: Luc: Ah ! Je croyais que quelqu'un avait oublié son audioguide. = Ah! Achei que alguém tinha esquecido o audioguia.
+D2: Inès: On l'enregistre de nouveau chaque mois. À chaque fois, il oublie un détail. = Ele é gravado de novo todo mês. A cada vez, ele esquece um detalhe.
+D2: Luc: D'accord, là, je m'incline. C'est même assez triste. = Tudo bem, dessa vez eu me rendo. É até bem triste.
+D2: Inès: Tu vois ! Cela dit, pour la queue, tu avais raison. = Está vendo? Dito isso, quanto à fila, você tinha razão.
+Q2: Pourquoi le cadre est-il vide ? = Il représente un tableau dérobé / L'œuvre est en restauration / L'artiste n'a pas terminé / Un visiteur l'a abîmé = Un gardien décrit de mémoire un tableau volé.
+Q2: Comment l'avis de Luc évolue-t-il ? = Il se laisse toucher par l'idée / Il devient encore plus sévère / Il reste indifférent / Il veut acheter l'œuvre = Là, je m'incline. C'est même assez triste.
+P: Décrivez en sept phrases un tableau ou une photo que vous connaissez, ou une image inventée : situez les éléments, parlez de la lumière, suggérez une interprétation sans l'affirmer. = Au premier plan, on voit un vieil homme assis sur une barque retournée. À l'arrière-plan, la mer est presque blanche, et on devine à peine un bateau. La lumière vient de la gauche et laisse son visage dans l'ombre. On voit ses mains réparer un filet. On dirait qu'il attend quelqu'un. J'ai été frappé par le silence de la scène. Cela évoque peut-être un départ, mais le peintre ne nous donne aucune réponse. = Situer les éléments:premier plan|arriere-plan|au centre|a (gauche|droite)|au fond|dans le coin|devant|derriere ; Parler de la lumière ou des couleurs:lumiere|ombre|couleur|clair|sombre|blanc|noir|bleu|rouge|jaune|vert ; Suggérer:on dirait|on devine|evoque|on a l'impression|peut-etre|semble|laisse (deviner|voir|imaginer) = Au premier plan, … La lumière… On dirait que…
+P: Un ami affirme : « L'art contemporain, un enfant pourrait le faire. » Répondez-lui en quatre phrases avec un exemple. = Je comprends ta réaction, j'ai pensé la même chose devant un cadre vide. Puis j'ai appris que l'artiste y faisait entendre la voix d'un gardien qui oubliait un tableau volé. Un enfant aurait pu poser ce cadre, mais il n'aurait pas eu l'idée. Tu as le droit de ne pas aimer, à condition d'avoir regardé. = Reconnaître son point de vue:compren|c'est vrai|tu as (raison|le droit)|certes|parfois|j'ai pense ; Donner un exemple:exemple|artiste|cadre|toile|oeuvre|tableau|quand|devant ; Répondre à l'argument:mais|pourtant|cependant|idee|en revanche|alors que = Je comprends ta réaction… Un enfant aurait pu…, mais…
+L: On les sent presque bouger. = Quase dá para sentir que se mexem.
+L: On dirait qu'il y a quelqu'un derrière. = Parece que tem alguém atrás.
+L: Méfiez-vous des guides qui ont réponse à tout. = Desconfiem dos guias que têm resposta para tudo.
+
+@B2-6-3|Lire un roman|Narrativa literária: passé simple e imparfait|ler um trecho de romance e reconhecer o jogo entre ação e cenário|ler
+I: Voici le début d'un roman inventé, La Maison des vents. Une jeune femme arrive dans un village qu'elle ne connaît pas.
+D: Narratrice: Le train s'arrêta avec une heure de retard. Une pluie fine tombait sur le quai désert, et Mathilde crut un instant qu'elle s'était trompée de gare. = O trem parou com uma hora de atraso. Uma chuva fina caía sobre a plataforma deserta, e Mathilde pensou por um instante que tinha errado de estação.
+D: Narratrice: Un homme l'attendait pourtant sous l'horloge. Il portait un manteau trop large et tenait à la main une énorme clé, comme on tient une lampe. = Um homem, no entanto, a esperava debaixo do relógio. Usava um casaco largo demais e segurava na mão uma chave enorme, como quem segura uma lanterna.
+D: Narratrice: « Vous êtes la nièce », dit-il. Ce n'était pas une question. Il prit sa valise sans lui demander son avis et se dirigea vers la sortie. = "A senhora é a sobrinha", disse ele. Não era uma pergunta. Pegou a mala dela sem pedir licença e se dirigiu para a saída.
+D: Narratrice: Ils marchèrent longtemps. La route montait entre deux murs de pierre, et le vent apportait une odeur de sel. Mathilde voulut parler du testament, mais elle ne trouva pas les mots. = Caminharam por muito tempo. A estrada subia entre dois muros de pedra, e o vento trazia um cheiro de sal. Mathilde quis falar do testamento, mas não encontrou as palavras.
+D: Narratrice: Enfin, la maison apparut. Elle n'était ni grande ni belle. Toutes les fenêtres étaient noires, sauf une, au premier étage, où brillait une petite lumière jaune. = Por fim, a casa apareceu. Não era grande nem bonita. Todas as janelas estavam escuras, menos uma, no primeiro andar, onde brilhava uma luzinha amarela.
+D: Narratrice: « Je croyais que personne n'habitait ici depuis la mort de ma tante », murmura-t-elle. = "Eu achava que ninguém morava aqui desde a morte da minha tia", murmurou ela.
+D: Narratrice: L'homme s'arrêta net. Il regarda la fenêtre, puis la clé, puis de nouveau la fenêtre. Pour la première fois, Mathilde vit ses mains trembler. = O homem parou de repente. Olhou para a janela, depois para a chave, depois de novo para a janela. Pela primeira vez, Mathilde viu as mãos dele tremerem.
+D: Narratrice: « Moi aussi », répondit-il. Ils restèrent immobiles sous la pluie, sans oser faire un pas. Alors, très lentement, quelqu'un tira le rideau, et la lumière s'éteignit. = "Eu também", respondeu ele. Ficaram imóveis debaixo da chuva, sem ousar dar um passo. Então, bem devagar, alguém fechou a cortina, e a luz se apagou.
+Q: Pourquoi Mathilde vient-elle dans ce village ? = Pour une affaire d'héritage / Pour rendre visite à sa tante / Pour acheter une maison / Pour y passer des vacances = Elle veut parler du testament, et sa tante est morte.
+Q: Quel trait de l'homme apparaît dès la rencontre ? = Il agit sans demander l'avis des autres / Il cherche à plaire / Il parle beaucoup / Il connaît déjà bien Mathilde = Il prit sa valise sans lui demander son avis.
+Q: Que comprend-on quand l'homme répond « Moi aussi » ? = Il croyait lui aussi la maison inhabitée / Il est lui aussi de la famille / Il a lui aussi perdu une tante / Il a lui aussi peur de la pluie = Mathilde vient de dire qu'elle croyait la maison vide.
+Q: Quel détail prouve que quelqu'un se trouve à l'intérieur ? = On ferme le rideau / On entend une voix / La porte s'ouvre / Une ombre passe dans la cour = Quelqu'un tira le rideau, et la lumière s'éteignit.
+G: Le passé simple, temps du récit écrit
+T: Dans un roman, le passé simple fait avancer l'histoire : l'homme prit la valise, ils marchèrent. L'imparfait arrête la caméra et décrit : la route montait, le vent apportait une odeur de sel.
+T: Dans la conversation, le passé composé remplace le passé simple. Personne ne dit hier, je mangeai. Vous devez donc surtout savoir reconnaître ces formes, qui apparaissent presque toujours à la troisième personne.
+T: Le portugais emploie ele pegou aussi bien à l'oral qu'à l'écrit. C'est pourquoi un Brésilien trouve ce temps facile à comprendre, mais risque de l'employer au mauvais endroit.
+T: Quatre familles de terminaisons : a, èrent pour les verbes en er (il parla), it, irent (il prit), ut, urent (il crut), int, inrent (il vint). L'infinitif n'est pas toujours facile à deviner : il fit vient de faire, il fut de être.
+R: Reconnaître les formes|je:marchai|tu:marchas|il, elle, on:marcha|nous:marchâmes|vous:marchâtes|ils, elles:marchèrent
+R: Irréguliers fréquents|être:il fut, ils furent|avoir:il eut, ils eurent|faire:il fit, ils firent|voir:il vit, ils virent|venir:il vint, ils vinrent|vouloir:il voulut, ils voulurent|naître:il naquit, ils naquirent
+N: Les dialogues d'un roman gardent les temps de la conversation, même quand le récit est au passé simple. L'inversion dit-il, répondit-elle, murmura-t-elle signale qui parle. Le t entre deux traits d'union facilite la prononciation.
+V: s'arrêter net = parar de repente = = La voiture s'est arrêtée net. = Net est ici adverbe : il reste invariable et on prononce le t.
+V: se diriger vers = dirigir-se a = = Elle se dirigea vers la porte. = Vers indique la direction, envers l'attitude : poli envers elle.
+V: oser = ousar, ter coragem de = = Je n'ose pas l'appeler. = Sans préposition devant l'infinitif.
+V: une intrigue = um enredo = = L'intrigue se passe sur une île. = Le mot désigne la suite des événements, sans idée de complot dans ce sens.
+V: un rebondissement = uma reviravolta = = Le roman est plein de rebondissements. = De rebondir, comme une balle.
+V: tenir en haleine = manter em suspense = = Le récit nous tient en haleine jusqu'au bout. = L'haleine est l'air qu'on expire.
+V: le dénouement = o desfecho = = Je n'ai pas vu venir le dénouement. = De dénouer : défaire un nœud.
+V: dévorer un livre = devorar um livro = = J'ai dévoré ce roman en une nuit. = Le contraire serait en lire une page par semaine.
+V: feuilleter = folhear = = Elle feuilletait un vieux carnet. = De feuille. Le gâteau feuilleté a la même origine.
+V: la quatrième de couverture = a contracapa = = Lis d'abord la quatrième de couverture. = Le dos d'un livre est l'étroite partie visible sur l'étagère.
+V: un personnage = um personagem = = Le personnage principal s'appelle Mathilde. = Toujours masculin, même pour une femme.
+V: à voix basse = em voz baixa = = Ils parlaient à voix basse. = Le contraire : à voix haute. Attention, la préposition est à.
+M: Il ___ à la fenêtre depuis une heure quand la porte s'ouvrit. = attendait / attendit / a attendu / attend = Action en cours, interrompue : imparfait.
+M: Soudain, un cri ___ le silence. = brisa / brisait / brise / brisera = Événement soudain dans un récit au passé : passé simple. Le verbe s'ouvrit ou brisa fait avancer l'action.
+M: « Ils vinrent trop tard » signifie qu'ils ___ trop tard. = sont venus / ont vu / ont vaincu / ont vécu = Vinrent est le passé simple de venir.
+M: « Il fut médecin » : le verbe est ___. = être / faire / fuir / falloir = Il fut : être. Il fit : faire.
+M: Ce roman nous tient en ___ du début à la fin. = haleine / souffle / respiration / air = L'expression est figée : tenir en haleine.
+X: Elle ouvrit la lettre et la [lut] deux fois, d'une traite. = lire, au passé simple = Lire : il lut, ils lurent.
+X: Les deux frères se levèrent et [sortirent] sans un mot. = sortir, au passé simple = Troisième personne du pluriel : sortirent.
+X: La nuit tombait. Tout à coup, quelqu'un [frappa] à la porte. = frapper, au passé simple = Verbe en er : terminaison a.
+X: Quand il rentra, sa femme [dormait] déjà. = dormir, à l'imparfait = Situation en cours au moment du retour.
+X: Il hésita, mais il n'[osa] pas lui parler. = oser, au passé simple = Oser + infinitif, sans préposition.
+O: Ele pegou a chave e abriu a porta. = il prit la clé et ouvrit la porte = Prit, de prendre. Ouvrit, de ouvrir.
+O: Ela não ousou fazer a pergunta. = elle n'osa pas poser la question = On pose une question. Oser se passe de préposition.
+O: O desfecho me surpreendeu muito. = le dénouement m'a beaucoup surpris = À l'oral, passé composé, avec beaucoup entre l'auxiliaire et le participe.
+C: ils marchèrent longtemps sans parler = Marchèrent : accent grave, et la terminaison ent est muette.
+C: elle crut entendre une voix = Crut est le passé simple de croire. Le t est muet, sauf en liaison.
+I2: Au club de lecture, Chloé et Julien viennent de finir La Maison des vents.
+D2: Chloé: Alors, tu avais deviné qui était derrière le rideau ? = E então, você tinha adivinhado quem estava atrás da cortina?
+D2: Julien: Pas une seconde ! J'étais persuadé que c'était la tante, et qu'elle avait fait semblant de mourir. = Nem por um segundo! Eu tinha certeza de que era a tia, e que ela tinha fingido morrer.
+D2: Chloé: Moi, j'ai soupçonné l'homme à la clé jusqu'à la page deux cents. Il se taisait trop pour être honnête. = Eu suspeitei do homem da chave até a página duzentos. Ele ficava calado demais para ser honesto.
+D2: Julien: Le début m'a tenu en haleine, mais au milieu, j'ai failli abandonner. Quarante pages sur la réparation d'un toit, c'est long. = O começo me prendeu, mas no meio quase desisti. Quarenta páginas sobre o conserto de um telhado é muita coisa.
+D2: Chloé: C'est là que se cache l'indice, pourtant ! Les tuiles neuves, tu te souviens ? Quelqu'un entretenait la maison en secret. = Mas é aí que está a pista! As telhas novas, lembra? Alguém cuidava da casa em segredo.
+D2: Julien: Ne me dis pas que je dois relire ces quarante pages. = Não me diga que vou ter de reler essas quarenta páginas.
+D2: Chloé: Seulement deux. Je t'ai mis un marque-page. = Só duas. Coloquei um marcador para você.
+Q2: Pourquoi Julien a-t-il failli arrêter sa lecture ? = Un passage lui a paru interminable / Il avait deviné la fin / Le vocabulaire était trop difficile / Le début était ennuyeux = Quarante pages sur la réparation d'un toit, c'est long.
+Q2: Quelle est l'importance du passage sur le toit ? = Il contient un indice / Il présente la tante / Il explique le testament / Il contredit la fin = Les tuiles neuves prouvent que quelqu'un entretenait la maison en secret.
+P: Imaginez la suite immédiate de l'extrait en six phrases environ. Vous pouvez employer le passé simple à la troisième personne. Mêlez au moins deux actions et une description. = L'homme tendit la clé à Mathilde sans la regarder. Elle hésita, puis elle monta les trois marches. La porte était froide et sentait le bois mouillé. Quand elle l'ouvrit, un chat noir traversa le couloir. Quelqu'un avait posé deux tasses sur la table, et le café fumait encore. « Vous êtes en retard », dit une voix derrière elle. = Faire avancer l'action:\b(il|elle|homme|mathilde|quelqu'un|porte|chat|lumiere|ils|elles)( [a-z']+)? [a-z']+(a|it|ut|int|erent|irent|urent)\b|\b(a|est|ont|sont) [a-z]+(e|i|u|is|it)\b ; Décrire à l'imparfait:[a-z]+(ait|aient)\b ; Garder le lien avec l'extrait:maison|cle|fenetre|porte|homme|mathilde|lumiere|rideau|tante = L'homme tendit la clé… La porte était… Quand elle l'ouvrit…
+P: Présentez en cinq phrases, à l'oral, un livre que vous avez aimé, sans raconter la fin. Employez les temps de la conversation. = J'ai lu l'an dernier un roman qui se passe dans un phare. Le personnage principal est une femme qui n'a pas vu la terre depuis dix ans. Un jour, elle reçoit une lettre qui ne lui est pas destinée. L'intrigue avance lentement, mais les rebondissements m'ont tenu en haleine. Je ne te dis rien du dénouement, lis-le ! = Présenter le livre:roman|livre|recit|histoire|nouvelle|auteur ; Résumer l'intrigue:personnage|se passe|raconte|intrigue|il s'agit|parle d|un jour ; Donner envie:lis|haleine|devor|conseil|recommand|je ne te dis|touch|passionn|j'ai (aime|adore) = J'ai lu un roman qui se passe… Le personnage principal… Je ne te dis rien de…
+L: Le train s'arrêta avec une heure de retard. = O trem parou com uma hora de atraso.
+L: Il prit sa valise sans lui demander son avis. = Pegou a mala dela sem pedir licença.
+L: Quelqu'un tira le rideau, et la lumière s'éteignit. = Alguém fechou a cortina, e a luz se apagou.
+
+@B2-6-4|Rire de tout ?|Humor e limites: trop… pour que, assez… pour que|debater os limites do humor sem caricaturar o outro lado
+I: Dans une émission culturelle, une humoriste, Chloé, rencontre Paul, un spectateur qui avait quitté la salle en plein spectacle.
+D: Journaliste: Chloé, vous êtes humoriste. Paul, vous êtes parti au bout de vingt minutes, puis vous lui avez écrit. Que s'est-il passé ? = Chloé, você é humorista. Paul, o senhor foi embora depois de vinte minutos e depois escreveu para ela. O que aconteceu?
+D: Paul: Elle jouait un sketch sur un enterrement. J'avais perdu ma femme au printemps. La salle riait aux éclats, et moi, j'étouffais. = Ela fazia um esquete sobre um enterro. Eu tinha perdido minha mulher na primavera. A plateia ria às gargalhadas, e eu, sufocava.
+D: Chloé: Sa lettre m'a secouée. Il ne me demandait pas de couper la scène, il me demandait si j'avais déjà enterré quelqu'un. = A carta dele mexeu comigo. Ele não pedia que eu cortasse a cena, perguntava se eu já tinha enterrado alguém.
+D: Journaliste: Et que lui avez-vous répondu ? = E o que você respondeu?
+D: Chloé: Mon père. Ce sketch, je l'ai écrit la semaine de ses obsèques, pour ne pas m'écrouler. Mais je ne le disais nulle part, et le public ne pouvait pas le deviner. = Meu pai. Escrevi esse esquete na semana do funeral dele, para não desmoronar. Mas eu não dizia isso em lugar nenhum, e o público não podia adivinhar.
+D: Paul: Quand je l'ai su, tout a changé. C'était la même scène, mais ce n'était plus le même rire. = Quando eu soube, tudo mudou. Era a mesma cena, mas já não era o mesmo riso.
+D: Journaliste: Faut-il donc tout expliquer ? = Então é preciso explicar tudo?
+D: Chloé: Non, une blague expliquée est une blague morte. J'ai seulement ajouté une phrase au début. Elle est assez claire pour que les gens me suivent, et assez courte pour qu'ils l'oublient. = Não, piada explicada é piada morta. Só acrescentei uma frase no começo. Ela é clara o bastante para que as pessoas me acompanhem e curta o bastante para que a esqueçam.
+D: Paul: Je ne crois pas qu'il existe des sujets interdits. Mais certains jours, la douleur est trop fraîche pour qu'on en rie. = Não acho que existam assuntos proibidos. Mas, em certos dias, a dor é recente demais para que se possa rir dela.
+D: Journaliste: Et les plaisanteries qui visent toujours les mêmes ? = E as piadas que têm sempre os mesmos alvos?
+D: Chloé: Elles me fatiguent. Se moquer de ceux qui sont déjà à terre, ça ne demande aucun talent. = Elas me cansam. Zombar de quem já está no chão não exige talento nenhum.
+D: Paul: Je suis retourné la voir en octobre. J'ai ri, j'ai pleuré, et cette fois, je suis resté jusqu'au bout. = Voltei para vê-la em outubro. Eu ri, chorei e, dessa vez, fiquei até o fim.
+Q: Pourquoi Paul avait-il quitté la salle ? = La scène touchait à un deuil récent / Il trouvait le jeu mauvais / Une plaisanterie visait sa femme / Il avait un malaise cardiaque = J'avais perdu ma femme au printemps, et le sketch parlait d'un enterrement.
+Q: Qu'est-ce qui a modifié son regard ? = Apprendre dans quelles circonstances le texte était né / Recevoir des excuses publiques / Voir la scène supprimée / Lire une critique favorable = Chloé avait écrit ce sketch la semaine des obsèques de son père.
+Q: Qu'a-t-elle changé dans son spectacle ? = Elle a ajouté une courte phrase d'introduction / Elle a retiré le sketch / Elle explique chaque plaisanterie / Elle invite Paul sur scène = J'ai seulement ajouté une phrase au début.
+Q: Quel humour Chloé critique-t-elle ? = Celui qui s'attaque aux plus fragiles / Celui qui parle de la mort / Celui qui fait pleurer / Celui qui se moque de l'artiste elle-même = Se moquer de ceux qui sont déjà à terre, ça ne demande aucun talent.
+G: Trop grave pour qu'on en rie
+T: Trop… pour indique qu'une limite est dépassée : le résultat n'a pas lieu. Il est trop tard pour appeler veut dire qu'on n'appellera pas. La phrase est négative par le sens, sans aucune négation.
+T: Assez… pour et suffisamment… pour disent l'inverse : la condition est remplie. La phrase est assez claire pour que le public me suive.
+T: Même sujet, ou conseil général : pour + infinitif. Il est trop timide pour monter sur scène. Deux sujets différents : pour que + subjonctif. Il parle trop bas pour qu'on l'entende.
+T: Rire de quelque chose se reprend par en : il vaut mieux en rire. Pour une personne, on dit rire de lui, se moquer d'elle.
+R: La limite et le résultat|limite dépassée:il parle trop vite pour que je comprenne|condition remplie:il parle assez lentement pour que je comprenne|même sujet:je suis trop fatigué pour sortir|avec un nom:il y a trop de bruit pour travailler
+N: Le second degré est très présent dans l'humour français : on dit une chose sans la penser, souvent avec un visage sérieux. En cas de doute, une question suffit : c'est du second degré ?
+V: rire aux éclats = rir às gargalhadas = = Les enfants riaient aux éclats. = On dit aussi éclater de rire, au début du rire.
+V: étouffer = sufocar = = On étouffe dans cette salle ! = Aussi étouffer un scandale : l'empêcher d'être connu.
+V: s'écrouler = desmoronar = = Après l'annonce, il s'est écroulé. = Pour un mur ou pour une personne.
+V: viser = ter como alvo, visar = = Cette remarque ne vous visait pas. = Au sens propre : viser une cible.
+V: à terre = no chão, abatido = = On ne frappe pas un homme à terre. = Par terre s'emploie plutôt pour un objet ou une chute banale.
+V: le second degré = a ironia, o não literal = = Il ne comprend pas le second degré. = Le contraire : prendre une phrase au premier degré.
+V: l'autodérision = a capacidade de rir de si mesmo = = Elle a beaucoup d'autodérision. = Un seul mot, avec auto collé.
+V: mal passer = cair mal, pegar mal = = Sa blague est mal passée. = Ici avec être au passé composé.
+V: dépasser les bornes = passar dos limites = = Cette fois, tu dépasses les bornes ! = Une borne marquait autrefois la limite d'un terrain.
+V: faire mouche = acertar em cheio = = Sa réponse a fait mouche. = Sans article. Vient du tir : toucher le centre de la cible.
+V: un pince-sans-rire = alguém que faz graça sério = = Mon oncle est un vrai pince-sans-rire. = Invariable : des pince-sans-rire.
+V: détendre l'atmosphère = descontrair o ambiente = = Elle a raconté une anecdote pour détendre l'atmosphère. = Détendre est le contraire de tendre. L'adjectif est détendu.
+M: Il fait trop froid pour qu'on ___ dehors. = mange / mangera / mangeait / manger = Pour que + subjonctif.
+M: Je suis trop fatigué ___ ce soir. = pour sortir / pour que je sorte / de sortir / que sortir = Même sujet : pour + infinitif.
+M: Elle parle ___ fort pour que tout le monde l'entende, même au fond. = assez / trop / très / si = On l'entend au fond : la condition est remplie.
+M: Ne te fâche pas, c'était du second ___. = degré / sens / rang / niveau = Le second degré : ne pas prendre les mots à la lettre.
+M: La situation est absurde, il vaut mieux ___ rire. = en / y / le / lui = Rire de quelque chose donne en rire.
+X: C'est trop beau pour que ce [soit] vrai. = être = Pour que + subjonctif.
+X: Le texte est assez simple pour qu'un enfant le [comprenne]. = comprendre = Pour que + subjonctif : comprenne.
+X: Il est [trop] tard pour l'appeler : elle dort depuis longtemps. = un mot = La limite est dépassée.
+X: Sa blague est mal [passée], personne n'a ri. = passer = Avec être, accord avec blague.
+X: Là, tu dépasses les [bornes], arrête tout de suite ! = un mot = Dépasser les bornes : aller trop loin.
+O: É bom demais para ser verdade. = c'est trop beau pour être vrai = Le français dit beau et vrai, avec deux adjectifs.
+O: Ela é engraçada o bastante para que a escutem. = elle est assez drôle pour qu'on l'écoute = Assez se place avant l'adjectif, contrairement à o bastante.
+O: É melhor rir disso. = il vaut mieux en rire = En remplace de cela.
+C: il est trop tôt pour qu'on en rie = Rie est au subjonctif. On en : liaison.
+C: ils riaient tous aux éclats = Tous est ici un pronom : on prononce le s final.
+I2: LER Une chroniqueuse raconte ses premiers repas dans une famille qui n'avait pas le même humour que la sienne.
+D2: Article: Chez moi, on se taquinait du matin au soir. Dire à quelqu'un que sa coiffure faisait peur, c'était lui dire bonjour. = Na minha casa, a gente se provocava de manhã à noite. Dizer a alguém que o cabelo dava medo era um jeito de dar bom-dia.
+D2: Article: Au premier dîner chez mes beaux-parents, j'ai donc complimenté ma belle-mère sur son gratin, « presque mangeable ». Un silence de cathédrale s'est installé. = No primeiro jantar na casa dos meus sogros, elogiei então o gratinado da minha sogra, "quase comível". Um silêncio de catedral tomou conta da mesa.
+D2: Article: Mon mari a tenté d'expliquer. C'était trop tard pour que l'explication soit drôle, et trop tôt pour qu'on en plaisante. = Meu marido tentou explicar. Era tarde demais para que a explicação tivesse graça e cedo demais para que se brincasse com aquilo.
+D2: Article: Pendant deux ans, j'ai donc loué chaque plat comme un critique gastronomique. J'étais polie, et je m'ennuyais. = Durante dois anos, portanto, elogiei cada prato como uma crítica gastronômica. Eu era educada e me entediava.
+D2: Article: Puis, un dimanche, j'ai brûlé une tarte. Ma belle-mère l'a goûtée, a posé sa fourchette et a déclaré : « Presque mangeable. » = Até que, num domingo, queimei uma torta. Minha sogra provou, pousou o garfo e declarou: "Quase comível".
+D2: Article: Ce jour-là, j'ai compris que je faisais partie de la famille. L'humour ne se traduit pas, il s'apprivoise. = Naquele dia entendi que eu fazia parte da família. O humor não se traduz, se conquista aos poucos.
+Q2: Pourquoi la première plaisanterie est-elle mal passée ? = La famille l'a prise au premier degré / La belle-mère n'avait pas cuisiné / Le mari l'avait déjà faite / La tarte était brûlée = Un silence s'est installé. Cette famille n'avait pas l'habitude de se taquiner ainsi.
+Q2: Que signifie la phrase de la belle-mère, deux ans plus tard ? = Elle reprend la plaisanterie par affection / Elle se venge sans pardonner / Elle n'aime pas les desserts / Elle avait oublié le premier dîner = L'auteure en conclut qu'elle fait partie de la famille.
+P: Peut-on rire de tout ? Répondez en huit phrases environ : votre position, un exemple, un argument opposé que vous reconnaissez, votre conclusion. Employez trop ou assez… pour. = À mon avis, on peut rire de presque tout, mais pas avec n'importe qui. Un ami malade fait lui-même des blagues sur son hôpital, et elles m'aident à lui rendre visite. Certaines personnes répondent que la souffrance n'est jamais drôle. Je les comprends : parfois, la blessure est trop récente pour qu'on en plaisante. Tout dépend aussi de la cible. Se moquer des plus faibles ne demande aucun courage. En revanche, l'autodérision me semble assez généreuse pour rapprocher les gens. Je ne fixerais donc pas de sujets interdits, seulement un devoir d'attention. = Prendre position:a mon avis|selon moi|je (pense|crois|trouve|dirais|suis)|on peut|on ne peut pas ; Donner un exemple:exemple|un ami|une amie|un jour|quand|l'an dernier|humoriste|spectacle ; Reconnaître l'autre argument:compren|certes|c'est vrai|certain|repond|je reconnais|d'autres ; Employer trop ou assez pour:(trop|assez|suffisamment) .*pour = À mon avis… Certaines personnes répondent que… trop récente pour qu'on…
+P: Votre plaisanterie a blessé une collègue. Écrivez-lui trois ou quatre phrases : excusez-vous sans vous justifier trop longuement. = Emma, ma blague de ce matin est mal passée, et je le comprends. Je voulais détendre l'atmosphère, mais je t'ai mise mal à l'aise devant tout le monde. Je te présente mes excuses. Si tu veux en parler, je suis là. = Nommer le fait:blague|plaisant|remarque|ce que j'ai dit|humour|ce matin|hier ; S'excuser:excus|desole|pardon|regrette|je m'en veux ; Ouvrir la porte:en parler|si tu veux|je suis la|la prochaine fois|je ferai|compren = Ma blague est mal passée… Je te présente mes excuses…
+L: C'est trop beau pour être vrai. = É bom demais para ser verdade.
+L: La douleur est trop fraîche pour qu'on en rie. = A dor é recente demais para que se possa rir dela.
+L: Une blague expliquée est une blague morte. = Piada explicada é piada morta.
+
+@B2-6-5|Auquel, duquel, dont|Relativos compostos: lequel com preposição|falar de um objeto que tem história usando relativos precisos
+I: Un petit musée invite ses visiteurs à présenter un objet personnel. Ce matin, la guide accueille quatre personnes qui ne se connaissent pas.
+D: Guide: Bienvenue au musée des objets ordinaires. Ici, rien n'a de prix. Chacun apporte une chose à laquelle il tient et raconte pourquoi. Qui commence ? = Bem-vindos ao museu dos objetos comuns. Aqui, nada tem preço. Cada um traz uma coisa de que gosta muito e conta por quê. Quem começa?
+D: Luc: Moi. Voici la casserole dans laquelle ma grand-mère préparait son chocolat. On a changé le manche deux fois et le fond une fois, mais c'est toujours la même. = Eu. Esta é a panela em que minha avó preparava o chocolate dela. Trocamos o cabo duas vezes e o fundo uma vez, mas é sempre a mesma.
+D: Guide: Et vous, Madame ? = E a senhora?
+D: Claire: Une lettre à laquelle je n'ai jamais répondu. J'ai attendu d'avoir le temps, puis j'ai eu honte d'avoir attendu. Elle date d'il y a vingt-huit ans. = Uma carta que nunca respondi. Esperei ter tempo, depois tive vergonha de ter esperado. Ela é de vinte e oito anos atrás.
+D: Guide: Il n'est peut-être pas trop tard. = Talvez não seja tarde demais.
+D: Claire: Son auteur est mort en mars. C'est sa fille qui m'a retrouvée, et c'est la raison pour laquelle je suis ici : je voudrais lui répondre devant quelqu'un. = O autor morreu em março. Foi a filha dele que me encontrou, e é por essa razão que estou aqui: eu queria responder a ele na presença de alguém.
+D: Thomas: Moi, c'est plus léger. Voici une clé dont la porte n'existe plus. L'immeuble a été démoli. C'était mon premier studio, dans lequel il pleuvait un peu. = O meu é mais leve. Esta é uma chave cuja porta não existe mais. O prédio foi demolido. Era a minha primeira quitinete, na qual chovia um pouco.
+D: Nadia: J'ai apporté un parapluie qui n'est pas à moi. Un inconnu, à côté duquel j'attendais le bus, me l'a tendu, puis il est parti en courant sous l'averse. = Trouxe um guarda-chuva que não é meu. Um desconhecido, ao lado do qual eu esperava o ônibus, me estendeu o guarda-chuva e saiu correndo debaixo do aguaceiro.
+D: Guide: Et vous ne l'avez jamais revu ? = E a senhora nunca mais o viu?
+D: Nadia: Si, je viens de le reconnaître. C'est le monsieur à la casserole. = Vi, acabei de reconhecê-lo. É o senhor da panela.
+D: Luc: Ça alors ! Gardez-le, je vous en prie. Depuis, j'en ai perdu au moins quatre. = Não acredito! Fique com ele, por favor. De lá para cá, já perdi pelo menos quatro.
+Q: Qu'a de particulier la casserole de Luc ? = Il n'en reste presque aucune pièce d'origine / Elle n'a jamais servi / Elle vaut une petite fortune / Elle appartenait à un voisin = On a changé le manche deux fois et le fond une fois.
+Q: Pourquoi Claire n'a-t-elle pas répondu à la lettre ? = Elle a repoussé, puis la honte l'en a empêchée / Elle ne l'a reçue que cette année / Elle avait perdu l'adresse / Elle était fâchée avec l'auteur = J'ai attendu d'avoir le temps, puis j'ai eu honte d'avoir attendu.
+Q: Que sait-on du premier studio de Thomas ? = Il n'était pas en très bon état / Il existe encore / Il appartenait à sa famille / Il donnait sur un arrêt de bus = Il y pleuvait un peu, et l'immeuble a été démoli.
+Q: Quelle coïncidence clôt la rencontre ? = Le propriétaire du parapluie est présent / La fille de l'auteur entre dans la salle / Deux visiteurs habitaient le même immeuble / La guide possède la même clé = C'est le monsieur à la casserole.
+G: Choisir le bon relatif après une préposition
+T: Après une préposition, pour une chose, on emploie lequel, laquelle, lesquels, lesquelles : la casserole dans laquelle, les outils avec lesquels. Le mot s'accorde avec le nom qui précède.
+T: Avec à et de, lequel se contracte : à + lequel donne auquel, de + lequel donne duquel. Le féminin singulier ne change pas : à laquelle, de laquelle.
+T: Dont remplace un simple de : la clé dont je parle, un film dont j'ai oublié le titre. Mais après une locution comme à côté de, près de, au sujet de, dont est impossible : le lac près duquel, la lettre au sujet de laquelle.
+T: Pour une personne, qui est toujours possible et souvent plus léger : l'homme à côté de qui, l'amie avec qui. Gardez lequel pour les choses, et vous ne vous tromperez pas.
+R: Les formes|masculin singulier:le projet auquel je pense|féminin singulier:la lettre à laquelle je réponds|masculin pluriel:les objets auxquels je tiens|féminin pluriel:les idées auxquelles je crois|après une locution:le parc près duquel j'habite
+R: Le verbe commande|penser à:le voyage auquel je pense|parler de:le voyage dont je parle|compter sur:l'aide sur laquelle je compte|se servir de:l'outil dont je me sers|la raison:la raison pour laquelle je pars
+N: Le portugais parlé supprime volontiers la préposition : a carta que eu não respondi. En français, elle reste obligatoire, même à l'oral soigné : la lettre à laquelle je n'ai pas répondu, parce qu'on répond à une lettre.
+V: tenir à = ter apego a, fazer questão de = = Je tiens beaucoup à cette montre. = Avec un infinitif, tenir à signifie vouloir absolument.
+V: avoir honte de = ter vergonha de = = Il a honte d'avoir menti. = Le h de honte est aspiré : la honte.
+V: une averse = um aguaceiro = = On a été surpris par une averse. = Forte et brève. Il pleut à verse a la même origine.
+V: démolir = demolir = = On a démoli l'ancienne gare. = Familier au figuré : démolir quelqu'un dans une critique.
+V: tendre = estender, oferecer com a mão = = Elle m'a tendu un verre d'eau. = Tendre la main, tendre une feuille. L'adjectif tendre signifie doux.
+V: retrouver la trace de = localizar, reencontrar = = J'ai retrouvé la trace d'un vieil ami. = Après une recherche. Le contraire : perdre la trace de.
+V: un bibelot = um enfeite de estante = = Sa table est couverte de bibelots. = Petit objet décoratif, souvent sans valeur.
+V: se débarrasser de = livrar-se de = = Débarrasse-toi de ces vieux journaux. = Débarrasser la table : enlever les assiettes.
+V: d'occasion = de segunda mão = = Un vélo d'occasion en bon état. = Une occasion est aussi une chance ou une circonstance.
+V: ça alors = não acredito, caramba = = Ça alors, tu habites ici aussi ? = Exprime une vraie surprise, à l'oral.
+V: un souvenir = uma lembrança = = Ce coquillage est un souvenir de vacances. = L'objet ou ce qu'on garde en tête. La mémoire est la faculté.
+V: hériter de = herdar = = Elle a hérité d'une vieille horloge. = Avec de : la maison dont il a hérité.
+M: C'est un projet ___ je pense depuis des années. = auquel / dont / que / duquel = Penser à : à + lequel donne auquel.
+M: Voici le lac près ___ nous campions. = duquel / dont / auquel / lequel = Après près de, dont est impossible.
+M: C'est un livre ___ j'ai oublié le titre. = dont / que / duquel / auquel = Le titre du livre : simple de, donc dont.
+M: Les valeurs ___ elle croit l'aident à avancer. = auxquelles / lesquelles / dont / auxquels = Croire à, et valeurs est féminin pluriel.
+M: L'outil ___ je me sers coupe mal. = dont / que / avec / auquel = Se servir de.
+X: C'est la raison pour [laquelle] je suis venu. = un relatif = La raison pour laquelle : féminin singulier.
+X: Les amis sur [qui|lesquels] je comptais ne sont pas venus. = un relatif = Personnes : qui ou lesquels sont corrects.
+X: La maison [dont] il a hérité est en ruine. = un relatif = Hériter de quelque chose.
+X: Les questions [auxquelles] tu n'as pas répondu comptent double. = un relatif = Répondre à, féminin pluriel.
+X: Le tiroir dans [lequel] je range mes clés est coincé. = un relatif = Tiroir est masculin singulier.
+O: É a razão pela qual eu vim. = c'est la raison pour laquelle je suis venu = Pela qual devient pour laquelle.
+O: O prédio ao lado do qual eu moro é novo. = l'immeuble à côté duquel j'habite est neuf = De se contracte avec lequel : duquel.
+O: Trouxe um objeto de que gosto muito. = j'ai apporté un objet auquel je tiens = Tenir à, donc auquel.
+C: la lettre à laquelle je n'ai jamais répondu = À prend un accent. Laquelle s'écrit en un mot.
+C: les outils avec lesquels il travaille = Lesquels se prononce lékel. On ne prononce pas le s du milieu.
+I2: LER Voici l'annonce que le musée affiche à l'entrée pour préparer sa prochaine exposition.
+D2: Annonce: Vous possédez un objet dont personne ne comprend la valeur, sauf vous ? Prêtez-le-nous pour trois mois. = Você tem um objeto cujo valor ninguém entende, a não ser você? Empreste-o para nós por três meses.
+D2: Annonce: Nous n'acceptons ni bijoux, ni œuvres d'art, ni bibelots achetés pour l'occasion. L'objet doit avoir servi, vieilli, peut-être même déplu. = Não aceitamos joias, obras de arte nem enfeites comprados para a ocasião. O objeto deve ter sido usado, ter envelhecido e talvez até desagradado.
+D2: Annonce: Joignez un texte de cent mots dans lequel vous raconterez son histoire. Les textes sur lesquels nous aurons un doute seront vérifiés, avec tact. = Junte um texto de cem palavras em que você conte a história dele. Os textos que nos deixarem em dúvida serão verificados, com delicadeza.
+D2: Annonce: Votre nom n'apparaîtra que si vous le souhaitez. L'an dernier, la moitié des prêteurs sont restés anonymes, dont l'auteur du texte le plus lu. = Seu nome só aparecerá se você quiser. No ano passado, metade dos que emprestaram ficou anônima, inclusive o autor do texto mais lido.
+D2: Annonce: À la fin de l'exposition, chaque objet sera rendu. Ceux qu'on oubliera de venir chercher rejoindront la salle des objets abandonnés, laquelle, curieusement, attire le plus de monde. = No fim da exposição, cada objeto será devolvido. Os que ninguém vier buscar irão para a sala dos objetos abandonados, a qual, curiosamente, é a que mais atrai público.
+Q2: Quel objet serait refusé ? = Une bague ancienne / Une chaussure usée / Un vieux réveil cassé / Un cahier d'écolier = Ni bijoux, ni œuvres d'art, ni bibelots achetés pour l'occasion.
+Q2: Que devient un objet que personne ne vient reprendre ? = Il est exposé dans une autre salle / Il est vendu / Il est jeté / Il est envoyé à son prêteur = Il rejoint la salle des objets abandonnés.
+P: Écrivez le texte demandé par le musée (sept phrases environ) sur un objet auquel vous tenez. Employez au moins trois relatifs différents, dont un composé. = Voici le carnet dans lequel mon grand-père notait la pluie. Chaque soir, il écrivait un chiffre et parfois un mot. C'est un objet dont personne ne voulait après sa mort. Moi, j'y tiens parce qu'il m'a appris la patience. Il y a une page à laquelle je reviens souvent, celle du jour où je suis né. Ce jour-là, il n'a noté aucun chiffre, seulement mon prénom. C'est la raison pour laquelle je ne m'en débarrasserai jamais. = Employer un relatif composé:lequel|laquelle|lesquel|auquel|auxquel|duquel|desquel ; Employer un relatif simple:dont|\bou je|\bou il|\bou elle|\bou nous|qui|que ; Raconter l'origine:grand|pere|mere|ami|trouve|offert|achete|herit|donne|quand|jour ; Dire votre attachement:tiens|raison|important|jamais|debarrass|precieu|souvenir|cher = Voici … dans lequel… C'est un objet dont… C'est la raison pour laquelle…
+P: Vous avez perdu quelque chose dans un train. Décrivez l'objet et les circonstances en quatre phrases, avec dans lequel, dont ou à côté de laquelle. = Bonjour, j'ai oublié un sac gris dans le train de dix-huit heures pour Lyon. C'est un sac dont la fermeture est cassée et dans lequel se trouvent deux livres. J'étais assis côté fenêtre, voiture cinq. La dame à côté de laquelle je voyageais l'a peut-être remis au contrôleur. = Décrire l'objet:sac|valise|telephone|cle|livre|parapluie|manteau|portefeuille|veste|carnet|ordinateur|gris|noir|bleu|rouge ; Donner les circonstances:train|voiture|heure|hier|matin|place|gare|assis ; Employer un relatif précis:dont|lequel|laquelle|lesquel|auquel|duquel|a cote de qui = J'ai oublié… C'est un sac dont… et dans lequel…
+L: C'est une lettre à laquelle je n'ai jamais répondu. = É uma carta que nunca respondi.
+L: Voici une clé dont la porte n'existe plus. = Esta é uma chave cuja porta não existe mais.
+L: C'est la raison pour laquelle je suis ici. = É por essa razão que estou aqui.
+
+@B2-6-6|La soirée d'ouverture|Missão do bloco 6: programar um festival; o aposto|defender uma escolha cultural e escrever o texto de um programa|missao
+I: Un festival de quartier doit choisir le spectacle de sa première soirée. Quatre organisateurs se réunissent.
+D: Directrice: Il nous reste une soirée à attribuer, celle de l'ouverture, et trois propositions. Nous avons deux mille euros et une cour de trois cents places. Antoine ? = Falta definir uma noite, a de abertura, e temos três propostas. Contamos com dois mil euros e um pátio de trezentos lugares. Antoine?
+D: Antoine: Je défends Le Vestiaire, une pièce de Rosa Quintard. Deux comédiennes, un décor qui tient dans une valise. C'est drôle, rapide, accessible. = Eu defendo O Vestiário, uma peça de Rosa Quintard. Duas atrizes, um cenário que cabe numa mala. É engraçada, ágil, acessível.
+D: Inès: Je l'ai vue, le texte est brillant. Mais en plein air, sans micros, on n'entendra rien au-delà du cinquième rang. = Eu vi, o texto é brilhante. Mas, ao ar livre, sem microfones, não se vai ouvir nada depois da quinta fila.
+D: Antoine: Louons des micros. = Vamos alugar microfones.
+D: Inès: Avec quel argent ? Je propose plutôt un film muet accompagné par l'orchestre du conservatoire. Les jeunes jouent gratuitement, et leurs familles rempliront la moitié de la cour. = Com que dinheiro? Prefiro propor um filme mudo acompanhado pela orquestra do conservatório. Os jovens tocam de graça, e as famílias deles vão encher metade do pátio.
+D: Hugo: Un film muet, le premier soir ? Les adolescents du quartier ne viendront jamais. Je vote pour un concert de Baya Selmi. Révélée par une vidéo filmée dans sa cuisine, elle chante en français et en arabe. = Um filme mudo na primeira noite? Os adolescentes do bairro nunca vão vir. Eu voto num show da Baya Selmi. Revelada por um vídeo gravado na própria cozinha, ela canta em francês e em árabe.
+D: Directrice: Son cachet ? = E o cachê dela?
+D: Hugo: Deux mille huit cents euros. Je sais, c'est au-dessus de nos moyens. Mais elle a grandi à deux rues d'ici, et si elle anime aussi un atelier au collège, la ville prend mille euros à sa charge. = Dois mil e oitocentos euros. Eu sei, está acima das nossas possibilidades. Mas ela cresceu a duas ruas daqui e, se também der uma oficina na escola, a prefeitura cobre mil euros.
+D: Inès: Voilà qui change tout. Et si l'orchestre l'accompagnait sur deux chansons ? On garderait les familles, et le film passerait dimanche. = Isso muda tudo. E se a orquestra a acompanhasse em duas músicas? A gente manteria as famílias, e o filme passaria no domingo.
+D: Directrice: Adopté. Antoine, ta pièce ouvrira la saison d'hiver, en salle. On t'entendra jusqu'au dernier rang. = Aprovado. Antoine, a sua peça vai abrir a temporada de inverno, em teatro fechado. Vão ouvir você até a última fila.
+Q: Quel est le défaut de la pièce, selon Inès ? = On l'entendrait mal dehors / Son texte est faible / Elle demande un grand décor / Elle coûte trop cher en comédiens = En plein air, sans micros, on n'entendra rien au-delà du cinquième rang.
+Q: Quel avantage l'orchestre apporte-t-il ? = Il attire un public assuré / Il possède ses propres micros / Il rapporte mille euros / Il plaît aux adolescents = Les familles des jeunes musiciens rempliront la moitié de la cour.
+Q: Combien le festival paiera-t-il finalement pour Baya Selmi ? = Mille huit cents euros / Deux mille huit cents euros / Mille euros / Deux mille euros = Deux mille huit cents moins les mille euros pris en charge par la ville.
+Q: Comment l'accord est-il trouvé ? = En combinant plusieurs propositions / En votant à main levée / En renonçant à deux projets / En augmentant le prix des places = Le concert ouvre avec l'orchestre, le film passe dimanche, la pièce ouvrira la saison d'hiver.
+G: L'apposition : beaucoup d'informations, peu de mots
+T: Dans un programme ou une biographie, on évite d'enchaîner elle est, elle a, elle fait. On détache un groupe en tête de phrase, suivi d'une virgule : Née à Dakar, formée à Lyon, la danseuse revient avec un solo.
+T: Le groupe détaché peut être un participe (révélée par une vidéo), un adjectif (discret et tenace), un nom sans article (fils de boulanger, ancien boxeur).
+T: Règle d'or : le groupe détaché en tête doit décrire le sujet du verbe qui suit. Née à Dakar, le public l'adore est une faute, car c'est la chanteuse qui est née à Dakar, pas le public.
+T: Le participe et l'adjectif s'accordent avec ce sujet : révélées très jeunes, les deux sœurs. Le portugais construit ces phrases de la même façon.
+R: Alléger une présentation|participe:révélée à vingt ans, elle remplit les salles|adjectif:sensible et drôle, ce spectacle plaît à tous|nom sans article:fils de marin, il chante la mer|âge:âgé de neuf ans, le pianiste étonne|après le nom:Le Vestiaire, pièce pour deux comédiennes, dure une heure
+N: Le cachet est la somme que touche un artiste pour une représentation. Le même mot désigne aussi un comprimé à la pharmacie et la marque sur un timbre. Le contexte suffit toujours à trancher.
+V: au-dessus de nos moyens = acima das nossas possibilidades = = Ce traiteur est au-dessus de nos moyens. = Les moyens, au pluriel : l'argent dont on dispose.
+V: un cachet = um cachê = = Elle a reversé son cachet à une association. = Seulement pour les artistes. Un employé touche un salaire.
+V: en plein air = ao ar livre = = Un cinéma en plein air tout l'été. = Le contraire, pour un spectacle : en salle.
+V: une pièce = uma peça = = Nous montons une pièce comique. = Au théâtre, on dit monter une pièce. C'est aussi un élément de la maison.
+V: le décor = o cenário = = Le décor change trois fois. = Le mot cenário est trompeur : un scénario est le texte d'un film.
+V: une révélation = uma revelação = = Ce pianiste est la révélation de l'année. = Se dit d'un artiste que l'on découvre.
+V: complet = lotado = = Le concert affiche complet depuis lundi. = Afficher complet : ne plus avoir de places. Se dit aussi d'un hôtel.
+V: une représentation = uma apresentação, uma sessão de teatro = = La seconde représentation est annulée. = Pour le cinéma, on dit une séance.
+V: animer un atelier = conduzir uma oficina = = Il anime un atelier d'écriture. = Animer un débat, une réunion ou une émission aussi.
+V: en avant-première = em pré-estreia = = Le film sera montré en avant-première. = La première est la représentation inaugurale.
+V: grand public = para o grande público, popular = = C'est une comédie grand public. = Invariable après le nom. Le grand public désigne l'ensemble des gens.
+V: un coup de cœur = um favorito, uma paixão = = Voici mon coup de cœur de la saison. = Ne pas confondre avec un coup de foudre, réservé à l'amour, ou presque.
+M: ___, la chanteuse a donné son premier concert à seize ans. = Née à Marseille / Né à Marseille / Naissante à Marseille / Naître à Marseille = Participe accordé avec chanteuse.
+M: Choisissez la phrase correcte. ___ = Âgé de neuf ans, le pianiste a ému la salle. / Âgé de neuf ans, la salle a applaudi le pianiste. / Âgée de neuf ans, le pianiste a ému la salle. / Âgé de neuf ans, on a applaudi le pianiste. = Le groupe détaché décrit le sujet du verbe : le pianiste.
+M: ___, il connaît tous les ports du pays. = Fils de pêcheur / Fils des pêcheur / Le fils de pêcheur / Un fils pêcheur de = Le nom en apposition se passe d'article.
+M: Il n'y a plus une seule place : le concert affiche ___. = complet / plein / rempli / fermé = Afficher complet est l'expression consacrée.
+M: Vingt mille euros pour une soirée ? C'est au-dessus de nos ___. = moyens / finances / budgets / argents = Au-dessus de nos moyens : trop cher pour nous.
+X: [Révélées] par un concours, les deux sœurs tournent dans toute l'Europe. = révéler, au participe passé = Accord avec les deux sœurs, féminin pluriel.
+X: La comédienne [anime] un atelier de théâtre chaque mercredi. = animer = Animer un atelier : le diriger.
+X: S'il pleut, le concert en plein [air] aura lieu dans le gymnase. = un mot = En plein air : dehors.
+X: Le film sera présenté en avant-[première] mardi, une semaine avant sa sortie. = un mot = En avant-première : avant tout le monde.
+X: [Âgé] de douze ans, le violoniste a joué sans partition. = âge, sous forme d'adjectif = Âgé de, accordé avec violoniste, ici masculin.
+O: Nascida em Lisboa, ela canta em três línguas. = née à Lisbonne elle chante en trois langues = Le participe s'accorde avec elle.
+O: Esse cachê está acima das nossas possibilidades. = ce cachet est au-dessus de nos moyens = Moyens, au pluriel.
+O: O cenário cabe numa mala. = le décor tient dans une valise = Tenir dans : avoir la place d'entrer.
+C: révélée par une vidéo, elle remplit les salles = Révélée porte trois accents aigus. Remplit se termine par un t.
+C: le concert affiche complet depuis lundi = Affiche a deux f. Complet se prononce sans t final.
+I2: LER Le programme du festival est prêt. Voici ce que découvrent les habitants.
+D2: Annonce: Vendredi, vingt heures : Baya Selmi et l'orchestre du conservatoire. Née à deux rues de notre cour, révélée par une chanson filmée entre l'évier et la fenêtre, la chanteuse revient chez elle. = Sexta, vinte horas: Baya Selmi e a orquestra do conservatório. Nascida a duas ruas do nosso pátio, revelada por uma música gravada entre a pia e a janela, a cantora volta para casa.
+D2: Annonce: Sur deux morceaux, quarante jeunes musiciens l'accompagneront. Le plus jeune, violoniste de onze ans, a promis de ne pas avoir le trac. Nous n'en croyons rien. = Em duas músicas, quarenta jovens músicos vão acompanhá-la. O mais novo, violinista de onze anos, prometeu não ficar nervoso. Não acreditamos nem um pouco.
+D2: Annonce: Samedi, dès quinze heures : ateliers gratuits de chant et d'affiches, ouverts à tous à partir de huit ans. Places limitées, inscription sur place. = Sábado, a partir das quinze horas: oficinas gratuitas de canto e de cartazes, abertas a todos a partir de oito anos. Vagas limitadas, inscrição no local.
+D2: Annonce: Dimanche, vingt et une heures trente : Le Voleur de parapluies, film muet accompagné au piano. Apportez un coussin, nos chaises ne sont pas grand public. = Domingo, vinte e uma e trinta: O Ladrão de Guarda-Chuvas, filme mudo acompanhado ao piano. Traga uma almofada, nossas cadeiras não agradam a todos os públicos.
+D2: Annonce: En cas de pluie, tout aura lieu dans le gymnase du collège, moins romantique mais parfaitement sec. = Em caso de chuva, tudo acontecerá no ginásio da escola, menos romântico, mas perfeitamente seco.
+Q2: Quel public ne peut pas participer aux ateliers ? = Les enfants de moins de huit ans / Les adultes / Les habitants d'autres quartiers / Les personnes non inscrites en ligne = Ouverts à tous à partir de huit ans, avec inscription sur place.
+Q2: Quel conseil pratique donne-t-on pour dimanche ? = Prévoir de quoi s'asseoir confortablement / Prendre un parapluie / Arriver deux heures à l'avance / Réserver sa chaise = Apportez un coussin.
+Q2: Quel ton domine dans ce programme ? = Chaleureux et légèrement humoristique / Solennel et officiel / Inquiet et prudent / Purement technique = Le trac du violoniste, les chaises qui ne sont pas grand public, le gymnase moins romantique.
+P: Rédigez pour le programme la présentation d'un artiste inventé (six phrases environ). Commencez au moins deux phrases par un groupe détaché, et donnez envie de venir. = Né dans une ferme sans électricité, Tomas Arrieta a découvert le piano à quinze ans. Autodidacte et têtu, il a appris seul en écoutant la radio. Son premier disque, enregistré en une nuit, a surpris tout le monde. Sur scène, il parle peu, mais ses mains racontent. Il jouera vendredi des morceaux que personne n'a encore entendus. Venez tôt, la salle affichera vite complet. = Employer un groupe détaché:^(ne|nee|nes|revele|revelee|revelees|forme|formee|age|agee|fils|fille|ancien|ancienne|autodidacte|discret|discrete|connu|connue|passionne|passionnee|originaire|installe|installee|decouvert|decouverte|habitue|habituee)\b|(ne|nee|revelee?|formee?|agee?) (a|au|en|dans|de|par|d'un)|fil(s|le) de|autodidacte|ancien(ne)? ; Résumer un parcours:a (appris|decouvert|commence|joue|chante|etudie|grandi|enregistre|publie|gagne)|premier|debut|depuis ; Donner envie:venez|ne manquez|decouvr|courez|complet|jamais|rare|unique|surpr = Né à…, … a découvert… Autodidacte et têtu, il… Venez…
+P: Lors de la réunion, on préfère un artiste connu mais cher. Défendez en six phrases votre artiste moins connu : concédez un point, donnez deux arguments, proposez un compromis. = Je reconnais qu'un nom célèbre remplirait la cour sans effort. Mais son cachet est au-dessus de nos moyens, et il ne nous resterait rien pour les ateliers. Ma chanteuse, elle, connaît le quartier et accepte de rencontrer les collégiens. En outre, le public aime découvrir quelqu'un avant tout le monde. Je propose qu'elle ouvre la soirée avec l'orchestre. Si la cour est pleine, nous inviterons une vedette l'an prochain. = Concéder:reconnais|certes|c'est vrai|je comprends|bien sur|j'admets|il est vrai ; Argumenter:mais|en outre|de plus|en revanche|parce qu|car|d'abord|ensuite|d'autant ; Proposer un compromis:propos|et si|pourrait|pourrions|on peut|l'an prochain|a condition = Je reconnais que… Mais… Je propose que…
+P: Le lendemain du festival, écrivez un avis de cinq phrases sur la soirée d'ouverture : une réussite, un défaut, une suggestion. = La soirée d'ouverture a été un vrai coup de cœur. Accompagnée par quarante jeunes, la chanteuse a crevé l'écran, si l'on peut dire, sans écran. En revanche, on entendait mal les paroles depuis les derniers rangs. Il faudrait ajouter deux haut-parleurs au fond de la cour. Je reviendrai l'an prochain, avec un coussin. = Signaler une réussite:coup de coeur|reussi|magnifique|bravo|merci|j'ai (aime|adore)|emu|superbe|formidable|excellent|belle ; Signaler un défaut:en revanche|mais|dommage|cependant|trop|mal|manqu|regrett ; Suggérer:il faudrait|vous (pourriez|devriez)|on pourrait|je (suggere|propose)|la prochaine fois|l'an prochain|pourquoi ne pas = Un vrai coup de cœur… En revanche… Il faudrait…
+L: Révélée par une vidéo, elle remplit les salles. = Revelada por um vídeo, ela lota as salas.
+L: C'est au-dessus de nos moyens. = Está acima das nossas possibilidades.
+L: Voilà qui change tout. = Isso muda tudo.

@@ -55,7 +55,7 @@ async def main():
         elif v=='fala': await g.click('#mic');await g.wait_for_selector('#pe.ok,#pe.no');await g.click('#vf')
         else:
             t=x['t']
-            if st['d'] and await g.evaluate("!S.lido[kd(S.p)]&&!S.play[kd(S.p)]"): await g.click('[data-dial="1"]');await g.wait_for_function('!!S.play[kd(S.p)]')
+            if st['d'] and await g.evaluate("!S.p.dial.ler&&!S.lido[kd(S.p)]&&!S.play[kd(S.p)]"): await g.click('[data-dial="1"]');await g.wait_for_function('!!S.play[kd(S.p)]')
             if t in('mc','esc'): await g.click(f"[data-op='{x['c'] if certa else (x['c']+1)%len(x['op'])}']")
             elif t=='ord':
                 L=lambda s:re.sub(r'\s+',' ',s.lower())
@@ -133,13 +133,23 @@ async def main():
     # 9. áudio falha
     await ir_aula(g,'p2-jours');await certo(g);await g.evaluate('window.__semAudio=true');await g.click('[data-dial="1"]');await g.wait_for_selector('#ler:visible');await g.click('#ler');await g.evaluate('window.__semAudio=false');await g.click('[data-seg]');await certo(g);ok('áudio quebrado conta como leitura',await g.evaluate("D.eventos[D.eventos.length-1].d.h")=='leitura')
     # 10. todas as aulas até o fim
-    for i in await g.evaluate('CT.ordem'):
-        await ir_aula(g,i);m=await g.evaluate('S.ordem.length');await ate_fim(g)
-    ok('as 12 aulas vão até o fim',await g.evaluate('feitas().size')==12)
+    T=await g.evaluate('CT.ordem');alvo=T if '--todas' in sys.argv else [i for k,i in enumerate(T) if k%17==0 or k%48==47]
+    for i in alvo: await ir_aula(g,i);await ate_fim(g);print('  aula',i,flush=True)
+    ok(f'{len(alvo)} aulas vão até o fim',await g.evaluate('a=>a.every(i=>feitas().has(i))',alvo))
+    await g.evaluate("sub=['teste'];mostrar()")
+    for k in range(200):
+        if not await g.query_selector('#ns'): break
+        n=await g.evaluate("document.querySelector('.pag .sub').textContent");q=await g.evaluate("Object.values(CT.itens).find(c=>c.x.q===document.querySelector('.q').dataset.q)?.x.c??0") if False else 0
+        if n.startswith(('A1','A2')):
+            await g.evaluate("()=>{const t=document.querySelector('.q').textContent.replace(/\\u00a0/g,' '),o=[...document.querySelectorAll('.op')].map(b=>b.textContent.replace(/\\u00a0/g,' '));const c=Object.values(CT.itens).find(c=>c.x.op&&c.x.q===t&&c.x.op.length===o.length&&c.x.op.every(z=>o.includes(z)));document.querySelector(`[data-op='${c.x.c}']`).click()}");await g.click('#ok')
+        else: await g.click('#ns')
+    t=await g.inner_text('.resumo');ok('teste sobe de nível com acertos e para nos erros','B1' in t,t);await foto(g,'24-teste')
+    await g.click('#ac');ok('ponto de partida passa a valer',await g.evaluate("ordemMinha().every(a=>['B1','B2','C1'].includes(CT.nivel[a]))"))
+    await g.evaluate("D.doc('perfil',{...D.perfil,inicio:'zero'})")
     await foto(g,'13-curso') if not await g.evaluate("sub=null;aba='curso';mostrar()") else None
     # 11. treino e simulado
-    await g.evaluate("sub=['treino'];cfg={n:5,h:'escuta',de:'mistas',modo:'aprender'};aba='praticar';mostrar()");await foto(g,'14-treino');await g.click('#ir');await ate_fim(g)
-    await g.evaluate("sub=['treino'];cfg={n:5,h:'gramatica',de:'mistas',modo:'simulado'};mostrar()");await g.click('#ir')
+    await g.evaluate("sub=['treino'];cfg={n:5,h:'escuta',de:'mistas',modo:'aprender',nv:'A1'};aba='praticar';mostrar()");await foto(g,'14-treino');await g.click('#ir');await ate_fim(g)
+    await g.evaluate("sub=['treino'];cfg={n:5,h:'gramatica',de:'mistas',modo:'simulado',nv:'todos'};mostrar()");await g.click('#ir')
     for i in range(5):
         x=await g.evaluate('S.p.x')
         if x['t'] in('mc','esc'): await g.click(f"[data-op='{x['c']}']")

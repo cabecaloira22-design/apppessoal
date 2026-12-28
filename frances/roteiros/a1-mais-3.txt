@@ -1,0 +1,320 @@
+# Complementos do A1: blocos 5 e 6
+
++c5-1
+Q: Onde está o marido da prima na foto? = À direita / À esquerda / No meio / Não aparece = Son mari est là, à droite.
+V: les grands-parents = os avós = lê gran parã = Mes grands-parents ont quatre enfants. = Avô é le grand-père, e avó, la grand-mère.
+V: l'oncle = o tio = lonkl = Mon oncle habite à Nantes. = Masculino: mon oncle, ton oncle.
+V: la tante = a tia = la tant = Ma tante est professeure. = Tia da escola não se diz tante: é la maîtresse.
+V: le neveu = o sobrinho = le nevê = Mon neveu a trois ans. = Sobrinha é la nièce. Neto é le petit-fils.
+V: le beau-frère = o cunhado = le bô frér = Mon beau-frère est belge. = Cunhada é la belle-sœur, e sogro, le beau-père.
+V: marié = casado = mariê = Ils sont mariés et ils ont un fils. = Mulher escreve mariée. Les mariés são os noivos.
+V: l'aîné = o filho ou irmão mais velho = lénê = Paul est l'aîné, il a trente ans. = Feminino: l'aînée, com o mesmo som.
+M: Julie cherche ___ frère. = son / sa / ses / s' = Frère é masculino: son, mesmo sendo o irmão de Julie.
+M: Nous adorons ___ grands-parents. = nos / notre / nous / notres = Vários avós, de nós: nos.
+M: Madame, vous venez avec ___ enfants ? = vos / votre / vous / ta = Vários filhos, tratamento por vous: vos.
+X: Le frère de ma mère, c'est mon [oncle]. = tio = L'oncle, masculino.
+X: Mes voisins vendent la voiture de [leurs] parents. = deles, plural = Vários donos e vários pais: leurs, com s.
+X: Le fils de ma sœur, c'est mon [neveu]. = sobrinho = Le neveu. Cuidado: não é neto.
+S: Voici son mari. / Voici ton mari. / Voici mon mari. = Só a primeira consoante muda: s, t ou m.
+O: Nossos avós moram em Marselha. = nos grands-parents habitent à Marseille = Nos, porque são vários.
+O: A tia dela tem três filhos. = sa tante a trois enfants = Tante é feminino: sa.
+C: mon oncle est marié = Mon liga com oncle, e o n soa.
+I2: Numa festa de casamento, Emma pergunta a Julien quem é quem.
+D2: Emma: Qui est le monsieur avec la cravate verte ? = Quem é o senhor de gravata verde?
+D2: Julien: C'est mon oncle Albert, le frère de ma mère. = É meu tio Albert, irmão da minha mãe.
+D2: Emma: Et la dame à côté de lui, c'est ta tante ? = E a senhora ao lado dele, é sua tia?
+D2: Julien: Non ! C'est ma mère ! = Não! É minha mãe!
+D2: Emma: Oh, pardon ! Elle est très jeune ! Et le petit garçon, là ? = Ah, desculpe! Ela é tão jovem! E o menininho ali?
+D2: Julien: C'est mon neveu. Et il mange le gâteau des mariés ! = É meu sobrinho. E ele está comendo o bolo dos noivos!
+Q2: Quem é a senhora ao lado de Albert? = A irmã dele / A mulher dele / A mãe dele / A filha dele = É a mãe de Julien, e Albert é le frère de ma mère. Então ela é irmã de Albert.
+Q2: O que o menino está fazendo? = Comendo o bolo do casamento / Dançando com os noivos / Procurando a mãe / Dormindo na mesa = Il mange le gâteau des mariés.
+L: Voici mon oncle et ma tante. = Estes são meu tio e minha tia.
+L: Mon neveu a trois ans. = Meu sobrinho tem três anos.
+
++c5-2
+Q: Como é o jeito da amiga de Sophie? = Gentil e um pouco tímida / Gentil e falante / Séria e calma / Simpática e engraçada = Très gentille, mais un peu timide.
+V: les yeux = os olhos = lê ziê = Il a les yeux verts. = O singular é bem diferente: un œil.
+V: la barbe = a barba = la barb = Mon frère a une barbe rousse. = Bigode é la moustache.
+V: mince = magro, esbelto = mãss = Elle est grande et mince. = É neutro ou elogio. Maigre é magro demais.
+V: roux = ruivo = ru = Luc est roux, comme son père. = Feminino: rousse. O x não soa.
+V: bouclé = cacheado = buclê = J'ai les cheveux bouclés. = Liso é raide: les cheveux raides.
+V: drôle = engraçado = drol = Ton cousin est très drôle. = Também pode ser estranho: c'est drôle.
+V: bavard = falante, tagarela = bavar = Mon voisin est bavard. = Feminino: bavarde, com d que soa.
+M: Elle a les yeux ___. = bleus / bleu / bleue / bleues = Yeux é masculino plural: bleus.
+M: Nous avons une ___ voisine très gentille. = nouvelle / nouveau / nouvel / nouvelles = Nouveau vira nouvelle no feminino e vem antes do substantivo.
+M: C'est un ___ homme. = vieil / vieux / vieille / vieilles = Antes de vogal ou h mudo, vieux vira vieil para ligar melhor.
+X: Ma mère est très [gentille]. = gentil = No feminino, dobra o l e ganha e: gentille.
+X: Il a les cheveux [blonds]. = blond = Cheveux é plural: blonds, com d e s mudos.
+X: Mon père est roux et ma sœur est [rousse]. = roux = Roux vira rousse, e aí o ss soa.
+S: Elle est grande. / Il est grand. / Ils sont grands. = No feminino, o d soa no fim.
+O: Meu irmão tem olhos verdes. = mon frère a les yeux verts = Traço do corpo leva artigo: les yeux verts.
+O: É uma garota muito engraçada. = c'est une fille très drôle = Drôle vem depois do substantivo.
+C: elle est petite et brune = O e final do feminino faz soar o t de petite e o n de brune.
+I2: LER Um cartaz na porta da padaria do bairro.
+D2: Article: Perdu : Moka, un petit chat noir et blanc. = Perdido: Moka, um gatinho preto e branco.
+D2: Article: Il a les yeux verts et une longue queue noire. = Tem olhos verdes e um rabo preto comprido.
+D2: Article: Il porte un collier rouge. = Usa uma coleira vermelha.
+D2: Article: Il est timide avec les adultes, mais très gentil avec les enfants. = É tímido com adultos, mas muito carinhoso com crianças.
+D2: Article: Vous avez vu Moka ? Parlez à Élise, au café de la place. = Você viu o Moka? Fale com Élise, no café da praça.
+Q2: Qual destes gatos é o Moka? = Preto e branco, de rabo preto / Preto, de rabo branco / Preto e branco, de olhos azuis / Branco, de coleira preta = Noir et blanc, les yeux verts, une longue queue noire. A coleira é rouge.
+Q2: Com quem o Moka fica mais à vontade? = Com crianças / Com adultos / Com outros gatos / Só com Élise = Timide avec les adultes, mais très gentil avec les enfants.
+L: Il a les yeux verts et une barbe rousse. = Ele tem olhos verdes e barba ruiva.
+L: Elle est grande, mince et très drôle. = Ela é alta, magra e muito engraçada.
+
++c5-3
+Q: De que esporte Chloé gosta? = De bicicleta / De natação / De futebol / De nenhum = Moi non plus, sauf le vélo.
+V: préférer = preferir = prêfêrê = Je préfère le train. = O acento muda: je préfère, nous préférons.
+V: lire = ler = lir = J'aime lire le soir. = Je lis, nous lisons.
+V: la randonnée = a trilha, a caminhada longa = la rãdonê = On fait une randonnée dimanche. = Usa faire: faire de la randonnée.
+V: le jeu vidéo = o videogame = le jê vidêô = Il joue aux jeux vidéo. = No plural, só jeu muda: les jeux vidéo.
+V: le groupe = a banda, o grupo = le grup = C'est mon groupe préféré. = De música ou de pessoas.
+V: ennuyeux = chato, entediante = ãnuiê = Ce film est ennuyeux. = Feminino: ennuyeuse. Fala do que dá tédio.
+V: ensemble = juntos = ãssãbl = On cuisine ensemble ? = Não varia: ils jouent ensemble.
+M: Le dimanche, nous faisons ___ randonnée. = de la / du / à la / des = Faire de + la randonnée.
+M: Elle joue ___ cartes avec son père. = aux / des / à la / du = Jogo: jouer à. À + les vira aux.
+M: J'aime ___ musique brésilienne. = la / de la / de / du = Aimer pede artigo definido: la musique.
+X: Je n'aime pas [lire], je préfère les films. = ler = Depois de aimer, infinitivo sem preposição.
+X: Ils [jouent] du piano ensemble. = jouer = Com ils: jouent. O ent não soa.
+X: Je déteste le froid. Moi [aussi] ! = eu também = Détester tem sentido negativo, mas a frase é afirmativa. Por isso, moi aussi.
+S: J'aime lire. / J'aime rire. / J'aime dormir. = Lire começa com l. O r de rire vem da garganta.
+O: Eu prefiro ficar em casa. = je préfère rester à la maison = Préférer + infinitivo, sem preposição.
+O: Eles gostam de jogar tênis. = ils aiment jouer au tennis = Nada de de depois de aimer. Jogo pede à.
+C: j'adore ce groupe = Groupe termina em p, que soa.
+I2: Na rua, uma jornalista pergunta às pessoas sobre o domingo.
+D2: Journaliste: Le dimanche, qu'est-ce que vous aimez faire ? = No domingo, o que vocês gostam de fazer?
+D2: Karim: Moi, je fais de la randonnée avec mon chien. J'adore la forêt. = Eu faço trilha com meu cachorro. Adoro a floresta.
+D2: Claire: Moi, je lis toute la journée. Je déteste sortir le dimanche ! = Eu leio o dia inteiro. Detesto sair no domingo!
+D2: Karim: Moi aussi, je lis beaucoup, mais le soir. = Eu também leio muito, mas à noite.
+D2: Journaliste: Et le sport à la télé, vous aimez ? = E esporte na televisão, vocês gostam?
+D2: Claire: Ah non, c'est ennuyeux ! = Ah, não, é chato!
+D2: Karim: Pas du tout ! J'adore le foot ! = De jeito nenhum! Adoro futebol!
+Q2: O que Karim e Claire têm em comum? = Os dois leem / Os dois fazem trilha / Os dois gostam de futebol / Os dois ficam em casa = Claire: je lis toute la journée. Karim: moi aussi, je lis beaucoup.
+Q2: O que Claire não gosta de fazer aos domingos? = Sair / Ler / Cozinhar / Ficar em casa = Je déteste sortir le dimanche.
+L: Je préfère lire à la maison. = Prefiro ler em casa.
+L: Mes amis et moi, on joue ensemble. = Meus amigos e eu jogamos juntos.
+
++c5-4
+Q: O que Léa vai levar? = Uma sobremesa / Uma bebida / Música / Nada = Un dessert, si tu veux.
+V: inviter = convidar = ãvitê = J'invite mes voisins samedi. = No restaurante, je t'invite quer dizer eu pago.
+V: volontiers = com prazer = volontiê = Un café ? Volontiers ! = Aceita com educação. O s não soa.
+V: être pris = já ter compromisso = étr prí = Désolé, je suis pris ce soir. = Mulher diz je suis prise, com som de z.
+V: en famille = em família = ã famíi = On dîne en famille dimanche. = O ll soa como i, sem som de l.
+V: compter sur = contar com = contê sur = Tu peux compter sur moi. = A preposição muda: sur, e não avec.
+V: l'invité = o convidado = lãvitê = Les invités arrivent à huit heures. = Feminino: l'invitée.
+V: oublier = esquecer = ubliê = N'oublie pas le dessert ! = Sem de antes de coisa: j'oublie mes clés.
+M: Il est tard, nous ___ partir. = devons / doivent / devez / dois = Devoir com nous: devons.
+M: Vous ___ venir dimanche ? = pouvez / peuvent / pouvoir / peut = Pouvoir com vous: pouvez.
+M: Elle est fatiguée, elle ne ___ pas sortir. = veut / veux / vouloir / voulez = Vouloir com elle: veut, com t.
+X: Tu [dois] travailler demain ? = devoir = Devoir com tu: dois.
+X: Paul et Léa [veulent] inviter leurs voisins. = vouloir = Vouloir com ils: veulent. O l soa.
+X: Ce soir, on dîne [chez] Karim. = na casa de = Chez já contém o lugar: nada de à antes.
+S: Ils peuvent venir. / Il peut venir. / Ils veulent venir. = No plural, o v do fim soa: peuvent.
+O: Você pode contar comigo. = tu peux compter sur moi = Compter pede sur.
+O: Nós queremos convidar os vizinhos. = nous voulons inviter les voisins = Inviter vai direto, sem preposição.
+C: elle veut venir aussi = Veut com t, porque é elle. O t não soa.
+I2: Hugo responde por mensagem de voz a um convite de Nadia.
+D2: Hugo: Salut Nadia ! Merci pour ton invitation, c'est très gentil. = Oi, Nadia! Obrigado pelo convite, é muita gentileza.
+D2: Hugo: Mais je suis pris vendredi : ma sœur arrive de Montréal, et on dîne en famille. = Mas tenho compromisso na sexta: minha irmã chega de Montreal, e a gente janta em família.
+D2: Hugo: On peut passer après, vers dix heures, pour le dessert ? = A gente pode passar depois, lá pelas dez, para a sobremesa?
+D2: Hugo: Si c'est trop tard, je t'invite chez moi dimanche midi. = Se for tarde demais, convido você para almoçar em casa no domingo.
+D2: Hugo: Dis-moi ! Bisous. = Me diga! Beijos.
+Q2: Por que Hugo não vai ao jantar? = Vai jantar com a família / Vai viajar para Montreal / Tem que trabalhar / Tem outra festa = Ma sœur arrive de Montréal, et on dîne en famille.
+Q2: O que ele propõe primeiro? = Chegar só para a sobremesa / Almoçar no domingo / Mudar o jantar para sábado / Levar a sobremesa = On peut passer après, pour le dessert ? O domingo é a segunda opção.
+L: Tu peux compter sur moi ! = Pode contar comigo!
+L: Désolé, je suis pris vendredi. = Desculpe, tenho compromisso na sexta.
+
++c5-5
+Q: O que Julie faz? = É enfermeira / É médica / É professora / É cozinheira = Elle est infirmière à Lille.
+V: mettre la table = pôr a mesa = métr la tabl = Tu peux mettre la table ? = Tirar a mesa é débarrasser la table.
+V: se servir = servir-se = se servir = Servez-vous, je vous en prie. = Com tu: sers-toi.
+V: santé ! = saúde!, no brinde = sãtê = À ta santé ! = Só no brinde. Para quem espirra, à tes souhaits.
+V: l'apéritif = o aperitivo = lapêritif = On prend l'apéritif à sept heures. = Bebida e petiscos antes da refeição. Na fala, l'apéro.
+V: les fleurs = as flores = lê flér = J'apporte des fleurs. = Feminino, como em português.
+V: fais comme chez toi = fique à vontade = fé com xê tuá = Entre, fais comme chez toi ! = Com vous: faites comme chez vous.
+V: encore un peu = mais um pouco = ãcor ã pê = Encore un peu de salade ? = Diante de comida, encore quer dizer mais.
+M: Les enfants, ___ la table, s'il vous plaît ! = mettez / mettre / mets / mettent = Pedido a várias pessoas: a forma do vous, sem o pronome.
+M: Madame, je ___ présente mon frère. = vous / te / tu / toi = Com madame, o tratamento é vous, e ele fica antes do verbo.
+M: Encore du poulet ? Non merci, j'ai très bien ___. = mangé / manger / mangez / mange = J'ai + particípio: j'ai mangé.
+M: Merci ___ les fleurs, elles sont très belles ! = pour / par / à / des = Agradecer por algo: merci pour.
+X: Asseyez-[vous], je vous en prie. = uma palavra = S'asseoir é reflexivo: o pronome vai para depois do verbo na ordem.
+X: Et vous, qu'est-ce que vous [buvez] ? = boire = Boire com vous: buvez. Com je: je bois.
+X: J'arrive, on mange [dans] cinq minutes ! = daqui a = Dans conta a partir de agora.
+X: Entrez ! Faites comme [chez] vous ! = na casa de = Ao pé da letra: faça como na sua casa.
+S: Je te présente ma sœur. / Je vous présente ma sœur. / Je te présente ta sœur. = Te e ma. Uma consoante muda a pessoa.
+S: On mange dans deux heures. / On mange dans douze heures. / On mange à deux heures. = Dans deux heures é daqui a duas horas. À deux heures é às duas.
+O: Você quer mais um pouco de vinho? = tu veux encore un peu de vin = Un peu de, sem artigo.
+O: Eu vou pôr a mesa. = je vais mettre la table = Vais + infinitivo.
+C: merci pour les fleurs = O s de les e o de fleurs não soam.
+I2: Antoine chega à casa de Nadia para jantar.
+D2: Nadia: Entre, Antoine ! Oh, des fleurs, c'est gentil ! = Entre, Antoine! Ah, flores, que gentileza!
+D2: Antoine: Euh… elles sont pour ta mère. Elle est là ? = Ahn... são para sua mãe. Ela está?
+D2: Nadia: Oui, elle prépare l'apéritif. Donne-moi ton sac. = Está, está preparando o aperitivo. Me dê sua bolsa.
+D2: Antoine: Attention, il y a un gâteau dans le sac ! = Cuidado, tem um bolo na bolsa!
+D2: Nadia: Un gâteau ? Mais on a déjà une tarte ! = Um bolo? Mas a gente já tem uma torta!
+D2: Antoine: Pas de problème, on mange les deux ! = Sem problema, a gente come os dois!
+Q2: Para quem são as flores? = Para a mãe de Nadia / Para Nadia / Para a irmã de Nadia / Para a mãe de Antoine = Elles sont pour ta mère.
+Q2: O que acontece com a sobremesa? = Vai haver duas / Vai faltar / Antoine esqueceu o bolo / A torta ainda não está pronta = On a déjà une tarte. On mange les deux.
+L: Merci, c'est très gentil ! = Obrigado, é muita gentileza!
+L: Encore un peu d'eau, s'il te plaît. = Mais um pouco de água, por favor.
+
++c6-1
+Q: Qual é o número do quarto? = 212 / 202 / 210 / 112 = Chambre deux cent douze.
+V: la serviette = a toalha = la serviét = Il manque une serviette. = À mesa, é o guardanapo.
+V: la douche = o chuveiro, a ducha = la dux = La douche est dans la salle de bains. = Tomar banho é prendre une douche.
+V: la climatisation = o ar-condicionado = la climatizassion = Il y a la climatisation dans la chambre ? = Na fala, la clim.
+V: l'escalier = a escada = lescaliê = Prenez l'escalier à droite. = Masculino em francês.
+V: la vue = a vista = la vu = Cette chambre a une belle vue. = Vista para o mar: vue sur la mer.
+V: laisser = deixar = léssê = Je peux laisser mon sac ici ? = Verbo regular em -er.
+V: libérer la chambre = desocupar o quarto = libêrê la xãbr = Il faut libérer la chambre avant midi. = Frase típica no dia da saída.
+M: Le bar est ouvert de midi ___ minuit. = à / en / au / dans = De… à marca o intervalo.
+M: Les taxes sont ___. = comprises / compris / comprise / comprendre = Taxes é feminino plural: comprises, com som de z.
+M: Ma chambre est ___ troisième étage. = au / à la / en / du = Étage é masculino: au troisième étage.
+X: Je voudrais une chambre avec [vue] sur la mer. = vista = Avec vue, sem artigo, é a fórmula de hotel.
+X: L'ascenseur est en panne. Prenez l'[escalier]. = escada = Un escalier vale pela escada inteira.
+X: Je peux [laisser] mon sac à l'accueil ? = deixar = Depois de peux, infinitivo.
+S: C'est au deuxième étage. / C'est au douzième étage. / C'est au dixième étage. = Deuxième, douzième, dixième: a primeira vogal decide.
+O: O chuveiro não funciona. = la douche ne marche pas = Marcher, para aparelhos, é funcionar.
+O: Queria um quarto com varanda. = je voudrais une chambre avec un balcon = Balcon é a varanda do quarto.
+C: la vue est très belle = Vue leva um e final, que não soa.
+I2: Sophie está hospedada num hotel de praia e liga para a recepção.
+D2: Sophie: Bonjour, ici la chambre trois cent quatre. La climatisation ne marche pas. = Bom dia, aqui é do quarto 304. O ar-condicionado não funciona.
+D2: Agent: Désolé, madame. Il y a un autre problème ? = Desculpe, senhora. Há mais algum problema?
+D2: Sophie: Oui, il n'y a pas de serviettes. = Sim, não tem toalhas.
+D2: Agent: Je peux vous donner une autre chambre, la trois cent dix. = Posso lhe dar outro quarto, o 310.
+D2: Sophie: Et elle a aussi une vue sur la mer ? = E ele também tem vista para o mar?
+D2: Agent: Non, madame, sur le parking. = Não, senhora, para o estacionamento.
+D2: Sophie: Alors, je reste ici. Je préfère avoir chaud ! = Então fico aqui. Prefiro passar calor!
+Q2: Do que Sophie reclama? = Do ar-condicionado e da falta de toalhas / Do ar-condicionado e do barulho / Do chuveiro e da falta de toalhas / Do calor e da vista = La climatisation ne marche pas. Il n'y a pas de serviettes.
+Q2: Por que ela não troca de quarto? = Perderia a vista para o mar / O outro é menor / O outro é mais caro / O outro também é quente = O 310 dá para o parking, e ela prefere ficar com a vista.
+L: La douche ne marche pas. = O chuveiro não funciona.
+L: Je peux laisser mon sac ici ? = Posso deixar minha bolsa aqui?
+
++c6-2
+Q: Onde ficam os provadores? = No fundo / Na entrada / No primeiro andar / Ao lado do caixa = Les cabines sont au fond.
+V: serré = apertado = serê = Ce pantalon est trop serré. = Feminino: serrée, com o mesmo som.
+V: large = largo = larj = Cette veste est trop large. = Fala da largura. Comprido é long.
+V: la manche = a manga da roupa = la mãx = Une chemise à manches longues. = A fruta é la mangue.
+V: le miroir = o espelho = le miruar = Le miroir est à gauche. = Masculino, como em português.
+V: ça me plaît = eu gostei, me agrada = sa me plé = Ce modèle, ça me plaît ! = É o mesmo verbo de s'il vous plaît.
+V: hésiter = estar em dúvida = êzitê = J'hésite entre le bleu et le noir. = O h é mudo: j'hésite.
+V: rembourser = reembolsar = rãbursê = Vous pouvez me rembourser ? = O substantivo é le remboursement.
+M: Cette veste est trop chère. Je ne ___ prends pas. = la / le / les / elle = Veste é feminino: la, entre ne e o verbo.
+M: J'adore ces lunettes ! Je peux ___ essayer ? = les / le / la / leur = Lunettes é plural: les, antes do infinitivo.
+M: Ce manteau est joli, mais il est trop ___. = serré / serrée / serrés / serrées = Manteau é masculino singular: serré.
+X: J'aime ta robe, elle [te] va bien ! = pronome, em você = Aller bien à alguém: elle te va bien.
+X: Cette chemise ? Je [l'aime] beaucoup ! = aimer, com o pronome = Antes de vogal, la vira l'.
+X: Vous avez ce modèle [en] bleu ? = uma palavra = Cor e tamanho disponíveis vêm com en.
+S: Il est trop grand. / Il est très grand. / Il est trop long. = Trop soa trô e aponta um problema.
+O: Esta calça fica bem em você. = ce pantalon te va bien = O pronome vem antes de va.
+O: Estas mangas são curtas demais. = ces manches sont trop courtes = Manche é feminino: courtes.
+C: cette veste est trop large = Cette com dois t e e final, porque veste é feminino.
+I2: Karim volta à loja com uma sacola.
+D2: Karim: Bonjour, j'ai acheté ce pull pour mon père, mais il est trop serré. = Bom dia, comprei este suéter para meu pai, mas está apertado demais.
+D2: Vendeuse: Vous voulez l'échanger ? = Quer trocar?
+D2: Karim: Oui. Vous l'avez en plus grand ? = Sim. Tem um maior?
+D2: Vendeuse: En vert ou en gris. Le vert est très joli ! = Em verde ou em cinza. O verde é muito bonito!
+D2: Karim: Mon père déteste le vert. Je prends le gris. = Meu pai detesta verde. Vou levar o cinza.
+D2: Vendeuse: Très bien. Vous avez le ticket de caisse ? = Muito bem. O senhor tem o cupom da compra?
+Q2: Por que Karim volta à loja? = O suéter ficou apertado / O suéter ficou largo / A cor não agradou / Ele quer o dinheiro de volta = Il est trop serré. Ele quer trocar.
+Q2: Por que ele leva o cinza? = O pai não gosta de verde / O verde é pequeno / O cinza é mais barato / A vendedora recomenda o cinza = Mon père déteste le vert. A vendedora elogia o verde.
+L: Ça me plaît, je le prends ! = Gostei, vou levar!
+L: Vous l'avez en plus grand ? = Tem um maior?
+
++c6-3
+Q: Onde mais Marc sente dor? = Nas costas / Na barriga / Na garganta / Nos dentes = J'ai mal au dos aussi.
+V: le rhume = o resfriado = le rum = J'ai un rhume. = Gripe é la grippe.
+V: tousser = tossir = tussê = Je tousse la nuit. = A tosse é la toux.
+V: le comprimé = o comprimido = le comprimê = Prenez un comprimé après le repas. = Remédio se toma com prendre.
+V: la douleur = a dor = la dulér = La douleur est forte ? = É o nome da dor. Estar com dor é avoir mal.
+V: se sentir = sentir-se = se sãtir = Je me sens mieux aujourd'hui. = Je me sens bien, je me sens mal.
+V: trois fois par jour = três vezes ao dia = truá fuá par jur = Un comprimé trois fois par jour. = O português diz ao dia. O francês diz por dia.
+V: la boîte = a caixa = la buat = Une boîte de vingt comprimés. = Também é a lata: une boîte de sardines.
+M: Elle tousse ___ trois jours. = depuis / il y a / dans / en = Começou há três dias e continua: depuis com presente.
+M: Vous ___ mal où, monsieur ? = avez / êtes / faites / sentez = A dor usa avoir: avoir mal.
+M: Un comprimé deux fois ___ jour. = par / pour / au / en = Frequência usa par: une fois par jour, par semaine.
+X: Il a mal [à la] jambe. = à + artigo feminino = Jambe é feminino: à la jambe.
+X: Je ne me [sens] pas bien. = se sentir = Se sentir com je: je me sens.
+X: Paul est malade [depuis] lundi. = desde = O verbo fica no presente, porque ele continua doente.
+S: J'ai mal au bras. / J'ai mal au pied. / J'ai mal au nez. = Bras tem a aberto. O s não soa.
+O: Este remédio é para a febre? = ce médicament est pour la fièvre = Fièvre é feminino.
+O: Ele não se sente bem. = il ne se sent pas bien = Ne vem antes de se, e pas, depois do verbo.
+C: il a mal au ventre = O l de mal soa. Ventre começa com som de vã.
+I2: Claire vai à farmácia por causa do filho, e Julien atende.
+D2: Claire: Bonjour, mon fils tousse depuis ce matin. = Bom dia, meu filho está tossindo desde hoje de manhã.
+D2: Julien: Il a de la fièvre ? = Ele tem febre?
+D2: Claire: Non, mais il a mal à la gorge et au ventre. = Não, mas está com dor de garganta e de barriga.
+D2: Julien: Hier, il allait bien ? = Ontem ele estava bem?
+D2: Claire: Très bien ! Et aujourd'hui, il ne veut pas aller à l'école. = Muito bem! E hoje não quer ir à escola.
+D2: Julien: Il y a un examen, peut-être ? = Será que não tem prova?
+D2: Claire: Ah oui, un examen de maths, à dix heures ! = Ah, é, uma prova de matemática, às dez!
+Q2: O que o menino tem, segundo Claire? = Tosse e dor de garganta e barriga / Tosse e febre / Febre e dor de barriga / Dor de cabeça e tosse = Il tousse. Il a mal à la gorge et au ventre. Febre, não.
+Q2: Do que Julien desconfia? = O menino não quer fazer a prova / O menino comeu demais / O menino precisa de um médico / O menino está gripado = Il y a un examen, peut-être ? E a prova é hoje, às dez.
+L: Je ne me sens pas bien. = Não estou me sentindo bem.
+L: Je tousse depuis trois jours. = Estou tossindo há três dias.
+
++c6-4
+Q: Para que horas eles marcam? = 15h / 13h / 14h / 16h = On se retrouve à trois heures ? Como é à tarde, 15h.
+V: dehors = lá fora, do lado de fora = deór = On mange dehors ? = O h e o s não soam.
+V: à l'intérieur = dentro, em lugar fechado = a lãtêriér = Il fait froid, on mange à l'intérieur. = O contrário é à l'extérieur, ou dehors.
+V: comme prévu = como planejado = com prêvu = On part à midi, comme prévu. = Prévu vem de prévoir, prever.
+V: le parapluie = o guarda-chuva = le parapluí = Prends ton parapluie ! = Contra o sol, le parasol.
+V: faire la queue = ficar na fila = fér la kê = Il faut faire la queue une heure. = Queue também é rabo.
+V: l'exposition = a exposição = lexpozission = L'exposition est au musée. = Na fala, l'expo.
+V: s'amuser = divertir-se = samuzê = Les enfants s'amusent bien. = Amusez-vous bien ! é divirtam-se!
+M: Ce soir, ils ___ manger dehors. = vont / allons / va / font = Aller com ils: vont.
+M: Vous allez ___ le bus ? = prendre / prenez / prends / pris = Depois de allez, infinitivo.
+M: Il va pleuvoir : on ne ___ pas sortir. = va / vont / allons / vas = On usa a forma do il: on va.
+X: Tu [vas] inviter Paul ? = aller = Aller com tu: tu vas.
+X: Demain, il va [faire] froid. = verbo usado para o clima = Il fait froid vira il va faire froid.
+X: Nous [allons] rester à la maison. = aller = Aller com nous: allons.
+S: On va manger. / On a mangé. / On vient manger. = Va é futuro. A mangé já aconteceu.
+O: Eu vou pegar meu guarda-chuva. = je vais prendre mon parapluie = Vais + infinitivo, sem preposição.
+O: Eles não vão comer lá fora. = ils ne vont pas manger dehors = Ne e pas abraçam vont.
+C: il va faire beau demain = Beau soa bô. O n de demain só nasaliza.
+I2: LER No sábado de manhã, três amigos trocam mensagens.
+D2: Thomas: Mauvaise nouvelle : il pleut, et il n'y a plus de concert au parc. = Má notícia: está chovendo, e não vai mais ter show no parque.
+D2: Nadia: Oh non ! On va faire quoi, alors ? = Ah, não! O que a gente vai fazer, então?
+D2: Thomas: Il y a une exposition de photos au musée. C'est à l'intérieur ! = Tem uma exposição de fotos no museu. É em lugar fechado!
+D2: Karim: Le samedi, il faut faire la queue une heure… et sous la pluie ! = No sábado, tem que ficar uma hora na fila... e na chuva!
+D2: Nadia: Alors, venez chez moi. Je vais faire des crêpes ! = Então venham para minha casa. Vou fazer crepes!
+D2: Karim: Ça, c'est une bonne idée ! Je vais apporter le chocolat. = Isso, sim, é uma boa ideia! Vou levar o chocolate.
+Q2: Por que Karim não quer ir ao museu? = Tem fila / É caro / Fecha aos sábados / Ele já viu a exposição = Il faut faire la queue une heure… et sous la pluie.
+Q2: Onde eles vão passar o dia? = Na casa de Nadia / No museu / No parque / Na casa de Karim = Venez chez moi. Je vais faire des crêpes.
+L: On va manger à l'intérieur. = A gente vai comer do lado de dentro.
+L: Je vais prendre mon parapluie. = Vou pegar meu guarda-chuva.
+
++c6-5
+D: Nadia: Notre numéro est sur votre réservation. Merci, et à bientôt ! = Nosso número está na sua reserva. Obrigada, e até breve!
+Q: Onde você encontra o telefone do hotel? = Na reserva / Na porta do quarto / No site da cidade / Numa placa da recepção = Notre numéro est sur votre réservation.
+V: modifier = alterar = modifiê = Je voudrais modifier ma réservation. = Um pouco mais formal que changer.
+V: garder = ficar com, manter = gardê = Je préfère garder ma chambre. = Garder un enfant é cuidar de uma criança.
+V: proposer = propor, oferecer = propozê = Nous proposons une autre chambre. = Verbo regular em -er.
+V: réparer = consertar = rêparê = Ils vont réparer la douche. = A oficina de conserto é le garage, para carros.
+V: malheureusement = infelizmente = malêrêzmã = Malheureusement, l'hôtel est complet. = O contrário é heureusement.
+V: le séjour = a estadia = le sêjur = Bon séjour à Lyon ! = Numa casa, le séjour é a sala de estar.
+V: supplémentaire = adicional, a mais = suplêmãtér = Une nuit supplémentaire, c'est possible ? = Vem sempre depois do substantivo.
+M: La petite chambre est ___ chère : quarante euros, et l'autre, cent euros. = moins / plus / aussi / même = Quarenta é menos que cem: moins chère.
+M: Cet hôtel est aussi calme ___ l'autre. = que / de / comme / du = Toda comparação com plus, moins ou aussi continua com que.
+M: Mon frère et moi, nous avons la ___ chambre. = même / mêmes / meilleur / aussi = Um quarto só para os dois: la même chambre.
+M: L'accueil est ouvert de huit heures ___ minuit. = à / jusque / en / au = De… à. Sem o de, seria jusqu'à minuit.
+X: Ce restaurant est bon, mais l'autre est [meilleur]. = mais bom, uma palavra = Plus bon não existe: meilleur.
+X: La chambre est libre à [partir] de midi. = uma palavra = À partir de marca o começo.
+X: Le train est [plus] rapide que le bus. = mais = Plus + adjetivo + que.
+X: Je voudrais [modifier|changer] ma réservation. = alterar = Depois de je voudrais, infinitivo.
+S: La chambre est plus chère. / La chambre est moins chère. / La chambre est trop chère. = Plus tem o u francês, e o s não soa antes de consoante.
+S: Rappelez-nous avant midi. / Rappelez-nous après midi. / Rappelez-nous à midi. = Avant tem v e termina em som nasal.
+O: O quarto é menor que o outro. = la chambre est plus petite que l'autre = Chambre é feminino: petite.
+O: O senhor pode me ligar de volta? = vous pouvez me rappeler = Me fica antes do infinitivo.
+C: c'est moins cher ici = O r de cher soa. O s de moins, não.
+I2: Julien liga para outro hotel para mudar a reserva dele.
+D2: Julien: Bonjour, j'ai une réservation pour vendredi, au nom de Morel. = Bom dia, tenho uma reserva para sexta, em nome de Morel.
+D2: Claire: Oui, monsieur, une grande chambre pour une nuit. = Sim, senhor, um quarto grande por uma noite.
+D2: Julien: Je voudrais rester une nuit supplémentaire, samedi. = Queria ficar uma noite a mais, no sábado.
+D2: Claire: Malheureusement, samedi, il y a seulement une petite chambre. = Infelizmente, no sábado só tem um quarto pequeno.
+D2: Julien: Elle est moins chère ? = É mais barato?
+D2: Claire: Oui, et la vue est meilleure ! Elle est libre vendredi aussi. = É, e a vista é melhor! Está livre na sexta também.
+D2: Julien: Alors, je prends la petite pour les deux nuits ! = Então fico com o pequeno nas duas noites!
+Q2: O que Julien quer mudar? = Ficar uma noite a mais / Chegar um dia depois / Cancelar a sexta-feira / Pegar um quarto maior = Rester une nuit supplémentaire, samedi.
+Q2: Por que ele fica com o quarto pequeno nas duas noites? = É mais barato e tem vista melhor / O grande está ocupado na sexta / É mais calmo e maior / O hotel dá uma noite de graça = Moins chère, et la vue est meilleure.
+L: Je voudrais modifier ma réservation. = Queria alterar minha reserva.
+L: C'est moins cher, et la vue est meilleure. = É mais barato, e a vista é melhor.

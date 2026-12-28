@@ -1,6 +1,515 @@
-{"curso":"fr-FR","blocos":[
-{"n":1,"nome":"Primeiro contato","nivel":"Preparação e A1","aulas":["p1-bonjour","a1-02","p1-epeler","p1-repeter","p1-missao"]},
-{"n":2,"nome":"Minha rotina","nivel":"A1","aulas":["p2-nombres","p2-jours","a1-04","piloto","p2-horario"]},
-{"n":4,"nome":"À mesa","nivel":"A1","aulas":["a1-03"],"planejadas":4},
-{"n":6,"nome":"Contar o que aconteceu","nivel":"A2","aulas":["a1-05"],"planejadas":4}
-],"planejados":["Na cidade","Vida pessoal"],"totalPlanejado":30}
+{
+ "curso": "fr-FR",
+ "niveis": [
+  {
+   "id": "A1",
+   "nome": "Primeiros passos",
+   "blocos": [
+    {
+     "n": 1,
+     "nome": "Primeiro contato",
+     "aulas": [
+      "p1-bonjour",
+      "a1-02",
+      "A1-1-3",
+      "p1-epeler",
+      "p1-repeter",
+      "p1-missao"
+     ]
+    },
+    {
+     "n": 2,
+     "nome": "Minha rotina",
+     "aulas": [
+      "p2-nombres",
+      "p2-jours",
+      "A1-2-3",
+      "a1-04",
+      "piloto",
+      "p2-horario"
+     ]
+    },
+    {
+     "n": 3,
+     "nome": "Na cidade",
+     "aulas": [
+      "c3-1",
+      "c3-2",
+      "A1-3-3",
+      "c3-3",
+      "c3-4",
+      "c3-5"
+     ]
+    },
+    {
+     "n": 4,
+     "nome": "À mesa",
+     "aulas": [
+      "a1-03",
+      "c4-2",
+      "c4-3",
+      "A1-4-4",
+      "c4-4",
+      "c4-5"
+     ]
+    },
+    {
+     "n": 5,
+     "nome": "Vida pessoal",
+     "aulas": [
+      "c5-1",
+      "c5-2",
+      "A1-5-3",
+      "c5-3",
+      "c5-4",
+      "c5-5"
+     ]
+    },
+    {
+     "n": 6,
+     "nome": "Imprevistos",
+     "aulas": [
+      "c6-1",
+      "c6-2",
+      "A1-6-3",
+      "c6-3",
+      "c6-4",
+      "c6-5"
+     ]
+    },
+    {
+     "n": 7,
+     "nome": "Estudar e trabalhar",
+     "aulas": [
+      "A1-7-1",
+      "A1-7-2",
+      "A1-7-3",
+      "A1-7-4",
+      "A1-7-5",
+      "A1-7-6"
+     ]
+    },
+    {
+     "n": 8,
+     "nome": "Balanço",
+     "aulas": [
+      "A1-8-1",
+      "A1-8-2",
+      "A1-8-3",
+      "A1-8-4",
+      "A1-8-5",
+      "A1-8-6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A2",
+   "nome": "No dia a dia",
+   "blocos": [
+    {
+     "n": 1,
+     "nome": "Contar o passado",
+     "aulas": [
+      "a1-05",
+      "d7-2",
+      "d7-3",
+      "d7-4",
+      "A2-1-5",
+      "d7-5"
+     ]
+    },
+    {
+     "n": 2,
+     "nome": "Vida prática",
+     "aulas": [
+      "d8-1",
+      "d8-2",
+      "A2-2-3",
+      "d8-3",
+      "d8-4",
+      "d8-5"
+     ]
+    },
+    {
+     "n": 3,
+     "nome": "Planos e relações",
+     "aulas": [
+      "d9-1",
+      "d9-2",
+      "d9-3",
+      "A2-3-4",
+      "d9-4",
+      "d9-5"
+     ]
+    },
+    {
+     "n": 4,
+     "nome": "Comer bem e se mexer",
+     "aulas": [
+      "A2-4-1",
+      "A2-4-2",
+      "A2-4-3",
+      "A2-4-4",
+      "A2-4-5",
+      "A2-4-6"
+     ]
+    },
+    {
+     "n": 5,
+     "nome": "Morar junto",
+     "aulas": [
+      "A2-5-1",
+      "A2-5-2",
+      "A2-5-3",
+      "A2-5-4",
+      "A2-5-5",
+      "A2-5-6"
+     ]
+    },
+    {
+     "n": 6,
+     "nome": "Viajar",
+     "aulas": [
+      "A2-6-1",
+      "A2-6-2",
+      "A2-6-3",
+      "A2-6-4",
+      "A2-6-5",
+      "A2-6-6"
+     ]
+    },
+    {
+     "n": 7,
+     "nome": "Estudar e trabalhar",
+     "aulas": [
+      "A2-7-1",
+      "A2-7-2",
+      "A2-7-3",
+      "A2-7-4",
+      "A2-7-5",
+      "A2-7-6"
+     ]
+    },
+    {
+     "n": 8,
+     "nome": "Ver o mundo",
+     "aulas": [
+      "A2-8-1",
+      "A2-8-2",
+      "A2-8-3",
+      "A2-8-4",
+      "A2-8-5",
+      "A2-8-6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B1",
+   "nome": "Com autonomia",
+   "blocos": [
+    {
+     "n": 1,
+     "nome": "Histórias",
+     "aulas": [
+      "e10-1",
+      "e10-2",
+      "e10-3",
+      "e10-4",
+      "B1-1-5",
+      "e10-5"
+     ]
+    },
+    {
+     "n": 2,
+     "nome": "Opiniões",
+     "aulas": [
+      "e11-1",
+      "e11-2",
+      "e11-3",
+      "e11-4",
+      "B1-2-5",
+      "e11-5"
+     ]
+    },
+    {
+     "n": 3,
+     "nome": "Trabalho",
+     "aulas": [
+      "e12-1",
+      "e12-2",
+      "e12-3",
+      "e12-4",
+      "B1-3-5",
+      "e12-5"
+     ]
+    },
+    {
+     "n": 4,
+     "nome": "Viver em sociedade",
+     "aulas": [
+      "B1-4-1",
+      "B1-4-2",
+      "B1-4-3",
+      "B1-4-4",
+      "B1-4-5",
+      "B1-4-6"
+     ]
+    },
+    {
+     "n": 5,
+     "nome": "Corpo e mente",
+     "aulas": [
+      "B1-5-1",
+      "B1-5-2",
+      "B1-5-3",
+      "B1-5-4",
+      "B1-5-5",
+      "B1-5-6"
+     ]
+    },
+    {
+     "n": 6,
+     "nome": "Ciência e mídia",
+     "aulas": [
+      "B1-6-1",
+      "B1-6-2",
+      "B1-6-3",
+      "B1-6-4",
+      "B1-6-5",
+      "B1-6-6"
+     ]
+    },
+    {
+     "n": 7,
+     "nome": "Mundos francófonos",
+     "aulas": [
+      "B1-7-1",
+      "B1-7-2",
+      "B1-7-3",
+      "B1-7-4",
+      "B1-7-5",
+      "B1-7-6"
+     ]
+    },
+    {
+     "n": 8,
+     "nome": "Cidadania e planeta",
+     "aulas": [
+      "B1-8-1",
+      "B1-8-2",
+      "B1-8-3",
+      "B1-8-4",
+      "B1-8-5",
+      "B1-8-6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B2",
+   "nome": "Com precisão",
+   "blocos": [
+    {
+     "n": 1,
+     "nome": "Argumentar",
+     "aulas": [
+      "B2-1-1",
+      "B2-1-2",
+      "B2-1-3",
+      "B2-1-4",
+      "B2-1-5",
+      "B2-1-6"
+     ]
+    },
+    {
+     "n": 2,
+     "nome": "Relatar com precisão",
+     "aulas": [
+      "B2-2-1",
+      "B2-2-2",
+      "B2-2-3",
+      "B2-2-4",
+      "B2-2-5",
+      "B2-2-6"
+     ]
+    },
+    {
+     "n": 3,
+     "nome": "Negociar e conviver",
+     "aulas": [
+      "B2-3-1",
+      "B2-3-2",
+      "B2-3-3",
+      "B2-3-4",
+      "B2-3-5",
+      "B2-3-6"
+     ]
+    },
+    {
+     "n": 4,
+     "nome": "Trabalho e economia",
+     "aulas": [
+      "B2-4-1",
+      "B2-4-2",
+      "B2-4-3",
+      "B2-4-4",
+      "B2-4-5",
+      "B2-4-6"
+     ]
+    },
+    {
+     "n": 5,
+     "nome": "Ciência e saúde",
+     "aulas": [
+      "B2-5-1",
+      "B2-5-2",
+      "B2-5-3",
+      "B2-5-4",
+      "B2-5-5",
+      "B2-5-6"
+     ]
+    },
+    {
+     "n": 6,
+     "nome": "Cultura e artes",
+     "aulas": [
+      "B2-6-1",
+      "B2-6-2",
+      "B2-6-3",
+      "B2-6-4",
+      "B2-6-5",
+      "B2-6-6"
+     ]
+    },
+    {
+     "n": 7,
+     "nome": "Sociedade em debate",
+     "aulas": [
+      "B2-7-1",
+      "B2-7-2",
+      "B2-7-3",
+      "B2-7-4",
+      "B2-7-5",
+      "B2-7-6"
+     ]
+    },
+    {
+     "n": 8,
+     "nome": "Rumo à autonomia",
+     "aulas": [
+      "B2-8-1",
+      "B2-8-2",
+      "B2-8-3",
+      "B2-8-4",
+      "B2-8-5",
+      "B2-8-6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C1",
+   "nome": "Com nuance",
+   "blocos": [
+    {
+     "n": 1,
+     "nome": "Sintetizar",
+     "aulas": [
+      "C1-1-1",
+      "C1-1-2",
+      "C1-1-3",
+      "C1-1-4",
+      "C1-1-5",
+      "C1-1-6"
+     ]
+    },
+    {
+     "n": 2,
+     "nome": "Nuances",
+     "aulas": [
+      "C1-2-1",
+      "C1-2-2",
+      "C1-2-3",
+      "C1-2-4",
+      "C1-2-5",
+      "C1-2-6"
+     ]
+    },
+    {
+     "n": 3,
+     "nome": "Estilo",
+     "aulas": [
+      "C1-3-1",
+      "C1-3-2",
+      "C1-3-3",
+      "C1-3-4",
+      "C1-3-5",
+      "C1-3-6"
+     ]
+    },
+    {
+     "n": 4,
+     "nome": "Argumentação avançada",
+     "aulas": [
+      "C1-4-1",
+      "C1-4-2",
+      "C1-4-3",
+      "C1-4-4",
+      "C1-4-5",
+      "C1-4-6"
+     ]
+    },
+    {
+     "n": 5,
+     "nome": "Mundo acadêmico e profissional",
+     "aulas": [
+      "C1-5-1",
+      "C1-5-2",
+      "C1-5-3",
+      "C1-5-4",
+      "C1-5-5",
+      "C1-5-6"
+     ]
+    },
+    {
+     "n": 6,
+     "nome": "Ideias",
+     "aulas": [
+      "C1-6-1",
+      "C1-6-2",
+      "C1-6-3",
+      "C1-6-4",
+      "C1-6-5",
+      "C1-6-6"
+     ]
+    },
+    {
+     "n": 7,
+     "nome": "Língua viva",
+     "aulas": [
+      "C1-7-1",
+      "C1-7-2",
+      "C1-7-3",
+      "C1-7-4",
+      "C1-7-5",
+      "C1-7-6"
+     ]
+    },
+    {
+     "n": 8,
+     "nome": "Domínio",
+     "aulas": [
+      "C1-8-1",
+      "C1-8-2",
+      "C1-8-3",
+      "C1-8-4",
+      "C1-8-5",
+      "C1-8-6"
+     ]
+    }
+   ]
+  }
+ ]
+}

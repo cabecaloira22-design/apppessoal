@@ -1,0 +1,315 @@
+# Complementos do A1: blocos 3 e 4
+
++c3-1
+Q: O que Paul diz sobre o supermercado? = Abre aos domingos / Fecha aos domingos / Só abre de manhã / Fica ao lado do correio = En face de l'école. Il est ouvert le dimanche.
+V: la rue = a rua = la ru = La pharmacie est dans ma rue. = Estar na rua é être dans la rue.
+V: l'immeuble = o prédio = limébl = J'habite dans un grand immeuble. = Masculino. Móvel de casa é le meuble.
+V: calme = calmo, tranquilo = calm = Le soir, ma rue est calme. = Igual no masculino e no feminino.
+V: bruyant = barulhento = bruiã = Ce café est trop bruyant. = Feminino: bruyante. O barulho é le bruit.
+V: derrière = atrás de = dériér = Le parc est derrière l'école. = Já inclui o de: derrière la poste.
+V: agréable = agradável = agrêabl = C'est un quartier agréable. = Igual no masculino e no feminino.
+V: la bibliothèque = a biblioteca = la bibliotéc = La bibliothèque est ouverte. = Livraria é la librairie.
+M: Le parking est derrière ___ supermarché. = le / du / au / de = Derrière não leva de. O artigo vem direto: derrière le supermarché.
+M: L'hôtel est ___ la banque et la poste. = entre / près / à côté / en face = Entre dois pontos, entre. Os outros três pedem de.
+M: Le café est en face ___ bibliothèque. = de la / du / à la / des = De + la não se juntam: en face de la bibliothèque.
+X: L'école est près [des] magasins. = de + les = De + les vira des, mesmo depois de près.
+X: Il n'y [a] pas de métro ici. = uma palavra = Il n'y a pas de, em bloco.
+X: C'est très calme : il n'y a pas de [bruit]. = barulho = Le bruit, com t mudo.
+S: Il n'y a pas de parking. / Il y a un parking. / Il y a deux parkings. = O pas de no meio indica que não existe.
+O: Meu prédio fica entre dois parques. = mon immeuble est entre deux parcs = Para dizer onde fica, use être.
+O: A biblioteca não fica longe da estação. = la bibliothèque n'est pas loin de la gare = Loin de + la gare.
+C: ma rue est très calme = O s de très não soa, e o e final de calme também não.
+I2: LER Uma semana depois da mudança, Emma escreve à irmã.
+D2: Emma: Coucou ! Ça y est, j'habite dans mon nouveau quartier. = Oi! Pronto, já estou morando no meu bairro novo.
+D2: Emma: Mon immeuble est derrière une école. Le matin, c'est bruyant ! = Meu prédio fica atrás de uma escola. De manhã é barulhento!
+D2: Emma: Mais au coin de la rue, il y a un petit café très agréable. = Mas na esquina tem um cafezinho muito agradável.
+D2: Emma: Il n'y a pas de métro, mais l'arrêt de bus est devant ma porte. = Não tem metrô, mas o ponto de ônibus fica em frente à minha porta.
+D2: Emma: Tu viens quand ? Il y a un canapé pour toi ! = Quando você vem? Tem um sofá para você!
+Q2: Por que as manhãs são barulhentas? = Há uma escola ao lado / O ônibus passa na porta / O café abre cedo / O prédio está em obras = Mon immeuble est derrière une école.
+Q2: Que transporte ela tem perto de casa? = Ônibus / Metrô / Trem / Nenhum = L'arrêt de bus est devant ma porte.
+Q2: O que ela oferece à irmã? = Um lugar para dormir / Um café na esquina / Ajuda com a mudança / Um passeio de ônibus = Il y a un canapé pour toi: a irmã pode dormir no sofá.
+L: Il y a un café au coin de la rue. = Tem um café na esquina.
+L: Mon quartier est calme le soir. = Meu bairro é tranquilo à noite.
+
++c3-2
+Q: O que Hugo faz logo depois de virar à direita? = Pega a primeira rua à esquerda / Pega a segunda rua à esquerda / Pega a primeira rua à direita / Segue até outro semáforo = Prenez la première rue à gauche.
+V: être perdu = estar perdido = étr perdu = Excusez-moi, je suis perdu. = Mulher escreve perdue. O som é igual.
+V: jusqu'à = até = juscá = Continuez jusqu'à la poste. = Com le, jusqu'au. Com les, jusqu'aux.
+V: le pont = a ponte = le pon = Traversez le pont. = Masculino em francês.
+V: le carrefour = o cruzamento = le carfur = Au carrefour, allez tout droit. = O e do meio quase some.
+V: le rond-point = a rotatória = le ron puã = Au rond-point, prenez la deuxième sortie. = O d e o t não soam.
+V: faire demi-tour = dar meia-volta = fér demi tur = On est perdus, il faut faire demi-tour. = Serve a pé e de carro.
+V: le trottoir = a calçada = le trotuar = Restez sur le trottoir. = Na calçada é sur le trottoir.
+M: Continuez ___ pont. = jusqu'au / jusqu'à / jusque / jusqu'à la = Jusqu'à + le vira jusqu'au.
+M: Vous êtes perdu, monsieur ? ___ demi-tour ! = Faites / Faisez / Fais / Font = Faire com vous é irregular: faites.
+M: Prenez la deuxième rue ___ gauche. = à / en / sur / au = Direção leva à: à gauche, à droite.
+X: Madame, [traversez] la rue ici. = traverser = Instrução com vous: -ez, sem o pronome.
+X: Pardon, je suis [perdu|perdue]. Où est la gare ? = perdido = Vem de perdre, perder.
+X: Allez [jusqu'à] la banque, puis tournez à droite. = até = Jusqu'à marca o ponto final do trecho.
+S: Prenez la première rue. / Prenez la dernière rue. / Prenez la deuxième rue. = Première começa com prê, e dernière, com dér.
+O: Continue até o cruzamento. = continuez jusqu'au carrefour = Carrefour é masculino: jusqu'au.
+O: O museu fica depois da ponte. = le musée est après le pont = Après não leva de.
+C: je suis devant la banque = O s de suis não soa.
+I2: Inès lê o mapa, e Thomas dirige.
+D2: Thomas: Bon, on est au carrefour. Je vais où ? = Bom, estamos no cruzamento. Para onde vou?
+D2: Inès: À gauche… Non, pardon, à droite ! = À esquerda... Não, desculpe, à direita!
+D2: Thomas: À droite, d'accord. Et après ? = À direita, certo. E depois?
+D2: Inès: Continue jusqu'au rond-point et prends la troisième sortie. = Siga até a rotatória e pegue a terceira saída.
+D2: Thomas: La troisième ? Mais c'est la plage ! = A terceira? Mas ali é a praia!
+D2: Inès: Oh ! Le plan est à l'envers. Fais demi-tour ! = Ih! O mapa está de cabeça para baixo. Dê meia-volta!
+Q2: Para onde Thomas vira no cruzamento? = À direita / À esquerda / Segue reto / Dá meia-volta = Inès se corrige: non, pardon, à droite.
+Q2: Por que eles erram o caminho? = Inès lê o mapa ao contrário / Thomas pega a saída errada / O mapa é antigo / A rua está fechada = Le plan est à l'envers.
+L: Excusez-moi, je suis perdu. = Com licença, estou perdido.
+L: Continuez jusqu'au pont. = Siga até a ponte.
+
++c3-3
+Q: O que Léa pega na estação central? = Um trem / Um ônibus / A linha quatro / Um táxi = Il faut changer à la gare centrale et prendre le train.
+V: la correspondance = a baldeação, a conexão = la correspondãs = J'ai une correspondance à Lille. = Vale para metrô, trem e avião.
+V: la sortie = a saída = la sortí = Où est la sortie ? = Do verbo sortir, sair.
+V: le trajet = o trajeto = le trajê = Le trajet dure une heure. = O t final não soa.
+V: valider = validar = validê = Je valide mon ticket. = No ônibus e no metrô, é passar o bilhete na máquina.
+V: rater = perder um transporte = ratê = Vite, on va rater le bus ! = Informal. Perder um objeto é perdre.
+V: bondé = lotado, cheio de gente = bondê = Le métro est bondé ce matin. = Fala de gente apertada, e não de caixa cheia.
+V: en panne = quebrado, com defeito = ã pan = L'ascenseur est en panne. = Para máquinas e veículos, com être.
+M: Le matin, ils ___ le bus de sept heures. = prennent / prend / prenons / prendent = Prendre com ils perde o d e dobra o n: prennent.
+M: Il faut ___ son ticket dans le bus. = valider / validez / valide / validé = Depois de il faut, infinitivo.
+M: Je vais à Lyon ___ train. = en / à / dans / sur = Transporte fechado, sem artigo: en train.
+X: Vous [prenez] le métro ou le bus ? = prendre = Prendre com vous: prenez, com um n só.
+X: Le train ne part pas : il est en [panne]. = quebrado, com defeito = En panne, em bloco.
+X: Vite, je vais [rater|manquer|louper] mon train ! = perder = Perder transporte é rater ou manquer, nunca perdre.
+S: Il faut changer ici. / Il faut chercher ici. / Il va changer ici. = Faut soa fô, e changer começa com som nasal.
+O: É preciso validar a passagem? = il faut valider le billet = Na fala, a pergunta só sobe a voz.
+O: Onde fica a saída do metrô? = où est la sortie du métro = De + le vira du.
+C: le trajet est direct = O t de trajet não soa, mas o de direct soa.
+I2: Marc e Chloé esperam o metrô quando soa um aviso.
+D2: Annonce: Votre attention, s'il vous plaît. La ligne six est en panne. = Atenção, por favor. A linha seis está com defeito.
+D2: Annonce: Prenez le bus vingt-deux, à la sortie numéro trois. = Peguem o ônibus vinte e dois, na saída número três.
+D2: Chloé: Oh non ! Et le bus, il passe tous les combien ? = Ah, não! E o ônibus, passa de quanto em quanto tempo?
+D2: Marc: Toutes les trente minutes. Et il est bondé, regarde ! = A cada trinta minutos. E está lotado, olhe!
+D2: Chloé: Et à pied, il faut combien de temps ? = E a pé, quanto tempo leva?
+D2: Marc: Un quart d'heure. Allez, on marche ! = Quinze minutos. Vamos, a gente anda!
+Q2: O que diz o aviso? = A linha seis parou por um defeito / A linha seis está lotada / A saída três está fechada / O ônibus vinte e dois está com defeito = La ligne six est en panne.
+Q2: Como Marc e Chloé vão? = A pé / De ônibus / De táxi / Por outra linha = Allez, on marche !
+Q2: De quanto em quanto tempo passa o ônibus? = 30 minutos / 15 minutos / 22 minutos / 13 minutos = Toutes les trente minutes. Quinze minutos é o caminho a pé.
+L: Vite, on va rater le train ! = Rápido, a gente vai perder o trem!
+L: Le métro est en panne ce matin. = O metrô está com defeito hoje de manhã.
+
++c3-4
+Q: Por que Marc não aceita o primeiro trem? = Sai cedo demais / É caro demais / Está cheio / Não é direto = C'est trop tôt.
+V: le guichet = o guichê = le guixê = Achetez votre billet au guichet. = O t final não soa.
+V: la place = o lugar, o assento = la plas = Cette place est libre ? = Também é a praça da cidade.
+V: côté fenêtre = na janela = cotê fenétr = Une place côté fenêtre, merci. = No corredor é côté couloir.
+V: le tarif réduit = a tarifa reduzida = le tarif rêduí = Le tarif réduit est à dix euros. = Costuma valer para estudantes e crianças.
+V: la voiture = o vagão = la vuatur = Ma place est dans la voiture huit. = Na rua, é o carro.
+V: l'horaire = o horário = lorér = Quels sont les horaires des trains ? = Que horas são é quelle heure est-il.
+V: échanger = trocar = êxanjê = Je voudrais échanger mon billet. = Dar uma coisa e receber outra. Trocar de trem é changer de train.
+M: Nous ___ dimanche soir. = partons / partent / partez / pars = Partir com nous: partons.
+M: Je voudrais un billet ___ Marseille. = pour / en / par / au = O destino da passagem vem com pour.
+M: Il est à six heures du matin ? C'est ___ tôt pour moi ! = trop / beaucoup / plus de / tant = Cedo demais: trop tôt. Beaucoup e tant não vêm antes de tôt.
+X: Mes parents [partent] à midi. = partir = Partir com ils: partent. O t soa.
+X: Je voudrais une place côté [fenêtre]. = janela = Côté fenêtre, sem artigo.
+X: Vous [rentrez] dimanche ou lundi ? = rentrer = Com vous: -ez.
+S: Je pars ce soir. / Je parle ce soir. / Je passe ce soir. = Pars termina em r. O s não soa.
+O: Este lugar está livre? = cette place est libre = Place é feminino: cette.
+O: O trem sai às dez e meia. = le train part à dix heures et demie = Dix heures liga com som de z.
+C: je pars lundi matin = O s de pars não soa.
+I2: Nadia entra no trem e encontra alguém sentado no lugar dela.
+D2: Nadia: Pardon, monsieur, c'est ma place. Voiture cinq, place trente et un. = Com licença, esse é meu lugar. Vagão cinco, assento trinta e um.
+D2: Luc: Ah bon ? Moi aussi, j'ai la place trente et un. = É mesmo? Eu também tenho o assento trinta e um.
+D2: Nadia: Je peux voir votre billet ? = Posso ver sua passagem?
+D2: Luc: Bien sûr. Regardez : voiture cinq, place trente et un. = Claro. Olhe: vagão cinco, assento trinta e um.
+D2: Nadia: Oui, mais votre billet est pour samedi. Aujourd'hui, c'est vendredi ! = Sim, mas sua passagem é para sábado. Hoje é sexta!
+D2: Luc: Oh non ! Et le train part dans deux minutes ! = Ah, não! E o trem sai em dois minutos!
+Q2: Qual é o problema da passagem de Luc? = É para outro dia / É para outro vagão / É para outro assento / É para outra cidade = Votre billet est pour samedi. Aujourd'hui, c'est vendredi.
+Q2: Quanto falta para a partida? = Dois minutos / Doze minutos / Cinco minutos / Trinta e um minutos = Le train part dans deux minutes.
+L: Cette place est libre ? = Este lugar está livre?
+L: Je voudrais échanger mon billet. = Queria trocar minha passagem.
+
++c3-5
+D: Sophie: Si vous êtes perdu, appelez-moi. À tout à l'heure ! = Se o senhor se perder, me ligue. Até daqui a pouco!
+Q: O que fazer se você se perder? = Ligar para Sophie / Voltar para a estação / Perguntar na farmácia / Esperar na praça = Si vous êtes perdu, appelez-moi.
+V: arriver = chegar = arrivê = J'arrive à la gare à midi. = J'arrive ! também quer dizer já vou.
+V: le panneau = a placa = le panô = Regardez les panneaux. = O plural leva x, que não soa.
+V: se tromper de = errar de, pegar o errado = se trompê de = Je me trompe de rue. = Sem artigo: se tromper de bus.
+V: sonner = tocar a campainha = sonê = Sonnez à la porte. = O telefone também sonne.
+V: la porte = a porta = la port = La porte est fermée le soir. = Também é o portão de embarque.
+V: au bout de = no fim de = ô bu de = L'hôtel est au bout de la rue. = Com le: au bout du couloir.
+V: le chauffeur = o motorista = le xofér = Le chauffeur du bus est sympa. = De táxi, ônibus ou caminhão.
+M: Le bus arrive ___ gare à huit heures. = à la / au / en / dans = Gare é feminino: à la gare.
+M: L'accueil est au bout ___ couloir. = du / de la / de / au = Couloir é masculino: au bout du couloir.
+M: Pardon, je me trompe ___ chambre. = de / la / à la / en = Se tromper de + coisa, sem artigo.
+M: C'est mon arrêt. Je ___ du bus. = descends / descend / descendre / descendez = Descendre com je: descends.
+X: D'[abord], je prends le bus. Ensuite, je marche. = primeiro, na ordem das ações = D'abord abre a sequência, e ensuite continua.
+X: Le train [arrive] à dix heures. = arriver = Le train é ele: il arrive.
+X: La [porte] est fermée. Sonnez, s'il vous plaît. = porta = Sonner chama quem está dentro.
+X: L'hôtel est au [bout] de la rue. = fim da rua = Au bout de. O t não soa antes de consoante.
+S: Descendez au prochain arrêt. / Descendez au premier arrêt. / Descendez au dernier arrêt. = Prochain termina em som nasal: proxã.
+S: Tournez après la place. / Tournez avant la place. / Tournez devant la place. = Après abre com a e tem p. Avant e devant têm v.
+O: Estou em frente à porta do hotel. = je suis devant la porte de l'hôtel = Devant não leva de.
+O: Nós descemos na última parada. = nous descendons au dernier arrêt = Arrêt é masculino: au dernier arrêt.
+C: la porte est fermée = Porte é feminino, então fermée leva mais um e, que não soa.
+I2: Outro hóspede, Julien, liga para a recepção porque não acha o hotel.
+D2: Julien: Allô, Sophie ? Je suis sur la place, mais je ne vois pas l'hôtel. = Alô, Sophie? Estou na praça, mas não vejo o hotel.
+D2: Sophie: Vous êtes devant la pharmacie ? = O senhor está em frente à farmácia?
+D2: Julien: Non, devant une école. Il n'y a pas de pharmacie ici. = Não, em frente a uma escola. Aqui não tem farmácia.
+D2: Sophie: Ah, c'est la place de l'École ! Vous êtes au deuxième arrêt. = Ah, é a praça da Escola! O senhor está na segunda parada.
+D2: Julien: Oh non ! Alors, je reprends le bus ? = Ah, não! Então pego o ônibus de novo?
+D2: Sophie: Non, continuez tout droit. C'est à cinq minutes à pied. = Não, siga reto. São cinco minutos a pé.
+Q2: Qual foi o erro de Julien? = Desceu uma parada antes / Desceu uma parada depois / Pegou outro ônibus / Virou na rua errada = O certo era o terceiro ponto. Vous êtes au deuxième arrêt.
+Q2: O que Sophie aconselha? = Ir a pé / Pegar o ônibus de novo / Chamar um táxi / Esperar na escola = Continuez tout droit. C'est à cinq minutes à pied.
+L: Je suis sur la place, mais je ne vois pas l'hôtel. = Estou na praça, mas não vejo o hotel.
+L: J'arrive dans dix minutes. = Chego em dez minutos.
+
++a1-03
+V: ce sera tout = é só isso = se srá tu = Une baguette, et ce sera tout. = Fecha o pedido quando perguntam et avec ça ?
+V: le lait = o leite = le lé = Je bois du lait le matin. = O t final não soa.
+V: le sandwich = o sanduíche = le sãduítch = Un sandwich au fromage, merci. = O recheio vem com à: au fromage, au jambon.
+V: le gâteau = o bolo = le gatô = J'aime le gâteau au chocolat. = Un gâteau sec é um biscoito.
+V: le jambon = o presunto = le jãbon = Je mange du jambon le matin. = O começo é nasal: jã.
+V: frais = fresco = fré = Le pain est très frais ce matin. = Feminino: fraîche, com som de ch no fim.
+V: la monnaie = o troco, o dinheiro trocado = la moné = Voici votre monnaie, madame. = Dinheiro em geral é l'argent.
+M: Vous avez ___ lait ? = du / de la / des / de l' = Lait é masculino, e a quantidade é indefinida: du lait.
+M: Je n'aime pas ___ jambon. = le / du / de / un = Aimer pede artigo definido, e ele não muda na negação. Só du, de la, des, un e une viram de.
+X: Sur la table, il y a [de la] confiture. = partitivo, duas palavras = Confiture é feminino: de la confiture.
+X: Non, nous n'avons pas [de] gâteau au chocolat. = uma palavra = Depois de pas, un e du viram de.
+X: Et avec ça ? Merci, ce sera [tout]. = uma palavra = Ce sera tout quer dizer que o pedido acabou.
+S: Il y a du sucre. / Il y a deux sucres. / Il n'y a pas de sucre. = Du tem o u francês, com a boca fechada em bico.
+O: Tem açúcar neste bolo? = il y a du sucre dans ce gâteau = Quantidade indefinida: du sucre.
+I2: No fim do dia, Luc entra numa padaria.
+D2: Luc: Bonsoir, madame. Vous avez encore du pain ? = Boa noite, senhora. Ainda tem pão?
+D2: Vendeuse: Non, désolée. J'ai des sandwichs, au jambon ou au fromage. = Não, desculpe. Tenho sanduíches, de presunto ou de queijo.
+D2: Luc: Au fromage, s'il vous plaît. Je ne mange pas de jambon. = De queijo, por favor. Não como presunto.
+D2: Vendeuse: Très bien. Et avec ça ? = Muito bem. Mais alguma coisa?
+D2: Luc: Un gâteau au chocolat, et ce sera tout. C'est combien ? = Um bolo de chocolate, e é só isso. Quanto é?
+D2: Vendeuse: Huit euros. Et voici un croissant pour vous : c'est gratuit, je ferme ! = Oito euros. E aqui está um croissant para o senhor: é de graça, estou fechando!
+Q2: Por que Luc escolhe queijo? = Não come presunto / O de presunto acabou / O de queijo é mais barato / O de queijo está mais fresco = Je ne mange pas de jambon.
+Q2: O que Luc leva sem pagar? = Um croissant / Um pão / Um bolo / Um sanduíche = Voici un croissant pour vous : c'est gratuit.
+L: Du pain et du lait, et ce sera tout. = Pão e leite, e é só isso.
+
++c4-2
+Q: O que Marc acaba comendo? = Um croissant / Uma fatia de torta / Uma maçã / Nada = Tant pis. Alors un croissant.
+V: commander = fazer o pedido = comãdê = Vous voulez commander ? = Numa loja, é encomendar. Pedir ajuda é demander.
+V: la tasse = a xícara = la tass = Une tasse de thé, merci. = Taça de vinho é un verre.
+V: le verre = o copo = le vér = Un verre de lait. = Soa igual a vert, verde.
+V: la cuillère = a colher = la cuiér = Une cuillère, s'il vous plaît. = O r final soa.
+V: en terrasse = nas mesas de fora = ã terass = On prend un café en terrasse ? = Dentro do café é en salle.
+V: le pourboire = a gorjeta = le purbuar = Je laisse un pourboire. = Na França, o serviço já está incluído na conta. A gorjeta é opcional.
+V: sucré = doce, açucarado = sucrê = Ce thé est trop sucré. = O contrário, em comida, é salé.
+M: Je voudrais un jus ___ pomme. = de / à la / au / du = Suco leva de + fruta, sem artigo. O à é para sabor adicionado.
+M: Un gâteau ___ chocolat, s'il vous plaît. = au / à la / aux / du = Chocolat é masculino: au chocolat.
+M: Merci, c'était très bon. Je n'ai ___ faim. = plus / non / rien / aussi = Não estou mais com fome: je n'ai plus faim.
+X: Une glace [à la] vanille. = à + artigo feminino = Vanille é feminino: à la vanille.
+X: Un croissant [au] beurre. = à + artigo masculino = À + le vira au.
+X: Désolé, il n'y a plus [de] place en terrasse. = uma palavra = Depois de ne… plus, só de.
+S: Un thé au lait. / Un thé glacé. / Un café au lait. = Thé tem uma sílaba, e café, duas. Au lait soa ô lé.
+O: Este chá está doce demais. = ce thé est trop sucré = Trop vem antes do adjetivo.
+O: Eu não como mais açúcar. = je ne mange plus de sucre = Ne… plus de, sem artigo.
+C: un café sans sucre = O s final de sans não soa.
+I2: O garçom chega com o pedido de Nadia e Thomas.
+D2: Serveur: Voilà, un café pour madame et un jus d'orange pour monsieur. = Aqui está, um café para a senhora e um suco de laranja para o senhor.
+D2: Nadia: Non, c'est le contraire. Le café, c'est pour lui. = Não, é o contrário. O café é para ele.
+D2: Serveur: Pardon ! Vous voulez aussi un dessert ? = Perdão! Vão querer também uma sobremesa?
+D2: Thomas: Oui. Il y a encore de la glace au chocolat ? = Sim. Ainda tem sorvete de chocolate?
+D2: Serveur: Non, il n'y a plus de chocolat, mais il y a de la vanille. = Não, chocolate não tem mais, mas tem baunilha.
+D2: Nadia: Alors, une glace à la vanille et deux cuillères ! = Então, um sorvete de baunilha e duas colheres!
+Q2: Quem vai beber o suco? = Nadia / Thomas / Os dois / Ninguém = O garçom troca os pedidos. Nadia avisa: le café, c'est pour lui.
+Q2: O que eles fazem com a sobremesa? = Dividem uma de baunilha / Pedem duas de baunilha / Pedem uma de chocolate / Desistem dela = Une glace à la vanille et deux cuillères: um sorvete para os dois.
+L: Un jus d'orange, s'il vous plaît. = Um suco de laranja, por favor.
+L: Ce café est trop sucré. = Este café está doce demais.
+
++c4-3
+Q: O que Claire leva, além do queijo? = Tomate e ovos / Tomate e morango / Ovos e morango / Só tomate = Un kilo de tomates, e depois: j'en voudrais six, falando dos ovos.
+V: la carotte = a cenoura = la carót = Un kilo de carottes, s'il vous plaît. = Um r só e dois t.
+V: l'oignon = a cebola = lonhon = Il y a des oignons dans la soupe. = Oi aqui soa o.
+V: mûr = maduro = mur = Ce melon est bien mûr. = Feminino: mûre. Sem acento, mur é parede.
+V: goûter = provar comida = gutê = Je peux goûter ce fromage ? = Le goûter é o lanche da tarde das crianças.
+V: la douzaine = a dúzia = la duzén = Une douzaine d'œufs, s'il vous plaît. = Meia dúzia é une demi-douzaine.
+V: le panier = a cesta = le paniê = Mon panier est plein. = Em lojas na internet, é o carrinho.
+V: peser = pesar = pezê = Vous pouvez peser les pommes ? = Je pèse leva acento, nous pesons não.
+M: Je voudrais une douzaine ___ œufs. = d' / des / de / de les = Quantidade + de, que vira d' antes de vogal.
+M: Du fromage ? Non merci, je n'___ mange pas. = en / les / y / un = En retoma du fromage, também na negação.
+M: Vous avez assez ___ pain pour ce soir ? = de / du / le / des = Assez é quantidade, então só de.
+X: Du lait ? Oui, il y [en] a sur la table. = uma palavra = Il y en a: en fica antes do verbo a.
+X: Je mets un peu [de] sucre dans mon café. = uma palavra = Un peu de, sem artigo.
+X: Ce melon n'est pas [mûr]. = maduro = O acento circunflexo separa mûr de mur.
+S: J'en veux six. / J'en veux dix. / J'en veux treize. = Six soa sis. No fim da frase, o s aparece.
+O: Estes tomates não estão maduros. = ces tomates ne sont pas mûres = Tomate é feminino em francês: mûres.
+O: Eu quero provar este queijo. = je veux goûter ce fromage = Depois de veux, infinitivo.
+C: il y a trop de sel = O p de trop não soa.
+I2: LER Élise deixou um bilhete na geladeira para Paul.
+D2: Élise: Paul, tu peux passer au marché ? Ce soir, on est six ! = Paul, você pode passar na feira? Hoje à noite somos seis!
+D2: Élise: Il faut un kilo de carottes et une douzaine d'œufs. = Precisamos de um quilo de cenoura e uma dúzia de ovos.
+D2: Élise: Des oignons, on en a déjà beaucoup. = Cebola, já temos muita.
+D2: Élise: Pour le dessert, prends un melon bien mûr. = Para a sobremesa, pegue um melão bem maduro.
+D2: Élise: N'achète pas de fromage : ma mère en apporte. = Não compre queijo: minha mãe vai trazer.
+D2: Élise: Merci ! Le panier est derrière la porte. = Obrigada! A cesta está atrás da porta.
+Q2: O que já tem em casa? = Cebola / Cenoura / Ovos / Queijo = Des oignons, on en a déjà beaucoup.
+Q2: Por que Paul não deve comprar queijo? = A mãe de Élise vai levar / Já tem muito em casa / Ninguém gosta / Está caro = Ma mère en apporte.
+L: Je peux goûter ce fromage ? = Posso provar este queijo?
+L: Des oignons ? J'en ai déjà beaucoup. = Cebola? Já tenho muita.
+
++c4-4
+Q: Como Karim quer pagar? = Com cartão / Em dinheiro / Em duas vezes / Pelo celular = Vous acceptez la carte ?
+V: la caisse = o caixa = la késs = Payez à la caisse, s'il vous plaît. = Feminino em francês, também para o lugar onde se paga.
+V: le ticket de caisse = o cupom da compra = le tiké de késs = Gardez votre ticket de caisse. = É ele que permite trocar o produto.
+V: la réduction = o desconto = la rêduksion = Il y a une réduction de dix euros. = Pedir um desconto é demander une réduction.
+V: payer = pagar = pêiê = Je paie avec ma carte. = Sem preposição para a coisa: payer le livre.
+V: offrir = dar de presente, presentear = ofrir = J'offre un livre à Paul. = No presente, segue os verbos em -er: j'offre, tu offres.
+V: gratuit = grátis = gratuí = Le musée est gratuit le dimanche. = Feminino: gratuite, com t que soa.
+V: dépenser = gastar dinheiro = dêpãssê = Je dépense trop en ville. = Não confunda com penser, pensar.
+M: 91 se diz quatre-vingt-___. = onze / un / dix / et un = 80 + 11: quatre-vingt-onze.
+M: 71 se diz soixante ___ onze. = et / dix / un / plus = 71 leva et, como vingt et un. Já 81 e 91 não levam.
+M: Ces livres ___ combien ? = coûtent / coûte / coûtes / coûter = Livres é plural: ils coûtent.
+X: Soixante-dix-neuf plus un : quatre-[vingts]. = 80 = Quatre-vingts tem s quando nada vem depois. Em quatre-vingt-un, o s some.
+X: On ne paie pas, c'est [gratuit] ! = grátis = C'est gratuit, no masculino.
+X: C'est un [cadeau] pour l'anniversaire de Léa. = presente = Un cadeau, com eau soando ô.
+S: Quatre-vingt-deux euros. / Quatre-vingt-douze euros. / Quatre-vingt-dix euros. = Deux euros, douze euros, dix euros: os três ligam com z, então ouça a vogal.
+O: Este presente custa setenta euros. = ce cadeau coûte soixante-dix euros = Setenta é 60 + 10.
+O: Vocês fazem desconto para estudantes? = vous faites une réduction pour les étudiants = Faire une réduction, em bloco.
+C: le musée est gratuit = Musée é masculino, apesar do ée no fim.
+I2: Numa loja, Inès ouve uma promoção e vai ao caixa.
+D2: Annonce: Aujourd'hui, toutes les lampes sont à quatre-vingt-dix euros ! = Hoje, todas as luminárias por noventa euros!
+D2: Inès: Bonjour, je prends cette lampe et ce livre à douze euros. = Olá, vou levar esta luminária e este livro de doze euros.
+D2: Vendeuse: Alors, quatre-vingt-dix et douze : cent deux euros. = Então, noventa e doze: cento e dois euros.
+D2: Inès: J'ai une carte d'étudiante. Il y a une réduction ? = Tenho carteirinha de estudante. Tem desconto?
+D2: Vendeuse: Oui, dix euros. Ça fait quatre-vingt-douze euros. = Sim, dez euros. Fica noventa e dois euros.
+D2: Inès: Super ! C'est pour offrir. = Ótimo! É para presente.
+Q2: Quanto Inès paga? = 92 euros / 102 euros / 90 euros / 82 euros = Cent deux menos dez: quatre-vingt-douze.
+Q2: Por que ela consegue o desconto? = É estudante / Compra dois produtos / Paga em dinheiro / A luminária é a última = J'ai une carte d'étudiante.
+Q2: Quanto custa só a luminária na promoção? = 90 euros / 80 euros / 92 euros / 70 euros = Toutes les lampes sont à quatre-vingt-dix euros.
+L: C'est un cadeau pour ma sœur. = É um presente para minha irmã.
+L: Ça fait quatre-vingt-douze euros. = Fica noventa e dois euros.
+
++c4-5
+Q: O que se pode escolher como acompanhamento? = Arroz ou legumes / Arroz ou batata / Salada ou legumes / Só arroz = Avec du riz ou des légumes.
+V: réserver = reservar = rêzervê = Je voudrais réserver une table. = A reserva é la réservation.
+V: complet = lotado, sem vagas = complê = Désolé, le restaurant est complet. = Feminino: complète, com t que soa.
+V: végétarien = vegetariano = vêgêtariã = Vous avez un plat végétarien ? = Feminino: végétarienne.
+V: les frites = as batatas fritas = lê frit = Un poulet avec des frites. = Feminino plural.
+V: la sauce = o molho = la sôss = La sauce est très bonne. = Molho separado é la sauce à part.
+V: bien cuit = bem passado = biã cuí = Mon steak bien cuit, s'il vous plaît. = Ao ponto é à point, e malpassado, saignant.
+V: la fourchette = o garfo = la furxét = Il manque une fourchette. = Faca é le couteau, e colher, la cuillère.
+M: Vous avez une table ___ quatre personnes ? = pour / par / en / à = Capacidade ou destino: pour.
+M: Bonsoir, vous avez ___ ? Oui, au nom de Martin. = réservé / réserver / réservez / réservation = Pergunta sobre algo já feito: vous avez réservé.
+M: La soupe est servie avec ___ pain. = du / de la / des / de = Pain é masculino, e a quantidade é indefinida: du pain.
+M: Comme dessert, qu'est-ce que vous ___ ? = conseillez / conseiller / conseillé / conseilles = Com vous: -ez.
+X: Allô ? Je voudrais [réserver] une table pour ce soir. = reservar = Depois de je voudrais, infinitivo.
+X: Une carafe d'[eau], s'il vous plaît. = água = É a água da casa, de graça.
+X: Je suis végétarien, je ne mange pas de [viande]. = carne = Pas de viande, sem artigo.
+X: Pardon, je n'ai pas de [fourchette]. = garfo = Termina em -ette e é feminino: une fourchette.
+S: Un steak bien cuit. / Un steak à point. / Un steak saignant. = Bien cuit termina em som de uí.
+S: Une table pour deux personnes. / Une table pour douze personnes. / Une table pour dix personnes. = Antes de consoante, deux soa curto, sem z.
+O: Eu queria um prato sem molho. = je voudrais un plat sans sauce = Depois de sans, nada de artigo aqui.
+O: Qual é o prato do dia? = quel est le plat du jour = Le plat du jour costuma ser rápido e mais barato.
+C: le poisson est très bon = Poisson com ss. Com um s só, poison é veneno.
+I2: Thomas liga para um restaurante.
+D2: Thomas: Bonsoir, je voudrais réserver une table pour samedi, pour cinq personnes. = Boa noite, queria reservar uma mesa para sábado, para cinco pessoas.
+D2: Serveur: Samedi à vingt heures, nous sommes complets. À vingt-deux heures, ça va ? = Sábado às vinte horas estamos lotados. Às vinte e duas, pode ser?
+D2: Thomas: Non, c'est trop tard pour les enfants. Et dimanche midi ? = Não, é tarde demais para as crianças. E domingo ao meio-dia?
+D2: Serveur: Dimanche midi, c'est possible. À quel nom ? = Domingo ao meio-dia dá. Em nome de quem?
+D2: Thomas: Girard. Et ma femme est végétarienne. = Girard. E minha mulher é vegetariana.
+D2: Serveur: Pas de problème, nous avons deux plats sans viande. = Sem problema, temos dois pratos sem carne.
+Q2: Para quando fica a reserva? = Domingo ao meio-dia / Sábado às 20h / Sábado às 22h / Domingo à noite = Dimanche midi, c'est possible.
+Q2: Por que Thomas recusa o segundo horário? = É tarde para as crianças / O restaurante está lotado / A mulher dele trabalha / Ele prefere almoçar fora = C'est trop tard pour les enfants.
+L: Vous avez un plat végétarien ? = Vocês têm um prato vegetariano?
+L: Je voudrais réserver une table pour quatre. = Queria reservar uma mesa para quatro.

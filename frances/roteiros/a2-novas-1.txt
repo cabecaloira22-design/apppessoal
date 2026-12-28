@@ -1,0 +1,327 @@
+@A2-1-5|Le parcours d'une vie|Contar uma biografia: en, pendant, il y a, depuis, dès|contar a vida de alguém em ordem, com datas e durações
+I: Numa rádio local, uma jornalista entrevista Marc, que mudou de profissão depois dos quarenta.
+D: Journaliste: Marc, vous êtes libraire, mais votre vie a commencé loin des livres. = Marc, o senhor é livreiro, mas sua vida começou longe dos livros.
+D: Marc: Oui, je suis né dans une ferme, en mille neuf cent soixante-dix. = É, nasci numa fazenda, em mil novecentos e setenta.
+D: Marc: J'ai quitté l'école à seize ans et j'ai conduit des trains pendant vingt ans. = Larguei a escola aos dezesseis anos e conduzi trens durante vinte anos.
+D: Journaliste: Vingt ans ! Et pourquoi vous avez arrêté ? = Vinte anos! E por que o senhor parou?
+D: Marc: J'ai eu un accident il y a douze ans. Je ne pouvais plus conduire. = Sofri um acidente há doze anos. Não podia mais conduzir.
+D: Journaliste: Et les livres, dans tout ça ? = E os livros, onde entram nessa história?
+D: Marc: À l'hôpital, une infirmière m'a prêté un roman. Dès la première page, j'ai adoré. = No hospital, uma enfermeira me emprestou um romance. Já na primeira página, adorei.
+D: Marc: En deux mille dix-huit, j'ai acheté l'ancienne gare de mon village. = Em dois mil e dezoito, comprei a antiga estação do meu vilarejo.
+D: Marc: Depuis, je vends des livres dans la salle d'attente. = Desde então, vendo livros na sala de espera.
+Q: Por que Marc deixou os trens? = Sofreu um acidente / Chegou à aposentadoria / Queria voltar para a fazenda / A linha fechou = J'ai eu un accident il y a douze ans. Je ne pouvais plus conduire.
+Q: Como nasceu o gosto pela leitura? = Uma enfermeira lhe emprestou um romance / Ele lia durante as viagens de trem / Um professor o incentivou / Ele herdou uma livraria = Une infirmière m'a prêté un roman.
+Q: Onde fica a livraria? = Numa antiga estação / Ao lado do hospital / Na fazenda da família / Dentro de um vagão = J'ai acheté l'ancienne gare de mon village. Je vends des livres dans la salle d'attente.
+G: Situar uma vida no tempo
+T: En + ano ou mês diz quando: en deux mille dix, en mars. Il y a + duração também marca um ponto, contado de hoje para trás: j'ai eu un accident il y a douze ans.
+T: Pendant mede uma duração inteira: j'ai conduit des trains pendant vingt ans. Depuis liga o passado ao presente, e o verbo costuma ficar no presente: je vends des livres depuis deux mille dix-huit.
+T: O português usa há nos dois casos, e daí vem a confusão. Trabalho aqui há três anos ainda é verdade hoje: je travaille ici depuis trois ans. Cheguei há três anos é um fato terminado: je suis arrivé il y a trois ans.
+T: Dès quer dizer já a partir de. Ele destaca que a coisa começou cedo ou de imediato: dès la première page, dès l'enfance.
+R: Qual palavra usar|data:en deux mille dix|ponto no passado:il y a douze ans|duração inteira:pendant vingt ans|continua hoje:depuis trois ans|já no começo:dès l'enfance
+N: Para falar de uma década, diga les années: dans les années soixante, dans les années quatre-vingt. Nesse uso, quatre-vingt fica sem s.
+V: naître = nascer = = Ma mère est née en mai. = Particípio: né. No passado, usa être.
+V: quitter l'école = largar a escola = = Il a quitté l'école à seize ans. = Quitter pede sempre um complemento: quitter Paris, quitter son travail.
+V: conduire = dirigir, conduzir = = Je conduis depuis deux ans. = Particípio: conduit. Dirigir uma empresa é diriger.
+V: prêter = emprestar = = Tu me prêtes ton vélo ? = Só para quem empresta. Pegar emprestado é emprunter.
+V: le roman = o romance, o livro = = Je lis un roman policier. = Romance amoroso, na vida real, é une histoire d'amour.
+V: la ferme = a fazenda, o sítio = = Ils ont une ferme avec des vaches. = Serve para propriedades de qualquer tamanho.
+V: le libraire = o livreiro = = Le libraire m'a conseillé ce livre. = Trabalha na librairie, a livraria. Biblioteca é la bibliothèque.
+V: prendre sa retraite = aposentar-se = = Elle a pris sa retraite à soixante-deux ans. = Estar aposentado: être à la retraite.
+V: tomber amoureux de = apaixonar-se por = = Il est tombé amoureux de sa voisine. = Atenção ao de, onde o português usa por.
+V: se marier avec = casar-se com = = Elle s'est mariée avec un marin. = Eles se casaram: ils se sont mariés.
+V: à l'âge de = com a idade de = = Il est parti à l'âge de vingt ans. = Mais curto: à vingt ans.
+V: longtemps = muito tempo = = Il a vécu longtemps au Maroc. = Uma palavra só, sem beaucoup.
+M: J'habite ici ___ cinq ans. = depuis / il y a / dès / en = Eu ainda moro aqui: depuis, com o verbo no presente.
+M: Elle a vécu à Lille ___ dix ans, puis elle est partie. = pendant / depuis / dès / en = A duração já terminou: pendant.
+M: Mes parents se sont mariés ___ vingt ans. = il y a / depuis / pendant / en = O casamento foi num dia, vinte anos atrás: il y a.
+M: ___ deux mille quinze, il a ouvert un café. = En / Dans / Au / À = Antes de ano, en.
+M: ___ le premier jour, nous avons été amis. = Dès / Il y a / En / Dans = Já no primeiro dia: dès.
+X: Il travaille ici [depuis] trois ans et il adore ça. = uma palavra = O trabalho continua: presente + depuis.
+X: Ma grand-mère est [née] dans une ferme. = naître = Com être, o particípio concorda: née.
+X: J'ai appris à nager [il y a] dix ans. = três palavras, para um ponto no passado = Aprender aconteceu dez anos atrás.
+X: Mon grand-père a [conduit] des bus pendant trente ans. = conduire = Particípio de conduire: conduit, com t mudo.
+X: Elle est tombée [amoureuse] de son voisin. = amoureux = Feminino em -euse.
+S: Il est né en juin. / Elle est née en juin. / Il est né en juillet. = Il tem som de i. Juin termina com som nasal, juillet não.
+S: Il y a deux ans. / Il a deux ans. / Il a douze ans. = Em il y a existe um som de i a mais. Sem ele, a frase diz a idade de alguém.
+O: Moro aqui há dois anos. = j'habite ici depuis deux ans = Ainda moro: presente + depuis.
+O: Ela morou na Itália durante três anos. = elle a vécu en Italie pendant trois ans = Duração encerrada: pendant.
+O: Já no primeiro dia, adorei esse trabalho. = dès le premier jour j'ai adoré ce travail = Dès insiste no começo imediato.
+C: il a quitté l'école à seize ans = Quitté com dois t. Seize ans tem ligação com som de z.
+C: elle est morte il y a longtemps = Morte com e final, e o t soa. Longtemps tem g, p e s mudos.
+I2: Um podcast conta a vida de Adèle Morin, personagem de ficção.
+D2: Narratrice: Adèle Morin est née en mille neuf cent douze, dans un petit port. = Adèle Morin nasceu em mil novecentos e doze, num pequeno porto.
+D2: Narratrice: Dès l'âge de huit ans, elle accompagnait son père sur son bateau. = Já aos oito anos, acompanhava o pai no barco dele.
+D2: Narratrice: À vingt-deux ans, elle est tombée amoureuse d'un marin, et ils se sont mariés un mois plus tard. = Aos vinte e dois anos, apaixonou-se por um marinheiro, e eles se casaram um mês depois.
+D2: Narratrice: Son mari est mort pendant la guerre, et Adèle a continué toute seule. = O marido morreu durante a guerra, e Adèle continuou sozinha.
+D2: Narratrice: Pendant trente ans, elle a livré le courrier dans les îles, même en hiver. = Durante trinta anos, entregou a correspondência nas ilhas, até no inverno.
+D2: Narratrice: Elle a pris sa retraite à l'âge de soixante-trois ans. = Aposentou-se com sessenta e três anos.
+D2: Narratrice: Il y a deux ans, son village a donné son nom à une école. = Há dois anos, o vilarejo dela deu seu nome a uma escola.
+Q2: O que Adèle levava às ilhas? = Correspondência / Turistas / Peixe / Livros = Elle a livré le courrier dans les îles.
+Q2: Com que idade ela começou a sair no barco do pai? = Oito anos / Doze anos / Vinte e dois anos / Trinta anos = Dès l'âge de huit ans.
+Q2: O que aconteceu há dois anos? = Uma escola recebeu o nome dela / Ela se aposentou / O barco foi vendido / Publicaram um livro sobre ela = Son village a donné son nom à une école.
+P: Conte a vida de um parente ou de um personagem inventado: quando nasceu, algo que durou um tempo, um fato de anos atrás e algo que continua hoje. = Mon grand-père est né en 1945 dans une ferme. Il a travaillé dans une banque pendant quarante ans. Il a pris sa retraite il y a vingt ans. Il habite à la campagne depuis 2010. = Disse quando nasceu:\bnee?\b.*\b(en|le|au|dans)\b ; Marcou uma duração:pendant ; Marcou um ponto no passado:il y a (longtemps|[\w-]+ (ans?|annees?|mois|semaines?|jours?)) ; Contou algo que continua:depuis = Il est né en… Il a travaillé pendant… Il y a… ans, il… Il habite… depuis…
+L: J'ai conduit des trains pendant vingt ans. = Conduzi trens durante vinte anos.
+L: Dès la première page, j'ai adoré. = Já na primeira página, adorei.
+L: Je vends des livres depuis deux mille dix-huit. = Vendo livros desde dois mil e dezoito.
+
+@A2-2-3|À la mairie|Documentos, banco e correio: il faut, avoir le droit de|resolver um assunto no balcão e entender o que falta
+I: Chloé tem hora marcada na prefeitura para renovar o passaporte.
+D: Chloé: Bonjour, j'ai rendez-vous à dix heures pour refaire mon passeport. = Bom dia, tenho hora marcada às dez para renovar meu passaporte.
+D: Agent: Bonjour madame. Vous avez rempli le formulaire en ligne ? = Bom dia, senhora. Preencheu o formulário pela internet?
+D: Chloé: Oui, le voici, avec deux photos et mon ancien passeport. = Sim, aqui está, com duas fotos e meu passaporte antigo.
+D: Agent: Merci. Il me faut aussi un justificatif de domicile. = Obrigado. Preciso também de um comprovante de endereço.
+D: Chloé: J'habite chez une amie, je n'ai aucune facture à mon nom ! = Moro na casa de uma amiga, não tenho nenhuma conta no meu nome!
+D: Agent: Alors, il faut une lettre de votre amie, avec une copie de sa carte d'identité et une de ses factures. = Então é preciso uma carta da sua amiga, com uma cópia da identidade dela e uma das contas dela.
+D: Chloé: J'ai le droit de revenir sans rendez-vous ? = Posso voltar sem hora marcada?
+D: Agent: Oui, avant vendredi. Ce n'est pas la peine de refaire la queue : allez au guichet trois. = Pode, antes de sexta. Não precisa pegar a fila de novo: vá ao guichê três.
+Q: O que falta no processo de Chloé? = Um comprovante de endereço / Uma das fotos / O formulário preenchido / O passaporte antigo = Il me faut aussi un justificatif de domicile.
+Q: Por que ela não tem esse documento? = Mora na casa de uma amiga / Perdeu as contas / Acabou de se mudar para a cidade / Esqueceu em casa = J'habite chez une amie, je n'ai aucune facture à mon nom.
+Q: Como ela pode voltar? = Sem hora marcada, antes de sexta / Com hora marcada, antes de sexta / Sem hora marcada, depois de sexta / Só com um novo agendamento pela internet = Oui, avant vendredi. A pergunta era sobre voltar sans rendez-vous.
+G: É preciso, pode, não precisa
+T: Il faut + infinitivo ou substantivo vale para todos: il faut remplir un formulaire. Com um pronome no meio, a necessidade ganha dono: il me faut une photo é eu preciso de uma foto, il vous faut une photo é o senhor precisa de uma foto.
+T: Avoir le droit de + infinitivo é a maneira comum de falar de permissão, mesmo sem lei nenhuma na história: j'ai le droit de revenir ?
+T: Cuidado com a negação. Il ne faut pas signer ici quer dizer não se deve assinar aqui. Para não precisa, use ce n'est pas la peine de ou vous n'avez pas besoin de.
+R: No balcão|regra:il faut remplir ce papier|eu preciso de:il me faut une photo|permissão:vous avez le droit de revenir|proibição:il ne faut pas signer ici|não precisa:ce n'est pas la peine d'attendre
+N: Na França, passaporte e carteira de identidade são pedidos na prefeitura, la mairie, e não na polícia. O comprovante de endereço costuma ser uma conta de luz, de água ou de telefone.
+V: remplir un formulaire = preencher um formulário = = Remplissez ce formulaire, s'il vous plaît. = Remplir também é encher: remplir un verre.
+V: le justificatif de domicile = o comprovante de endereço = = Il faut un justificatif de domicile. = Uma palavra que você vai ouvir em todo balcão francês.
+V: la facture = a conta, a fatura = = J'ai reçu la facture d'électricité. = No restaurante, a conta é l'addition.
+V: le guichet = o guichê = = Allez au guichet trois. = De banco, de estação ou de repartição.
+V: avoir le droit de = poder, ter o direito de = = On a le droit de prendre des photos ? = Seguido de infinitivo.
+V: ce n'est pas la peine de = não precisa, não adianta = = Ce n'est pas la peine d'attendre. = Na fala: c'est pas la peine.
+V: signer = assinar = = Signez en bas de la page. = Assinatura: la signature. Assinar uma revista é s'abonner.
+V: faire la queue = ficar na fila = = On a fait la queue pendant une heure. = Furar fila, na fala: doubler.
+V: ouvrir un compte = abrir uma conta = = Je voudrais ouvrir un compte bancaire. = Le compte é a conta do banco, nunca a do restaurante.
+V: retirer = sacar, retirar = = Je vais retirer cinquante euros. = Vale para dinheiro e para encomendas. O caixa eletrônico é le distributeur.
+V: une pièce d'identité = um documento de identidade = = Vous avez une pièce d'identité ? = Pode ser a carteira ou o passaporte.
+V: une lettre recommandée = uma carta registrada = = Il faut envoyer une lettre recommandée. = O destinatário assina ao receber.
+M: Pour ouvrir un compte, il ___ une pièce d'identité. = faut / doit / a besoin / est besoin = Necessidade geral: il faut + substantivo.
+M: J'ai le droit ___ choisir. = de / à / pour / que = Avoir le droit de + infinitivo.
+M: Votre dossier est complet : ce n'est pas la ___ de revenir. = peine / besoin / faute / droit = Expressão fixa: ce n'est pas la peine de.
+M: Il ___ faut deux photos et j'en ai seulement une. = me / je / moi / mon = A pessoa entra como pronome antes de faut: il me faut.
+M: Vous ___ signer ici, s'il vous plaît. = devez / avez / faut / devoir = Com vous: devez. Faut só existe com il.
+X: À la poste, on a [fait] la queue pendant une heure. = faire = Ficar na fila: faire la queue.
+X: N'oubliez pas de [remplir] le formulaire. = preencher, no infinitivo = Remplir un formulaire. Depois de oublier de, infinitivo.
+X: Tu as le [droit] de refuser. = uma palavra: direito = Avoir le droit de.
+X: Nous [devons] envoyer le dossier avant lundi. = devoir, presente = Nous devons.
+X: Il me [faut] deux photos pour mon passeport. = falloir, presente = Falloir só existe com il. O me diz quem precisa.
+S: Il me faut une photo. / Il faut une photo. / Il me faut deux photos. = Me aparece entre il e faut. Une e deux separam as outras.
+S: Vous avez le droit. / Vous allez à droite. / Vous avez l'adresse. = Droit termina em som de uá. Em droite, o t soa.
+O: Preciso de uma cópia da sua carteira. = il me faut une copie de votre carte = Il me faut, com o pronome antes do verbo.
+O: Você tem o direito de dizer não. = tu as le droit de dire non = Avoir le droit de + infinitivo.
+O: Não precisa voltar amanhã. = ce n'est pas la peine de revenir demain = Não precisa não se traduz com il ne faut pas.
+C: il faut signer en bas de la page = Faut tem t mudo. Em bas, o s não soa.
+C: nous avons fait la queue = Queue se escreve com três vogais seguidas depois do q.
+I2: No correio, Julien quer retirar uma encomenda. Emma atende.
+D2: Julien: Bonjour, je viens retirer un colis pour mon frère. = Bom dia, vim retirar uma encomenda para o meu irmão.
+D2: Emma: Bonjour. Vous avez l'avis de passage et une pièce d'identité ? = Bom dia. O senhor tem o aviso de entrega e um documento?
+D2: Julien: Voilà l'avis, et voilà ma carte. Mon frère est à l'étranger. = Aqui está o aviso, e aqui está minha identidade. Meu irmão está no exterior.
+D2: Emma: Désolée, je n'ai pas le droit de vous donner ce colis. Il me faut une lettre signée de votre frère. = Sinto muito, não posso lhe entregar esta encomenda. Preciso de uma carta assinada pelo seu irmão.
+D2: Julien: Mais il revient dans trois semaines ! = Mas ele só volta daqui a três semanas!
+D2: Emma: Nous gardons les colis quinze jours. Il peut vous envoyer la lettre par mail, avec une copie de son passeport. = Guardamos as encomendas por quinze dias. Ele pode lhe mandar a carta por e-mail, com uma cópia do passaporte.
+D2: Julien: Ah, parfait. Je l'appelle tout de suite. = Ah, ótimo. Vou ligar para ele agora mesmo.
+Q2: O que Julien precisa trazer? = Uma carta assinada pelo irmão / O aviso de entrega / O próprio documento / O comprovante de pagamento = Il me faut une lettre signée de votre frère.
+Q2: Por que ele não pode simplesmente esperar o irmão voltar? = O correio só guarda a encomenda por quinze dias / A agência vai fechar / O irmão mudou de país de vez / Cada dia custa uma taxa = Nous gardons les colis quinze jours, e o irmão volta em três semanas.
+P: Você quer se inscrever num curso de francês oferecido pela prefeitura. Escreva: diga o que quer, pergunte quais documentos são necessários e se pode ir sem hora marcada. = Bonjour, je voudrais m'inscrire au cours de français de la mairie. Quels documents est-ce qu'il faut ? J'habite chez un ami et je n'ai pas de facture à mon nom. Est-ce que j'ai le droit de venir sans rendez-vous ? Merci d'avance. = Disse o que quer:voudrais|aimerais|souhaite ; Perguntou o que é preciso:faut|besoin|(quels?|quelles?) (documents?|papiers?|pieces?)|necessaire ; Perguntou se pode ir:droit de|possible|je peux|on peut|puis-je|pourrais = Je voudrais m'inscrire… Quels documents est-ce qu'il faut ? J'ai le droit de… ?
+L: Il me faut un justificatif de domicile. = Preciso de um comprovante de endereço.
+L: Ce n'est pas la peine de refaire la queue. = Não precisa pegar a fila de novo.
+L: J'ai le droit de revenir sans rendez-vous ? = Posso voltar sem hora marcada?
+
+@A2-3-4|Il a bon caractère|Caráter e amizade: advérbios em -ment, adjetivos irregulares|descrever o jeito de ser de alguém, com qualidades, defeitos e exemplos
+I: Emma e Thomas montam a lista de convidados para um fim de semana na serra.
+D: Emma: Tu connais Hugo ? Je voudrais l'inviter à notre week-end. = Você conhece o Hugo? Queria convidá-lo para o nosso fim de semana.
+D: Thomas: Un peu. La première fois, je l'ai trouvé froid. = Um pouco. Da primeira vez, achei ele frio.
+D: Emma: Il est timide, c'est tout. C'est un vieil ami, et il est très fidèle. = Ele é tímido, só isso. É um velho amigo, e muito leal.
+D: Thomas: Fidèle, peut-être, mais franchement, il est toujours en retard ! = Leal, talvez, mas, sinceramente, está sempre atrasado!
+D: Emma: C'est vrai. Mais l'hiver dernier, il m'a aidée à déménager sous la neige. = É verdade. Mas no inverno passado ele me ajudou na mudança debaixo de neve.
+D: Thomas: Il a bon caractère, alors ? = Então ele tem bom gênio?
+D: Emma: Oui, il ne s'énerve jamais. Et surtout, il cuisine merveilleusement bien. = Tem, ele nunca se irrita. E o principal: cozinha maravilhosamente bem.
+D: Thomas: Il fallait commencer par là ! Invite-le tout de suite. = Devia ter começado por aí! Convida ele agora mesmo.
+Q: Qual foi a primeira impressão de Thomas? = Hugo parecia frio / Hugo falava demais / Hugo parecia bravo / Hugo era engraçado = La première fois, je l'ai trouvé froid.
+Q: Que defeito de Hugo Emma reconhece? = Ele se atrasa sempre / Ele se irrita fácil / Ele some quando precisam dele / Ele é teimoso = Il est toujours en retard. Emma responde: c'est vrai.
+Q: O que convence Thomas? = Hugo cozinha muito bem / Hugo tem casa na serra / Hugo ajudou na mudança / Hugo é um amigo antigo = Depois de il cuisine merveilleusement bien, Thomas diz: il fallait commencer par là !
+G: Advérbios em -ment e adjetivos que mudam
+T: Para formar o advérbio, parta do feminino e junte -ment, como o nosso -mente: franche, franchement; douce, doucement; heureuse, heureusement. Se o masculino termina em vogal, parta dele: vrai, vraiment; poli, poliment.
+T: Adjetivos em -ant e -ent dão -amment e -emment, e os dois soam igual, com som de a: constant, constamment; patient, patiemment. Lent foge da regra: lentement.
+T: Beau, nouveau e vieux ganham uma forma especial antes de masculino que começa por vogal ou h mudo: un bel homme, un nouvel ami, un vieil ami. É só para ligar os sons, e vieil soa como vieille.
+R: Três formas|bonito:un beau garçon, un bel homme, une belle femme|novo:un nouveau voisin, un nouvel ami, une nouvelle voisine|velho:un vieux chat, un vieil ami, une vieille amie
+R: Femininos irregulares|doce:doux, douce|franco:franc, franche|ciumento:jaloux, jalouse|generoso:généreux, généreuse|atento:attentif, attentive
+N: Avoir bon caractère é ter bom gênio, ser fácil de conviver. Avoir mauvais caractère é ter pavio curto. Já avoir du caractère, com du, é um elogio: ter personalidade forte.
+V: avoir bon caractère = ter bom gênio = = Elle a bon caractère, tout le monde l'aime. = Sem artigo. O contrário: avoir mauvais caractère.
+V: fidèle = leal, fiel = = C'est un ami fidèle. = Mesma forma no masculino e no feminino.
+V: timide = tímido = = Au début, il était timide. = Tímido não é froid: froid é quem parece distante.
+V: généreux = generoso = = Ta sœur est très généreuse. = Feminino em -euse.
+V: jaloux = ciumento, invejoso = = Il est jaloux de son frère. = Vale para ciúme e para inveja. Sempre com de.
+V: bavard = falante, tagarela = = Mon coiffeur est très bavard. = O verbo: bavarder, bater papo.
+V: têtu = teimoso = = Mon père est têtu. = Feminino: têtue. O som não muda.
+V: paresseux = preguiçoso = = Le dimanche, je suis paresseux. = Preguiça: la paresse. Na fala, avoir la flemme é estar com preguiça.
+V: s'énerver = irritar-se, ficar nervoso = = Ne t'énerve pas ! = Falso amigo: énervé é irritado. Nervoso de ansiedade é stressé.
+V: faire confiance à = confiar em = = Je fais confiance à mon médecin. = Atenção à preposição à.
+V: se disputer = brigar, discutir = = Ils se disputent pour rien. = Briga com palavras. Com socos é se battre.
+V: franchement = sinceramente = = Franchement, je préfère l'autre. = Abre bem uma opinião direta.
+M: C'est un ___ ami de mon père. = vieil / vieux / vieille / vieillot = Masculino antes de vogal: vieil.
+M: Parle plus ___, je ne comprends pas. = lentement / lent / lente / lentemment = Modifica o verbo: advérbio. Lent foge do modelo de patient.
+M: Elle est ___ de son petit frère. = jalouse / jaloux / jalouxe / jaloue = Jaloux troca o x por se no feminino.
+M: Il m'a écouté ___. = patiemment / patientement / patience / patienment = Patient termina em -ent: patiemment.
+M: Je fais confiance ___ mes amis. = à / en / de / sur = Faire confiance à quelqu'un.
+X: J'ai rencontré un [nouvel] ami au cours de français. = nouveau = Antes de vogal, no masculino: nouvel.
+X: Ta grand-mère est une personne très [douce]. = doux = Feminino irregular: douce.
+X: Il répond toujours [poliment] aux clients. = advérbio de poli = O masculino termina em vogal: poli + ment.
+X: Mon frère s'[énerve] pour un rien. = s'énerver = Pour un rien é por qualquer coisinha.
+X: Elle travaille [sérieusement] depuis janvier. = advérbio de sérieux = Do feminino sérieuse: sérieusement.
+S: C'est un bel homme. / C'est un vieil homme. / C'est une belle femme. = Bel soa como belle. Vieil soa vi-éi.
+S: Elle est gentille. / Il est gentil. / Elles sont gentilles. = Em gentille, o final soa como um i longo com y. Em gentil, o l não soa.
+O: Ele nunca se irrita com os amigos. = il ne s'énerve jamais avec ses amis = Ne vem antes do pronome, e jamais vem depois do verbo.
+O: É um velho amigo da minha mãe. = c'est un vieil ami de ma mère = Vieil antes de vogal.
+O: Posso confiar na minha irmã. = je peux faire confiance à ma sœur = Confiar em é faire confiance à.
+C: elle parle très doucement = Doucement vem de douce, com c.
+C: heureusement il a bon caractère = Heureusement começa com h mudo. Caractère tem acento grave no primeiro e. O último não soa.
+I2: Antoine conta como conheceu o melhor amigo.
+D2: Antoine: Paul et moi, on s'est rencontrés au lycée, et on s'est disputés dès le premier jour. = Paul e eu nos conhecemos no ensino médio e brigamos já no primeiro dia.
+D2: Antoine: Il était bavard et têtu, et moi, je parlais rarement. = Ele era tagarela e teimoso, e eu falava raramente.
+D2: Antoine: Un jour, un professeur m'a accusé injustement d'avoir triché. = Um dia, um professor me acusou injustamente de ter colado.
+D2: Antoine: Personne n'a bougé, sauf Paul. Il s'est levé et il m'a défendu. = Ninguém se mexeu, só o Paul. Ele se levantou e me defendeu.
+D2: Antoine: Ce jour-là, j'ai compris que je pouvais lui faire confiance. = Naquele dia, entendi que podia confiar nele.
+D2: Antoine: Aujourd'hui, il habite à Marseille, mais on s'appelle régulièrement. = Hoje ele mora em Marselha, mas a gente se liga com frequência.
+D2: Antoine: Et il est encore plus têtu qu'avant ! = E ele está ainda mais teimoso do que antes!
+Q2: Como era Antoine na escola? = Calado / Tagarela / Teimoso / Brigão = Moi, je parlais rarement.
+Q2: O que mudou a relação entre os dois? = Paul o defendeu diante de um professor / Eles fizeram um trabalho juntos / Paul pediu desculpas / Eles foram morar juntos = Il s'est levé et il m'a défendu.
+Q2: Como é o contato deles hoje? = Conversam por telefone com frequência / Moram na mesma cidade / Só se veem nas férias / Quase não se falam = On s'appelle régulièrement.
+P: Descreva seu melhor amigo ou sua melhor amiga: duas qualidades, um defeito e um exemplo do que essa pessoa já fez. Use um advérbio em -ment. = Mon meilleur ami s'appelle Rafael. Il est généreux et patient, mais il est têtu. L'an dernier, il m'a aidé à préparer un examen difficile. Franchement, je lui fais confiance. = Descreveu o caráter:gener|patient|fidel|gentil|drole|dou(x|ce)|timide|calme|sympa|franc|bavard|attenti|sincere|intelligent|bon caractere|serieu|honnete|optimiste ; Citou um defeito:mais|par contre|defaut ; Contou algo que a pessoa fez:\b(a|ont|est|m'a|l'a|s'est)\b \w+(e|ee|i|u|is|it|ert)\b ; Usou um advérbio em -ment:\b(?!appartement|moment|comment|medicament)\w{3,}ment\b = Il est… et…, mais… Un jour, il m'a… Franchement, …
+L: C'est un vieil ami, et il est très fidèle. = É um velho amigo, e muito leal.
+L: Franchement, il est toujours en retard ! = Sinceramente, ele está sempre atrasado!
+L: J'ai compris que je pouvais lui faire confiance. = Entendi que podia confiar nele.
+
+@A2-4-1|La recette de ma grand-mère|Seguir uma receita: ajoute-le, mets-en|entender e explicar uma receita passo a passo
+I: Karim está na cozinha e liga para Inès no meio de uma receita.
+D: Karim: Allô Inès ? Je fais le gâteau au yaourt de ta grand-mère. Aide-moi ! = Alô, Inès? Estou fazendo o bolo de iogurte da sua avó. Me ajuda!
+D: Inès: D'accord. Verse le yaourt dans un saladier et garde le pot : on mesure tout avec. = Está bem. Despeje o iogurte numa tigela e guarde o pote: a gente mede tudo com ele.
+D: Karim: C'est fait. Et le sucre, j'en mets combien ? = Pronto. E o açúcar, quanto eu ponho?
+D: Inès: Mets-en deux pots, puis trois pots de farine et un demi-pot d'huile. = Ponha dois potes, depois três potes de farinha e meio pote de óleo.
+D: Karim: Et les œufs, je les ajoute maintenant ? = E os ovos, acrescento agora?
+D: Inès: Oui, ajoute-les un par un. Et n'oublie pas la levure ! = Sim, acrescente um por um. E não esqueça o fermento!
+D: Karim: Voilà, la pâte est dans le moule. Je le mets au four ? = Pronto, a massa está na forma. Ponho no forno?
+D: Inès: Attends ! Tu as beurré le moule ? = Espera! Você untou a forma?
+D: Karim: Euh, non. Il fallait le beurrer avant ? = Ih, não. Era para untar antes?
+D: Inès: Bien sûr ! Enlève la pâte, beurre-le et recommence. = Claro! Tire a massa, unte a forma e comece de novo.
+Q: O que serve de medida na receita? = O pote de iogurte / Uma xícara / Uma colher de sopa / Uma balança = Garde le pot : on mesure tout avec.
+Q: Quanto açúcar vai no bolo? = Dois potes / Três potes / Meio pote / Um pote = Mets-en deux pots. Três são os de farinha.
+Q: Que passo Karim esqueceu? = Untar a forma / Pôr o fermento / Ligar o forno / Bater os ovos = Tu as beurré le moule ? Euh, non.
+G: O pronome no imperativo
+T: Na ordem afirmativa, o pronome vai para depois do verbo, com hífen: ajoute-le, verse-la, mélange-les. Na negativa, ele volta para antes: ne l'ajoute pas, ne les mélange pas.
+T: Depois do verbo, me vira moi e te vira toi: aide-moi, sers-toi. Antes do verbo, voltam as formas de sempre: ne m'aide pas.
+T: Quando há quantidade, o pronome é en, que o português costuma deixar de fora. Ponha dois é mets-en deux.
+T: No imperativo com tu, os verbos em -er perdem o s: ajoute. Mas o s reaparece antes de en, só para ligar os sons: ajoutes-en, com som de z.
+R: Afirmar e negar|masculino:ajoute-le, ne l'ajoute pas|feminino:verse-la, ne la verse pas|plural:mélange-les, ne les mélange pas|quantidade:mets-en, n'en mets pas|a mim:aide-moi, ne m'aide pas
+N: O bolo de iogurte é uma das primeiras receitas de muitas crianças francesas, porque dispensa balança. Nas receitas escritas, você vai encontrar o infinitivo, mélanger, ou a forma com vous, mélangez.
+V: verser = despejar = = Verse le lait doucement. = Também é depositar dinheiro: verser un salaire.
+V: ajouter = acrescentar = = Ajoute un peu de sel. = O t soa, e o r final não.
+V: mélanger = misturar = = Mélangez les œufs et le sucre. = Com nous, mantém um e: nous mélangeons.
+V: la farine = a farinha de trigo = = Il faut trois cents grammes de farine. = Sozinha, a palavra indica a de trigo.
+V: la pâte = a massa = = La pâte est trop liquide. = No plural, les pâtes é o macarrão.
+V: le four = o forno = = Mets le gâteau au four. = Forno de micro-ondas: le micro-ondes.
+V: le moule = a forma = = Beurre le moule. = Une moule, no feminino, é um mexilhão.
+V: enlever = tirar = = Enlève la peau du poulet. = Também para roupas: enlève ton manteau.
+V: une cuillère à soupe = uma colher de sopa = = Ajoute deux cuillères à soupe d'huile. = Colher de chá, nas receitas: une cuillère à café.
+V: une pincée de = uma pitada de = = Une pincée de sel suffit. = Vem de pincer, beliscar.
+V: goûter = provar, experimentar = = Goûte la sauce ! = Le goûter é também o lanche da tarde.
+V: cuire = assar, cozinhar = = Le gâteau doit cuire trente minutes. = O verbo é da comida. A pessoa diz: je fais cuire le riz.
+M: Le beurre est mou ? ___ maintenant ! = Ajoute-le / L'ajoute / Ajoute-lui / Ajoute-la = Ordem afirmativa: verbo, hífen, pronome. Beurre é masculino.
+M: Les œufs sont là. ___ dans le saladier. = Casse-les / Les casse / Casse-leur / Casses-les = O pronome vem depois, e o verbo em -er com tu perde o s.
+M: Il n'y a pas assez de sel : ___ un peu. = mets-en / mets-le / en mets / mets-lui = Quantidade, un peu: en.
+M: Cette sauce est trop vieille, ne ___ pas ! = la mange / mange-la / le mange / lui mange = Na negação, o pronome fica antes do verbo. Sauce é feminino.
+M: Je n'arrive pas à ouvrir le four, ___ ! = aide-moi / aide-me / me aide / m'aide = Depois do verbo, me vira moi.
+X: Les pommes ? Coupe-[les] en morceaux. = uma palavra = Les pommes: les, depois do verbo.
+X: La casserole est chaude, ne [la] touche pas ! = uma palavra = Negação: o pronome volta para antes.
+X: Il reste du gâteau. Prends-[en] un morceau ! = uma palavra = Un morceau é quantidade: en.
+X: [Verse] le lait dans un verre, Paul. = verser, com tu = Imperativo de verbo em -er, com tu: sem s.
+X: Le poulet doit [cuire] une heure. = assar, no infinitivo = Depois de devoir, infinitivo: cuire.
+S: Ajoute-le. / Ajoute-les. / Ajoutez-les. = Le tem som neutro, les tem som de ê. Ajoutez tem uma sílaba a mais.
+S: Mets-en deux. / J'en mets deux. / N'en mets pas deux. = No imperativo, en vem depois: mets-en, com som de z na ligação.
+O: Corte-as em pedaços pequenos. = coupe-les en petits morceaux = Petits vem antes do substantivo.
+O: Não ponha açúcar demais. = ne mets pas trop de sucre = Trop de + substantivo.
+O: Deixe-a descansar durante uma hora. = laisse-la reposer pendant une heure = O pronome fica preso ao primeiro verbo.
+C: mélange-les avec la farine = Hífen entre o verbo e o pronome.
+C: n'en mets pas trop = N'en: a negação vem antes de en. O p de trop não soa.
+I2: Num programa de culinária, Claire ensina uma sopa de família.
+D2: Claire: Aujourd'hui, je vous donne la recette de la soupe à l'oignon de ma grand-mère. = Hoje eu dou para vocês a receita da sopa de cebola da minha avó.
+D2: Claire: Prenez six gros oignons et coupez-les en tranches fines. = Peguem seis cebolas grandes e cortem em fatias finas.
+D2: Claire: Faites-les cuire dans du beurre pendant trente minutes, à feu doux. = Cozinhem as cebolas na manteiga durante trinta minutos, em fogo baixo.
+D2: Claire: Ne les laissez pas brûler, sinon la soupe sera amère. = Não deixem queimar, senão a sopa fica amarga.
+D2: Claire: Ajoutez une cuillère de farine, puis un litre et demi de bouillon. = Acrescentem uma colher de farinha e depois um litro e meio de caldo.
+D2: Claire: Versez la soupe dans des bols, avec du pain et du fromage, et mettez-les au four. = Despejem a sopa em tigelas, com pão e queijo, e levem ao forno.
+D2: Claire: Le secret de ma grand-mère ? Un peu de vin blanc. Mais n'en mettez pas trop ! = O segredo da minha avó? Um pouco de vinho branco. Mas não ponham demais!
+Q2: Por que é preciso vigiar as cebolas? = Queimadas, deixam a sopa amarga / Perdem a cor rápido / Desmancham na manteiga / Ficam doces demais = Ne les laissez pas brûler, sinon la soupe sera amère.
+Q2: Quanto tempo as cebolas ficam no fogo? = Trinta minutos / Treze minutos / Uma hora e meia / Três minutos = Pendant trente minutes, à feu doux.
+Q2: Qual é o segredo da avó? = Vinho branco / Queijo velho / Uma colher de açúcar / Mais manteiga = Un peu de vin blanc.
+P: Ensine a um amigo uma receita simples que você sabe fazer. Dê pelo menos três instruções, diga quantidades e use um pronome para não repetir o ingrediente. = Prends deux bananes et coupe-les en morceaux. Mets-les dans un saladier avec un verre de lait. Ajoute un peu de sucre, mais n'en mets pas trop. Mélange bien et goûte ! = Deu instruções:(prends|prenez|coupe|mets|mettez|ajoute|verse|melange|fais|faites|casse|laisse).*(prends|prenez|coupe|mets|mettez|ajoute|verse|melange|fais|faites|casse|laisse|goute) ; Disse quantidades:un peu|deux|trois|quatre|cinq|six|cuillere|verre|litre|gramme|pincee|tasse|kilo|\d ; Usou um pronome:-(le|la|les|en)\b|\bn'en\b|\bne (le|la|les)\b = Prends… Coupe-les… Mets-en… Ne le laisse pas…
+L: Ajoute-les un par un. = Acrescente um por um.
+L: Mets-en deux pots. = Ponha dois potes.
+L: Ne les laissez pas brûler. = Não deixem queimar.
+
+@A2-4-2|Au restaurant, ça ne va pas|Reclamar à mesa: trop, assez, pas assez|explicar com educação o que está errado num prato e pedir solução
+I: Sophie janta com um amigo num restaurante. O garçom passa pela mesa.
+D: Serveur: Alors, tout se passe bien ? = E então, está tudo bem?
+D: Sophie: Pas vraiment. J'ai commandé mon steak à point, et il est presque bleu. = Não muito. Pedi meu bife ao ponto, e ele está quase cru.
+D: Serveur: Je suis désolé, madame. Je le rapporte en cuisine. = Sinto muito, senhora. Vou levar de volta para a cozinha.
+D: Sophie: Merci. Et les frites sont tièdes et beaucoup trop salées. = Obrigada. E as fritas estão mornas e salgadas demais.
+D: Serveur: Je vais vous apporter une autre assiette. = Vou trazer outro prato para a senhora.
+D: Sophie: Et puis, il n'y a pas assez de pain, et on en demande depuis vingt minutes. = E também não tem pão suficiente, e estamos pedindo há vinte minutos.
+D: Serveur: Excusez-nous, il manque deux personnes en cuisine ce soir. = Desculpe, faltam duas pessoas na cozinha esta noite.
+D: Sophie: Je comprends. Mais mon ami a déjà fini son plat ! = Entendo. Mas meu amigo já terminou o prato dele!
+D: Serveur: Pour nous excuser, on vous offre le dessert à tous les deux. = Como pedido de desculpas, oferecemos a sobremesa a vocês dois.
+Q: O que há de errado com a carne? = Está malpassada demais / Está passada demais / Está salgada / Está fria = J'ai commandé mon steak à point, et il est presque bleu.
+Q: Como o garçom explica a demora? = Falta gente na cozinha / O restaurante está lotado / O forno quebrou / O pedido se perdeu = Il manque deux personnes en cuisine ce soir.
+Q: O que o restaurante oferece? = A sobremesa para os dois / Um desconto na conta / Uma garrafa de vinho / O bife de graça = On vous offre le dessert à tous les deux.
+G: Demais, o bastante, insuficiente
+T: Trop vem direto antes do adjetivo e pede de antes do substantivo: trop salé, trop de sel. Para reforçar, é beaucoup trop, nessa ordem.
+T: Assez segue o mesmo modelo: assez chaud, assez de pain. O português diz cozido o bastante, com a palavra depois. O francês põe sempre antes: assez cuit, pas assez cuit.
+T: Com verbo no passado composto, trop e assez ficam entre o auxiliar e o particípio: j'ai trop mangé, je n'ai pas assez dormi.
+T: Trop indica excesso, por isso não serve para muito. Muito bom é très bon. Na fala dos jovens, c'est trop bien aparece como elogio, mas só entre amigos.
+R: O ponto da carne|quase crua:bleu|malpassada:saignant|ao ponto:à point|bem passada:bien cuit
+R: Medir o problema|demais:trop de sel|muito além:beaucoup trop salé|o bastante:assez de pain|insuficiente:pas assez cuit|falta algo:il manque une fourchette
+N: O à point francês costuma sair mais rosado do que o nosso ao ponto. Se não quer ver rosa no prato, peça bien cuit. E para chamar o garçom, diga s'il vous plaît ou excusez-moi, nunca garçon.
+V: commander = pedir, encomendar = = On a commandé deux cafés. = Falso amigo: no restaurante, não é mandar.
+V: saignant = malpassado = = Un steak saignant, s'il vous plaît. = Vem de sang, sangue.
+V: à point = ao ponto = = Je le voudrais à point. = Não varia: une viande à point.
+V: bien cuit = bem passado = = Ma mère veut sa viande bien cuite. = Cuit é o particípio de cuire e concorda.
+V: salé = salgado = = La soupe est trop salée. = O contrário é sucré. Sal é le sel.
+V: tiède = morno = = Mon café est tiède. = Fica entre chaud e froid.
+V: l'assiette = o prato de louça = = Il y a un cheveu dans mon assiette. = Le plat é a comida ou a travessa.
+V: il manque = falta, está faltando = = Il manque un verre. = Fica sempre no singular: il manque deux verres.
+V: s'excuser = desculpar-se = = Le serveur s'est excusé. = Para pedir desculpas: excusez-moi, je suis désolé.
+V: une carafe d'eau = uma jarra de água da torneira = = Une carafe d'eau, s'il vous plaît. = Na França, vem de graça com a refeição.
+V: le pourboire = a gorjeta = = On laisse un pourboire ? = Na França, o serviço já está no preço. A gorjeta é opcional.
+V: avoir un goût de = ter gosto de = = Cette eau a un goût de citron. = Em goût, só o som de gu se ouve.
+M: Cette soupe est ___ salée, je ne peux pas la finir. = trop / trop de / beaucoup / tant = Antes de adjetivo: trop. Beaucoup não acompanha adjetivo.
+M: Il n'y a pas ___ chaises pour tout le monde. = assez de / assez / assez des / trop = Com substantivo: assez de.
+M: Ce poulet est encore rose, il n'est pas ___. = assez cuit / cuit assez / assez de cuit / assez cuite = Assez vem antes do adjetivo, e poulet é masculino.
+M: J'ai ___ mangé, je ne veux pas de dessert. = trop / très / trop de / beaucoup de = Com verbo: trop, entre o auxiliar e o particípio.
+M: Il ___ deux fourchettes à cette table. = manque / manquent / faute / faltent = Il manque é impessoal: sempre singular.
+X: On ne s'entend pas, il y a trop [de] bruit ici. = uma palavra = Trop de + substantivo.
+X: Pas de rose, s'il vous plaît : je voudrais mon steak bien [cuit]. = cuire, particípio = Bem passado: bien cuit.
+X: Le café n'est pas [assez] chaud, je n'aime pas le café tiède. = o bastante = Pas assez + adjetivo.
+X: Nous avons [commandé] deux salades, pas trois. = commander = Pedir no restaurante: commander.
+X: Il [manque] une chaise, on est cinq. = manquer = Impessoal: il manque.
+S: Il est trop cuit. / Il est bien cuit. / Il n'est pas cuit. = O p de trop não soa, e a vogal é um ô fechado.
+S: C'est trop salé. / C'est assez salé. / C'est très salé. = Trop tem som de ô, assez tem duas sílabas, très tem é aberto.
+O: Não tem molho suficiente no meu prato. = il n'y a pas assez de sauce dans mon assiette = Pas assez de + substantivo.
+O: O peixe está salgado demais. = le poisson est trop salé = Trop vem antes do adjetivo.
+O: Está faltando uma faca na mesa. = il manque un couteau sur la table = Il manque + o que falta.
+C: la viande est trop cuite = Viande é feminino: cuite, e o t soa.
+C: il manque une assiette = Manque com que no fim. Assiette com dois s e dois t.
+I2: No fim do jantar, Paul confere a conta com a garçonete, Chloé.
+D2: Paul: Excusez-moi, je crois qu'il y a une erreur dans l'addition. = Com licença, acho que tem um erro na conta.
+D2: Chloé: Ah bon ? Faites voir. = É mesmo? Deixe-me ver.
+D2: Paul: Vous avez compté deux bouteilles d'eau, mais on a demandé une carafe. = Vocês cobraram duas garrafas de água, mas pedimos uma jarra.
+D2: Chloé: C'est vrai, pardon. J'enlève onze euros. = É verdade, desculpe. Vou tirar onze euros.
+D2: Paul: Et le poisson avait un goût bizarre. On ne l'a pas mangé. = E o peixe estava com um gosto estranho. Não comemos.
+D2: Chloé: Il fallait m'appeler pendant le repas ! Maintenant, la cuisine est fermée. = Era para ter me chamado durante a refeição! Agora a cozinha está fechada.
+D2: Paul: Vous avez raison. La prochaine fois, je vous appellerai tout de suite. = Tem razão. Da próxima vez, chamo na hora.
+D2: Chloé: Je vous offre quand même les cafés. = Mesmo assim, os cafés são por nossa conta.
+Q2: Que erro havia na conta? = Água em garrafa que ninguém pediu / O peixe cobrado duas vezes / Cafés a mais / Uma sobremesa de outra mesa = Vous avez compté deux bouteilles d'eau, mais on a demandé une carafe.
+Q2: O que Chloé critica em Paul? = Ele só reclamou do peixe no fim / Ele comeu o peixe inteiro / Ele não leu o cardápio / Ele chegou tarde demais = Il fallait m'appeler pendant le repas !
+P: Você está num restaurante e duas coisas estão erradas. Fale com o garçom: descreva os dois problemas e peça uma solução. = Excusez-moi, mon poulet n'est pas assez cuit et il y a trop de sel dans la sauce. Est-ce que vous pourriez changer mon assiette, s'il vous plaît ? = Mediu um problema:trop|assez|manque ; Falou da comida ou do serviço:cuit|sal|froid|tiede|sucre|chaud|pain|viande|poulet|poisson|sauce|plat|soupe|attend|eau ; Pediu uma solução:pourriez|pouvez|voudrais|possible|aimerais ; Foi educado:excusez|pardon|s'il vous plait|desole = Excusez-moi, … n'est pas assez… et il y a trop de… Vous pourriez… ?
+L: Les frites sont beaucoup trop salées. = As fritas estão salgadas demais.
+L: Il n'y a pas assez de pain. = Não tem pão suficiente.
+L: Je crois qu'il y a une erreur dans l'addition. = Acho que tem um erro na conta.

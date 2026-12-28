@@ -1,0 +1,312 @@
+@B1-1-5|Un drôle de fait divers|Os três tempos do passado juntos|contar um acontecimento estranho na ordem certa e com suspense
+I: Hugo, padeiro numa cidade pequena, conta à rádio o que aconteceu de madrugada.
+D: Journaliste: Hugo, vous êtes boulanger et vous avez vécu une drôle de nuit. Racontez-nous. = Hugo, o senhor é padeiro e viveu uma noite bem estranha. Conte para nós.
+D: Hugo: Il était quatre heures du matin et il pleuvait. J'allais ouvrir l'atelier quand j'ai remarqué que la porte était entrouverte. = Eram quatro da manhã e chovia. Eu ia abrir o ateliê quando reparei que a porta estava entreaberta.
+D: Journaliste: Vous aviez oublié de la fermer ? = O senhor tinha esquecido de fechar?
+D: Hugo: Non, justement, je l'avais fermée la veille avant de partir. Alors j'ai pensé à un cambriolage. = Pois é, não. Eu tinha fechado na véspera, antes de ir embora. Aí pensei num arrombamento.
+D: Journaliste: Et vous êtes entré ? = E o senhor entrou?
+D: Hugo: Surtout pas ! Après avoir appelé les gendarmes, j'ai attendu dehors. Tout à coup, j'ai entendu un grand bruit : des plaques qui tombaient. = De jeito nenhum! Depois de chamar a polícia, esperei do lado de fora. De repente, ouvi um barulhão: assadeiras caindo.
+D: Journaliste: Il y avait donc quelqu'un… = Então havia alguém…
+D: Hugo: Au moment où les gendarmes ont allumé la lumière, on a vu le voleur : un poney, la tête dans les brioches ! = No momento em que os policiais acenderam a luz, vimos o ladrão: um pônei, com a cabeça nos brioches!
+D: Journaliste: Un poney ! Mais comment était-il entré ? = Um pônei! Mas como ele tinha entrado?
+D: Hugo: Il avait poussé la porte avec le nez. La serrure était cassée et je n'avais rien remarqué. = Tinha empurrado a porta com o focinho. A fechadura estava quebrada e eu não tinha percebido nada.
+Q: Por que Hugo pensou num arrombamento? = A porta que ele tinha fechado estava entreaberta / Ele viu uma luz acesa no ateliê / O dinheiro do caixa tinha sumido / Um vizinho ligou para avisar = Je l'avais fermée la veille avant de partir, mas a porta était entrouverte.
+Q: O que ele fez antes de ouvir o barulho? = Chamou a polícia / Entrou devagar no ateliê / Voltou para casa / Acendeu a luz = Après avoir appelé les gendarmes, j'ai attendu dehors.
+Q: Comment le poney est-il entré ? = En poussant une porte à la serrure cassée / Par une fenêtre ouverte / Avec un client du matin / Par une porte que Hugo avait oublié de fermer = Il avait poussé la porte avec le nez. La serrure était cassée.
+G: Contar com três planos
+T: Você já conhece as três peças. O trabalho agora é montar a cena: imparfait para o cenário (il pleuvait), passé composé para cada coisa que acontece (j'ai entendu), plus-que-parfait para o que veio antes (j'avais fermé).
+T: Um truque para escolher entre imparfait e passé composé: pergunte se a frase faz a história andar. Se responde a e depois?, é passé composé. Se pinta o quadro, é imparfait.
+T: Avant de vem com infinitivo: avant de partir. Já après pede o infinitivo passado, avoir ou être + particípio: après avoir appelé, après être sorti. Après appeler não existe, embora em português a gente diga depois de ligar.
+R: Costurar a história|de repente:tout à coup|no momento em que:au moment où la lumière s'est allumée|antes de:avant de partir|depois de, com avoir:après avoir appelé|depois de, com être:après être rentré
+R: O mesmo instante em três planos|cenário:il pleuvait|ação:j'ai entendu un bruit|antes disso:j'avais fermé la porte
+N: Un fait divers é a notícia de crime, acidente ou caso curioso que enche a página local do jornal. No plural: des faits divers. O t de fait não soa.
+V: un fait divers = uma notícia policial ou curiosa = = J'ai lu un fait divers incroyable ce matin. = É o nome da seção no jornal: les faits divers.
+V: un drôle de = um estranho, um curioso = = Il a un drôle d'accent. = Antes do substantivo, drôle de é estranho. Depois do verbo, drôle é engraçado: il est drôle.
+V: tout à coup = de repente = = Tout à coup, le chien a aboyé. = Sinônimo: soudain. Liga: tutacu.
+V: au moment où = no momento em que = = Il est parti au moment où je suis arrivée. = Com tempo, o relativo é où, nunca que.
+V: un cambriolage = um arrombamento, um furto em imóvel = = Il y a eu un cambriolage dans mon immeuble. = Quem faz é un cambrioleur. Assalto a pessoa é une agression.
+V: entrouvert = entreaberto = = La fenêtre est restée entrouverte. = Entre + ouvert. No feminino, o t final soa.
+V: une serrure = uma fechadura = = Il faut changer la serrure. = Quem conserta é le serrurier.
+V: pousser = empurrar = = Poussez la porte, elle est lourde. = O contrário é tirer. São os avisos das portas de loja.
+V: remarquer = reparar em, notar = = Tu as remarqué sa nouvelle coupe ? = Falso amigo: remarcar um compromisso é reporter.
+V: se déclencher = disparar, ser acionado = = L'alarme s'est déclenchée toute seule. = Vale para alarme, mecanismo e também crise.
+V: enfermé = trancado, preso em algum lugar = = Je suis resté enfermé dans l'ascenseur. = Não confunda com fermé, fechado, que se diz da porta.
+V: porter plainte = prestar queixa = = Elle a porté plainte contre son voisin. = Reclamar no dia a dia é se plaindre.
+M: Il ___ encore nuit quand les gendarmes sont arrivés. = faisait / a fait / avait fait / fait = Cenário da cena: imparfait.
+M: Après ___ la porte, elle est montée se coucher. = avoir fermé / fermer / avoir fermer / fermant = Après + infinitivo passado: avoir + particípio.
+M: Au moment ___ je suis sorti, il a commencé à pleuvoir. = où / que / dont / qui = Com palavra de tempo, o relativo é où.
+M: Quand on est arrivés, le voleur ___. = était déjà parti / avait déjà parti / a déjà parti / sera déjà parti = Anterior à chegada: plus-que-parfait, com être para partir.
+M: Avant ___ la police, il a regardé par la fenêtre. = d'appeler / appeler / que appeler / d'avoir appeler = Avant de + infinitivo.
+X: [Tout] à coup, la lumière s'est éteinte. = uma palavra = De repente: tout à coup.
+X: Il dormait [quand|lorsque] le téléphone a sonné. = quando = O imparfait é a cena, e quand traz o que a interrompe.
+X: Après être [rentrée], Léa a vérifié toutes les fenêtres. = rentrer = Com être, o particípio concorda com Léa.
+X: Je ne trouvais pas mes clés : je les [avais] laissées au bureau. = avoir = Aconteceu antes de procurar: plus-que-parfait.
+X: Elle a éteint le four [avant] de partir. = antes = Avant de + infinitivo.
+O: É um caso bem estranho. = c'est un drôle de fait divers = Un drôle de, antes do substantivo.
+O: Eles acharam que ele já tinha ido embora. = ils ont pensé qu'il était déjà parti = Déjà fica entre o auxiliar e o particípio.
+O: A fechadura estava quebrada havia muito tempo. = la serrure était cassée depuis longtemps = Depuis + imparfait: havia muito tempo.
+C: Il pleuvait quand je suis sorti. = Pleuvait termina em -ait: o cenário. Suis sorti é a ação.
+C: Après avoir mangé, elle s'est endormie. = Mangé com é, porque é particípio. Endormie com e, porque concorda com elle.
+I2: LER Uma notícia curta no jornal local.
+D2: Article: Samedi soir, un professeur de quarante-deux ans a passé quelques heures enfermé dans le musée de sa ville. = No sábado à noite, um professor de quarenta e dois anos passou algumas horas trancado no museu da cidade.
+D2: Article: Il était venu avec des amis. Après avoir visité trois salles, il s'est assis sur un banc, au calme, et il s'est endormi. = Tinha ido com amigos. Depois de visitar três salas, sentou-se num banco, num canto tranquilo, e adormeceu.
+D2: Article: Ses amis le cherchaient depuis un quart d'heure quand un gardien a annoncé la fermeture. Ils ont pensé qu'il était déjà rentré chez lui. = Os amigos o procuravam havia quinze minutos quando um vigia anunciou o fechamento. Acharam que ele já tinha voltado para casa.
+D2: Article: Vers vingt-trois heures, il s'est réveillé dans le noir. Au moment où il s'est levé, l'alarme s'est déclenchée. = Por volta das vinte e três horas, ele acordou no escuro. No momento em que se levantou, o alarme disparou.
+D2: Article: Les policiers sont arrivés dix minutes plus tard. Avant de le laisser partir, ils ont vérifié son identité et beaucoup ri. = Os policiais chegaram dez minutos depois. Antes de liberá-lo, verificaram a identidade dele e riram muito.
+D2: Article: Le musée n'a pas porté plainte. Il lui a même offert une entrée gratuite, valable uniquement le matin. = O museu não prestou queixa. Até lhe deu uma entrada grátis, válida somente de manhã.
+Q2: Por que os amigos foram embora sem ele? = Pensaram que ele já estava em casa / Não queriam esperar mais / Foram expulsos pelo vigia / Ele pediu para ficar = Ils ont pensé qu'il était déjà rentré chez lui.
+Q2: O que fez o alarme disparar? = O homem se levantou / Os amigos voltaram / A polícia entrou / O vigia fechou a porta = Au moment où il s'est levé, l'alarme s'est déclenchée.
+Q2: Où est l'humour de la dernière phrase ? = L'entrée gratuite n'est valable que le matin / Le musée demande de l'argent / Le professeur retourne dormir au musée / La police garde le billet = Uniquement le matin: assim ele não dorme lá de novo.
+P: Conte um caso estranho, real ou inventado, em quatro ou cinco frases. Dê o cenário, o que aconteceu de repente e o que tinha acontecido antes. = Il faisait nuit et je rentrais chez moi. Tout à coup, j'ai entendu un bruit dans la cuisine. Après avoir allumé la lumière, j'ai vu le chat du voisin sur la table. J'avais oublié de fermer la fenêtre. = Montou o cenário:(faisait|etait|avait|pleuvait|dormais|rentrais|marchais|etais|\w+ais|\w+ait)\b ; Marcou a virada:tout a coup|soudain|au moment ou|quand|lorsqu ; Voltou ao que veio antes:(avais|avait|avions|avaient|etais|etait|etaient) (\w+ )?\w+(e|i|u|s|t|es|is|us)\b|apres (avoir|etre) = Il faisait… Tout à coup… J'avais oublié…
+P: Um jornalista liga para você. Resuma o caso do museu em duas frases, usando après avoir ou après être. = Après avoir visité trois salles, un homme s'est endormi dans un musée. Il s'est réveillé dans le noir et l'alarme s'est déclenchée. = Usou após + infinitivo passado:apres (s')?(avoir|etre) \w+ ; Disse que ele dormiu:endormi|dormi|dormait ; Disse como acabou:alarme|police|policiers|reveille|gardien = Après avoir visité… il s'est endormi…
+L: Tout à coup, j'ai entendu un grand bruit. = De repente, ouvi um barulhão.
+L: Je l'avais fermée la veille avant de partir. = Eu tinha fechado na véspera, antes de sair.
+L: Après avoir appelé les gendarmes, j'ai attendu dehors. = Depois de chamar a polícia, esperei do lado de fora.
+
+@B1-2-5|Pour que ça change|Dizer com que finalidade: pour que, afin de, de peur que|defender uma ideia explicando o que se quer conseguir e o que se quer evitar
+I: Nadia mostra a Julien um aviso que acaba de ver no bairro.
+D: Nadia: Julien, tu as vu l'affiche ? À partir de septembre, la bibliothèque ferme à dix-sept heures, même le samedi. = Julien, você viu o cartaz? A partir de setembro, a biblioteca fecha às dezessete horas, até no sábado.
+D: Julien: Dix-sept heures ? Mais moi, je finis à dix-huit heures ! Il faut faire quelque chose. = Às dezessete? Mas eu saio às dezoito! Temos que fazer alguma coisa.
+D: Nadia: J'ai écrit une pétition. Elle est courte, pour que les gens la lisent jusqu'au bout. = Escrevi um abaixo-assinado. É curto, para que as pessoas leiam até o fim.
+D: Julien: Bien vu. On pourrait aussi filmer la salle un soir, afin de montrer qu'elle est pleine. = Boa. A gente também poderia filmar a sala numa noite, a fim de mostrar que ela está cheia.
+D: Nadia: Oui, mais demandons d'abord l'autorisation, de peur qu'un lecteur se plaigne. = Sim, mas primeiro vamos pedir autorização, para não correr o risco de um leitor reclamar.
+D: Julien: D'accord. Et la réunion avec la mairie, c'est quand ? = Certo. E a reunião com a prefeitura, quando é?
+D: Nadia: Mardi à midi. À mon avis, ils ont choisi cette heure de façon à ne voir personne ! = Terça ao meio-dia. Para mim, escolheram esse horário justamente para não ver ninguém!
+D: Julien: Eh bien, ils vont être surpris : je décale ma pause et je viens avec dix collègues. = Pois vão ter uma surpresa: eu mudo meu intervalo e vou com dez colegas.
+Q: Por que o novo horário é um problema para Julien? = Ele sai do trabalho às dezoito horas / Ele só tem folga aos sábados / Ele trabalha na biblioteca / Ele estuda de manhã = Moi, je finis à dix-huit heures !
+Q: Por que Nadia quer pedir autorização antes de filmar? = Para evitar a reclamação de algum leitor / Porque a prefeitura já proibiu / Para que a sala fique cheia / Porque o filme vai passar na televisão = De peur qu'un lecteur se plaigne.
+Q: D'après Nadia, pourquoi la réunion est-elle à midi ? = Pour que peu de gens viennent / Pour que les salariés puissent venir / Parce que la salle est libre / Parce que Julien l'a demandé = Ils ont choisi cette heure de façon à ne voir personne.
+G: O objetivo: infinitivo ou subjuntivo
+T: Uma pessoa só na frase, infinitivo: j'écris pour demander, afin de demander. Duas pessoas, que + subjuntivo: j'écris pour que tu saches, afin que tu saches. O português também aceita para eles lerem, com infinitivo pessoal. O francês não tem essa forma: pour qu'ils lisent.
+T: Afin de é o irmão formal de pour. De façon à destaca o modo de agir: a pessoa organiza as coisas com aquele resultado em mente.
+T: Para dizer o que se quer evitar, de peur de + infinitivo ou de peur que + subjuntivo. A ideia é por medo de, e por isso dispensa a negação: de peur de tomber, para não cair.
+R: Mesma pessoa, infinitivo|para:pour comprendre|a fim de:afin de comprendre|de modo a:de façon à comprendre|por medo de:de peur de tomber
+R: Outra pessoa, subjuntivo|para que:pour que tu comprennes|a fim de que:afin que tu comprennes|de modo que:de façon à ce que tu comprennes|por medo de que:de peur que tu tombes
+N: Na escrita cuidada você vai ver de peur qu'il ne tombe. Esse ne sozinho não nega nada: é uma marca de estilo. Reconheça e siga em frente.
+V: une pétition = um abaixo-assinado = = Tu veux signer notre pétition ? = Diz-se signer une pétition ou lancer une pétition.
+V: jusqu'au bout = até o fim = = J'ai regardé le film jusqu'au bout. = Le bout é a ponta, a extremidade. O t não soa.
+V: afin de = a fim de = = Il économise afin de voyager. = Mais formal que pour. Não confunda com être afin de, que não existe: estar a fim é avoir envie de.
+V: une autorisation = uma autorização = = Il faut une autorisation pour filmer ici. = Demander, obtenir, refuser une autorisation.
+V: de peur de = com medo de, para não = = Il n'a rien dit de peur de me blesser. = Com outra pessoa: de peur que + subjuntivo.
+V: se plaindre de = reclamar de, queixar-se de = = Les clients se plaignent du bruit. = Conjuga como craindre: je me plains, nous nous plaignons.
+V: de façon à = de modo a = = Assieds-toi de façon à voir l'écran. = Com outro sujeito: de façon à ce que + subjuntivo.
+V: décaler = mudar de horário, deslocar = = On peut décaler le cours d'une heure ? = Pode ser para antes ou para depois. Reporter é só para depois.
+V: réduire = reduzir = = Il faut réduire le bruit. = Conjuga como conduire: je réduis, nous réduisons, réduit.
+V: les dépenses = os gastos, as despesas = = Mes dépenses augmentent en décembre. = Gastar é dépenser. Gastar tempo é passer du temps.
+V: un salarié = um funcionário, um assalariado = = Les salariés ont voté hier. = Vem de le salaire. Feminino: une salariée.
+V: en parler autour de soi = comentar com as pessoas próximas = = Parlez-en autour de vous ! = Fórmula comum em cartazes e campanhas.
+M: Parlez plus fort pour que tout le monde vous ___. = entende / entend / entendra / entendre = Pour que + subjuntivo: entende.
+M: On a changé la date ___ tous les parents puissent venir. = pour que / parce que / afin de / pour = Dois sujeitos e subjuntivo: pour que.
+M: Il parle tout bas de peur ___ réveiller le bébé. = de / que / à / pour = Mesmo sujeito: de peur de + infinitivo.
+M: J'ai fermé la fenêtre de peur que le chat ___. = sorte / sort / sortira / sortir = De peur que + subjuntivo.
+M: J'ai mis une alarme pour ___ oublier. = ne pas / pas / ne / non = Antes do infinitivo, ne pas anda junto: pour ne pas oublier.
+X: Je t'explique tout pour [que] tu comprennes. = uma palavra = Outro sujeito, tu: pour que.
+X: On a choisi le samedi pour que vous [puissiez] venir. = pouvoir = Subjuntivo de pouvoir com vous: puissiez.
+X: Installe-toi devant, de façon [à] bien voir. = preposição = De façon à + infinitivo.
+X: Baisse la musique pour que les voisins [dorment]. = dormir = Na forma ils, o subjuntivo é igual ao presente.
+X: Elle est partie tôt [afin] d'éviter les bouchons. = expressão formal de finalidade = Afin de vira afin d' antes de vogal.
+O: Assine para que isso mude! = signez pour que ça change = Pour que + subjuntivo de changer.
+O: Precisamos de mil assinaturas. = il nous faut mille signatures = Il nous faut + substantivo. Mille nunca leva s.
+O: Corri para não perder o trem. = j'ai couru pour ne pas rater le train = Ne pas fica junto antes do infinitivo.
+C: Je vous écris pour que vous sachiez la vérité. = Sachiez: subjuntivo de savoir com vous.
+C: Il se tait de peur de se tromper. = Tait vem de se taire, calar-se, e soa té. Peur se escreve com eu.
+I2: LER Texto que Nadia e Julien colaram nas lojas do bairro.
+D2: Article: Chers voisins, depuis vingt ans, notre bibliothèque reste ouverte jusqu'à vingt heures. À la rentrée, elle fermera à dix-sept heures. = Caros vizinhos, há vinte anos nossa biblioteca fica aberta até as vinte horas. Depois das férias, ela vai fechar às dezessete.
+D2: Article: La mairie a pris cette décision afin de réduire ses dépenses d'électricité. Nous la comprenons, mais nous proposons une autre solution. = A prefeitura tomou essa decisão para reduzir os gastos com eletricidade. Nós a entendemos, mas propomos outra solução.
+D2: Article: Le lundi, la salle est presque vide. Fermons ce jour-là et gardons deux soirées par semaine, pour que les salariés et les lycéens puissent venir. = Na segunda, a sala fica quase vazia. Vamos fechar nesse dia e manter duas noites por semana, para que trabalhadores e alunos do ensino médio possam vir.
+D2: Article: Nous avons déjà quatre cents signatures. Il nous en faut mille avant le quinze juin pour que le conseil municipal étudie notre proposition. = Já temos quatrocentas assinaturas. Precisamos de mil antes de quinze de junho para que a câmara municipal estude nossa proposta.
+D2: Article: Signez à la boulangerie ou au café de la place, et parlez-en autour de vous. Venez aussi mardi à midi, de façon à montrer que nous sommes nombreux ! = Assine na padaria ou no café da praça e comente com quem você conhece. Venha também na terça ao meio-dia, para mostrar que somos muitos!
+Q2: Qual é a razão da prefeitura? = Gastar menos com eletricidade / Falta de leitores à noite / Obras na sala / Falta de funcionários = Afin de réduire ses dépenses d'électricité.
+Q2: O que os moradores propõem? = Fechar às segundas e abrir duas noites / Abrir todas as noites / Fechar aos sábados / Pagar uma taxa para entrar = Fermons ce jour-là et gardons deux soirées par semaine.
+Q2: Combien de signatures manque-t-il encore ? = Six cents / Quatre cents / Mille / Quinze = Quatre cents déjà, il en faut mille: faltam seiscentas.
+P: Escreva um pequeno cartaz para defender algo no seu bairro ou na faculdade. Diga o que pede, para quê, e o que quer evitar. = Nous demandons des vélos à la faculté afin de réduire la pollution. Signez notre pétition pour que tous les étudiants puissent se déplacer sans voiture. Agissons maintenant, de peur que la situation devienne pire ! = Fez um pedido:demand|voul|propos|signez|il faut|aidez|venez ; Deu a finalidade:pour qu|pour \w+(er|ir|re|oir)\b|afin d|afin qu|de facon a ; Disse o que quer evitar:de peur|pour ne pas|eviter|pour ne plus|sinon = Nous demandons… afin de… pour que…
+P: Um vizinho diz que assinar não serve para nada. Convença-o em duas frases, usando pour que. = Je comprends, mais une signature prend dix secondes. Signe pour que la mairie nous écoute enfin ! = Respondeu à objeção:comprends|mais|pourtant|au contraire|c'est vrai|si ; Usou pour que:pour qu = Je comprends, mais… Signe pour que…
+L: J'ai écrit une pétition courte, pour que les gens la lisent. = Escrevi um abaixo-assinado curto, para que as pessoas leiam.
+L: Il vaut mieux demander, de peur qu'un lecteur se plaigne. = É melhor pedir, para não correr o risco de um leitor reclamar.
+L: Venez mardi, de façon à montrer que nous sommes nombreux. = Venha na terça, para mostrar que somos muitos.
+
+@B1-3-5|Objet : demande de rendez-vous|O e-mail formal e o condicional de cortesia|escrever um e-mail formal para pedir um encontro ou uma informação|ler
+I: Leia o e-mail que Karim, estudante, mandou ao setor de intercâmbio.
+D: Article: Objet : demande de rendez-vous au sujet du programme d'échange. = Assunto: pedido de reunião a respeito do programa de intercâmbio.
+D: Article: Madame, étudiant en troisième année d'architecture, je souhaiterais participer au programme d'échange avec Montréal l'an prochain. = Prezada senhora, sou estudante do terceiro ano de arquitetura e gostaria de participar do programa de intercâmbio com Montreal no ano que vem.
+D: Article: J'ai lu attentivement la présentation en ligne, mais deux points restent flous : la date limite de candidature et la reconnaissance des cours suivis à l'étranger. = Li com atenção a apresentação no site, mas dois pontos ainda não estão claros: o prazo de inscrição e o reconhecimento das disciplinas cursadas no exterior.
+D: Article: Pourriez-vous m'accorder un rendez-vous d'une vingtaine de minutes ? Je suis libre tous les après-midi, sauf le mercredi. = A senhora poderia me receber por uns vinte minutos? Estou livre todas as tardes, menos na quarta.
+D: Article: Vous trouverez en pièce jointe mon relevé de notes ainsi que mon projet d'études. = Envio em anexo meu histórico escolar e meu projeto de estudos.
+D: Article: Je vous remercie par avance de votre réponse et vous prie d'agréer, Madame, mes salutations respectueuses. Karim Benali. = Agradeço desde já sua resposta e me despeço respeitosamente. Karim Benali.
+Q: O que Karim pede no e-mail? = Uma conversa de uns vinte minutos / Uma bolsa de estudos / Mais tempo para se inscrever / Uma carta de recomendação = Pourriez-vous m'accorder un rendez-vous d'une vingtaine de minutes ?
+Q: Qual dúvida ele quer esclarecer? = Se as disciplinas serão reconhecidas / Quanto custa morar em Montreal / Em que língua são as aulas / Quantas vagas existem = Deux points restent flous: la date limite et la reconnaissance des cours.
+Q: Quand Karim n'est-il pas disponible ? = Le mercredi après-midi / Le lundi après-midi / Le vendredi après-midi / Tous les après-midi = Tous les après-midi, sauf le mercredi.
+G: Pedir com elegância por escrito
+T: O condicional transforma ordem em pedido. Je veux vira je voudrais ou, mais formal, je souhaiterais. Pouvez-vous vira pourriez-vous. C'est possible vira serait-il possible de.
+T: A abertura é Madame ou Monsieur, sozinho e seguido de vírgula. Sem saber quem vai ler: Madame, Monsieur. Chère Madame só serve se vocês já se conhecem, e o nome da pessoa não entra: Madame Fontaine, no começo da carta, soa estranho aos franceses.
+T: Um bom pedido cabe em quatro passos: quem sou, por que escrevo, o que peço exatamente, quando estou disponível. A despedida repete a abertura: Madame no começo, Madame no fim.
+R: Do direto ao formal|quero:je souhaiterais|a senhora pode:pourriez-vous|é possível:serait-il possible de|me diga:pourriez-vous me dire|anexo:vous trouverez en pièce jointe
+R: Despedidas|muito formal:je vous prie d'agréer, Madame, mes salutations distinguées|profissional:bien cordialement|entre colegas:bonne journée
+N: Diz-se un mail, un e-mail ou, no Québec e em textos oficiais, un courriel. No assunto, prefira um substantivo: demande de, candidature à, question sur.
+V: une pièce jointe = um anexo = = Le document est en pièce jointe. = Pièce também é cômodo, moeda e peça de teatro. O contexto decide.
+V: au sujet de = a respeito de = = Je vous appelle au sujet de l'annonce. = Mais informal: à propos de.
+V: la date limite = o prazo final = = La date limite est fixée au dix mai. = O prazo enquanto duração é le délai.
+V: accorder = conceder = = Il m'a accordé dix minutes. = Também combinar gramaticalmente: accorder l'adjectif.
+V: une vingtaine de = uns vinte, cerca de vinte = = Il y a une vingtaine de places. = Também une dizaine, une quinzaine, une trentaine. Douzaine costuma ser doze exatos.
+V: un relevé de notes = um histórico escolar = = Joignez votre dernier relevé de notes. = Une note é a nota. Un relevé de compte é o extrato bancário.
+V: ainsi que = assim como, e também = = Apportez votre passeport ainsi qu'une photo. = Mais escrito do que falado. Na fala: et aussi.
+V: par avance = desde já = = Merci par avance de votre aide. = Também d'avance: merci d'avance.
+V: flou = vago, pouco claro, desfocado = = Cette règle est un peu floue. = Serve para foto e para explicação.
+V: joindre = anexar, entrar em contato com = = N'oubliez pas de joindre votre photo. = Je n'arrive pas à le joindre: não consigo falar com ele.
+V: convenir à = ser bom para, servir para alguém = = Mardi, cela vous convient ? = É a forma educada de ça te va ?
+V: être confus = estar sem graça, constrangido = = Je suis vraiment confus de ce retard. = Falso amigo parcial: em pedido de desculpas, é constrangimento, e não falta de clareza.
+M: ___-vous me dire à qui je dois m'adresser ? = Pourriez / Pourrais / Pourrait / Pourraient = Condicional com vous: pourriez.
+M: ___-il possible de changer la date ? = Serait / Serais / Seriez / Seraient = Condicional com il: serait-il.
+M: Vous trouverez mon dossier ___ pièce jointe. = en / à / dans / par = Expressão fixa: en pièce jointe.
+M: Je vous remercie ___ votre réponse. = de / à / par / en = Remercier quelqu'un de ou pour quelque chose.
+M: Comment commencer un mail formel à une femme que vous ne connaissez pas ? = Madame, / Salut Madame, / Ma chère, / Chère amie, = Madame sozinho, com vírgula, é a abertura neutra.
+X: Je [souhaiterais] vous rencontrer la semaine prochaine. = souhaiter, condicional = Mais formal que je voudrais.
+X: Je vous prie d'[agréer|accepter], Madame, mes salutations distinguées. = verbo da despedida formal = Fórmula fixa: je vous prie d'agréer.
+X: Jeudi à dix heures, cela vous [convient] ? = convenir, presente = Convenir conjuga como venir: il convient.
+X: La date [limite] est lundi à midi. = prazo final = Une date limite, sem preposição.
+X: Il me faut une [vingtaine] de minutes. = cerca de vinte = Vingt + aine: por volta de vinte.
+O: Seria possível mudar a data? = serait-il possible de changer la date = Condicional com inversão, e de antes do infinitivo.
+O: Esqueci de anexar o documento. = j'ai oublié de joindre le document = Oublier de + infinitivo.
+O: Não encontrei o anexo. = je n'ai pas trouvé la pièce jointe = Ne antes do auxiliar, pas depois.
+C: Pourriez-vous me rappeler cet après-midi ? = Pourriez com -iez e hífen na inversão. Rappeler tem dois p.
+C: Je vous remercie par avance de votre réponse. = Remercie com e final. Avance e réponse têm vogais nasais.
+I2: A responsável pelo intercâmbio liga para Karim.
+D2: Directrice: Bonjour, monsieur Benali. J'ai bien reçu votre mail, mais je n'ai trouvé aucune pièce jointe. = Bom dia, senhor Benali. Recebi seu e-mail, mas não encontrei nenhum anexo.
+D2: Karim: Oh, je suis confus ! J'ai dû oublier de joindre les documents. Je vous les envoie tout de suite. = Ai, que vergonha! Devo ter esquecido de anexar os documentos. Mando agora mesmo.
+D2: Directrice: Ce n'est pas grave. Je peux vous recevoir jeudi à quatorze heures trente. Cela vous convient ? = Não tem problema. Posso recebê-lo na quinta às catorze e trinta. Fica bom para o senhor?
+D2: Karim: Malheureusement, j'ai un examen jeudi après-midi. Serait-il possible de se voir vendredi ? = Infelizmente tenho uma prova na quinta à tarde. Seria possível nos vermos na sexta?
+D2: Directrice: Vendredi à seize heures, alors. Mais je vous préviens : la date limite de candidature est lundi, à midi. = Então sexta às dezesseis horas. Mas já aviso: o prazo de inscrição é segunda ao meio-dia.
+D2: Karim: Lundi ? Dans ce cas, je préparerai tout mon dossier avant notre rendez-vous. Merci beaucoup, madame. = Segunda? Nesse caso, vou preparar toda a documentação antes da nossa reunião. Muito obrigado.
+Q2: Qual erro Karim cometeu no e-mail? = Esqueceu os anexos / Errou a data / Não assinou / Escreveu para a pessoa errada = Je n'ai trouvé aucune pièce jointe.
+Q2: Quando vai ser a reunião? = Sexta às 16h / Quinta às 14h30 / Segunda ao meio-dia / Sexta às 14h30 = Vendredi à seize heures, alors.
+Q2: Pourquoi Karim doit-il se dépêcher ? = La candidature se termine lundi / Son examen est lundi / Elle part en vacances / Il n'y a plus de places = La date limite de candidature est lundi, à midi.
+P: Escreva um e-mail formal a um professor que você não conhece para pedir um encontro. Apresente-se, explique o motivo, dê sua disponibilidade e despeça-se. = Monsieur, étudiant en quatrième année de médecine, je souhaiterais faire un stage dans votre laboratoire. Pourriez-vous m'accorder un rendez-vous ? Je suis disponible le mardi et le jeudi matin. Vous trouverez mon CV en pièce jointe. Je vous remercie par avance de votre réponse et vous prie d'agréer, Monsieur, mes salutations distinguées. = Abriu com a forma certa:^\s*(madame|monsieur) ; Apresentou-se:etudiant|etudie|je suis|je m'appelle|medecin ; Pediu com condicional:pourriez|souhaiterais|voudrais|aimerais|serait il|serait-il ; Disse quando pode:disponible|libre|matin|apres-midi|lundi|mardi|mercredi|jeudi|vendredi|semaine ; Despediu-se:salutations|cordialement|respectueusement = Monsieur, je souhaiterais… Pourriez-vous… Cordialement…
+P: Você percebeu que esqueceu o anexo. Escreva o segundo e-mail, curto e educado. = Monsieur, je suis confus : j'ai oublié la pièce jointe dans mon message précédent. Vous la trouverez dans ce mail. Veuillez m'excuser. Bien cordialement. = Admitiu a falha:oubli|confus|erreur ; Falou do anexo:piece jointe|document|joint|joins|joindre|cv ; Desculpou-se:excus|desole|confus|pardon = Je suis confus : j'ai oublié…
+L: Pourriez-vous m'accorder un rendez-vous ? = A senhora poderia me receber?
+L: Serait-il possible de se voir vendredi ? = Seria possível nos vermos na sexta?
+L: Vous trouverez mon dossier en pièce jointe. = Meus documentos seguem em anexo.
+
+@B1-4-1|Générations|Comparar épocas: autrefois, de nos jours, ne… plus|comparar a vida de hoje com a de outra época sem cair no clichê
+I: Hugo, dezenove anos, conversa com a avó, Claire.
+D: Hugo: Mamie, autrefois, comment vous faisiez pour vous retrouver, sans téléphone portable ? = Vó, antigamente, como vocês faziam para se encontrar, sem celular?
+D: Claire: On se donnait rendez-vous devant la gare et on attendait. Si l'autre ne venait pas, on rentrait, tout simplement. = A gente marcava na frente da estação e esperava. Se a pessoa não vinha, voltava para casa, simples assim.
+D: Hugo: Moi, je ne tiendrais pas dix minutes ! De nos jours, on s'écrit même pour dire qu'on arrive. = Eu não aguentaria dez minutos! Hoje em dia, a gente se escreve até para dizer que está chegando.
+D: Claire: Justement : vous êtes joignables tout le temps, alors vous ne vous ennuyez plus jamais. C'est dommage, l'ennui donne des idées. = Pois é: vocês podem ser encontrados o tempo todo, então nunca mais ficam entediados. É uma pena, o tédio dá ideias.
+D: Hugo: Donc, pour toi, c'était mieux avant ? = Então, para você, antes era melhor?
+D: Claire: Ah non ! À mon époque, on me disait qu'une fille n'avait pas besoin de diplôme. J'ai dû me battre pour faire des études. = Ah, não! Na minha época, me diziam que moça não precisava de diploma. Tive que lutar para estudar.
+D: Hugo: Tu ne me l'avais jamais raconté. = Você nunca tinha me contado isso.
+D: Claire: Tu ne me l'avais jamais demandé ! Allez, pose ton téléphone, je te raconte tout. = Você nunca tinha me perguntado! Vamos, larga esse celular que eu te conto tudo.
+Q: O que acontecia quando alguém faltava a um encontro? = A pessoa que esperava voltava para casa / Ligava-se de uma cabine / Marcava-se na casa do outro / Mandava-se uma carta = Si l'autre ne venait pas, on rentrait, tout simplement.
+Q: Por que Claire diz que não era melhor antes? = Teve que lutar para poder estudar / Não havia trens suficientes / A vida custava mais caro / As pessoas se entediavam demais = J'ai dû me battre pour faire des études.
+Q: Qu'est-ce que Claire regrette dans la vie d'aujourd'hui ? = On n'a plus le temps de s'ennuyer / On n'étudie plus assez / On ne prend plus le train / On ne se téléphone plus = Vous ne vous ennuyez plus jamais. C'est dommage.
+G: Antes e agora
+T: Para o hábito de antes, autrefois, avant ou à mon époque + imparfait. Para hoje, de nos jours, aujourd'hui ou maintenant + presente. Não use de nos jours para hoje, dia vinte: ele fala da nossa época inteira.
+T: Ne… plus é não… mais: il n'habite plus ici. Junta-se a outras negativas sem pas: plus jamais (nunca mais), plus rien (mais nada), plus personne (mais ninguém). Com substantivo, plus de: je n'ai plus de temps.
+T: Para comparar quantidades: plus de, moins de, autant de + substantivo. Para comparar ações: plus que, moins que, autant que depois do verbo. On travaille autant qu'avant.
+R: Não… mais|não mais:je ne fume plus|nunca mais:je ne fume plus jamais|mais nada:il ne reste plus rien|mais ninguém:il n'y a plus personne|sem mais:je n'ai plus de monnaie
+R: Comparar ações|mais:on sort plus qu'avant|menos:on se parle moins qu'avant|tanto quanto:on travaille autant qu'avant
+N: Na fala, o ne some e sobra o som. Se plus quer dizer não mais, o s fica mudo: j'en veux plus, dito plü. Se quer dizer mais, no fim da frase, o s soa: j'en veux plus, dito plüss.
+V: autrefois = antigamente = = Autrefois, ce café était un cinéma. = Não confunda com une autre fois, uma outra vez.
+V: de nos jours = hoje em dia = = De nos jours, on voyage plus facilement. = Sempre no plural e com nos, mesmo falando de si.
+V: à mon époque = na minha época = = À mon époque, on jouait dans la rue. = À l'époque, sem possessivo: naquela época.
+V: se donner rendez-vous = marcar um encontro = = On s'est donné rendez-vous à huit heures. = Serve para amigos também. Rendez-vous não é só amoroso.
+V: tenir = aguentar, resistir = = Je ne tiens plus, j'ai trop faim ! = O primeiro sentido é segurar: tiens mon sac.
+V: joignable = que se consegue contatar = = Je suis joignable jusqu'à dix-huit heures. = Vem de joindre. O contrário é injoignable.
+V: l'ennui = o tédio = = L'ennui rend parfois créatif. = No plural, des ennuis são problemas: il a des ennuis.
+V: c'est dommage = é uma pena = = C'est dommage, tu viens de le rater. = Com que, pede subjuntivo: c'est dommage qu'il parte.
+V: se battre pour = lutar por, para = = Elle s'est battue pour ses droits. = Conjugação: je me bats, nous nous battons.
+V: le loyer = o aluguel = = Le loyer a encore augmenté. = Alugar é louer, tanto para quem paga quanto para quem recebe.
+V: en échange de = em troca de = = Il répare mon vélo en échange de cours d'anglais. = Não confunda com à la place de, no lugar de.
+V: frapper = chamar a atenção, impressionar = = Ce détail m'a frappé. = O primeiro sentido é bater: frapper à la porte.
+M: Autrefois, on ___ de longues lettres. = écrivait / écrit / écrira / écrive = Hábito de outra época: imparfait.
+M: Il a déménagé : il n'habite ___ ici. = plus / rien / personne / plus de = Situação que acabou: ne… plus.
+M: De nos jours, presque tout le monde ___ un téléphone. = a / avait / ont / aurait eu = De nos jours + presente, e tout le monde pede singular.
+M: Désolé, je n'ai ___ monnaie. = plus de / plus / plus que / plus la = Com substantivo: ne… plus de.
+M: Elle a soixante-dix ans et elle sort ___ moi ! = autant que / autant de / aussi que / tant de = Com verbo: autant que.
+X: Avant, il fumait ; maintenant, il ne fume [plus]. = não… mais = Ne… plus: a situação mudou.
+X: La rue est vide : il n'y a plus [personne]. = ninguém = Plus personne: mais ninguém.
+X: À mon époque, nous [passions] l'été à la campagne. = passer, imparfait = Hábito passado com nous: -ions.
+X: Il y a [autant] de monde qu'hier, ni plus ni moins. = tanto = Autant de + substantivo.
+X: De nos [jours], on lit beaucoup sur écran. = dias = De nos jours, no plural.
+O: Eu não moro mais na casa dos meus pais. = je n'habite plus chez mes parents = Ne antes do verbo, plus depois.
+O: Antes não era melhor. = ce n'était pas mieux avant = Com c'est e c'était: mieux.
+O: A gente não se vê mais. = on ne se voit plus = Ne vem antes do pronome se.
+C: On ne se téléphone plus jamais. = Plus com s que não soa. Téléphone tem ph.
+C: À mon époque, la vie coûtait moins cher. = Coûtait com acento circunflexo e -ait. Moins cher com ch.
+I2: Uma reportagem sobre duas pessoas que dividem um apartamento em Nantes.
+D2: Journaliste: Antoine a vingt-trois ans et Sophie, soixante-dix-huit. Il habite chez elle : le loyer est faible, en échange de quelques services. = Antoine tem vinte e três anos, e Sophie, setenta e oito. Ele mora na casa dela: o aluguel é baixo, em troca de alguns favores.
+D2: Antoine: Au début, je venais pour le prix, c'est vrai. Aujourd'hui, je n'ai plus du tout envie d'habiter seul. = No começo eu vinha pelo preço, é verdade. Hoje não tenho mais a menor vontade de morar sozinho.
+D2: Sophie: Il m'aide avec les courses et l'ordinateur. Moi, je lui apprends à cuisiner. Il ne savait même pas faire une omelette ! = Ele me ajuda com as compras e o computador. Eu ensino ele a cozinhar. Não sabia nem fazer omelete!
+D2: Journaliste: Vous vous disputez parfois ? = Vocês brigam às vezes?
+D2: Sophie: À cause du chauffage ! J'ai toujours froid et lui, toujours trop chaud. Alors il vit en tee-shirt et moi, en gros pull. = Por causa do aquecedor! Estou sempre com frio, e ele, sempre com calor. Então ele vive de camiseta, e eu, de blusão.
+D2: Antoine: Ce qui m'a frappé en arrivant, c'est son agenda : elle sort plus que moi ! Le jeudi, c'est moi qui l'attends pour dîner. = O que me impressionou quando cheguei foi a agenda dela: ela sai mais do que eu! Na quinta, sou eu que espero por ela para jantar.
+Q2: Por que Antoine foi morar lá, no começo? = O aluguel era baixo / Ele conhecia Sophie / Era perto da faculdade / Queria aprender a cozinhar = Au début, je venais pour le prix.
+Q2: Qual é o motivo das discussões? = A temperatura da casa / O barulho à noite / A limpeza da cozinha / As compras = À cause du chauffage !
+Q2: Quel cliché cette histoire contredit-elle ? = Les personnes âgées restent chez elles / Les jeunes n'aiment pas la musique / Les hommes cuisinent mal / Les étudiants ont peu d'argent = Elle sort plus que moi !
+P: Compare a vida dos seus avós com a sua: um costume que acabou, algo que melhorou e sua opinião. = Autrefois, mes grands-parents passaient leurs soirées à discuter devant la maison. De nos jours, on ne le fait plus, c'est dommage. Par contre, on voyage plus facilement qu'avant. Pour moi, ce n'était pas mieux avant : c'était différent. = Falou do passado:(autrefois|avant|epoque|quand).*(ait|aient|ions)\b|(ait|aient)\b.*(autrefois|avant|epoque) ; Disse o que acabou ou mudou:\bplus\b|moins ; Falou de hoje:de nos jours|aujourd'hui|maintenant|actuellement ; Deu sua opinião:pour moi|a mon avis|je trouve|je pense|je crois|dommage|mieux|je prefere = Autrefois… De nos jours, on ne… plus… Pour moi…
+P: Um amigo diz que os jovens de hoje não sabem mais conversar. Responda em duas frases. = Je ne suis pas tout à fait d'accord. On ne se parle plus de la même façon, mais on se parle autant qu'avant. = Posicionou-se:d'accord|vrai|raison|exager|faux|je trouve|je pense|je crois ; Comparou:autant|plus|moins|comme avant|qu'avant|differ|meme = Je ne suis pas d'accord… On se parle autant…
+L: De nos jours, on est joignable tout le temps. = Hoje em dia, a gente pode ser encontrado o tempo todo.
+L: Vous ne vous ennuyez plus jamais, c'est dommage. = Vocês nunca mais ficam entediados, é uma pena.
+L: J'ai dû me battre pour faire des études. = Tive que lutar para estudar.
+
+@B1-4-2|S'engager|Verbos com à e verbos com de|oferecer ajuda a uma associação e combinar o que cada um vai fazer
+I: Emma visita a oficina de uma associação e fala com Marc, o responsável.
+D: Marc: Bienvenue à l'atelier ! Ici, on répare des vélos abandonnés et on les donne à des gens qui en ont besoin. = Bem-vinda à oficina! Aqui a gente conserta bicicletas abandonadas e dá para quem precisa.
+D: Emma: Ça me plaît beaucoup. Mais je te préviens : je n'y connais rien en mécanique. = Gosto muito da ideia. Mas já aviso: não entendo nada de mecânica.
+D: Marc: Ça, ça s'apprend. Nadia t'aidera à réparer ta première roue. On cherche surtout des gens fiables. = Isso se aprende. A Nadia vai te ajudar a consertar sua primeira roda. O que a gente mais procura é gente confiável.
+D: Emma: Il faut venir toutes les semaines ? = Tem que vir toda semana?
+D: Marc: Non. On te demande de choisir un créneau et de le respecter. Si tu as un empêchement, tu essaies de trouver un remplaçant. = Não. A gente te pede para escolher um horário e respeitar. Se tiver um imprevisto, você tenta achar um substituto.
+D: Emma: Je pourrais m'occuper de votre site, le samedi matin. Il date un peu, non ? = Eu poderia cuidar do site de vocês no sábado de manhã. Ele está meio ultrapassado, não?
+D: Marc: Il a dix ans ! Personne n'arrive à le modifier. Tu saurais faire ça ? = Tem dez anos! Ninguém consegue mexer nele. Você saberia fazer isso?
+D: Emma: C'est mon métier. Mais je tiens quand même à apprendre à réparer mon vélo ! = É a minha profissão. Mas mesmo assim faço questão de aprender a consertar minha bicicleta!
+Q: O que Marc mais procura nos voluntários? = Que sejam confiáveis / Que entendam de mecânica / Que venham toda semana / Que doem uma bicicleta = On cherche surtout des gens fiables.
+Q: O que se deve fazer em caso de imprevisto? = Procurar um substituto / Pagar uma multa / Avisar com um mês / Repor na semana seguinte = Tu essaies de trouver un remplaçant.
+Q: Qu'est-ce qu'Emma propose de faire ? = Moderniser le site de l'association / Donner des cours de mécanique / Vendre les vélos en ligne / Remplacer Nadia = Je pourrais m'occuper de votre site.
+G: À, de ou nada?
+T: Em português dizemos tentar fazer, decidir fazer, aceitar fazer, sem preposição. Em francês, quase sempre há uma: essayer de, décider de, accepter de, refuser de, oublier de.
+T: Os verbos que apontam para uma meta ou um esforço costumam pedir à: apprendre à, commencer à, réussir à, arriver à, aider quelqu'un à, hésiter à, s'engager à. É uma tendência, por isso memorize o verbo já com a preposição.
+T: Pedir a alguém tem duas preposições: demander à quelqu'un de faire quelque chose. A pessoa vira lui ou leur: je leur ai demandé de venir. O português diz pedi que viessem ou pedi para virem, e o francês não usa pour aqui.
+R: Com à|aprender a:apprendre à nager|conseguir:arriver à dormir|ajudar a:aider quelqu'un à comprendre|hesitar em:hésiter à répondre|fazer questão de:tenir à participer
+R: Com de|tentar:essayer de comprendre|decidir:décider de partir|aceitar:accepter de travailler|recusar-se a:refuser de payer|pedir para:demander à Paul de venir
+N: Arriver à é o conseguir do dia a dia: je n'arrive pas à dormir. Réussir à destaca o sucesso depois do esforço. O pas de je n'arrive pas à costuma ligar com à: pazá.
+V: s'engager à = comprometer-se a = = Je m'engage à vous répondre demain. = S'engager, sozinho, é militar por uma causa ou se alistar.
+V: ne rien y connaître = não entender nada do assunto = = Je n'y connais rien en vin. = Com en + assunto. O contrário: s'y connaître.
+V: fiable = confiável = = C'est une voiture très fiable. = Vale para pessoa, aparelho e informação.
+V: un créneau = um horário livre, uma faixa de horário = = J'ai un créneau jeudi matin. = Também a vaga entre dois carros: faire un créneau é fazer baliza.
+V: un empêchement = um imprevisto que impede de ir = = J'ai un empêchement, je ne pourrai pas venir. = Desculpa educada, sem dar detalhes.
+V: un remplaçant = um substituto = = Le professeur est malade, il y a un remplaçant. = Feminino: une remplaçante. Verbo: remplacer.
+V: s'occuper de = cuidar de, encarregar-se de = = Je m'occupe des billets. = De + le vira du: je m'occupe du dîner.
+V: dater = estar ultrapassado = = Ces meubles commencent à dater. = Com de, indica origem no tempo: une maison qui date de 1900.
+V: arriver à = conseguir = = Je n'arrive pas à ouvrir cette boîte. = Com lugar, é chegar a: arriver à Paris.
+V: tenir à = fazer questão de, ter apego a = = Je tiens à vous remercier. = Com pessoa: je tiens à toi, você é importante para mim.
+V: prêter = emprestar a alguém = = Tu peux me prêter un stylo ? = Pegar emprestado é emprunter. O português usa um verbo só.
+V: l'adhésion = a filiação, a inscrição de sócio = = L'adhésion est gratuite pour les étudiants. = Quem adere é un adhérent. Verbo: adhérer à.
+M: J'apprends ___ réparer mon vélo. = à / de / pour / en = Apprendre à + infinitivo.
+M: Elle a décidé ___ s'engager dans une association. = de / à / pour / en = Décider de + infinitivo.
+M: Je leur ai demandé ___ venir plus tôt. = de / pour / que / en = Demander à quelqu'un de faire quelque chose.
+M: Tu peux m'aider ___ porter ce carton ? = à / de / en / que = Aider quelqu'un à + infinitivo.
+M: Il refuse ___ répondre à mes questions. = de / à / pour / en = Refuser de + infinitivo.
+X: N'hésitez pas [à] nous appeler. = preposição = Hésiter à + infinitivo.
+X: Qui s'occupe [du] jardin ? = de + le = S'occuper de: de + le jardin, du jardin.
+X: Nous avons essayé [de] vous joindre hier. = preposição = Essayer de + infinitivo.
+X: Je n'[arrive] pas à dormir en ce moment. = arriver = Não consigo: je n'arrive pas à.
+X: Il m'a promis [de] revenir. = preposição = Promettre à quelqu'un de + infinitivo.
+O: Não entendo nada de informática. = je n'y connais rien en informatique = Ne rien y connaître en + assunto.
+O: Ele me pediu para esperar. = il m'a demandé d'attendre = Demander de, com d' antes de vogal.
+O: Faço questão de agradecer a vocês. = je tiens à vous remercier = Tenir à + infinitivo.
+C: On cherche des gens qui aiment aider. = Gens tem g com som de j. O -ent de aiment não soa.
+C: Elle a accepté de nous prêter ses outils. = Prêter com acento circunflexo. O l de outils não soa.
+I2: LER O cartaz de uma horta comunitária.
+D2: Annonce: Vous rêvez de cultiver vos tomates, mais vous n'avez qu'un balcon ? Le jardin partagé des Tilleuls vous ouvre ses portes. = Você sonha em plantar seus tomates, mas só tem uma varanda? A horta comunitária dos Tilleuls abre as portas para você.
+D2: Annonce: Nous aidons les débutants à préparer la terre et nous prêtons les outils. En échange, chacun s'engage à donner deux heures par mois au jardin commun. = Ajudamos os iniciantes a preparar a terra e emprestamos as ferramentas. Em troca, cada um se compromete a dedicar duas horas por mês à horta coletiva.
+D2: Annonce: L'adhésion coûte quinze euros par an. Elle est gratuite pour les étudiants et les demandeurs d'emploi. = A inscrição custa quinze euros por ano. É gratuita para estudantes e desempregados.
+D2: Annonce: Attention : nous refusons d'utiliser des produits chimiques. Si vous tenez à vos pesticides, ce jardin n'est pas pour vous ! = Atenção: não aceitamos usar produtos químicos. Se você não abre mão dos seus pesticidas, esta horta não é para você!
+D2: Annonce: Envie d'essayer ? N'hésitez pas à passer un dimanche matin, et n'oubliez pas d'apporter des gants et de bonnes chaussures. = Quer experimentar? Fique à vontade para passar num domingo de manhã e não se esqueça de trazer luvas e bons calçados.
+Q2: O que se pede em troca da ajuda e das ferramentas? = Duas horas de trabalho por mês / Quinze euros por mês / Parte da colheita / Uma ferramenta nova = Chacun s'engage à donner deux heures par mois.
+Q2: Quem não paga nada? = Os estudantes / Os iniciantes / Os aposentados / Os moradores da rua = Gratuite pour les étudiants et les demandeurs d'emploi.
+Q2: Qu'est-ce qu'il faut apporter ? = Des gants et de bonnes chaussures / Des outils et des graines / De la terre et de l'eau / Des tomates et des pots = N'oubliez pas d'apporter des gants et de bonnes chaussures.
+P: Escreva a uma associação para se oferecer como voluntário. Diga o que sabe fazer, o que não sabe e quando pode ir. = Bonjour, je tiens à vous aider le samedi. Je n'y connais rien en jardinage, mais j'apprends vite. Je peux m'occuper de vos réseaux sociaux, et je suis libre de neuf heures à midi. Je m'engage à venir deux fois par mois. = Ofereceu ajuda:aider|participer|m'engage|benevole|m'occuper|proposer ; Disse um limite:n'y connais rien|ne sais pas|n'arrive pas|jamais|debutant|mais ; Disse quando pode:libre|disponible|samedi|dimanche|lundi|mardi|mercredi|jeudi|vendredi|semaine|mois ; Usou verbo com à ou de:(apprend\w*|commenc\w*|tiens|engage|hesit\w*|arriv\w*|aid\w*|reuss\w*) (\w+ )?a \w+|(essa\w+|decid\w*|accept\w*|propos\w*|occup\w*|envie) (d'|de |du |des ) = Je tiens à… Je n'y connais rien en… mais je peux m'occuper de…
+P: Você se comprometeu, mas surgiu um imprevisto. Avise o responsável e proponha uma solução. = Salut Marc, j'ai un empêchement samedi, je suis désolé. J'ai demandé à Julien de me remplacer, et il a accepté. = Avisou que não vai:empechement|ne (peux|pourrai|vais) pas|impossible|n'arriverai pas ; Propôs solução:remplac|a ma place|un autre|autre creneau|demande a|decal|plus tard|dimanche|prochaine = J'ai un empêchement… J'ai demandé à… de…
+L: Je n'arrive pas à trouver un remplaçant. = Não consigo achar um substituto.
+L: Je tiens à apprendre à réparer mon vélo. = Faço questão de aprender a consertar minha bicicleta.
+L: On te demande de choisir un créneau et de le respecter. = A gente te pede para escolher um horário e respeitar.

@@ -1,0 +1,399 @@
+# B2, bloco 4: trabalho e economia
+
+@B2-4-1|Le sens du travail|Trabalho e propósito: o subjuntivo na oração relativa|descrever o trabalho que você procura e discutir o que dá sentido a ele
+I: Julien, ancien contrôleur de gestion, fait visiter son atelier de menuiserie à sa sœur Claire, qu'il n'a pas vue depuis un an.
+D: Claire: Alors c'est ici que tu passes tes journées ? Maman me parlait d'un garage. C'est plus grand que je ne l'imaginais, mais qu'est-ce qu'il fait froid ! = Então é aqui que você passa os dias? A mamãe falava de uma garagem. É maior do que eu imaginava, mas que frio!
+D: Julien: Le chauffage arrive en janvier, si tout va bien. Tu sais, dans mon ancienne tour, j'avais vingt et un degrés toute l'année et je comptais les heures. = O aquecimento chega em janeiro, se tudo der certo. Sabe, no meu antigo prédio eu tinha vinte e um graus o ano todo e ficava contando as horas.
+D: Claire: Tu étais bien payé, quand même. Moi, j'ai cru que tu traversais une mauvaise passe et que tu reviendrais au bout de trois mois. = Mas você ganhava bem. Eu achei que você estava passando por uma fase ruim e que voltaria depois de três meses.
+D: Julien: Moi aussi, je l'ai cru. Ce qui m'a décidé, ce n'est ni le stress ni mon chef. Un soir, ma fille m'a demandé ce que je fabriquais au bureau, et je n'ai pas su lui répondre. = Eu também achei. O que me fez decidir não foi nem o estresse nem o meu chefe. Uma noite, minha filha me perguntou o que eu fazia no escritório, e eu não soube responder.
+D: Claire: Personne n'aime son travail tous les jours. On cherche d'abord un métier qui permette de payer le loyer, non ? = Ninguém gosta do trabalho todo dia. Primeiro a gente procura uma profissão que permita pagar o aluguel, não é?
+D: Julien: Je ne crache pas sur l'argent. Je gagne un tiers de moins qu'avant, et ça se sent à la fin du mois. Mais je voulais un travail dont je puisse voir le résultat le soir. = Eu não desprezo dinheiro. Ganho um terço a menos do que antes, e isso pesa no fim do mês. Mas eu queria um trabalho cujo resultado eu pudesse ver no fim do dia.
+D: Claire: Et tu l'as trouvé ? Sois honnête, je ne dirai rien aux parents. = E encontrou? Seja sincero, não vou contar nada para os nossos pais.
+D: Julien: En partie. Poncer des escaliers pendant huit heures, ce n'est pas plus passionnant qu'un tableau de chiffres. Et la comptabilité m'a rattrapé : je fais mes devis le dimanche. = Em parte. Lixar escadas durante oito horas não é mais empolgante do que uma planilha. E a contabilidade me alcançou: faço meus orçamentos no domingo.
+D: Claire: Donc tu regrettes ? = Então você se arrepende?
+D: Julien: Non. Ce que je regrette, c'est d'avoir tout quitté d'un coup. Si c'était à refaire, je garderais un mi-temps la première année. = Não. O que eu lamento é ter largado tudo de uma vez. Se fosse para fazer de novo, eu manteria um emprego de meio período no primeiro ano.
+D: Claire: Tiens, c'est drôle que tu dises ça. Mon entreprise me propose justement un quatre cinquièmes, et je n'osais pas en parler à la famille. = Olha, engraçado você dizer isso. Minha empresa está justamente me propondo trabalhar quatro dias por semana, e eu não tinha coragem de contar para a família.
+Q: Qu'est-ce qui a poussé Julien à changer de métier ? = Une question de sa fille restée sans réponse / Un conflit avec son supérieur / Un épuisement causé par le stress / Une proposition mieux payée = Ma fille m'a demandé ce que je fabriquais au bureau, et je n'ai pas su lui répondre. Il écarte lui-même le stress et le chef.
+Q: Que ferait-il autrement aujourd'hui ? = Il changerait de vie plus progressivement / Il resterait dans son ancienne entreprise / Il choisirait un métier moins physique / Il demanderait un salaire plus élevé = Je garderais un mi-temps la première année.
+Q: Quelle image donne-t-il de la menuiserie ? = Un métier qui a aussi ses corvées / Un métier passionnant du matin au soir / Un métier qui libère ses week-ends / Un métier aussi lucratif que le précédent = Poncer pendant huit heures n'est pas plus passionnant qu'un tableau de chiffres, et il fait ses devis le dimanche.
+Q: Qu'apprend-on sur Claire à la fin ? = Elle pourrait bientôt travailler moins / Elle vient de démissionner / Elle veut rejoindre l'atelier / Elle a déjà prévenu ses parents = Son entreprise lui propose un quatre cinquièmes, et elle n'osait pas en parler.
+G: Réel ou seulement recherché : le subjonctif dans la relative
+T: Comparez. J'ai un métier qui me plaît : ce métier existe, donc indicatif. Je cherche un métier qui me plaise : je ne l'ai pas encore trouvé, donc subjonctif. Le mode indique si l'objet est réel ou seulement souhaité.
+T: Ce subjonctif apparaît après chercher, vouloir, avoir besoin de, et aussi quand on nie l'existence de quelque chose : Il n'y a personne ici qui sache réparer cette machine.
+T: On le trouve encore après un superlatif ou après le seul, quand on exprime un jugement : C'est l'offre la plus claire que j'aie reçue.
+T: Le portugais suit la même logique : procuro um trabalho que tenha sentido. Votre intuition est donc bonne. Ce sont les formes irrégulières qu'il faut automatiser : ait, soit, puisse, sache, fasse.
+R: Le même métier, quatre regards|il existe:j'ai un poste qui me permet de voyager|je le cherche:je cherche un poste qui me permette de voyager|il n'existe pas:je ne connais aucun poste qui permette de tout faire|je le juge:c'est le poste le plus utile que j'aie occupé
+R: Formes à automatiser|avoir:un métier qui ait du sens|être:un chef qui soit juste|pouvoir:une équipe qui puisse m'aider|savoir:quelqu'un qui sache écouter|faire:une activité qui fasse du bien
+N: En France, le temps partiel se dit souvent en fraction : un mi-temps, un quatre cinquièmes. La durée légale d'un temps plein est de trente-cinq heures par semaine, ce qui n'empêche pas beaucoup de salariés d'en faire davantage.
+V: traverser une mauvaise passe = passar por uma fase ruim = = Le secteur traverse une mauvaise passe. = Se dit d'une personne, d'un couple ou d'une entreprise.
+V: ne pas cracher sur = não desprezar, aceitar de bom grado = = Je ne cracherais pas sur une semaine de congé. = Familier. À éviter dans un entretien d'embauche.
+V: si c'était à refaire = se fosse para fazer de novo = = Si c'était à refaire, je partirais plus tôt. = La phrase continue au conditionnel.
+V: un mi-temps = um emprego de meio período = = Elle a trouvé un mi-temps dans une librairie. = À la mi-temps, en revanche, désigne la pause d'un match.
+V: un devis = um orçamento de serviço = = Le plombier m'a envoyé un devis. = Le budget, lui, est la somme dont on dispose.
+V: se reconvertir = mudar de profissão = = Il s'est reconverti dans la menuiserie. = Le nom est la reconversion.
+V: l'épanouissement = a realização pessoal = = L'épanouissement au travail ne se décrète pas. = L'adjectif est épanoui, pour une fleur comme pour une personne.
+V: un gagne-pain = um ganha-pão = = Pour lui, ce poste est un simple gagne-pain. = Le mot suppose qu'on ne travaille que pour l'argent.
+V: s'investir dans = dedicar-se a = = Elle s'investit beaucoup dans son équipe. = Investir sans pronom concerne plutôt l'argent.
+V: la reconnaissance = o reconhecimento, a gratidão = = Il attend un peu de reconnaissance de sa hiérarchie. = On dit aussi éprouver de la reconnaissance envers quelqu'un.
+V: une corvée = uma tarefa chata = = Remplir ces tableaux, quelle corvée ! = Se dit aussi des tâches de la maison.
+V: d'un coup = de uma vez, de repente = = Il a tout quitté d'un coup. = Coup se prononce comme cou : le p est muet.
+M: Il n'y a ici personne qui ___ réparer cette vieille machine. = sache / sait / savoir / su = On nie l'existence d'une telle personne : subjonctif.
+M: J'ai enfin un poste qui me ___ : je n'ai aucune envie d'en changer. = plaît / plaise / plaire / plu = Le poste existe bel et bien : indicatif.
+M: Avant de commencer les travaux, demandez un ___ à l'artisan. = devis / budget / reçu / salaire = L'artisan estime le prix du travail dans un devis. Le reçu vient après le paiement.
+M: À quarante ans, elle s'est ___ : de comptable, elle est devenue fleuriste. = reconvertie / retournée / réformée / remplacée = Se reconvertir, c'est changer de métier.
+M: Avec tout ce travail, elle ne ___ pas sur un coup de main. = cracherait / refuserait / renoncerait / mépriserait = Seul cracher se construit avec sur dans ce sens.
+X: Je cherche un travail qui me [permette] de rentrer tôt. = permettre = Travail souhaité, pas encore trouvé : subjonctif.
+X: Nous avons besoin d'un stagiaire qui [soit] à l'aise au téléphone. = être = Avoir besoin de quelqu'un qui, puis le subjonctif.
+X: Je ne connais personne qui [fasse] ce métier par hasard. = faire = Existence niée : fasse.
+X: Si c'était à [refaire], je choisirais la même école. = un verbe à l'infinitif = L'expression est figée : si c'était à refaire.
+X: Voilà un résultat dont je [suis] fier : regardez cette table. = être = La table est là, devant nous : indicatif.
+O: Procuro um trabalho que tenha sentido. = je cherche un travail qui ait du sens = Ait, du verbe avoir, et du sens avec l'article partitif.
+O: Ele ganha um terço a menos do que antes. = il gagne un tiers de moins qu'avant = La quantité précède de moins.
+O: O que eu lamento é ter ido embora. = ce que je regrette c'est d'être parti = Regretter de, puis l'infinitif passé.
+C: ça se sent à la fin du mois = Sent, du verbe sentir, se prononce comme sans et cent.
+C: je voulais un métier dont je puisse être fier = Puisse a deux s. Dont, parce qu'on est fier de quelque chose.
+I2: LER Un magazine a demandé à ses lecteurs à quoi servait leur travail. Voici le bilan de la rédaction.
+D2: Article: Nous vous avions posé une question simple : à quoi sert votre travail ? Vous avez été des centaines à répondre, et vos lettres bousculent quelques idées reçues. = Tínhamos feito uma pergunta simples: para que serve o seu trabalho? Centenas de leitores responderam, e as cartas abalam algumas ideias prontas.
+D2: Article: Première surprise : exercer un métier utile ne suffit pas. Une infirmière écrit que le sien a énormément de sens, mais qu'on ne lui laisse plus le temps de le faire correctement. = Primeira surpresa: exercer uma profissão útil não basta. Uma enfermeira escreve que a dela tem muito sentido, mas que já não lhe dão tempo de trabalhar direito.
+D2: Article: À l'inverse, un agent d'entretien se dit heureux dans sa gare, parce que des voyageurs le saluent chaque matin par son prénom. = Já um funcionário da limpeza se diz feliz na estação em que trabalha, porque alguns passageiros o cumprimentam pelo nome toda manhã.
+D2: Article: Beaucoup d'entre vous séparent donc deux choses que l'on confond souvent : l'utilité d'une tâche et les conditions dans lesquelles on l'accomplit. = Muitos de vocês separam, portanto, duas coisas que costumam ser confundidas: a utilidade de uma tarefa e as condições em que ela é feita.
+D2: Article: Quelques lecteurs, enfin, trouvent notre question agaçante. « Mon travail finance ma vie, et ma vie se passe ailleurs », résume un employé d'assurance qui chante dans une chorale. = Alguns leitores, por fim, acham nossa pergunta irritante. "Meu trabalho paga a minha vida, e a minha vida acontece em outro lugar", resume um funcionário de seguradora que canta num coral.
+Q2: De quoi souffre l'infirmière ? = De ne plus pouvoir travailler comme il faudrait / De se sentir inutile / D'être mal payée / D'être ignorée par ses patients = On ne lui laisse plus le temps de le faire correctement.
+Q2: Qu'est-ce qui rend l'agent d'entretien heureux ? = Être reconnu par les voyageurs / Avoir peu de travail / Être félicité par sa direction / Travailler près de chez lui = Des voyageurs le saluent par son prénom.
+Q2: Que veut dire l'employé d'assurance ? = Il ne demande pas à son métier de donner un sens à sa vie / Il aimerait vivre de la chanson / Il gagne trop peu pour vivre / Il voudrait travailler dans une autre ville = Mon travail finance ma vie, et ma vie se passe ailleurs.
+P: Décrivez en six phrases environ le travail que vous cherchez : ce qu'il doit vous apporter, ce que vous refuseriez, et une concession que vous seriez prêt à faire. = Je cherche un métier qui ait un effet concret sur la vie des gens et qui me permette d'apprendre sans cesse. J'aimerais une équipe où l'on puisse discuter franchement. En revanche, je refuserais un poste où l'on compterait chaque minute. Je sais qu'aucun métier n'est passionnant tous les jours. Je serais donc prêt à gagner moins au début, à condition de progresser. = Décrire ce que vous cherchez:(cherche|voudrais|aimerais|souhaite|reve|besoin).*(qui|que|dont|ou) ; Poser une limite:refus|pas question|hors de question|je ne (veux|voudrais|supporte|pourrais|accept)|jamais ; Faire une concession:pret a|quitte a|j'accept|d'accord pour|en echange|meme si = Je cherche un métier qui ait… Je refuserais… Je serais prêt à…
+P: Un ami veut quitter son emploi du jour au lendemain. Répondez-lui en trois ou quatre phrases : montrez que vous le comprenez, puis conseillez une étape intermédiaire. = Je comprends que tu en aies assez, et je ne te dirai pas de rester. À ta place, je garderais quand même un mi-temps pendant quelques mois. Tu pourrais tester ton projet le reste de la semaine et voir s'il te plaît vraiment. = Montrer de la compréhension:compren|je sais|c'est normal|je vois|tu as raison|bien sur ; Conseiller:a ta place|si j'etais toi|tu (pourrais|devrais|ferais)|je te conseille|il vaudrait mieux ; Proposer une étape:mi-temps|temps partiel|d'abord|avant de|progressi|tester|essayer|pendant = Je comprends que… À ta place, je…
+L: Je cherche un métier qui ait du sens. = Procuro uma profissão que tenha sentido.
+L: Si c'était à refaire, je garderais un mi-temps. = Se fosse para fazer de novo, eu manteria um emprego de meio período.
+L: Ce que je regrette, c'est d'avoir tout quitté d'un coup. = O que eu lamento é ter largado tudo de uma vez.
+
+@B2-4-2|Lancer sa boîte|Empreender: se faire, se laisser, se voir + infinitivo|contar a criação de uma empresa, com os tropeços, e apresentar um projeto
+I: Dans une émission consacrée aux entrepreneurs, une journaliste reçoit Inès, qui dirige une petite marque de vêtements.
+D: Journaliste: Inès, vous fabriquez des imperméables avec de vieilles tentes de camping. D'où vous est venue cette idée ? = Inès, você fabrica capas de chuva com barracas velhas de camping. De onde veio essa ideia?
+D: Inès: D'un festival, il y a quatre ans. Le lundi matin, il restait des centaines de tentes abandonnées dans la boue. J'en ai ramassé une dizaine et j'ai emprunté la machine à coudre de ma tante. = De um festival, há quatro anos. Na segunda de manhã, tinham sobrado centenas de barracas abandonadas na lama. Peguei umas dez e pedi emprestada a máquina de costura da minha tia.
+D: Journaliste: Sur le papier, c'est une belle histoire. Dans les faits, les banques vous ont suivie ? = No papel, é uma bela história. Na prática, os bancos apoiaram você?
+D: Inès: Pas du tout. Je me suis vu refuser trois prêts en deux mois. Un conseiller m'a même dit que je vendais des déchets au prix du neuf. = De jeito nenhum. Tive três empréstimos recusados em dois meses. Um gerente chegou a me dizer que eu vendia lixo a preço de produto novo.
+D: Journaliste: Qu'est-ce qui a débloqué la situation ? = O que destravou a situação?
+D: Inès: Le financement participatif. On espérait huit mille euros, on en a récolté vingt mille. Sauf qu'il fallait livrer quatre cents imperméables avant l'automne, et qu'on était deux. = O financiamento coletivo. Esperávamos oito mil euros e arrecadamos vinte mil. Só que era preciso entregar quatrocentas capas antes do outono, e nós éramos dois.
+D: Journaliste: Vous avez tenu les délais ? = Vocês cumpriram os prazos?
+D: Inès: Non, on a livré avec six semaines de retard. Je me suis laissé déborder, je ne savais pas dire non. Mais j'ai écrit à chaque client, et neuf personnes seulement ont demandé un remboursement. = Não, entregamos com seis semanas de atraso. Fiquei sobrecarregada, eu não sabia dizer não. Mas escrevi para cada cliente, e só nove pessoas pediram reembolso.
+D: Journaliste: Vous êtes désormais seule aux commandes. Que s'est-il passé avec votre associé ? = Agora você está sozinha no comando. O que aconteceu com o seu sócio?
+D: Inès: Marc est parti l'an dernier, en bons termes. Il voulait produire à l'étranger pour baisser les prix, moi non. On aurait dû en parler avant de signer les statuts. = O Marc saiu no ano passado, numa boa. Ele queria produzir no exterior para baixar os preços, eu não. Devíamos ter conversado sobre isso antes de assinar o contrato social.
+D: Journaliste: Un conseil pour ceux qui hésitent ? = Um conselho para quem está em dúvida?
+D: Inès: Faites-vous relire par quelqu'un qui n'a pas peur de vous vexer. Mes amis trouvaient tout génial. C'est mon ancienne patronne, très sévère, qui a repéré l'erreur dans mon budget. = Peça para alguém que não tenha medo de magoar você revisar o projeto. Meus amigos achavam tudo genial. Foi minha antiga chefe, muito rigorosa, que achou o erro no meu orçamento.
+Q: Comment Inès a-t-elle financé ses débuts ? = Grâce aux contributions du public / Grâce à un prêt bancaire / Grâce à l'argent de sa tante / Grâce à son ancienne patronne = Le financement participatif a rapporté vingt mille euros. Les banques, elles, ont refusé trois fois.
+Q: Pourquoi la première livraison a-t-elle été difficile ? = Il y avait trop de commandes pour deux personnes / Le tissu manquait / Les clients ont annulé en masse / Le fabricant étranger a pris du retard = Il fallait livrer quatre cents imperméables, et ils étaient deux.
+Q: Sur quoi les deux associés étaient-ils en désaccord ? = Le lieu de fabrication / Le partage des bénéfices / Le choix du tissu / Le nom de la marque = Il voulait produire à l'étranger, moi non.
+Q: À qui faut-il montrer son projet, d'après elle ? = À une personne exigeante / À ses amis proches / À un conseiller bancaire / À un futur client = Mes amis trouvaient tout génial. C'est la patronne sévère qui a repéré l'erreur.
+G: Se faire, se laisser, se voir + infinitif : raconter ce qui nous arrive
+T: On m'a refusé un prêt et Je me suis vu refuser un prêt décrivent le même fait. La seconde phrase met la personne au centre : c'est son histoire que l'on suit. Se voir est plutôt soutenu et s'emploie surtout avec refuser, confier, proposer, attribuer.
+T: Se faire + infinitif a deux valeurs. On subit : il s'est fait voler son sac. Ou on obtient un service : elle s'est fait relire, il se fait aider. C'est le contexte qui tranche.
+T: Se laisser + infinitif suggère qu'on n'a pas résisté : je me suis laissé convaincre, elle s'est laissé déborder.
+T: Fait reste toujours invariable devant un infinitif : elle s'est fait licencier. Pour « roubaram meu celular », pensez à je me suis fait voler mon portable, bien plus naturel qu'une phrase commençant par ils ou quelqu'un.
+R: Trois regards sur un événement|subir:il s'est fait licencier|obtenir:elle s'est fait conseiller par une avocate|ne pas résister:je me suis laissé convaincre|apprendre une décision:il s'est vu confier la direction
+R: Au passé composé|je:me suis fait avoir|tu:t'es fait aider|il, elle, on:s'est fait remarquer|nous:nous sommes fait connaître|vous:vous êtes fait relire|ils, elles:se sont fait attendre
+N: Une boîte est le mot familier pour une entreprise : monter sa boîte, changer de boîte. Entre amis, c'est parfait. Devant un banquier, dites plutôt créer une entreprise ou une société.
+V: le financement participatif = o financiamento coletivo = = Le film a été produit grâce au financement participatif. = On entend aussi le mot anglais crowdfunding.
+V: tenir les délais = cumprir os prazos = = Sans renfort, nous ne tiendrons pas les délais. = Un délai est une durée accordée. Le retard, c'est ce qui la dépasse.
+V: se laisser déborder = deixar-se sobrecarregar = = Ne te laisse pas déborder par les messages. = Être débordé signifie avoir trop de travail.
+V: être aux commandes = estar no comando = = Depuis mars, c'est sa fille qui est aux commandes. = L'image vient du pilotage d'un avion ou d'une machine.
+V: en bons termes = de bem, com boas relações = = Ils se sont quittés en bons termes. = On peut aussi être en mauvais termes avec quelqu'un.
+V: un associé = um sócio = = Elle cherche un associé pour ouvrir son cabinet. = Ne pas confondre avec un adhérent, membre d'une association.
+V: les statuts = o contrato social, os estatutos = = Les statuts ont été signés chez un avocat. = Au pluriel dans ce sens. Le s final est muet.
+V: un prêt = um empréstimo = = La banque leur a accordé un prêt. = Vu du client, c'est aussi un emprunt : on prête à, on emprunte à.
+V: faire faillite = falir = = Son premier restaurant a fait faillite. = Sans article. Une faillite désigne l'événement.
+V: le chiffre d'affaires = o faturamento = = Le chiffre d'affaires a doublé en deux ans. = Ce n'est pas le bénéfice, qui reste une fois les frais payés.
+V: sur le papier = na teoria = = Sur le papier, le projet est séduisant. = Annonce presque toujours une réserve.
+V: repérer une erreur = achar um erro = = Merci d'avoir repéré cette erreur à temps. = Repérer suppose un œil attentif.
+M: Elle s'est ___ licencier la veille de Noël. = fait / faite / faire / faits = Devant un infinitif, fait est invariable.
+M: L'an dernier, il s'est ___ confier la direction du magasin. = vu / pris / donné / reçu = Se voir confier : recevoir une responsabilité.
+M: J'avais décidé de refuser, mais je me suis ___ convaincre. = laissé / fait / voulu / rendu = Se laisser convaincre suggère qu'on a cédé. Mais annonce ici ce renoncement.
+M: Le magasin vend beaucoup, son ___ progresse, mais il ne gagne toujours pas d'argent. = chiffre d'affaires / bénéfice / financement / salaire = On peut vendre beaucoup sans bénéfice, si les frais sont trop élevés.
+M: Leur séparation s'est bien passée : ils sont restés ___ bons termes. = en / de / avec / dans = Être en bons termes, sans article.
+X: Je me suis fait [voler] mon portable dans le métro : on me l'a pris dans la poche. = un verbe à l'infinitif = Se faire voler quelque chose.
+X: Elle s'est [vu] refuser son visa deux fois. = voir, au participe passé = Ce n'est pas elle qui refuse le visa : le participe reste invariable.
+X: Fais-toi [aider], tu n'y arriveras pas seul. = aider, à la forme qui convient = Après se faire, le verbe reste à l'infinitif.
+X: Sans trésorerie, l'entreprise a fait [faillite] en six mois. = un mot = Faire faillite, sans article.
+X: Nous avons travaillé la nuit pour tenir les [délais]. = un mot = Tenir les délais, c'est finir à la date prévue.
+O: Roubaram a minha bicicleta. = je me suis fait voler mon vélo = Se faire + infinitif, puis la chose volée.
+O: Ele se deixou convencer pelo sócio. = il s'est laissé convaincre par son associé = L'infinitif suit directement laissé.
+O: O sócio dela saiu numa boa. = son associé est parti en bons termes = Son, car associé est masculin, même si l'on parle d'une femme.
+C: nous n'avons pas tenu les délais = Délais a un accent sur le e et un s muet.
+C: elle s'est fait relire par une avocate = Fait reste invariable, même avec elle.
+I2: Quelques mois plus tard, Inès dépose une nouvelle demande de prêt. Elle trouve ce message sur son répondeur.
+D2: Karim: Bonjour Madame, Karim Delcourt, du service professionnel de la banque. Je vous appelle au sujet de la demande de prêt que vous avez déposée lundi. = Bom dia, senhora, aqui é Karim Delcourt, do setor de empresas do banco. Estou ligando sobre o pedido de empréstimo que a senhora fez na segunda.
+D2: Karim: Votre dossier a retenu notre attention, surtout les ventes du dernier semestre. Deux points nous empêchent cependant de prendre une décision. = Seu dossiê chamou nossa atenção, principalmente as vendas do último semestre. Dois pontos, porém, nos impedem de tomar uma decisão.
+D2: Karim: D'abord, vos prévisions reposent sur un seul gros client. S'il se retirait, vous perdriez près de la moitié de vos commandes. = Primeiro, suas previsões dependem de um único cliente grande. Se ele saísse, a senhora perderia quase metade das encomendas.
+D2: Karim: Ensuite, il manque la copie signée du bail de votre atelier. Sans elle, le comité n'examinera pas votre demande. = Além disso, falta a cópia assinada do contrato de aluguel do ateliê. Sem ela, o comitê não vai analisar o pedido.
+D2: Karim: Il se réunit jeudi. Faites-moi donc parvenir ce document avant mardi soir. = Ele se reúne na quinta. Então me envie esse documento até terça à noite.
+D2: Karim: Pour le reste, une lettre d'intention d'un second distributeur, même pour un petit volume, renforcerait votre dossier. Bonne journée. = Quanto ao resto, uma carta de intenção de um segundo distribuidor, mesmo para um volume pequeno, reforçaria seu dossiê. Tenha um bom dia.
+Q2: Qu'est-ce qui inquiète la banque ? = Les ventes dépendent trop d'un seul acheteur / Les ventes reculent depuis six mois / L'atelier coûte trop cher / Inès a déjà trop de dettes = Vos prévisions reposent sur un seul gros client.
+Q2: Quel document est absolument nécessaire ? = Le bail signé / La lettre d'un distributeur / Les statuts / Le chiffre d'affaires de l'année = Sans le bail, le comité n'examinera pas la demande. La lettre, elle, renforcerait seulement le dossier.
+P: Présentez en sept ou huit phrases un projet d'entreprise réel ou inventé : le problème de départ, votre idée, la façon de la financer et un obstacle que vous prévoyez. = Dans ma ville, beaucoup de personnes âgées manquent leurs rendez-vous médicaux faute de transport. Je voudrais créer un service d'accompagnement assuré par des étudiants formés. Le client paierait un prix modeste, et les cliniques prendraient en charge une partie des frais. Pour démarrer, je compte sur le financement participatif et sur un petit prêt. Le principal obstacle, ce sera la confiance. C'est pourquoi je me ferais conseiller par une association qui connaît bien ce public. = Partir d'un problème:probleme|manqu|difficile|trop de|besoin|il n'y a pas|personne ne ; Présenter l'idée:creer|lancer|monter|proposer|offrir|fabriquer|ouvrir|developper ; Parler d'argent:financ|pret|emprunt|banque|investi|argent|euros|fonds|payer ; Prévoir un obstacle:obstacle|difficulte|risque|defi|le plus dur|crains = Dans ma ville, … Je voudrais créer… Le principal obstacle…
+P: Racontez en trois phrases un petit échec, avec au moins une tournure comme se faire, se laisser ou se voir + infinitif. = L'an dernier, je me suis laissé convaincre d'organiser un tournoi en deux semaines. Je me suis fait aider trop tard et nous n'avons pas tenu les délais. Depuis, je commence par demander un avis sévère. = Employer la tournure:(fait|laisse|vu|faire|laisser|voir) [a-z']+(er|ir|re|oir)\b ; Situer dans le passé:l'an dernier|annee|mois|semaine|jour|quand|hier|il y a ; Tirer une leçon:depuis|maintenant|desormais|j'ai (appris|compris)|la prochaine fois|aujourd'hui = Je me suis laissé convaincre de… Depuis, …
+L: Je me suis vu refuser trois prêts en deux mois. = Tive três empréstimos recusados em dois meses.
+L: Faites-vous relire par quelqu'un de sévère. = Peça para alguém rigoroso revisar o seu texto.
+L: Sur le papier, c'est une belle histoire. = No papel, é uma bela história.
+
+@B2-4-3|Lire un graphique|Comentar números: pontos, proporções e correlação|comentar uma evolução com precisão e desconfiar de um gráfico enganoso|ler
+I: Valmoran est une ville fictive. Son journal local analyse un graphique que la mairie vient de publier sur les trajets entre le domicile et le travail.
+D: Article: Le graphique que publie cette semaine la mairie de Valmoran tient en trois courbes : la voiture, le vélo et les transports en commun, de deux mille quinze à deux mille vingt-cinq. = O gráfico que a prefeitura de Valmoran publica nesta semana se resume a três curvas: carro, bicicleta e transporte público, de 2015 a 2025.
+D: Article: La première saute aux yeux. La part de la voiture est passée de soixante à quarante-cinq pour cent, soit une baisse de quinze points en dix ans. = A primeira salta aos olhos. A participação do carro passou de sessenta para quarenta e cinco por cento, ou seja, uma queda de quinze pontos em dez anos.
+D: Article: Le vélo, lui, a vu sa part multipliée par trois. L'expression impressionne, mais il partait de très bas : quatre pour cent des trajets au départ, douze aujourd'hui. = Já a bicicleta teve sua participação multiplicada por três. A expressão impressiona, mas ela partia de um nível muito baixo: quatro por cento dos trajetos no início, doze hoje.
+D: Article: Reste la courbe du bus et du tramway, la plus déroutante. Elle grimpe pendant cinq ans, chute brutalement en deux mille vingt, puis remonte sans retrouver son sommet. = Falta a curva do ônibus e do bonde, a mais desconcertante. Ela sobe durante cinco anos, despenca em 2020 e depois volta a subir sem recuperar seu pico.
+D: Article: La mairie attribue ces résultats à ses pistes cyclables. Or, à y regarder de près, la voiture avait commencé à reculer deux ans avant l'ouverture de la première piste. = A prefeitura atribui esses resultados às suas ciclovias. Acontece que, olhando de perto, o carro tinha começado a recuar dois anos antes da abertura da primeira ciclovia.
+D: Article: Autre détail gênant : les chiffres de deux mille vingt et un reposent sur une simple estimation, car l'enquête n'a pas eu lieu cette année-là. Rien ne le signale sur le dessin. = Outro detalhe incômodo: os números de 2021 se baseiam numa simples estimativa, porque a pesquisa não foi feita naquele ano. Nada indica isso no desenho.
+D: Article: Enfin, les personnes en télétravail ont disparu de l'enquête. Elles sont pourtant d'autant plus nombreuses que les grandes entreprises de la ville ont réduit leurs bureaux. = Por fim, as pessoas em trabalho remoto sumiram da pesquisa. E elas são ainda mais numerosas porque as grandes empresas da cidade reduziram seus escritórios.
+D: Article: Faut-il pour autant jeter ce graphique ? Non. Le recul de la voiture est réel. Gardons-nous seulement d'y lire une cause que les chiffres, à eux seuls, ne démontrent pas. = Mas é o caso de jogar esse gráfico fora? Não. O recuo do carro é real. Só devemos evitar enxergar nele uma causa que os números, sozinhos, não demonstram.
+Q: Pourquoi le journaliste nuance-t-il le succès du vélo ? = Son niveau de départ était très faible / Sa progression s'est arrêtée / Ses chiffres sont estimés / Il a pris des voyageurs au bus = Il partait de très bas : quatre pour cent des trajets.
+Q: Qu'est-ce qui affaiblit l'explication de la mairie ? = La voiture reculait déjà avant les pistes / Les pistes sont peu utilisées / Le vélo a moins progressé que le bus / Les pistes ont coûté trop cher = La voiture avait commencé à reculer deux ans avant l'ouverture de la première piste.
+Q: Que reproche-t-on au dessin lui-même ? = Il ne signale pas une donnée estimée / Il mélange deux échelles / Il oublie les transports en commun / Il commence trop tard = L'enquête n'a pas eu lieu une année, et rien ne le signale sur le dessin.
+Q: Quelle est la conclusion de l'article ? = Le graphique est utile, à condition de rester prudent / Le graphique est faux de bout en bout / La mairie a prouvé son efficacité / La voiture va bientôt disparaître = Le recul est réel, mais les chiffres seuls ne démontrent pas la cause.
+G: Points, proportions et corrélations
+T: Point ou pour cent ? Si une part passe de quarante à vingt pour cent, elle perd vingt points. Mais elle baisse aussi de moitié, donc de cinquante pour cent. Les deux phrases sont exactes et ne produisent pas du tout le même effet.
+T: Quelques prépositions suffisent pour situer une évolution : de… à… donne le départ et l'arrivée, par donne le facteur. Le prix est passé de dix à trente euros : il a été multiplié par trois.
+T: D'autant plus… que renforce une affirmation en donnant une raison supplémentaire : le résultat est d'autant plus surprenant que personne ne l'attendait. À mesure que montre deux évolutions parallèles : le bruit diminue à mesure qu'on s'éloigne.
+T: Soit introduit un calcul ou une équivalence : trois jours sur cinq, soit soixante pour cent. En portugais, on dirait ou seja.
+R: Le même chiffre, plusieurs façons de le dire|départ et arrivée:la part passe de quarante à vingt pour cent|écart en points:elle recule de vingt points|proportion:elle diminue de moitié|facteur:elle est divisée par deux
+R: Décrire une courbe|monter vite:elle grimpe|descendre vite:elle chute|rester stable:elle stagne|atteindre le plus haut:elle atteint un pic|recommencer à monter:elle repart à la hausse
+N: Le français écrit les décimales avec une virgule, comme le portugais, et la lit : deux virgule cinq. Attention à l'accord : tant qu'on n'a pas atteint deux, le nom reste au singulier. On écrit donc 1,8 million, mais 2 millions.
+V: sauter aux yeux = saltar aos olhos = = La différence saute aux yeux. = Toujours au pluriel : aux yeux.
+V: une courbe = uma curva = = La courbe s'aplatit depuis l'été. = Sur la route, on dit plutôt un virage.
+V: déroutant = desconcertante = = Ses résultats sont déroutants. = De dérouter : faire perdre la route.
+V: grimper = subir rápido = = Les loyers ont grimpé en flèche. = On grimpe aussi aux arbres. En flèche : très vite.
+V: chuter = despencar = = Les ventes ont chuté en février. = Plus fort que baisser. Le nom est la chute.
+V: stagner = estagnar = = Les salaires stagnent depuis des années. = Le g et le n se prononcent séparément.
+V: reposer sur = basear-se em = = Toute l'étude repose sur vingt réponses. = Pour un raisonnement comme pour un bâtiment.
+V: d'autant plus que = ainda mais porque = = Je m'inquiète, d'autant plus qu'il ne répond pas. = Ajoute une raison qui rend la première idée encore plus forte.
+V: à mesure que = à medida que = = On comprend mieux à mesure qu'on relit. = On dit aussi au fur et à mesure que.
+V: pour autant = nem por isso = = Il a échoué, il n'abandonne pas pour autant. = Souvent dans une négation ou une question.
+V: un ordre de grandeur = uma ordem de grandeza = = Donnez-moi juste un ordre de grandeur. = Utile quand on ne connaît pas le chiffre exact.
+V: à y regarder de près = olhando de perto = = À y regarder de près, rien n'a changé. = Annonce une correction de la première impression.
+M: La part du bus est passée de trente à vingt pour cent : elle a perdu dix ___. = points / pour cent / fois / parts = Entre deux pourcentages, la différence se compte en points.
+M: En dix ans, les loyers ont été multipliés ___ deux. = par / de / en / à = Multiplier et diviser prennent par.
+M: Le silence est d'autant plus étonnant ___ la question était simple. = que / parce que / car / comme = D'autant plus… que forme un bloc.
+M: Trois élèves sur quatre, ___ soixante-quinze pour cent, ont répondu. = soit / soient / donc que / étant = Soit introduit une équivalence et reste invariable.
+M: Les ventes n'ont ni augmenté ni baissé cette année : elles ___. = stagnent / chutent / grimpent / reculent = Stagner, c'est rester au même niveau.
+X: Le prix est passé [de] dix euros à quinze euros. = une préposition = Passer de… à…
+X: Le nombre d'accidents a été divisé [par] trois. = une préposition = Le facteur suit par.
+X: Avant, cent élèves mangeaient ici, aujourd'hui cinquante. Leur nombre a donc diminué de [moitié]. = un mot = Diminuer de moitié, sans article.
+X: La salle se vidait à [mesure] que l'heure avançait. = un mot = À mesure que décrit deux évolutions parallèles.
+X: L'étude repose [sur] un échantillon trop petit. = une préposition = Reposer sur, comme se fonder sur.
+O: O número de ciclistas foi multiplicado por três. = le nombre de cyclistes a été multiplié par trois = Le verbe s'accorde avec le nombre, au singulier.
+O: A diferença salta aos olhos. = la différence saute aux yeux = Aux yeux, jamais à les yeux.
+O: O carro recuou quinze pontos. = la voiture a reculé de quinze points = Reculer de, puis la quantité perdue.
+C: la courbe grimpe puis chute brutalement = Grimpe au présent, sans s. Puis se prononce sans p ni s à la fin.
+C: ces chiffres reposent sur une simple estimation = Reposent : la terminaison ent est muette.
+I2: Hugo prépare une présentation et montre sa première diapositive à Sophie.
+D2: Hugo: J'ai mis en titre : nos ventes en ligne explosent, plus cinquante pour cent. Ça claque, non ? = Coloquei como título: nossas vendas on-line explodem, mais cinquenta por cento. Tem impacto, né?
+D2: Sophie: Attends, on est passés de combien à combien ? = Espera aí, a gente passou de quanto para quanto?
+D2: Hugo: De quatre cents à six cents commandes par mois. = De quatrocentos para seiscentos pedidos por mês.
+D2: Sophie: Le calcul est juste. Mais regarde les magasins : ils ont perdu mille commandes sur la même période. = A conta está certa. Mas olhe as lojas: elas perderam mil pedidos no mesmo período.
+D2: Hugo: Ah. Donc, au total, on recule. = Ah. Então, no total, a gente está caindo.
+D2: Sophie: De huit cents, oui. Si la directrice fait l'addition devant tout le monde, tu vas passer un mauvais quart d'heure. = Oitocentos, sim. Se a diretora fizer a soma na frente de todo mundo, você vai passar um aperto.
+D2: Hugo: Bon, je change le titre : le site progresse, sans compenser la baisse en magasin. = Certo, vou mudar o título: o site cresce, mas sem compensar a queda nas lojas.
+D2: Sophie: Là, c'est honnête. Et mets les deux courbes à la même échelle. = Agora está honesto. E coloque as duas curvas na mesma escala.
+Q2: Quel est le problème du premier titre ? = Il cache la baisse globale / Le pourcentage est mal calculé / Les ventes en ligne reculent / Il est trop long = Le calcul est juste, mais au total l'entreprise perd huit cents commandes.
+Q2: Que craint Sophie pour Hugo ? = Qu'il soit mis en difficulté en public / Qu'il perde son emploi / Qu'il finisse en retard / Qu'il oublie ses diapositives = Tu vas passer un mauvais quart d'heure, si la directrice fait l'addition devant tout le monde.
+P: Voici des données fictives : en cinq ans, une bibliothèque est passée de 2 000 à 5 000 visiteurs par mois, mais les emprunts de livres ont baissé de 10 %. Commentez ces chiffres en six phrases : l'évolution, le contraste, une hypothèse prudente. = En cinq ans, la fréquentation de la bibliothèque est passée de deux mille à cinq mille visiteurs par mois : elle a donc été multipliée par deux et demi. Dans le même temps, les emprunts ont reculé de dix pour cent. Le contraste est d'autant plus surprenant que le public est plus nombreux. On peut supposer que beaucoup viennent désormais pour travailler au calme. Ces chiffres, à eux seuls, ne permettent pourtant pas de l'affirmer. Il faudrait interroger les visiteurs. = Décrire l'évolution:pass(e|ee|es|ees|ant) de|multipli|augment|progress|hausse ; Montrer le contraste:mais|en revanche|alors que|tandis que|pourtant|contraste|dans le meme temps ; Rester prudent:suppos|peut-etre|il se peut|hypothese|pourrait|probable|semble|ne permet = La fréquentation est passée de… à… Dans le même temps… On peut supposer que…
+P: Un journal titre : « Les vols de vélos explosent, ils ont doublé ! » L'article précise qu'on est passé de 3 à 6 vols dans l'année. Réagissez en trois phrases. = Le titre est exact, puisque les vols ont doublé, mais il est trompeur. On est passé de trois à six vols, ce qui reste très peu. Avec un point de départ aussi bas, le moindre incident fait grimper le pourcentage. = Reconnaître ce qui est vrai:exact|vrai|juste|correct|certes|en effet|effectivement ; Critiquer:mais|trompeur|exager|cependant|pourtant|sensation ; Revenir aux chiffres:trois|six|3|6|chiffre = Le titre est exact, mais…
+L: La voiture a reculé de quinze points en dix ans. = O carro recuou quinze pontos em dez anos.
+L: À y regarder de près, rien n'est démontré. = Olhando de perto, nada está demonstrado.
+L: C'est d'autant plus surprenant que personne ne s'y attendait. = É ainda mais surpreendente porque ninguém esperava.
+
+@B2-4-4|Mener une réunion|Conduzir uma reunião: y, en, le retomando uma ideia inteira|conduzir uma reunião, reenquadrar a conversa e fechar com decisões
+I: Une petite entreprise se réunit pour décider d'un changement de locaux. La directrice veut finir à l'heure.
+D: Directrice: Tout le monde est là ? On a quarante-cinq minutes et trois points à l'ordre du jour. Chloé se charge du compte rendu. Commençons par le déménagement. = Está todo mundo aqui? Temos quarenta e cinco minutos e três pontos na pauta. A Chloé cuida da ata. Vamos começar pela mudança.
+D: Luc: Avant ça, je voudrais qu'on parle du parking. Ça fait un mois que je tourne vingt minutes chaque matin. = Antes disso, eu queria que a gente falasse do estacionamento. Faz um mês que eu fico rodando vinte minutos toda manhã.
+D: Directrice: Je l'entends, Luc, et on y reviendra s'il nous reste du temps. Antoine, où en est-on avec le propriétaire ? = Entendo, Luc, e voltaremos a isso se sobrar tempo. Antoine, em que pé estamos com o proprietário?
+D: Antoine: Il nous propose deux étages rue des Tanneurs à partir de juin. Le loyer baisse, mais les travaux seraient à notre charge. = Ele nos oferece dois andares na rue des Tanneurs a partir de junho. O aluguel cai, mas a obra ficaria por nossa conta.
+D: Chloé: À notre charge ? Personne ne m'en a informée ! J'ai bouclé le budget la semaine dernière sans prévoir un centime pour ça. = Por nossa conta? Ninguém me avisou disso! Fechei o orçamento na semana passada sem prever um centavo para isso.
+D: Antoine: Je l'ai appris hier soir. J'aurais dû t'appeler aussitôt, j'en conviens. = Fiquei sabendo ontem à noite. Eu devia ter ligado para você na hora, reconheço.
+D: Directrice: Ne cherchons pas de coupable. De quel montant parle-t-on ? = Não vamos procurar culpados. De que valor estamos falando?
+D: Antoine: Trente mille euros, d'après une première estimation. On pourrait s'en sortir en repoussant l'achat des nouveaux écrans. = Trinta mil euros, segundo uma primeira estimativa. Daria para resolver adiando a compra dos monitores novos.
+D: Luc: Là, je m'y oppose. Mon équipe les attend depuis un an, et on nous les a promis deux fois. = Aí eu sou contra. Minha equipe espera por eles há um ano, e já nos prometeram duas vezes.
+D: Directrice: Bon, je récapitule. Le déménagement, tout le monde y est favorable. C'est le financement qui coince. Antoine, tu demandes au propriétaire de partager les frais. Chloé, tu prépares deux scénarios. On en reparle mardi, et cette fois on tranche. = Bom, vou recapitular. À mudança, todos são favoráveis. O que emperra é o financiamento. Antoine, você pede ao proprietário para dividir os custos. Chloé, você prepara dois cenários. Voltamos a falar disso na terça e, desta vez, decidimos.
+D: Luc: Et le parking, alors ? = E o estacionamento?
+D: Directrice: Justement, il y en a un sous les nouveaux bureaux. = Pois é, tem um embaixo dos novos escritórios.
+Q: Pourquoi Chloé est-elle contrariée ? = Elle découvre une dépense non prévue / Elle doit rédiger le compte rendu / Elle refuse de déménager / Elle a perdu le dossier = J'ai bouclé le budget sans prévoir un centime pour ça.
+Q: Que reconnaît Antoine ? = Il aurait dû transmettre l'information plus vite / Il s'est trompé dans l'estimation / Il a signé sans autorisation / Il a oublié de contacter le propriétaire = J'aurais dû t'appeler aussitôt, j'en conviens.
+Q: Où en est-on à la fin de la réunion ? = Le principe est acquis, pas le financement / Tout est décidé et signé / Le projet est abandonné / Le vote a été favorable aux écrans = Tout le monde est favorable au déménagement. C'est le financement qui coince.
+Q: Pourquoi la dernière réponse est-elle habile ? = Le projet règle aussi le problème de Luc / La directrice promet une prime à Luc / Elle reporte la question à mardi / Elle reproche à Luc son insistance = Il y a un parking sous les nouveaux bureaux.
+G: Y, en, le : reprendre toute une idée
+T: Ces pronoms ne remplacent pas seulement un lieu, une quantité ou un objet. Ils reprennent aussi une phrase entière : Les travaux sont à notre charge, personne ne m'en a informée.
+T: Le verbe décide. S'opposer à donne je m'y oppose, réfléchir à donne j'y réfléchis. Convenir de donne j'en conviens, se charger de donne je m'en charge. Savoir quelque chose donne je le sais.
+T: Le portugais laisse souvent l'idée implicite : concordo, eu sei, eu cuido disso. En français, le verbe réclame son pronom : je le sais, je m'en occupe, on y pense.
+T: Pour une personne, après penser à ou s'occuper de, le français soigné préfère à lui, d'elle : je pense à elle, je m'occupe de lui.
+R: En réunion|je suis contre:je m'y oppose|je reconnais que c'est vrai:j'en conviens|je prends la tâche:je m'en charge|on en discutera encore:on en reparle mardi|on traitera ce sujet plus tard:on y reviendra|je suis au courant:je le sais
+N: On en reste là met fin poliment à une discussion ou à une réunion. Dans on en reparle, faites entendre la liaison : on-n-en. Sans elle, la phrase paraît hachée.
+V: l'ordre du jour = a pauta = = Ce point n'est pas à l'ordre du jour. = Au sens figuré, être à l'ordre du jour signifie être d'actualité.
+V: se charger de = encarregar-se de = = Je me charge des invitations. = On reprend l'idée avec en : je m'en charge.
+V: à la charge de = por conta de = = Le transport est à la charge du client. = Avec un possessif : à notre charge, à vos frais.
+V: boucler = fechar, concluir = = On boucle le dossier ce soir. = Aussi boucler sa ceinture, boucler sa valise.
+V: j'en conviens = reconheço, admito = = C'était maladroit, j'en conviens. = De convenir de. Assez soutenu et très utile pour désamorcer un reproche.
+V: s'en sortir = dar conta, virar-se = = Avec un peu d'aide, elle s'en sortira. = En n'y remplace rien : c'est une expression figée.
+V: repousser = adiar = = La signature est repoussée d'une semaine. = Le même verbe signifie aussi écarter quelqu'un ou rejeter.
+V: coincer = emperrar, travar = = Ça coince au niveau du budget. = Familier dans ce sens, mais courant au bureau.
+V: trancher = decidir de vez = = Après deux heures, il a fallu trancher. = Au sens propre, on tranche du pain.
+V: récapituler = recapitular = = Récapitulons avant de nous quitter. = À l'oral, on dit souvent récap pour récapitulatif.
+V: faire un tour de table = ouvrir a palavra a cada um = = Je propose un tour de table. = Chacun parle à son tour. Rien à voir avec une promenade.
+V: couper la parole à = interromper = = Pardon, je vous ai coupé la parole. = L'objet indirect : il lui coupe la parole.
+M: Ce changement est dangereux, et je m'___ oppose. = y / en / le / lui = On s'oppose à quelque chose.
+M: J'ai été trop dur avec lui, j'___ conviens. = en / y / le / lui = Convenir de quelque chose donne en.
+M: Que la salle soit trop petite, tout le monde ___ sait. = le / en / y / lui = Savoir quelque chose : le reprend l'idée entière.
+M: Vous avez tous parlé, il faut maintenant ___ entre les deux options. = trancher / couper / casser / boucler = Trancher, c'est choisir après un débat.
+M: Les frais de livraison sont ___ du vendeur, vous n'avez donc rien à payer. = à la charge / en charge / au compte / à la facture = À la charge de quelqu'un : c'est lui qui paie.
+X: Votre proposition ? Donnez-moi un jour, j'[y] réfléchis encore. = un pronom = Réfléchir à.
+X: Ne t'inquiète pas pour les billets, je m'[en] occupe. = un pronom = S'occuper de.
+X: Trop tard pour ce sujet, on en [reste] là pour aujourd'hui. = rester, au présent = On en reste là : formule qui clôt la séance.
+X: Pardon, je vous ai coupé la [parole]. Continuez. = un mot = Couper la parole à quelqu'un.
+X: Je propose un [tour] de table, pour que chacun donne son avis. = un mot = Un tour de table, au masculin.
+O: Eu nunca tinha pensado nisso. = je n'y avais jamais pensé = Penser à quelque chose : y se place devant l'auxiliaire.
+O: Ninguém me avisou disso. = personne ne m'en a informé = Informer quelqu'un de quelque chose : m'en.
+O: Quem cuida da ata? = qui se charge du compte rendu = Se charger de, avec du.
+C: on en reparle mardi prochain = On en : liaison obligatoire, avec un n entendu.
+C: j'aurais dû t'appeler, j'en conviens = Dû prend un accent circonflexe au masculin singulier.
+I2: LER Chloé envoie le compte rendu à toute l'équipe le soir même.
+D2: Chloé: Bonjour à toutes et à tous, voici l'essentiel de la réunion de ce matin, consacrée au changement de locaux. = Bom dia a todas e a todos, segue o essencial da reunião de hoje de manhã, dedicada à mudança de sede.
+D2: Chloé: Décision : le principe d'une installation rue des Tanneurs est adopté. Les trois avantages cités sont le loyer, la lumière et le parking souterrain. = Decisão: fica aprovada, em princípio, a instalação na rue des Tanneurs. As três vantagens citadas são o aluguel, a luminosidade e o estacionamento subterrâneo.
+D2: Chloé: Point en suspens : les travaux, estimés à trente mille euros. L'idée de repousser l'achat des écrans n'a pas fait l'unanimité. = Ponto pendente: a obra, estimada em trinta mil euros. A ideia de adiar a compra dos monitores não foi unânime.
+D2: Chloé: Actions : Antoine négocie avec le propriétaire d'ici vendredi. De mon côté, je prépare un scénario avec partage des frais et un autre sans. = Ações: o Antoine negocia com o proprietário até sexta. Da minha parte, preparo um cenário com divisão dos custos e outro sem.
+D2: Chloé: Les deux autres points n'ont pas pu être traités, faute de temps. Ils passeront en premier mardi. = Os outros dois pontos não puderam ser tratados por falta de tempo. Serão os primeiros na terça.
+D2: Chloé: Si j'ai mal retranscrit vos propos, signalez-le-moi avant demain midi. Passé ce délai, je considérerai ce compte rendu comme validé. = Se eu tiver registrado mal o que vocês disseram, me avisem até amanhã ao meio-dia. Depois desse prazo, vou considerar esta ata aprovada.
+Q2: Que signifie « n'a pas fait l'unanimité » ici ? = Quelqu'un n'était pas d'accord / Tout le monde a refusé / Personne n'a répondu / Le vote a été annulé = Faire l'unanimité, c'est plaire à tous. Luc s'y est opposé.
+Q2: Que se passera-t-il si personne n'écrit avant demain midi ? = Le compte rendu sera considéré comme exact / La réunion de mardi sera annulée / Chloé réécrira le texte / Antoine signera le bail = Passé ce délai, je considérerai ce compte rendu comme validé.
+P: Vous dirigez une réunion de dix minutes sur l'organisation d'une fête d'équipe. Un collègue parle d'un autre sujet. Écrivez ce que vous dites : ouvrir la réunion, le recadrer avec tact, répartir deux tâches, conclure. = Bonjour à tous, merci d'être venus. Nous avons dix minutes et un seul point à l'ordre du jour : la fête de juin. Je comprends ton problème d'imprimante, Paul, et on y reviendra tout à l'heure. Pour l'instant, il faut trancher entre le restaurant et le parc. Très bien, ce sera le parc. Emma, tu te charges des boissons ? Thomas, tu réserves les tables. On en reparle jeudi. = Annoncer le sujet:ordre du jour|point|sujet|reunion|parler de|commenc ; Recadrer avec tact:on y reviendra|reviendr|plus tard|tout a l'heure|pour l'instant|je comprends|je t'entends|a la fin ; Répartir les tâches:(te|se|vous) charge|t'occupe|s'occupe|tu (peux|prepares|reserves|achetes|prends)|vous pouvez ; Conclure:reparle|en reste la|recapitul|prochaine|merci|rendez-vous = À l'ordre du jour… On y reviendra… Tu te charges de… ?
+P: On vous reproche d'avoir oublié de prévenir un collègue. Répondez en deux ou trois phrases : reconnaissez l'erreur et proposez une solution. = C'est vrai, j'aurais dû le prévenir hier, j'en conviens. Je l'appelle tout de suite et je m'en charge personnellement la prochaine fois. = Reconnaître l'erreur:j'en conviens|j'aurais du|c'est vrai|vous avez raison|tu as raison|erreur|ma faute|desole ; Proposer une solution:je (vais|l'appelle|lui|m'en|le previens|propose)|tout de suite|la prochaine fois|desormais = J'aurais dû… Je m'en charge…
+L: On y reviendra s'il nous reste du temps. = Voltaremos a isso se sobrar tempo.
+L: J'aurais dû t'appeler, j'en conviens. = Eu devia ter ligado para você, reconheço.
+L: On en reparle mardi, et cette fois on tranche. = Voltamos a falar disso na terça e, desta vez, decidimos.
+
+@B2-4-5|Bien que rentable|Oposição: alors que, tandis que, en revanche, quitte à|contrapor dois pontos de vista econômicos com conectores precisos
+I: Sur une radio locale, la directrice d'une fromagerie et Karim, qui représente les salariés, s'expliquent sur l'avenir de l'atelier de Sarmont.
+D: Journaliste: Madame, votre atelier de Sarmont, bien que rentable, fermera au printemps. Avouez que c'est difficile à comprendre. = A sua unidade de Sarmont, embora lucrativa, vai fechar na primavera. Admita que é difícil de entender.
+D: Directrice: Il est rentable aujourd'hui, c'est exact. Mais ses machines ont trente ans, tandis que celles de Louvières sont neuves. Dans cinq ans, il nous coûtera plus qu'il ne nous rapporte. = Hoje ela é lucrativa, é verdade. Mas suas máquinas têm trinta anos, enquanto as de Louvières são novas. Daqui a cinco anos, ela vai nos custar mais do que rende.
+D: Karim: Vous nous annoncez des pertes futures alors que vous venez de verser une prime record aux actionnaires. Permettez-nous d'avoir des doutes. = A senhora nos anuncia prejuízos futuros quando acaba de pagar um bônus recorde aos acionistas. Permita que tenhamos dúvidas.
+D: Directrice: Personne ne sera licencié. Les quarante-deux salariés se verront proposer un poste à Louvières. = Ninguém será demitido. Os quarenta e dois funcionários vão receber a proposta de um cargo em Louvières.
+D: Karim: À soixante-dix kilomètres ! Ceux qui ont une voiture feront deux heures de route par jour. En revanche, pour les autres, il n'y a tout simplement aucun bus avant neuf heures. = A setenta quilômetros! Quem tem carro vai passar duas horas por dia na estrada. Já para os outros, simplesmente não há nenhum ônibus antes das nove.
+D: Journaliste: Que proposez-vous, concrètement ? = O que vocês propõem, concretamente?
+D: Karim: De garder l'atelier, quitte à produire moins. Le fromage de Sarmont se vend deux fois plus cher que l'autre, justement parce qu'il est fait ici. = Manter a unidade, mesmo que seja para produzir menos. O queijo de Sarmont é vendido pelo dobro do preço do outro, justamente porque é feito aqui.
+D: Directrice: L'idée se défend. Encore faudrait-il trouver un million d'euros pour les machines. L'entreprise, à elle seule, ne peut pas les avancer. = A ideia faz sentido. Mas ainda seria preciso encontrar um milhão de euros para as máquinas. A empresa, sozinha, não tem como adiantar esse valor.
+D: Karim: Et si les salariés entraient au capital ? Nous sommes une trentaine à être prêts à investir, au lieu d'attendre qu'on décide pour nous. = E se os funcionários entrassem como sócios? Somos uns trinta dispostos a investir, em vez de esperar que decidam por nós.
+D: Directrice: Vous ne m'en aviez jamais parlé. Je ne promets rien, mais apportez-moi un dossier chiffré avant la fin du mois, et je suspends la procédure. = O senhor nunca tinha me falado disso. Não prometo nada, mas me traga um projeto com números até o fim do mês, e eu suspendo o processo.
+Q: Comment la directrice justifie-t-elle la fermeture ? = Le matériel vieillit et coûtera cher / Les ventes s'effondrent / Les salariés sont trop nombreux / Le fromage n'a plus de clients = Les machines ont trente ans, et l'atelier coûtera bientôt plus qu'il ne rapporte.
+Q: Quel obstacle Karim souligne-t-il pour certains salariés ? = Ils ne pourront pas se rendre à Louvières / Ils gagneront moins à Louvières / Ils ne connaissent pas les machines / Ils ont déjà trouvé un autre emploi = Sans voiture, aucun bus avant neuf heures.
+Q: Que propose-t-il ? = Conserver un atelier plus petit / Vendre le fromage moins cher / Déplacer Louvières à Sarmont / Augmenter la production = Garder l'atelier, quitte à produire moins.
+Q: Qu'est-ce qui fait bouger la directrice ? = L'idée que les salariés investissent / La menace d'une grève / Une aide de la mairie / Le succès de l'émission = Et si les salariés entraient au capital ? Elle accepte alors de suspendre la procédure.
+G: Opposer deux réalités sans se contredire
+T: Alors que et tandis que mettent deux faits face à face et prennent l'indicatif : l'un gagne, tandis que l'autre perd. Alors que ajoute souvent une nuance de reproche : tu sors alors que tu es malade.
+T: En revanche relie deux phrases complètes et compare deux aspects : il parle peu, en revanche il écoute bien. Évitez au contraire si les deux idées ne sont pas des contraires exacts.
+T: Quitte à + infinitif indique un inconvénient qu'on accepte d'avance : partons ce soir, quitte à rouler de nuit. En portugais : nem que seja preciso, mesmo que tenha de.
+T: Quand le sujet est le même, bien que peut se passer de verbe : bien que rentable, l'atelier fermera. On gagne en légèreté, surtout à l'écrit.
+R: Quel lien, quel outil ?|deux faits en parallèle:l'un crée tandis que l'autre vend|un fait qui choque:on ferme alors que ça marche|un autre aspect:c'est loin, en revanche c'est calme|un risque accepté:je refuse, quitte à perdre ma place|une substitution:il attend au lieu d'agir
+N: Dans tandis que, le s se prononce chez certains et reste muet chez d'autres. Les deux usages existent. Par contre et en revanche ont le même sens, mais en revanche passe mieux dans une copie d'examen.
+V: rentable = rentável, lucrativo = = L'activité est devenue rentable. = Le nom est la rentabilité.
+V: un actionnaire = um acionista = = Les actionnaires ont voté contre le projet. = De action, une part du capital.
+V: licencier = demitir = = L'usine a licencié dix personnes. = On licencie un salarié. C'est le salarié qui démissionne.
+V: quitte à = mesmo que seja preciso = = Dis-lui la vérité, quitte à le fâcher. = Quitte reste invariable dans cette locution.
+V: tandis que = enquanto, ao passo que = = Elle lit, tandis que lui regarde la mer. = Peut marquer le temps ou l'opposition.
+V: ça se défend = faz sentido, é defensável = = Ton idée se défend. = On ne partage pas forcément l'avis, mais on le trouve raisonnable.
+V: encore faut-il = mas ainda é preciso = = C'est une bonne idée, encore faut-il la financer. = Encore en tête entraîne l'inversion du sujet.
+V: avancer une somme = adiantar uma quantia = = Tu peux m'avancer vingt euros ? = Avancer un argument : le présenter.
+V: rapporter = render, trazer lucro = = Ce placement rapporte peu. = On rapporte aussi un objet à son propriétaire.
+V: entrer au capital = tornar-se sócio investidor = = Un voisin est entré au capital du journal. = Entrer à, car on dit au capital d'une société.
+V: s'effondrer = desabar, ruir = = Les prix se sont effondrés en une nuit. = Se dit d'un bâtiment, d'un marché ou d'une personne en larmes.
+V: une prime = um bônus, uma gratificação = = Les livreurs ont touché une prime. = En assurance, la prime est ce que paie le client.
+M: Nous garderons la boutique, ___ gagner un peu moins. = quitte à / au lieu de / afin de / faute de = Gagner moins est l'inconvénient accepté d'avance.
+M: Il se plaint du bruit ___ c'est lui qui a choisi ce quartier. = alors que / au lieu que / quitte que / afin que = Alors que souligne ici la contradiction, avec une nuance de reproche.
+M: Bien que ___, ce restaurant n'a pas survécu à l'hiver. = réputé / il est réputé / la réputation / de réputation = Bien que + adjectif, quand le sujet est le même.
+M: L'appartement est petit. ___, il est très lumineux. = En revanche / Tandis que / Au lieu de / Quitte à = En revanche relie deux phrases complètes.
+M: Téléphone-lui au lieu ___ des messages toute la journée. = d'envoyer / que tu envoies / envoyer / à envoyer = Au lieu de + infinitif.
+X: L'aîné a repris la ferme, tandis [que] le cadet est parti en ville. = un mot = Tandis que : locution indissociable.
+X: L'idée se [défend], même si je ne la partage pas. = défendre = Se défendre : être raisonnable.
+X: Ton projet est beau, encore faut-[il] trouver l'argent. = un pronom = Encore faut-il, avec inversion.
+X: Prenons un taxi, quitte [à] payer plus cher. = une préposition = Quitte à + infinitif.
+X: L'usine a [licencié] vingt ouvriers contre leur gré. = licencier = C'est l'entreprise qui licencie.
+O: Vou dizer a verdade, mesmo que isso o magoe. = je dirai la vérité quitte à le blesser = Quitte à, puis le pronom et l'infinitif.
+O: Ela economiza, enquanto ele gasta tudo. = elle économise tandis que lui dépense tout = Lui, forme tonique, renforce l'opposition.
+O: A ideia faz sentido, mas custa caro. = l'idée se défend mais elle coûte cher = Dans coûter cher, cher est adverbe et reste invariable.
+C: ils ferment un atelier qui rapporte = Ferment : la terminaison ent ne s'entend pas.
+C: bien que rentable, l'usine a fermé = Rentable se lit à la française : ren comme dans rendre.
+I2: LER Une chroniqueuse raconte pourquoi un petit restaurant refuse de grandir.
+D2: Article: Au Vieux Four, il y a vingt-huit places, une carte de quatre plats et une liste d'attente de six semaines. N'importe quel conseiller dirait : agrandissez ! = No Vieux Four há vinte e oito lugares, um cardápio de quatro pratos e uma lista de espera de seis semanas. Qualquer consultor diria: ampliem!
+D2: Article: Les propriétaires, eux, ont dit non. Alors que la boutique voisine était à vendre, ils ont laissé passer l'occasion. = Os donos disseram não. A loja ao lado estava à venda, e mesmo assim eles deixaram passar a oportunidade.
+D2: Article: Leur calcul est simple. Une seconde salle rapporterait davantage, mais il faudrait embaucher, déléguer, surveiller. La patronne cuisinerait moins, tandis que les factures, elles, augmenteraient. = O cálculo deles é simples. Um segundo salão renderia mais, mas seria preciso contratar, delegar, vigiar. A dona cozinharia menos, enquanto as contas aumentariam.
+D2: Article: Ils préfèrent fermer deux soirs par semaine, quitte à décevoir des clients. Curieusement, cette rareté les attire. = Eles preferem fechar duas noites por semana, mesmo que isso decepcione alguns clientes. Curiosamente, essa raridade os atrai.
+D2: Article: Je ne suis pas naïve : tout le monde ne peut pas s'offrir ce luxe. Avec un gros loyer, la question ne se poserait même pas. Mais on a le droit de se demander, au moins une fois, si assez ne suffit pas. = Não sou ingênua: nem todo mundo pode se dar a esse luxo. Com um aluguel alto, a questão nem se colocaria. Mas temos o direito de nos perguntar, ao menos uma vez, se o suficiente não basta.
+Q2: Pourquoi les propriétaires refusent-ils de s'agrandir ? = Ils perdraient la façon de travailler qu'ils aiment / Ils manquent de clients / La boutique voisine était trop chère / Ils veulent bientôt vendre = La patronne cuisinerait moins, il faudrait embaucher, déléguer, surveiller.
+Q2: Quelle réserve la chroniqueuse exprime-t-elle ? = Ce choix suppose des charges modérées / Ce choix fait fuir la clientèle / Ce choix nuit à la qualité / Ce choix est contraire à la loi = Avec un gros loyer, la question ne se poserait même pas.
+P: Votre employeur veut fermer un petit site qui marche bien. Rédigez une intervention de sept phrases environ : opposez deux faits, reconnaissez un argument de la direction, proposez une solution et son inconvénient. = On nous dit que ce site n'a pas d'avenir alors qu'il gagne de l'argent chaque année. Je reconnais que les machines sont anciennes, l'argument se défend. En revanche, personne n'a étudié une modernisation progressive. Je propose de remplacer une machine par an, quitte à produire un peu moins pendant les travaux. Fermer ferait économiser un loyer, mais nous perdrions des ouvriers expérimentés. Au lieu de décider aujourd'hui, donnons-nous trois mois. = Opposer deux faits:alors qu|tandis qu|en revanche|bien qu|par contre ; Reconnaître un argument:se defend|reconnais|c'est vrai|certes|j'admets|je comprends|j'en conviens ; Proposer:propos|pourrai|pourrions|suggere|il faudrait|donnons ; Assumer un inconvénient:quitte a|meme si|au risque|inconvenient|en acceptant = On nous dit que… alors que… Je propose… quitte à…
+L: Gardons l'atelier, quitte à produire moins. = Vamos manter a oficina, mesmo que seja para produzir menos.
+L: Bien que rentable, l'atelier fermera au printemps. = Embora lucrativa, a unidade fechará na primavera.
+L: Votre idée se défend, encore faut-il la financer. = Sua ideia faz sentido, mas ainda é preciso financiá-la.
+
+@B2-4-6|Reprendre l'imprimerie|Missão do bloco 4: defender um projeto; adjetivos com preposição|defender um projeto de empresa por escrito e numa reunião|missao,ler
+I: Vous êtes invité à soutenir un projet : les salariés d'une imprimerie veulent racheter leur entreprise. Lisez d'abord l'article du journal local.
+D: Article: L'imprimerie Castel, qui a imprimé les affiches de toutes les fêtes du canton, cherche un repreneur. Son propriétaire part à la retraite en septembre et ses enfants ont choisi d'autres voies. = A gráfica Castel, que imprimiu os cartazes de todas as festas da região, procura quem a assuma. O dono se aposenta em setembro, e os filhos escolheram outros caminhos.
+D: Article: Deux offres sont sur la table. La première vient d'un groupe national, prêt à payer comptant, mais décidé à ne conserver que la moitié des seize emplois. = Há duas ofertas na mesa. A primeira vem de um grupo nacional, disposto a pagar à vista, mas decidido a manter só metade dos dezesseis empregos.
+D: Article: La seconde est portée par onze salariés, désireux de former une coopérative. Dans ce modèle, chacun achète une part et dispose d'une voix, quelle que soit la somme versée. = A segunda é apresentada por onze funcionários, desejosos de formar uma cooperativa. Nesse modelo, cada um compra uma cota e tem direito a um voto, qualquer que seja o valor investido.
+D: Article: Leur dossier ne manque pas de solidité. Les emballages en carton, lancés il y a trois ans, représentent désormais quarante pour cent des ventes, tandis que les journaux n'en font plus que dix. = O projeto deles é bem consistente. As embalagens de papelão, lançadas há três anos, já representam quarenta por cento das vendas, enquanto os jornais não passam de dez.
+D: Article: Il comporte cependant une faiblesse : il manque quatre-vingt mille euros. La banque se dit favorable au projet, à condition que des habitants ou des clients apportent la moitié de cette somme. = Mas ele tem um ponto fraco: faltam oitenta mil euros. O banco se diz favorável ao projeto, desde que moradores ou clientes tragam metade dessa quantia.
+D: Article: Le propriétaire, attaché à son équipe, ne cache pas sa préférence. « Je leur laisse jusqu'au quinze juin », nous a-t-il confié. « Après, je signerai avec le groupe, à contrecœur. » = O dono, apegado à equipe, não esconde sua preferência. "Dou a eles até quinze de junho", nos confidenciou. "Depois disso, assino com o grupo, a contragosto."
+D: Article: L'enjeu dépasse les murs de l'atelier. Le boulanger d'en face, soucieux de garder ses clients du matin, a déjà promis d'acheter une part. = O que está em jogo vai além das paredes da oficina. O padeiro da frente, preocupado em manter os clientes da manhã, já prometeu comprar uma cota.
+D: Article: Une réunion ouverte à tous se tiendra vendredi à dix-neuf heures dans l'atelier, au milieu des machines. = Uma reunião aberta a todos será realizada na sexta às dezenove horas na oficina, no meio das máquinas.
+Q: Quel est l'inconvénient de l'offre du groupe ? = Elle supprime huit postes / Elle prévoit un paiement en plusieurs fois / Elle impose un déménagement / Elle exclut les emballages = Il ne conserverait que la moitié des seize emplois.
+Q: Comment les décisions se prennent-elles dans la coopérative ? = Chacun compte pour une voix / Le plus gros apport l'emporte / L'ancien propriétaire décide / La banque a le dernier mot = Chacun dispose d'une voix, quelle que soit la somme versée.
+Q: Combien les habitants ou les clients doivent-ils réunir ? = Quarante mille euros / Quatre-vingt mille euros / Seize mille euros / Vingt mille euros = Il manque quatre-vingt mille euros, et la banque demande qu'ils en apportent la moitié.
+Q: Que fera le propriétaire si les salariés échouent ? = Il vendra au groupe sans enthousiasme / Il repoussera sa retraite / Il fermera l'imprimerie / Il prêtera l'argent = Après le quinze juin, je signerai avec le groupe, à contrecœur.
+G: Prêt à, favorable à, soucieux de : l'adjectif et sa préposition
+T: Pour défendre un projet, on décrit des attitudes : prêt à investir, opposé à la vente, conscient des risques. Chaque adjectif impose sa préposition, et c'est elle qu'il faut mémoriser avec lui.
+T: Avec à, on trouve surtout l'orientation ou la disposition : prêt à, favorable à, attaché à, opposé à, conforme à. Avec de, on trouve surtout le sentiment ou la capacité : fier de, conscient de, soucieux de, capable de.
+T: Trois pièges pour un Brésilien. Pronto para se dit prêt à. Responsável por se dit responsable de. Et interessado em se dit intéressé par.
+T: Pour alléger une phrase, détachez l'adjectif : Conscients des risques, nous avons préparé deux budgets.
+R: L'adjectif et sa préposition|prêt:prêt à investir|favorable:favorable au projet|opposé:opposé à la vente|conscient:conscient des risques|soucieux:soucieux de l'emploi|responsable:responsable de l'atelier|intéressé:intéressé par une part
+N: Les sociétés coopératives existent bel et bien en France, notamment sous le nom de Scop. Le mot se lit comme un nom ordinaire. Le principe « une personne, une voix » y est central.
+V: un repreneur = um comprador que assume a empresa = = Le café a enfin trouvé un repreneur. = De reprendre une affaire : en continuer l'activité.
+V: payer comptant = pagar à vista = = Il a payé la voiture comptant. = Comptant est ici invariable. Le contraire : payer à crédit.
+V: une part = uma cota = = Chaque part coûte cent euros. = Une part de gâteau, aussi. Mais a parte, au sens de morceau d'un tout, se dit la partie.
+V: disposer de = dispor de, ter à disposição = = Nous disposons de trois semaines. = Plus soutenu que avoir.
+V: être attaché à = ter apego a = = Elle est très attachée à son village. = Concret aussi : le chien est attaché à un arbre.
+V: à contrecœur = a contragosto = = Il a accepté à contrecœur. = En un seul mot, avec œ.
+V: soucieux de = preocupado em, atento a = = Un maire soucieux de l'environnement. = De souci. Plus positif que inquiet.
+V: apporter son soutien = dar apoio = = Des voisins nous ont apporté leur soutien. = Le verbe est soutenir. Supporter veut dire tolérer.
+V: une voix = um voto, uma voz = = La motion est passée à deux voix près. = Le x est muet, au singulier comme au pluriel.
+V: faire ses preuves = provar o seu valor = = Cette méthode a fait ses preuves. = Toujours au pluriel.
+V: se tenir = realizar-se, ocorrer = = La réunion se tiendra vendredi. = Plus formel que avoir lieu.
+V: l'enjeu = o que está em jogo = = L'enjeu dépasse notre atelier. = Vient de jeu : ce que l'on risque de gagner ou de perdre.
+M: Le maire est favorable ___ projet des salariés. = au / du / pour le / avec le = Favorable à : à + le donne au.
+M: Nous sommes conscients ___ risques, mais nous y croyons. = des / aux / les / sur les = Conscient de : de + les donne des.
+M: Plusieurs clients se disent intéressés ___ l'achat d'une part. = par / en / de / pour = Intéressé par, alors que le portugais dit em.
+M: Il a voté oui ___ : au fond, il préférait l'autre projet. = à contrecœur / de bon cœur / par cœur / à cœur ouvert = À contrecœur : contre son sentiment.
+M: Merci à tous ceux qui nous ont apporté leur ___. = soutien / support / supporter / soutènement = L'aide morale ou matérielle, c'est le soutien.
+X: Nous sommes prêts [à] investir nos économies. = une préposition = Prêt à, même si le portugais dit pronto para.
+X: Qui est responsable [de] la qualité dans cet atelier ? = une préposition = Responsable de.
+X: L'assemblée se [tiendra] vendredi prochain. = tenir, au futur = Se tenir : avoir lieu. Futur : tiendra.
+X: Ici, chaque salarié a une [voix], même s'il a investi très peu. = un mot = Une personne, une voix : le vote.
+X: Cette machine a fait ses [preuves] : elle tourne depuis vingt ans. = un mot = Faire ses preuves, au pluriel.
+O: Estamos dispostos a comprar a gráfica. = nous sommes prêts à racheter l'imprimerie = Prêt à, puis l'infinitif.
+O: A prefeita é contra essa venda. = la maire est opposée à cette vente = Opposé à : la préposition est obligatoire.
+O: O que está em jogo vai além da nossa oficina. = l'enjeu dépasse notre atelier = Dépasser se construit sans préposition.
+C: conscients des risques, ils ont signé = Conscients s'accorde avec ils. Le s final ne s'entend pas.
+C: il a payé comptant, à contrecœur = Contrecœur en un mot. Comptant se prononce comme content.
+I2: Vendredi soir, dans l'atelier. Élise parle au nom des salariés, et Paul, un commerçant, pose des questions.
+D2: Élise: Merci d'être venus si nombreux. Je suis graphiste ici depuis douze ans, et je ne sais pas vendre du rêve. Je vais donc vous montrer des chiffres. = Obrigada por virem em tão grande número. Sou designer gráfica aqui há doze anos e não sei vender sonhos. Então vou mostrar números.
+D2: Paul: Justement, la coopérative de meubles, elle aussi, avait de beaux chiffres. Elle a fermé au bout de deux ans. = Pois é, a cooperativa de móveis também tinha belos números. Fechou depois de dois anos.
+D2: Élise: Elle démarrait de zéro, alors que nous avons déjà deux cents clients réguliers. Et nous baisserons nos salaires de cinq pour cent la première année. = Ela começava do zero, ao passo que nós já temos duzentos clientes fixos. E vamos reduzir nossos salários em cinco por cento no primeiro ano.
+D2: Paul: Si j'achète une part et que ça tourne mal, je perds tout ? = Se eu comprar uma cota e der errado, eu perco tudo?
+D2: Élise: Vous perdez votre mise, jamais plus. Je préfère vous le dire franchement : c'est un risque, pas un placement miracle. = O senhor perde o que investiu, nunca mais do que isso. Prefiro dizer com franqueza: é um risco, não um investimento milagroso.
+D2: Paul: Au moins, c'est clair. Vous en êtes à combien ? = Pelo menos está claro. Quanto vocês já têm?
+D2: Élise: À vingt-six mille euros ce matin. Il nous en faut quarante. = Vinte e seis mil euros até hoje de manhã. Precisamos de quarenta.
+D2: Paul: Alors comptez-moi pour deux parts. J'aurais préféré que vous me mentiez un peu, ça m'aurait coûté moins cher. = Então conte comigo para duas cotas. Eu preferia que você tivesse mentido um pouco, teria saído mais barato.
+Q2: Quelle différence Élise souligne-t-elle avec la coopérative de meubles ? = L'imprimerie a déjà une clientèle / L'imprimerie n'a pas de dettes / Les salaires resteront identiques / La banque a déjà tout prêté = Elle démarrait de zéro, alors que nous avons déjà deux cents clients réguliers.
+Q2: Combien manque-t-il encore ce soir-là, avant l'achat de Paul ? = Quatorze mille euros / Vingt-six mille euros / Quarante mille euros / Seize mille euros = Ils ont vingt-six mille euros et il leur en faut quarante.
+Q2: Qu'est-ce qui convainc Paul ? = La franchise d'Élise / La promesse d'un gain rapide / L'avis de la banque / La baisse du prix des parts = Elle lui dit clairement qu'il s'agit d'un risque. Il plaisante : un mensonge lui aurait coûté moins cher.
+P: Écrivez un message de huit phrases environ aux habitants pour les inviter à acheter une part : situation, projet, chiffre clé, risque reconnu, appel à agir. = Chers voisins, l'imprimerie Castel cherche un repreneur avant le quinze juin. Un groupe est prêt à la racheter, mais il supprimerait huit emplois. Nous sommes onze salariés décidés à former une coopérative. Nos emballages représentent déjà quarante pour cent des ventes. Il nous manque pourtant quarante mille euros. Conscients des risques, nous préférons être francs : votre mise n'est pas garantie. En revanche, chaque part donne une voix. Venez en parler vendredi à dix-neuf heures dans l'atelier. = Exposer la situation:repreneur|racheter|rachat|retraite|vendre|vente|groupe ; Donner un chiffre:pour cent|\d|euros|mille|onze|seize|quarante ; Reconnaître un risque:risque|garanti|perdre|incertain|conscient ; Appeler à agir:venez|rejoignez|achetez|soutenez|participez|aidez|contactez = Chers voisins, … Conscients des risques, … Venez…
+P: Vous animez la réunion. Un habitant monopolise la parole depuis cinq minutes. Intervenez en quatre phrases : remerciez-le, recadrez, donnez la parole à quelqu'un d'autre, rappelez l'heure. = Merci, Monsieur, votre remarque est utile et j'en prends note. Nous y reviendrons à la fin de la réunion. Je voudrais maintenant entendre Madame, qui lève la main depuis un moment. Il nous reste vingt minutes, je vous demande donc d'être brefs. = Remercier:merci|remerci ; Recadrer:reviendr|j'en prends note|ordre du jour|plus tard|a la fin|revenons|permettez ; Donner la parole:entendre|la parole|a vous|je vous ecoute|quelqu'un d'autre|lever? la main ; Rappeler le temps:minute|heure|temps|bref = Merci, Monsieur… On y reviendra… Il nous reste…
+P: Comparez les deux offres en cinq phrases et prenez position, avec alors que ou tandis que, et en revanche. = Le groupe paierait comptant alors que les salariés doivent encore trouver de l'argent. Son offre est donc plus sûre pour le vendeur. En revanche, elle supprimerait la moitié des emplois. La coopérative, elle, garderait des ouvriers expérimentés qui connaissent leurs clients. Je suis donc favorable au projet des salariés, quitte à attendre un peu. = Opposer:alors qu|tandis qu ; Nuancer:en revanche|cependant|toutefois|mais ; Prendre position:favorable|je (prefere|soutiens|choisis|defends|voterais|pense|crois)|a mon avis|selon moi|oppose = Le groupe paierait… alors que… En revanche… Je suis favorable à…
+L: Nous sommes prêts à investir nos économies. = Estamos dispostos a investir nossas economias.
+L: Conscients des risques, nous avons préparé deux budgets. = Cientes dos riscos, preparamos dois orçamentos.
+L: C'est un risque, pas un placement miracle. = É um risco, não um investimento milagroso.

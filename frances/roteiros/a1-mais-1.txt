@@ -1,0 +1,275 @@
+# Complementos do A1: blocos 1 e 2
+
++p1-bonjour
+V: ça va ? = tudo bem? = sa vá = Salut, Paul, ça va ? = A resposta mais comum é ça va, et toi ?
+V: tu t'appelles comment ? = como você se chama? = tu tapél comã = Salut ! Tu t'appelles comment ? = Com vous: vous vous appelez comment ?
+V: monsieur = senhor = messiê = Bonsoir, monsieur. = O r final não soa.
+V: bienvenue = boas-vindas = biãvenu = Bienvenue à Paris ! = Como saudação, serve para homem, mulher ou grupo, sem mudar.
+V: bonne journée = tenha um bom dia = bon jurnê = Merci, bonne journée ! = Só na despedida. Na chegada, bonjour.
+V: bonne soirée = tenha uma boa noite = bon suarê = Au revoir, bonne soirée ! = Também é só para sair. Antes de dormir, bonne nuit.
+V: à bientôt = até breve = a biãtô = Salut, à bientôt ! = O t final não soa.
+M: Merci, monsieur. Au revoir, ___ ! = bonne journée / bonjour / bienvenue / et vous = Quem se despede deseja bonne journée. Bonjour é para chegar.
+M: Salut, moi, c'est Inès. ___ t'appelles comment ? = Tu / Vous / Je / Il = A forma t'appelles acompanha tu. Com vous, seria vous vous appelez.
+X: Bonjour, [monsieur]. Vous êtes Paul ? = senhor = Monsieur se escreve com eu, mas soa messiê.
+X: Salut, Léa ! Ça [va] ? = pergunta se está tudo bem = Ça va ? pergunta e também responde: ça va !
+X: Au revoir, Marc, à [bientôt] ! = até breve = À bientôt promete um reencontro, sem marcar o dia.
+S: Bonne soirée, monsieur. / Bonne journée, monsieur. / Bonsoir, monsieur. = Soirée tem o som suá, e journée tem o som jur. Bonsoir para no r.
+O: Boa noite, senhora, e seja bem-vinda. = bonsoir madame et bienvenue = Bienvenue não precisa de verbo.
+I2: Claire começa hoje num trabalho novo, e um homem fala com ela na entrada.
+D2: Paul: Bonjour, madame. Bienvenue ! = Bom dia, senhora. Seja bem-vinda!
+D2: Claire: Merci, monsieur. Vous êtes Marc ? = Obrigada. O senhor é o Marc?
+D2: Paul: Non, moi, c'est Paul. Marc, c'est le directeur. = Não, eu sou o Paul. O Marc é o diretor.
+D2: Claire: Ah, pardon ! Je m'appelle Claire. = Ah, desculpe! Eu me chamo Claire.
+D2: Paul: Enchanté, Claire. Ça va ? = Prazer, Claire. Tudo bem?
+D2: Claire: Oui, ça va, merci. = Tudo bem, obrigada.
+D2: Paul: Alors, bonne journée, et à bientôt ! = Então, tenha um bom dia, e até breve!
+Q2: Quem é Marc? = O diretor / O homem que recebe Claire / Um cliente / O novo funcionário = Paul diz: Marc, c'est le directeur.
+Q2: Como Paul termina a conversa? = Deseja um bom dia e se despede / Convida Claire para um café / Pergunta onde ela mora / Apresenta o diretor = Bonne journée, et à bientôt !
+L: Merci, bonne journée ! = Obrigado, tenha um bom dia!
+
++a1-02
+V: avoir froid = estar com frio = avuar fruá = J'ai froid ce soir. = Para o clima, o verbo muda: il fait froid.
+V: avoir chaud = estar com calor = avuar xô = Vous avez chaud ? = O d final não soa.
+V: avoir raison = ter razão = avuar rézon = Oui, tu as raison. = Estar errado é avoir tort.
+V: être fatigué = estar cansado = étr fatiguê = Marc est fatigué. = Cansaço é com être. Mulher escreve fatiguée.
+V: malade = doente = malad = Il est malade aujourd'hui. = Igual no masculino e no feminino.
+V: célibataire = solteiro, solteira = cêlibatér = Elle est célibataire. = Estado civil é com être, sem artigo.
+V: le copain = o amigo, o namorado = le copã = C'est un copain de Marc. = Feminino: la copine. Mon copain costuma ser meu namorado.
+M: Il est tard, je ___ fatigué. = suis / ai / est / as = Fatigué é um adjetivo, então pede être: je suis.
+M: Oui, monsieur, vous ___ raison. = avez / êtes / avons / as = Ter razão usa avoir, como em português. Com vous: avez.
+X: Marc n'est pas là. Il [est] malade. = être = Doente é estado: il est malade.
+X: Brrr ! Nous [avons] froid. = avoir = Avoir com nous: nous avons.
+X: Elles [ont] chaud. = avoir = Avoir com elles: elles ont. O s liga e soa z.
+S: Nous avons froid. / Vous avez froid. / Ils ont froid. = O começo decide: nous, vous ou ils.
+O: Meu amigo não está cansado. = mon copain n'est pas fatigué = Ne vira n' antes de est.
+I2: No trem, Nadia fala com o passageiro ao lado.
+D2: Nadia: Pardon, vous avez froid ? La fenêtre est ouverte. = Com licença, o senhor está com frio? A janela está aberta.
+D2: Hugo: Non, ça va, merci. Vous êtes italienne ? = Não, estou bem, obrigado. A senhora é italiana?
+D2: Nadia: Non, je suis marocaine, mais mon mari est italien. Et vous ? = Não, sou marroquina, mas meu marido é italiano. E o senhor?
+D2: Hugo: Moi, je suis suisse. Je suis acteur. = Eu sou suíço. Sou ator.
+D2: Nadia: Acteur ? Et vous êtes célèbre ? = Ator? E o senhor é famoso?
+D2: Hugo: Pas encore ! J'ai seulement vingt ans. = Ainda não! Só tenho vinte anos.
+Q2: Quem é italiano? = O marido de Nadia / Hugo / Nadia / O pai de Hugo = Nadia diz: mon mari est italien.
+Q2: O que Hugo conta sobre si mesmo? = É ator e tem vinte anos / É ator e já é famoso / É estudante e tem vinte anos / É ator e tem doze anos = Je suis acteur. J'ai seulement vingt ans. Famoso, pas encore: ainda não.
+L: J'ai froid et je suis fatigué. = Estou com frio e cansado.
+
++p1-epeler
+V: la lettre = a letra = la létr = La première lettre est un B. = Também é a carta que se manda pelo correio.
+V: le mot = a palavra = le mô = Je cherche un mot français. = O t final não soa.
+V: la majuscule = a letra maiúscula = la majuscul = Paris prend une majuscule. = O contrário é la minuscule.
+V: le tiret = o hífen, o traço = le tirê = Jean-Paul s'écrit avec un tiret. = O traço embaixo da linha é le tiret bas.
+V: l'adresse mail = o endereço de e-mail = ladrés mêil = Quelle est votre adresse mail ? = Adresse sozinho costuma ser o endereço de casa.
+V: en un seul mot = tudo junto, numa palavra só = ã nã sél mô = Beaulieu s'écrit en un seul mot. = Separado é en deux mots.
+V: ça se prononce comment ? = como se pronuncia? = sa se prononss comã = Votre nom, ça se prononce comment ? = Boa pergunta quando a escrita engana.
+M: Lyon commence par une ___. = majuscule / minuscule / arobase / cédille = Nome de cidade leva maiúscula, como em português.
+M: Anne-Marie s'écrit avec un ___. = tiret / point / accent / mot = O traço que une os dois nomes é le tiret.
+X: Votre [adresse] mail, s'il vous plaît ? = endereço = Compare com o português: adresse tem um d só e ss no fim.
+X: Zoé s'écrit avec un [accent] sur le e. = acento = Com esse sinal, o e soa ê: é o accent aigu.
+X: Merci est un [mot] français. = palavra = Le mot, com t mudo.
+S: Ça s'écrit avec un C. / Ça s'écrit avec un S. / Ça s'écrit avec un G. = C se diz cê, S se diz éss e G se diz jê.
+O: Meu nome se escreve com dois S. = mon nom s'écrit avec deux S = Avec deux anuncia a letra dobrada.
+I2: Na secretaria de um curso, Sophie anota os dados de um aluno.
+D2: Sophie: Votre nom, ça finit par un D ou par un T ? = Seu sobrenome termina com D ou com T?
+D2: Hugo: Par un T : Dupont. Et mon prénom, c'est Hugo, avec un H. = Com T: Dupont. E meu nome é Hugo, com H.
+D2: Sophie: D'accord. Et votre adresse mail ? = Certo. E seu e-mail?
+D2: Hugo: Hugo point Dupont, arobase, exemple, point fr. = Hugo ponto Dupont, arroba, exemple, ponto fr.
+D2: Sophie: Hugo, tiret, Dupont ? = Hugo, hífen, Dupont?
+D2: Hugo: Non, avec un point. Et sans majuscules. = Não, com ponto. E sem maiúsculas.
+Q2: Qual é a última letra do sobrenome de Hugo? = T / D / H / P = Ele diz: par un T.
+Q2: No e-mail, o que fica entre o nome e o sobrenome? = Um ponto / Um hífen / Uma arroba / Nada, é tudo junto = Sophie entende tiret, e ele corrige: non, avec un point.
+L: Souza, ça s'écrit avec un Z. = Souza se escreve com Z.
+
++p1-repeter
+V: comprendre = entender = comprãdr = Je ne comprends pas. = Para algo que alguém acabou de dizer, também serve je n'ai pas compris.
+V: vite = depressa, rápido = vit = Vous parlez trop vite. = É advérbio e nunca muda.
+V: plus fort = mais alto = plu fór = Parlez plus fort, s'il vous plaît. = Aqui é o volume da voz. Fort também é forte.
+V: aider = ajudar = édê = Vous pouvez m'aider ? = Sem preposição: aider Paul, aider un ami.
+V: expliquer = explicar = explikê = Vous pouvez expliquer ce mot ? = Verbo regular em -er.
+V: je ne sais pas = não sei = je ne sé pá = Où est l'hôtel ? Je ne sais pas. = Na fala rápida, o ne some: je sais pas.
+V: un instant = um instante = ã nãstã = Un instant, s'il vous plaît. = Pede que a pessoa espere um pouco.
+M: Pardon, je ne ___ pas ce mot. = comprends / compris / comprendre / comprend = Comprendre com je: je comprends.
+M: Vous parlez trop ___ ! Plus lentement, s'il vous plaît. = vite / fort / bien / lentement = Quem pede mais devagar achou rápido demais: trop vite.
+X: Où est la banque ? Désolé, je ne [sais] pas. = savoir = Savoir com je: je sais.
+X: Excusez-moi, vous pouvez m'[aider] ? = ajudar = Depois de pouvez, infinitivo: aider.
+X: La musique est forte. Vous pouvez parler plus [fort|haut] ? = mais alto, uma palavra = Plus fort aumenta o volume da voz.
+S: Je ne comprends pas. / Je ne sais pas. / Je n'ai pas compris. = Preste atenção no verbo entre ne e pas.
+O: O senhor pode explicar a pergunta? = vous pouvez expliquer la question = Vous pouvez + infinitivo, mais uma vez.
+I2: É o primeiro dia de curso, e Karim não acha a sala.
+D2: Karim: Bonjour, madame. Vous pouvez m'aider ? Je cherche le cours de français. = Bom dia, senhora. Pode me ajudar? Estou procurando a aula de francês.
+D2: Claire: Bien sûr. C'est à droite, juste après l'escalier. = Claro. Fica à direita, logo depois da escada.
+D2: Karim: Pardon, vous parlez trop vite. C'est à gauche ? = Desculpe, a senhora fala rápido demais. É à esquerda?
+D2: Claire: Non, à droite, après l'escalier. = Não, à direita, depois da escada.
+D2: Karim: L'escalier ? Je ne comprends pas ce mot. = Escalier? Não entendo essa palavra.
+D2: Claire: Regardez, c'est là, devant vous ! = Olhe, está ali, na sua frente!
+D2: Karim: Ah, d'accord ! Merci, madame. = Ah, entendi! Obrigado, senhora.
+Q2: Onde fica a sala? = À direita, depois da escada / À esquerda, depois da escada / À direita, antes da escada / À esquerda, antes da escada = À droite, après l'escalier.
+Q2: Como Claire resolve a dúvida de Karim sobre a palavra? = Mostra a escada / Traduz a palavra / Soletra a palavra / Escreve num papel = Regardez, c'est là, devant vous !
+L: Vous parlez trop vite, je ne comprends pas. = O senhor fala rápido demais, eu não entendo.
+
++p1-missao
+G: Tu ou vous ?
+T: Com desconhecidos, no comércio e no trabalho, comece por vous. Entre jovens ou numa festa de amigos, tu é o normal.
+T: Para a conversa continuar, responda e devolva a pergunta: J'habite à Lyon, et toi ? Escolha o pronome no começo e siga com ele, porque o verbo muda junto.
+R: Informal e formal|nome, com tu:tu t'appelles comment ?|nome, com vous:vous vous appelez comment ?|moradia, com tu:tu habites où ?|moradia, com vous:vous habitez où ?
+N: Em geral, quem propõe passar para o tu é a pessoa mais velha ou de cargo mais alto. Entre pessoas da mesma idade, qualquer um propõe.
+V: on se tutoie ? = vamos nos tratar por tu? = on se tutuá = On se tutoie ? Oui, d'accord. = Usar vous com alguém é vouvoyer.
+V: voici = este é, aqui está = vuací = Voici Paul, un ami. = Apresenta pessoas e entrega coisas.
+V: l'ami = o amigo = lamí = Luc est un ami de Claire. = Feminino: l'amie, com o mesmo som.
+V: le collègue = o colega de trabalho = le colég = Voici Marc, un collègue. = A forma não muda para mulher: la collègue.
+V: en vacances = de férias = ã vacãs = Je suis en vacances à Nice. = Vacances vem sempre no plural.
+V: la musique = a música = la muzic = J'aime cette musique. = Uma canção é une chanson.
+V: la ville = a cidade = la vil = Lille est une belle ville. = Aqui o ll soa como l, e não como i.
+V: danser = dançar = dãssê = Tu veux danser ? = Verbo regular em -er.
+V: super = ótimo, que legal = supér = Tu habites ici ? Super ! = Informal e muito usado.
+V: à plus tard = até mais tarde = a plu tar = Bon, à plus tard ! = Entre amigos, vira à plus, e aí o s soa.
+M: Voici Claire. C'est une ___ de Paul. = amie / ami / amis / amies = Claire é mulher, e é uma só: une amie.
+M: Bonsoir, madame. Vous ___ où ? = habitez / habites / habite / habiter = Com vous, a terminação é -ez.
+X: Je ne travaille pas cette semaine. Je suis en [vacances]. = férias = Em francês, férias também é plural: les vacances.
+X: Salut ! Tu [parles] français ? = parler = É o verbo falar. Com tu, a terminação é -es.
+X: [Voici|Voilà] Nadia, une collègue. = uma palavra que apresenta alguém = Voici apresenta: esta é a Nadia.
+S: Tu habites où ? / Tu travailles où ? / Vous habitez où ? = Habites começa por som de vogal: tu abit.
+O: Eu trabalho com um amigo de Léa. = je travaille avec un ami de Léa = Avec é com, e de liga o amigo a Léa.
+I2: Na mesma festa, Paul apresenta alguém a Inès.
+D2: Paul: Inès, voici Karim, un ami. = Inès, este é o Karim, um amigo.
+D2: Inès: Bonsoir, Karim. Vous habitez ici, à Lyon ? = Boa noite, Karim. O senhor mora aqui, em Lyon?
+D2: Karim: On se tutoie ? Non, j'habite à Genève. Je suis en vacances. = Vamos nos tratar por tu? Não, moro em Genebra. Estou de férias.
+D2: Inès: Super ! Alors, tu es suisse ? = Que legal! Então você é suíço?
+D2: Karim: Non, je suis marocain, mais ma femme est suisse. = Não, sou marroquino, mas minha mulher é suíça.
+D2: Inès: Ah, d'accord. Elle est là ce soir ? = Ah, entendi. Ela está aqui hoje?
+D2: Karim: Oui, regarde, elle danse avec Paul ! = Está, olhe, ela está dançando com o Paul!
+Q2: O que Karim propõe a Inès? = Que os dois usem tu / Que os dois dancem / Que falem mais devagar / Que ela visite Genebra = On se tutoie ? Inès tinha começado com vous.
+Q2: Por que Karim está em Lyon? = Está de férias / Mora na cidade / Está a trabalho / Está estudando = Je suis en vacances.
+Q2: De onde é Karim? = Do Marrocos / Da Suíça / Da França / Da Bélgica = Je suis marocain. Suíça é a mulher dele.
+L: Enchanté ! On se tutoie ? = Prazer! Vamos nos tratar por tu?
+
++p2-nombres
+V: le portable = o celular = le portábl = C'est mon nouveau portable. = Un ordinateur portable é um notebook.
+V: appeler = ligar para, chamar = aplê = J'appelle Luc ce soir. = Sem preposição: appeler Luc.
+V: compter = contar números = contê = Je compte de zéro à vingt. = O p não soa. Contar uma história é raconter.
+V: le chiffre = o algarismo = le xífr = Le code a quatre chiffres. = Seize é um número de dois chiffres: 1 e 6.
+V: le code = o código, a senha numérica = le cód = Quel est le code de la porte ? = Senha de site é le mot de passe.
+V: jeune = jovem = jén = Il est jeune, il a vingt ans. = Só para idade. Coisa nova é nouveau.
+V: ancien = antigo, anterior = ãciã = C'est mon ancien numéro. = Antes do substantivo, é o que valia antes e não vale mais.
+M: 58 se diz cinquante-___. = huit / dix-huit / six / sept = Cinquante mais huit: cinquante-huit.
+M: Depois de vingt-neuf vem ___. = trente / treize / vingt-dix / quarante = Vingt-dix não existe. Depois de 29 vem trente.
+X: Dix plus sept : dix-[sept]. = 17 = De 17 a 19, o francês junta dez e a unidade.
+X: Elle est jeune, elle a dix-huit [ans]. = uma palavra = Em português, ela tem dezoito já basta. Em francês, ans é obrigatório.
+X: Cinquante plus un : cinquante et [un]. = 51 = O 1 entra com et e sem hífen na grafia mais comum.
+S: Il a cinquante ans. / Il a soixante ans. / Il a cinq ans. = Cinquante começa como cinq, mas continua: cinquante.
+O: Qual é o seu número de celular? = quel est ton numéro de portable = Ton é o seu informal.
+I2: Chloé está na rua, em frente ao prédio de Antoine, e liga para ele.
+D2: Chloé: Antoine, je suis devant la porte. C'est quoi, le code ? = Antoine, estou em frente à porta. Qual é o código?
+D2: Antoine: Quarante-six, trente-deux. = Quarenta e seis, trinta e dois.
+D2: Chloé: Quarante-six, trente-deux… Non, ça ne marche pas. = Quarenta e seis, trinta e dois... Não, não funciona.
+D2: Antoine: Ah, pardon, c'est l'ancien code ! Maintenant, c'est cinquante-six, treize. = Ah, desculpe, esse é o código antigo! Agora é cinquenta e seis, treze.
+D2: Chloé: Treize ou trente ? = Treze ou trinta?
+D2: Antoine: Treize. Un, trois. = Treze. Um, três.
+D2: Chloé: Super, la porte est ouverte ! = Ótimo, a porta abriu!
+Q2: Qual código abre a porta? = 56 13 / 56 30 / 46 32 / 46 13 = Cinquante-six, treize. Antoine confirma: un, trois.
+Q2: Por que o primeiro código não funciona? = Ele mudou / Chloé digitou errado / É de outro prédio / Falta um número = C'est l'ancien code: é o código antigo.
+L: Ma sœur a vingt et un ans. = Minha irmã tem vinte e um anos.
+
++p2-jours
+V: la semaine = a semana = la semén = Je travaille toute la semaine. = En semaine quer dizer de segunda a sexta.
+V: le matin = a manhã, de manhã = le matã = Le matin, je travaille. = Hoje de manhã é ce matin.
+V: occupé = ocupado = ocupê = Désolé, je suis occupé mardi. = Mulher escreve occupée.
+V: le rendez-vous = o compromisso, o encontro marcado = le randêvu = J'ai un rendez-vous lundi. = Serve para médico, trabalho e encontro amoroso.
+V: l'après-midi = a tarde, à tarde = lapré midí = Je suis libre samedi après-midi. = Ao pé da letra, depois do meio-dia.
+V: après-demain = depois de amanhã = apré demã = Je travaille après-demain. = Ao pé da letra, é igual ao português.
+V: on se voit = a gente se vê = on se vuá = On se voit vendredi ? = On é o nosso a gente e usa a forma do il.
+M: Aujourd'hui, c'est mardi. Après-demain, c'est ___. = jeudi / mercredi / lundi / vendredi = Mardi, mercredi, jeudi: dois dias depois.
+M: Je suis libre la semaine ___. = prochaine / prochain / prochains / demain = Que vem é prochain. Semaine é feminino: la semaine prochaine.
+X: Aujourd'hui, c'est samedi. Demain, c'est [dimanche]. = um dia = Dimanche é o único dia que não termina em di.
+X: Je ne suis pas libre lundi. Je suis [occupé|occupée]. = ocupado = Ocupado é o contrário de libre.
+X: Jeudi, j'ai un [rendez-vous] chez le dentiste. = compromisso, com hífen = O som é randêvu. O z e o s não soam.
+S: On se voit vendredi. / On se voit mercredi. / On se voit samedi. = Vendredi começa com som nasal: vã.
+O: A gente se vê na semana que vem? = on se voit la semaine prochaine = Prochaine vem depois de semaine, sem preposição antes.
+I2: Nadia quer encontrar você e deixa um recado de voz.
+D2: Nadia: Salut, c'est Nadia ! Cette semaine, c'est compliqué. = Oi, é a Nadia! Esta semana está complicada.
+D2: Nadia: Lundi et mardi, je travaille à Lille. = Segunda e terça, trabalho em Lille.
+D2: Nadia: Mercredi, je suis libre, mais toi, tu as ton cours. = Quarta estou livre, mas você tem sua aula.
+D2: Nadia: Vendredi soir, je dîne avec ma mère. = Sexta à noite, janto com minha mãe.
+D2: Nadia: Alors, on se voit samedi ? Mais le matin : l'après-midi, je dors ! = Então, a gente se vê no sábado? Mas de manhã: à tarde eu durmo!
+Q2: Por que quarta-feira não dá certo? = Você tem aula / Ela trabalha em Lille / Ela janta com a mãe / Ela tem aula = Mercredi, tu as ton cours. Ela está livre nesse dia.
+Q2: Que momento ela propõe? = Sábado de manhã / Sábado à tarde / Sexta à noite / Quarta de manhã = On se voit samedi ? Mais le matin.
+L: On se voit samedi prochain ? = A gente se vê no sábado que vem?
+
++a1-04
+V: en retard = atrasado = ã retar = Vite, on est en retard ! = Usa être. Chegar antes da hora é être en avance.
+V: le spectacle = o espetáculo = le spectacl = Le spectacle est à huit heures. = De teatro, de dança ou de música.
+V: durer = durar = durê = Le film dure deux heures. = Verbo regular em -er.
+V: la séance = a sessão = la sêãs = La séance est à vingt heures. = De cinema, de esporte ou de terapia.
+V: le début = o começo = le dêbu = J'aime le début du film. = O t não soa. O contrário é la fin.
+V: un quart d'heure = quinze minutos = ã car dér = J'arrive dans un quart d'heure. = Ao pé da letra, um quarto de hora.
+V: combien de temps = quanto tempo = combiã de tã = Tu restes combien de temps ? = Pergunta duração. Para a hora, à quelle heure.
+M: Le film ___ combien de temps ? Une heure et demie. = dure / durent / dures / durer = Le film é ele: il dure.
+M: ___ est-ce que tu pars ? Demain matin. = Quand / Où / Pourquoi / Comment = A resposta é um momento, então a pergunta é quand.
+X: Il est dix heures [moins] le quart. = 9h45 = Faltam quinze para as dez: dix heures moins le quart.
+X: Il est midi et [demi]. = 12h30 = Midi é masculino: demi, sem e. Com heure, feminino, é demie.
+X: Vite, le film commence ! On est en [retard]. = atrasado = En retard é uma expressão fixa e não muda.
+S: Il est sept heures et quart. / Il est sept heures et demie. / Il est sept heures moins le quart. = Ouça o fim: et quart soma quinze minutos.
+O: A sessão dura uma hora e meia. = la séance dure une heure et demie = Demie concorda com heure, que é feminino.
+I2: É noite. Julien está na porta do teatro e liga para Sophie.
+D2: Julien: Allô, Sophie ? Où est-ce que tu es ? = Alô, Sophie? Onde você está?
+D2: Sophie: Dans le métro. J'arrive dans un quart d'heure. = No metrô. Chego em quinze minutos.
+D2: Julien: Mais il est huit heures moins dix ! Le spectacle commence à huit heures ! = Mas são dez para as oito! O espetáculo começa às oito!
+D2: Sophie: Moins dix ? À ma montre, il est sept heures et demie ! = Dez para as oito? No meu relógio são sete e meia!
+D2: Julien: Alors, ta montre est en retard, et toi aussi ! = Então seu relógio está atrasado, e você também!
+D2: Sophie: Désolée ! Tu m'attends ? = Desculpe! Você me espera?
+D2: Julien: Oui, on va rater le début, mais je t'attends. = Espero. Vamos perder o começo, mas eu espero você.
+Q2: Que horas são de verdade? = 19h50 / 19h30 / 20h10 / 19h45 = Huit heures moins dix: faltam dez minutos para as oito.
+Q2: Por que Sophie não se preocupou com o horário? = O relógio dela está errado / O espetáculo mudou de hora / Ela pensou que era outro dia / Ela já viu o começo = À ma montre, il est sept heures et demie. O relógio está vinte minutos atrasado.
+Q2: Quanto tempo ela ainda vai levar? = 15 minutos / 4 minutos / 40 minutos / 10 minutos = J'arrive dans un quart d'heure.
+L: Vite, on est en retard ! = Rápido, estamos atrasados!
+
++piloto
+V: la télé = a televisão = la têlê = Le soir, je regarde la télé. = Regarder é assistir a, e vem sem preposição.
+V: écouter = escutar, ouvir = êcutê = J'écoute de la musique. = Também sem preposição: écouter Paul.
+V: étudier = estudar = êtudiê = Elle étudie la médecine. = Estudar para uma prova é réviser.
+V: marcher = caminhar, andar = marxê = Je marche beaucoup le dimanche. = É andar a pé, sem a ideia de marcha do português.
+V: rester = ficar, permanecer = restê = Ce soir, je reste à la maison. = Ficar parado num lugar, sem sair dele.
+V: téléphoner à = telefonar para = têlêfonê a = Je téléphone à ma mère. = Este verbo pede à, ao contrário de appeler.
+V: seul = sozinho = sél = J'habite seul à Lyon. = Feminino: seule, com o mesmo som.
+M: Vous ___ de la musique ? = écoutez / écoutes / écouter / écoutent = Com vous, a terminação é -ez.
+M: Le soir, je ___ téléphone pas. = ne / n' / non / pas = A negação abre com ne. Antes de consoante, ele fica inteiro.
+X: Ce soir, nous [restons] à la maison. = rester = Tire o -er e ponha -ons: nous restons.
+X: Ils [regardent] un film. = regarder = Com ils, a escrita pede -ent, que não soa.
+X: J'[étudie] le français tous les jours. = étudier = Com je, só -e: j'étudie.
+S: Vous étudiez ici ? / Nous étudions ici ? / Tu étudies ici ? = O fim do verbo muda: étudiez soa êtudiê.
+O: Nós não assistimos à televisão. = nous ne regardons pas la télévision = Ne e pas abraçam o verbo. O artigo la continua, porque não é quantidade.
+I2: Uma rádio local entrevista Antoine sobre o trabalho dele.
+D2: Journaliste: Antoine, vous travaillez la nuit dans une boulangerie, c'est ça ? = Antoine, o senhor trabalha à noite numa padaria, é isso?
+D2: Antoine: Oui, je commence à trois heures du matin. Je prépare le pain. = Sim, começo às três da manhã. Preparo o pão.
+D2: Journaliste: Et vous ne dormez pas ? = E o senhor não dorme?
+D2: Antoine: Si, l'après-midi ! Le matin, je marche avec mon chien. = Durmo, sim, à tarde! De manhã, caminho com meu cachorro.
+D2: Journaliste: Et le soir, vous regardez la télé ? = E à noite, o senhor assiste à televisão?
+D2: Antoine: Non, je n'ai pas de télé. J'écoute la radio ! = Não, não tenho televisão. Escuto rádio!
+Q2: Quando Antoine dorme? = À tarde / De manhã / À noite / De madrugada = Si, l'après-midi ! Si responde sim a uma pergunta negativa.
+Q2: Por que ele não vê televisão à noite? = Não tem televisão / Dorme cedo / Está trabalhando / Sai com o cachorro = Je n'ai pas de télé.
+L: Je reste à la maison et j'écoute de la musique. = Fico em casa e escuto música.
+
++p2-horario
+V: avancer = adiantar, antecipar = avãssê = On peut avancer le cours ? = Também é avançar, ir para a frente.
+V: repousser = adiar = repussê = Je voudrais repousser le rendez-vous. = O novo dia vem com à: repousser à lundi.
+V: un empêchement = um imprevisto = ã nãpéxmã = Désolé, j'ai un empêchement. = Jeito educado de desmarcar sem dar detalhes.
+V: confirmer = confirmar = confirmê = Je confirme pour demain. = Verbo regular em -er.
+V: le message = a mensagem, o recado = le messaj = J'ai un message de Léa. = Masculino em francês.
+V: pile = em ponto = pil = À huit heures pile ! = Vem depois da hora. É informal.
+V: changer d'avis = mudar de ideia = xanjê daví = Paul change d'avis tous les jours. = Avis é opinião. O s não soa.
+M: Le cours est à midi. J'arrive à midi moins le quart : je suis en ___. = avance / retard / heure / quart = Chegar antes é être en avance.
+M: Le cours de lundi est ___ à mardi. = repoussé / avancé / confirmé / commencé = De segunda para terça, o curso foi adiado: repoussé.
+X: Je ne peux pas venir, j'ai un [empêchement|contretemps]. = imprevisto = Empêchement vem de empêcher, impedir.
+X: Le bus part à quatre heures [et] quart. = 16h15 = Et quart soma quinze minutos.
+X: Je [confirme] le rendez-vous de vendredi. = confirmer = Com je, a terminação é -e.
+S: On se retrouve à cinq heures et quart. / On se retrouve à cinq heures moins le quart. / On se retrouve à cinq heures et demie. = Sem moins, o quarto de hora se soma.
+O: A gente pode adiar para sexta? = on peut repousser à vendredi = Repousser à + novo dia.
+I2: Hugo liga para Élise, sua professora de violão.
+D2: Hugo: Élise, ce soir, j'ai un empêchement à huit heures. On peut avancer le cours ? = Élise, hoje tenho um imprevisto às oito. Podemos adiantar a aula?
+D2: Élise: Normalement, c'est à sept heures et quart. Six heures et demie, ça te va ? = Normalmente é às sete e quinze. Seis e meia está bom para você?
+D2: Hugo: Non, je travaille. À sept heures moins le quart ? = Não, eu trabalho. Às quinze para as sete?
+D2: Élise: Parfait. Et c'est quoi, ton empêchement ? = Perfeito. E qual é o seu imprevisto?
+D2: Hugo: Euh… le match, à la télé. = Ahn... o jogo, na televisão.
+D2: Élise: Bravo ! Alors, à sept heures moins le quart pile ! = Muito bonito! Então, às quinze para as sete em ponto!
+Q2: A que horas fica a aula? = 18h45 / 19h15 / 18h30 / 19h45 = Sept heures moins le quart: quinze minutos antes das sete.
+Q2: Por que Hugo quer mudar o horário? = Quer ver um jogo / Tem que trabalhar às oito / Vai viajar / Tem outra aula = Ele admite: le match, à la télé.
+L: Désolé, j'ai un empêchement. = Desculpe, tive um imprevisto.

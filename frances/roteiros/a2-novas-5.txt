@@ -1,0 +1,406 @@
+# A2, bloco 7: Estudar e trabalhar
+
+@A2-7-1|Mon premier boulot|Contar uma experiência de trabalho: quand e pendant que|contar seu primeiro trabalho e um episódio marcante
+I: Inès pergunta a Marc sobre o primeiro emprego dele.
+D: Inès: C'était quoi, ton premier boulot ? = Qual foi o seu primeiro trampo?
+D: Marc: Serveur dans un petit restaurant, l'été de mes dix-huit ans. = Garçom num restaurante pequeno, no verão dos meus dezoito anos.
+D: Inès: Et ça s'est bien passé ? = E correu bem?
+D: Marc: Pas vraiment. Le premier soir, j'ai renversé une soupe sur un client ! = Não muito. Na primeira noite, derramei uma sopa num cliente!
+D: Inès: Oh non ! Il s'est mis en colère ? = Ah, não! Ele ficou bravo?
+D: Marc: Même pas. Pendant que je nettoyais la table, il riait. = Nem isso. Enquanto eu limpava a mesa, ele ria.
+D: Marc: Et quand il est parti, il m'a laissé sa carte. = E quando foi embora, me deixou o cartão dele.
+D: Inès: Sa carte ? Pour quoi faire ? = O cartão? Para quê?
+D: Marc: Il dirigeait une école de cuisine. J'y suis entré en septembre ! = Ele dirigia uma escola de culinária. Entrei lá em setembro!
+D: Inès: Alors, tu es devenu chef grâce à une soupe ! = Então você virou chef graças a uma sopa!
+Q: O que aconteceu na primeira noite? = Marc derrubou sopa num cliente / Marc quebrou um prato / Marc errou a conta / Marc brigou com o chefe = J'ai renversé une soupe sur un client !
+Q: Como o cliente reagiu? = Achou graça / Ficou bravo / Foi embora sem pagar / Reclamou com o dono = Pendant que je nettoyais la table, il riait.
+Q: Quem era o cliente? = O diretor de uma escola / O dono do restaurante / Um crítico de cozinha / Um professor de Marc no colégio = Il dirigeait une école de cuisine.
+G: Quand, pendant que, pendant
+T: Pendant que é enquanto: liga duas ações que correm ao mesmo tempo, em geral no imparfait. Pendant que je nettoyais, il riait. O que é obrigatório antes de uma frase com verbo.
+T: Pendant sozinho vem antes de um nome ou de uma duração: pendant le repas, durante a refeição; pendant deux mois, por dois meses. Nunca diga pendant que le repas.
+T: Quand muda com o tempo. Com o passé composé, marca um momento: quand il est parti, il m'a laissé sa carte. Com o imparfait, marca hábito: quand j'avais cours, je travaillais le soir.
+R: Ligar duas ações|ao mesmo tempo:pendant que je travaillais, il dormait|antes de um nome:pendant le service|duração:pendant deux mois|um momento:quand je suis arrivé, il est parti|hábito:quand j'étais étudiant, je travaillais le soir
+R: Falar do emprego|função:j'étais serveur|lugar:je travaillais dans un café|salário:on me payait à l'heure|aprendizado:j'ai appris à écouter
+N: Boulot é a palavra informal para trabalho e está em toda conversa. No currículo ou na entrevista, prefira travail, emploi ou expérience. Um trabalho de férias é un job d'été.
+V: le boulot = o trampo, o trabalho = = J'ai trop de boulot cette semaine. = Informal, mas não grosseiro.
+V: un job d'été = um trabalho de férias = = Il cherche un job d'été. = Muito comum entre estudantes.
+V: embaucher = contratar = = Le restaurant embauche deux serveurs. = Contratado: embauché.
+V: le patron = o chefe, o dono = = Le patron est sévère, mais juste. = Feminino: la patronne. Padrão de costura também é patron.
+V: être payé à l'heure = ganhar por hora = = Je suis payé à l'heure. = O valor vem com de: dix euros de l'heure.
+V: le salaire = o salário = = Le salaire arrive le trente. = Masculino, com e final mudo.
+V: le pourboire = a gorjeta = = Elle a laissé un pourboire. = Vem de pour boire, para beber.
+V: se mettre en colère = ficar bravo = = Il se met vite en colère. = Estar bravo: être en colère.
+V: nettoyer = limpar = = On nettoie la salle à minuit. = O y vira i: je nettoie, mas nous nettoyons.
+V: faire la vaisselle = lavar a louça = = Je faisais la vaisselle jusqu'à minuit. = La vaisselle é a louça.
+V: avoir l'habitude de = estar acostumado a = = J'ai l'habitude de me lever tôt. = De + infinitivo.
+V: devenir = tornar-se, virar = = Elle est devenue directrice. = Conjuga como venir, com être no passado.
+M: ___ je lavais les verres, elle préparait l'addition. = Pendant que / Pendant / Durant / Depuis = Antes de frase com verbo: pendant que.
+M: J'ai travaillé dans un cinéma ___ deux étés. = pendant / pendant que / quand / pendant de = Antes de duração: pendant.
+M: Quand le client ___ , j'ai fermé la porte. = est sorti / a sorti / sort / sortira = Um momento, uma vez só: passé composé com être.
+M: Pendant ___ , personne ne parle. = la réunion / que la réunion / on travaille / que travailler = Pendant + nome, sem que.
+M: J'avais l'habitude ___ finir à minuit. = de / à / en / pour = Avoir l'habitude de.
+M: Elle est devenue ___ à trente ans. = médecin / une médecin / la médecin / de médecin = Profissão depois de être ou devenir: sem artigo.
+X: Pendant [que] tu cuisines, je mets la table. = uma palavra = Frase com verbo: pendant que.
+X: Chaque fois que le patron [criait], tout le monde se taisait. = crier, no passado = Hábito: imparfait.
+X: Il s'est [mis] en colère pour rien. = mettre, particípio = Se mettre en colère.
+X: J'étais payé neuf euros [de] l'heure. = uma palavra = Valor + de l'heure.
+X: Un jour, je suis [devenu] chef. = devenir, particípio masculino = Como venir: venu, devenu.
+S: Pendant qu'il travaillait, je dormais. / Quand il travaillait, je dormais. / Pendant qu'il travaille, je dors. = Pendant qu'il tem três sílabas, quand il tem duas.
+S: Il riait beaucoup. / Il rit beaucoup. / Il criait beaucoup. = Riait tem duas sílabas: ri-é.
+O: Estou acostumado a lavar a louça. = j'ai l'habitude de faire la vaisselle = Avoir l'habitude de + infinitivo.
+O: Ele me deixou uma gorjeta de cinco euros. = il m'a laissé un pourboire de cinq euros = M' antes do auxiliar.
+O: Eu me tornei garçom graças a um amigo. = je suis devenu serveur grâce à un ami = Devenir com être, e a profissão sem artigo.
+C: Pendant que je travaillais, il dormait. = Je: ais. Il: ait. O som é o mesmo.
+C: Le patron a embauché un serveur. = Embauché: em nasal e au com som de ô.
+I2: Num programa de rádio, uma ouvinte conta o primeiro trabalho dela.
+D2: Chloé: Mon premier travail ? Je gardais les jumeaux de ma voisine, le mercredi. = Meu primeiro trabalho? Eu cuidava dos gêmeos da minha vizinha, às quartas.
+D2: Chloé: J'avais seize ans, et on me payait sept euros de l'heure. = Eu tinha dezesseis anos, e me pagavam sete euros por hora.
+D2: Chloé: Un jour, pendant que je préparais le goûter, je n'ai plus rien entendu. = Um dia, enquanto eu preparava o lanche, não ouvi mais nada.
+D2: Chloé: J'ai cherché partout : dans le jardin, sous les lits… Personne ! = Procurei por toda parte: no jardim, embaixo das camas… Ninguém!
+D2: Chloé: Quand j'ai ouvert le placard, ils dormaient tous les deux avec le chat. = Quando abri o armário, os dois estavam dormindo com o gato.
+D2: Chloé: Je n'ai jamais rien dit à leur mère. Elle l'apprend peut-être ce soir ! = Nunca contei nada para a mãe deles. Talvez ela esteja descobrindo hoje!
+Q2: Qual era o trabalho de Chloé? = Cuidar de crianças / Cozinhar para uma família / Cuidar de um jardim / Passear com animais = Je gardais les jumeaux de ma voisine.
+Q2: O que ela fazia quando percebeu o silêncio? = Preparava o lanche / Arrumava as camas / Dava comida ao gato / Falava ao telefone = Pendant que je préparais le goûter, je n'ai plus rien entendu.
+Q2: Onde estavam as crianças? = No armário / No jardim / Embaixo da cama / Na casa ao lado = Quand j'ai ouvert le placard, ils dormaient tous les deux.
+P: Conte seu primeiro trabalho, estágio ou serviço voluntário: função, lugar, duração e um episódio. = Mon premier boulot, c'était dans la pharmacie de mon oncle, pendant deux mois. Un jour, pendant que je rangeais les boîtes, une cliente m'a pris pour le pharmacien. Quand elle a compris, elle a beaucoup ri. = Disse o lugar:\b(dans|chez|a|au|aux|en)\b ; Disse a duração ou a época:pendant|mois|semaine|\bans?\b|ete|jours?|annee ; Contou um episódio:quand|pendant que|un jour|une fois|un soir = Mon premier boulot, c'était… Pendant que je…, … Quand…
+P: Você faz entrevista para um job d'été num café. Apresente sua experiência em três frases, com tom formal. = Bonjour, je m'appelle Léo et je suis étudiant. J'ai déjà travaillé dans un restaurant pendant un été, j'étais serveur. J'ai l'habitude de travailler le week-end et je suis disponible tout de suite. = Falou da experiência:travaill|experience|stage|etais|serveur|aide ; Disse a disponibilidade ou o hábito:habitude|disponible|libre|week-end|soir|commencer = J'ai déjà travaillé… J'ai l'habitude de… Je suis disponible…
+L: Pendant que je nettoyais la table, il riait. = Enquanto eu limpava a mesa, ele ria.
+L: Quand il est parti, il m'a laissé sa carte. = Quando foi embora, ele me deixou o cartão.
+L: J'ai l'habitude de travailler le soir. = Estou acostumado a trabalhar à noite.
+
+@A2-7-2|La réunion est décalée|Falar da agenda: venir de, être en train de, aller|acompanhar mudanças de horário e situar uma ação no tempo
+I: Emma liga para Antoine, que ainda não chegou à sala de reunião.
+D: Emma: Antoine, tu es où ? Tout le monde est en train de s'installer ! = Antoine, onde você está? Todo mundo já está se acomodando!
+D: Antoine: S'installer ? Mais la réunion est à quinze heures, non ? = Se acomodando? Mas a reunião é às quinze horas, não é?
+D: Emma: On l'a avancée à quatorze heures. Tu n'as pas lu ton mail ? = Foi antecipada para as catorze horas. Você não leu seu e-mail?
+D: Antoine: Mince ! Je viens de commander mon déjeuner. = Droga! Acabei de pedir meu almoço.
+D: Emma: Laisse ton assiette, c'est toi qui présentes le budget ! = Larga esse prato, é você que apresenta o orçamento!
+D: Antoine: J'arrive dans dix minutes. Vous allez commencer sans moi ? = Chego em dez minutos. Vocês vão começar sem mim?
+D: Emma: Attends… La directrice vient d'appeler. Son train a du retard. = Espera… A diretora acabou de ligar. O trem dela está atrasado.
+D: Antoine: Alors, la réunion est encore décalée ? = Então a reunião mudou de novo?
+D: Emma: Oui, à seize heures. Ça tombe bien, finis ton assiette ! = Mudou, para as dezesseis horas. Veio a calhar, termine seu prato!
+Q: Para que horas a reunião estava marcada no começo? = Para as 15 horas / Para as 14 horas / Para as 16 horas / Para as 10 horas = La réunion est à quinze heures, non ? On l'a avancée à quatorze heures.
+Q: O que Antoine tinha acabado de fazer? = Pedir o almoço / Ler o e-mail / Chegar ao escritório / Ligar para a diretora = Je viens de commander mon déjeuner.
+Q: Por que o horário muda de novo? = A diretora está atrasada / Antoine está atrasado / A sala está ocupada / O orçamento não está pronto = La directrice vient d'appeler. Son train a du retard.
+G: Antes, agora, depois
+T: Três fórmulas com infinitivo situam uma ação em relação a agora. Je viens de manger: acabei de comer. Je suis en train de manger: estou comendo neste momento. Je vais manger: vou comer.
+T: Être en train de insiste no que está em curso, e costuma sugerir não me interrompa. Para o nosso estou trabalhando comum, basta o presente: je travaille. Use a fórmula longa quando o neste exato momento importa.
+T: Com mudança de horário, à indica a nova hora e de indica a diferença: la réunion est décalée à seize heures, para as dezesseis; elle est décalée d'une heure, em uma hora.
+R: Linha do tempo|acabei de ligar:je viens d'appeler|estou ligando agora:je suis en train d'appeler|vou ligar:je vais appeler|ainda não liguei:je n'ai pas encore appelé
+R: Mudar o horário|antecipar:avancer la réunion|deslocar:décaler la réunion|adiar:reporter la réunion|para as quatro da tarde:à seize heures|em uma hora:d'une heure
+N: Décaler só diz que a hora mudou, quase sempre para mais tarde. Avancer é trazer para mais cedo. Cuidado: on avance la réunion não quer dizer que ela progride.
+V: décaler = mudar de horário, deslocar = = On peut décaler le rendez-vous ? = Substantivo: le décalage. O fuso horário: le décalage horaire.
+V: avancer = antecipar, avançar = = On a avancé le départ d'un jour. = Um relógio adiantado: ma montre avance.
+V: l'ordre du jour = a pauta = = Quel est l'ordre du jour ? = Da reunião. Pauta de jornal é outra coisa.
+V: la salle de réunion = a sala de reunião = = La salle de réunion est occupée. = Salle é sala de uso coletivo.
+V: l'emploi du temps = os horários, a grade = = Mon emploi du temps est plein. = A agenda de papel: un agenda.
+V: être débordé = estar atolado de trabalho = = Je suis débordé ce mois-ci. = Vem de déborder, transbordar.
+V: tomber bien = vir a calhar = = Ça tombe bien, je suis libre ! = O contrário: ça tombe mal.
+V: mince ! = droga!, poxa! = = Mince, j'ai oublié mon badge ! = Leve e educado. Mince também é magro.
+V: un empêchement = um imprevisto = = Elle a eu un empêchement. = Desculpa discreta para não ir, sem dar detalhes.
+V: faire le point = fazer um balanço = = On fait le point vendredi. = Na empresa, un point é uma reunião curta.
+V: à l'avance = com antecedência = = Prévenez-nous deux jours à l'avance. = Em cima da hora: à la dernière minute.
+V: le compte rendu = a ata, o relatório = = Qui écrit le compte rendu ? = O p de compte não soa.
+M: Chut ! Elle est ___ dormir. = en train de / en train à / en train / venant de = Ação em curso: être en train de.
+M: Il n'est plus là, il ___ partir. = vient de / va / est en train de / vient = Já saiu, há pouco: venir de.
+M: Il est midi moins cinq. Le cours est décalé ___ une heure, il commence à treize heures. = d' / à / pour / en = A diferença vem com de: d'une heure.
+M: Vous ___ de rater le bus : il est passé il y a une minute. = venez / allez / êtes / avez = Passado recente: venir de.
+M: On avance la réunion ___ neuf heures, au lieu de dix. = à / de / pour / en = A hora nova vem com à.
+M: Désolé pour hier, j'ai eu ___ de dernière minute. = un empêchement / une empêche / un impediment / un empêché = Imprevisto que impede de ir: un empêchement.
+X: Je [viens] de lui écrire il y a cinq minutes. = venir, no presente = Acabei de: je viens de.
+X: Ne le dérange pas, il est en [train] de travailler. = uma palavra = Être en train de.
+X: La réunion est décalée [à] onze heures, salle deux. = uma palavra = Nova hora: à.
+X: Ça [tombe] bien, je voulais te parler. = tomber, no presente = Ça tombe bien: vem a calhar.
+X: Nous [allons] commencer dans cinq minutes. = aller, no presente = Futuro próximo: aller + infinitivo.
+S: Je viens de manger. / Je vais manger. / Je viens manger. = Viens de tem o d curto antes de manger. Vais não é nasal.
+S: C'est décalé d'une heure. / C'est décalé à une heure. / C'est décalé de deux heures. = D'une é diferença, à une é a hora marcada.
+O: Acabei de ler seu e-mail. = je viens de lire ton mail = Venir de + infinitivo.
+O: Estamos preparando a reunião neste momento. = on est en train de préparer la réunion = Être en train de já contém a ideia de neste momento.
+O: A diretora acabou de ligar. = la directrice vient d'appeler = De vira d' antes de vogal.
+C: Je viens de recevoir votre message. = Viens com s. Recevoir sem cedilha, porque o c vem antes de e.
+C: Elle est en train de préparer le compte rendu. = Compte vem de compter: com p, embora não soe.
+I2: Recado da diretora na secretária eletrônica da equipe.
+D2: Directrice: Bonjour à tous. Je suis en train de préparer la semaine : il y a du nouveau. = Bom dia a todos. Estou preparando a semana, e há novidades.
+D2: Directrice: Le point de lundi est reporté à mercredi, même heure, même salle. = A reunião de segunda foi adiada para quarta, mesmo horário, mesma sala.
+D2: Directrice: Notre client canadien vient de confirmer sa visite : il arrive jeudi à dix heures. = Nosso cliente canadense acaba de confirmar a visita: chega quinta às dez horas.
+D2: Directrice: Karim va lui présenter le projet. Karim, montrez-moi votre texte mardi. = Karim vai apresentar o projeto a ele. Karim, me mostre seu texto na terça.
+D2: Directrice: Ensuite, nous allons déjeuner ensemble. Dites-moi ce soir si vous venez. = Depois vamos almoçar juntos. Me digam hoje à noite se vocês vêm.
+D2: Directrice: Enfin, on est en train de repeindre la salle bleue : n'y entrez pas ! = Por fim, estão repintando a sala azul: não entrem lá!
+Q2: Quando será a reunião que era na segunda? = Quarta / Terça / Quinta / Sexta = Le point de lundi est reporté à mercredi.
+Q2: O que Karim deve fazer na terça? = Mostrar o texto à diretora / Apresentar o projeto ao cliente / Reservar o restaurante / Pintar a sala = Karim, montrez-moi votre texte mardi.
+Q2: Por que não se pode entrar na sala azul? = Está sendo pintada / Está reservada para o cliente / Está trancada / Está sendo limpa = On est en train de repeindre la salle bleue.
+P: Você não pode ir à reunião de amanhã às 10h. Escreva à equipe: avise, explique e proponha outra hora. = Bonjour à tous, je viens d'apprendre que j'ai un rendez-vous important demain matin. Est-ce qu'on peut décaler la réunion à quatorze heures ? Désolé pour ce changement. Léo = Explicou:rendez-vous|empechement|parce qu|malade|train|retard|cours|examen|car ; Propôs mudança:decaler|reporter|avancer|changer|plutot ; Deu uma nova hora ou dia:heures?|\d+h|lundi|mardi|mercredi|jeudi|vendredi|apres-midi|midi = Bonjour, j'ai un empêchement… Est-ce qu'on peut décaler… à… ?
+P: Mande uma mensagem a um amigo: diga o que acabou de fazer, o que está fazendo e o que vai fazer hoje. = Je viens de finir mes cours et je suis en train de préparer un café. Ce soir, je vais courir avec mon frère. Tu veux venir ? = Passado recente:viens (de|d') ?|venons (de|d') ?|vient (de|d') ? ; Em curso:en train (de|d') ? ; Futuro próximo:\b(vais|va|allons) (\w+ |m')?\w+(er|ir|re|oir)\b = Je viens de… Je suis en train de… Ce soir, je vais…
+L: Je viens de commander mon déjeuner. = Acabei de pedir meu almoço.
+L: Tout le monde est en train de s'installer. = Todo mundo está se acomodando.
+L: On peut décaler la réunion d'une heure ? = Podemos adiar a reunião em uma hora?
+
+@A2-7-3|Un ordinateur capricieux|Resolver um problema de informática: si + presente|dar e seguir instruções para consertar um computador
+I: Sophie telefona a Karim, que entende de computadores.
+D: Sophie: Karim, au secours ! Mon ordinateur a encore planté. = Karim, socorro! Meu computador travou de novo.
+D: Karim: Calme-toi. Qu'est-ce que tu vois à l'écran ? = Calma. O que você está vendo na tela?
+D: Sophie: Rien, il est tout noir. Et je dois rendre mon rapport à midi ! = Nada, está toda preta. E tenho que entregar meu relatório ao meio-dia!
+D: Karim: Appuie longtemps sur le bouton, attends dix secondes, puis rallume-le. = Segure o botão um bom tempo, espere dez segundos e ligue de novo.
+D: Sophie: Toujours rien. Si j'ai perdu mon fichier, je vais pleurer ! = Nada ainda. Se eu perdi meu arquivo, vou chorar!
+D: Karim: Si l'écran reste noir, c'est peut-être la batterie. Il est bien branché ? = Se a tela continua preta, talvez seja a bateria. Ele está mesmo na tomada?
+D: Sophie: Bien sûr ! Attends, je regarde sous le bureau… Oh. = Claro! Espera, vou olhar embaixo da mesa… Ah.
+D: Karim: Qu'est-ce qu'il y a ? Tu ne dis plus rien. = O que foi? Você ficou muda.
+D: Sophie: J'ai débranché le câble ce matin… pour brancher la bouilloire. = Eu tirei o cabo da tomada hoje de manhã… para ligar a chaleira.
+D: Karim: Si tu m'offres un thé, je ne le raconterai à personne ! = Se você me oferecer um chá, não conto para ninguém!
+Q: Por que Sophie está com pressa? = Tem que entregar um relatório / Tem uma reunião por vídeo / Vai viajar ao meio-dia / A loja vai fechar = Je dois rendre mon rapport à midi !
+Q: Qual era a causa do problema? = O cabo estava fora da tomada / A bateria estava quebrada / Um vírus / O botão não funcionava = J'ai débranché le câble ce matin.
+Q: O que Karim promete, em troca de um chá? = Não contar a ninguém / Recuperar o arquivo / Passar lá à tarde / Emprestar um computador = Je ne le raconterai à personne !
+G: Si + presente
+T: Para uma condição possível, use si + presente. A segunda parte pode vir em três tempos: presente para o que é sempre assim, futuro para o resultado, imperativo para a instrução. Si ça ne marche pas, appelle-moi.
+T: Atenção ao nosso futuro do subjuntivo. Se você quiser, se você puder e se der certo viram presente em francês: si tu veux, si tu peux, si ça marche. Nunca si tu voudras.
+T: Si vira s' só antes de il e ils: s'il pleut, s'ils arrivent. Antes de elle e on, fica inteiro: si elle vient, si on peut.
+R: Si + presente|e o resultado geral:si on appuie ici, l'écran s'allume|e o futuro:si tu l'éteins, tu perdras tout|e a instrução:s'il ne répond pas, redémarre-le
+R: Instruções|a um amigo:clique ici|a um cliente:cliquez ici|proibição:ne ferme pas la fenêtre|ordem com pronome:éteins-le
+N: Note a diferença: allumer e éteindre são ligar e desligar o aparelho; brancher e débrancher são pôr e tirar da tomada. Ouvrir e fermer ficam para portas, janelas e programas.
+V: planter = travar (computador) = = Mon ordinateur plante tout le temps. = Também plantar uma árvore.
+V: allumer = ligar, acender = = Allume la lumière, s'il te plaît. = Rallumer: ligar de novo.
+V: éteindre = desligar, apagar = = J'éteins mon téléphone la nuit. = J'éteins, nous éteignons. Particípio: éteint.
+V: brancher = ligar na tomada = = Branche le chargeur. = A tomada é la prise.
+V: appuyer sur = apertar = = Appuyez sur la touche rouge. = O y vira i: j'appuie. Tecla: la touche.
+V: l'écran = a tela = = Il passe sa vie devant un écran. = Masculino, e o n só deixa o som nasal.
+V: le fichier = o arquivo = = Je ne trouve plus le fichier. = A pasta é le dossier.
+V: enregistrer = salvar, gravar = = Enregistre ton travail souvent. = Salvar uma pessoa é sauver.
+V: le mot de passe = a senha = = J'ai oublié mon mot de passe. = Senha de cartão é le code.
+V: la mise à jour = a atualização = = La mise à jour est terminée. = Atualizar: mettre à jour.
+V: redémarrer = reiniciar = = Redémarre ton téléphone. = Démarrer é dar partida.
+V: au secours ! = socorro! = = Au secours, je n'y comprends rien ! = Grito de emergência, ou exagero de brincadeira.
+M: Si tu ___ le mot de passe, écris-moi. = oublies / oublieras / oublierais / oublier = Depois de si, presente. Nada de futuro.
+M: ___ elle ne répond pas, laisse un message. = Si / S' / Que / Se = Si só perde o i antes de il e ils.
+M: S'il ___ demain, on travaillera à la maison. = pleut / pleuvra / pleuve / pleuvait = Condição possível: si + presente.
+M: Le téléphone est cassé : si j'___ ici, rien ne se passe. = appuie / appuierai / appuyer / appuyé = Si + presente, resultado no presente.
+M: Avant de partir, ___ la lumière, s'il te plaît. = éteins / éteindre / éteint / éteignes = Imperativo de tu: éteins, com s.
+M: Je n'ai plus de batterie, je dois ___ mon téléphone. = brancher / allumer / ouvrir / enregistrer = Pôr na tomada: brancher.
+X: Si tu [veux], je t'aide ce soir. = vouloir = Se você quiser: si tu veux, no presente.
+X: S'il n'y a pas de réseau, on [appellera] plus tard. = appeler, no futuro = Futuro com dois l: appellera.
+X: Le fichier est ouvert, mais n'oublie pas de l'[enregistrer]. = salvar = Salvar um arquivo: enregistrer.
+X: J'ai oublié mon mot de [passe]. = uma palavra = Mot de passe: senha.
+X: Si vous avez un problème, [appelez] le numéro vert. = appeler, instrução com vous = Imperativo de vous: appelez, com um l.
+S: Si tu peux, viens. / Si tu veux, viens. / Tu peux venir. = Peux começa com p, veux com v.
+S: Éteins la télé. / Il éteint la télé. / Attends la télé. = Sem il, é ordem. Éteins tem é no começo e nasal no fim.
+O: Esqueci minha senha. = j'ai oublié mon mot de passe = Mot de passe: palavra de passe.
+O: Não feche esta janela! = ne ferme pas cette fenêtre ! = Imperativo negativo: ne + verbo + pas.
+O: Meu computador travou de novo. = mon ordinateur a encore planté = Encore entre o auxiliar e o particípio.
+C: Si ça ne marche pas, appelle-moi. = Appelle com dois p e dois l. Hífen antes de moi.
+C: J'ai perdu mon mot de passe. = O t de mot não soa. Passe com dois s.
+I2: O serviço de informática deixa um recado para os funcionários.
+D2: Agent: Bonjour, ici le service informatique. Nous ferons une mise à jour cette nuit. = Bom dia, aqui é o setor de informática. Faremos uma atualização esta noite.
+D2: Agent: Avant de partir, enregistrez vos fichiers et fermez tous vos programmes. = Antes de sair, salvem seus arquivos e fechem todos os programas.
+D2: Agent: Attention, n'éteignez pas votre ordinateur : laissez-le allumé toute la nuit. = Atenção, não desliguem o computador: deixem-no ligado a noite toda.
+D2: Agent: Demain matin, si l'écran reste bleu, redémarrez une seule fois. = Amanhã de manhã, se a tela continuar azul, reiniciem uma única vez.
+D2: Agent: Si le problème continue, montez nous voir au deuxième étage. = Se o problema continuar, subam para falar com a gente no segundo andar.
+D2: Agent: Et si un message vous demande votre mot de passe, ne répondez pas ! = E se uma mensagem pedir sua senha, não respondam!
+Q2: O que não se deve fazer antes de ir embora? = Desligar o computador / Salvar os arquivos / Fechar os programas / Deixar o computador ligado = N'éteignez pas votre ordinateur.
+Q2: O que fazer se a tela ficar azul de manhã? = Reiniciar uma vez / Ligar para o serviço / Trocar a senha / Tirar da tomada = Si l'écran reste bleu, redémarrez une seule fois.
+Q2: O que fazer com uma mensagem que pede a senha? = Não responder / Reenviar ao serviço / Trocar a senha / Subir ao segundo andar = Si un message vous demande votre mot de passe, ne répondez pas !
+P: Um colega escreve: Mon téléphone ne s'allume plus ! Dê três instruções, com pelo menos um si. = D'abord, branche ton téléphone et attends dix minutes. Ensuite, appuie sur le bouton pendant quelques secondes. Si ça ne marche pas, apporte-le-moi demain ou va au magasin. = Usou uma condição:\bsi (ca|tu|le|l'|on|rien|elle|vous|la)|s'il ; Deu instruções:branche|appuie|appuye|attend|redemarre|allume|essaie|essaye|charge|change ; Encadeou os passos:d'abord|ensuite|puis|apres|enfin|et = D'abord,… Ensuite,… Si ça ne marche pas,…
+P: Escreva ao serviço de informática: descreva o problema, diga o que já tentou e peça ajuda. = Bonjour, mon ordinateur ne marche plus depuis ce matin et l'écran reste noir. J'ai déjà redémarré deux fois, mais rien ne change. Est-ce que quelqu'un peut m'aider avant midi ? Merci. Léo = Descreveu o problema:marche|plante|noir|bleu|lent|bloque|allume|casse|probleme ; Disse o que tentou:j'ai (deja )?\w+(e|u|is|it|s)\b ; Pediu ajuda:aide|aider|pouvez|pourriez|quelqu'un = Mon ordinateur… J'ai déjà… Est-ce que quelqu'un peut… ?
+L: Si ça ne marche pas, appelle-moi. = Se não funcionar, me liga.
+L: Mon ordinateur a encore planté. = Meu computador travou de novo.
+L: Éteins-le, attends un peu, puis rallume-le. = Desligue, espere um pouco e depois ligue de novo.
+
+@A2-7-4|Quelque chose d'intéressant|Indefinidos: quelqu'un, rien, chaque, plusieurs, certains|falar de pessoas e quantidades sem dizer exatamente quem ou quantos
+I: Hugo não foi a uma palestra na faculdade e pergunta a Léa como foi.
+D: Hugo: Alors, la conférence ? J'ai raté quelque chose d'intéressant ? = E aí, a palestra? Perdi alguma coisa interessante?
+D: Léa: Oui ! Quelqu'un a présenté un programme pour étudier au Canada. = Perdeu! Alguém apresentou um programa para estudar no Canadá.
+D: Hugo: Au Canada ? Ça doit coûter une fortune. = No Canadá? Deve custar uma fortuna.
+D: Léa: Non, chaque étudiant reçoit une bourse. Et on peut choisir entre plusieurs villes. = Não, cada estudante recebe uma bolsa. E dá para escolher entre várias cidades.
+D: Hugo: Il y a forcément quelque chose de compliqué… = Tem que haver alguma coisa complicada…
+D: Léa: Oui : tous les dossiers doivent arriver avant demain midi. = Tem: todas as inscrições precisam chegar até amanhã ao meio-dia.
+D: Hugo: Demain ? Mais je n'ai rien préparé ! = Amanhã? Mas não preparei nada!
+D: Léa: Moi non plus. Certains ont commencé il y a un mois. = Nem eu. Alguns começaram há um mês.
+D: Hugo: On va à la bibliothèque ? Elle est ouverte toute la nuit. = Vamos à biblioteca? Fica aberta a noite toda.
+D: Léa: D'accord, et j'apporte quelque chose de chaud. = Está bem, e eu levo alguma coisa quente.
+Q: O que o programa oferece aos participantes? = Uma bolsa para cada um / Um curso de inglês / Um emprego / Hospedagem na biblioteca = Chaque étudiant reçoit une bourse.
+Q: Qual é a dificuldade? = O prazo acaba no dia seguinte / Só há uma vaga / É preciso pagar antes / Só há uma cidade = Tous les dossiers doivent arriver avant demain midi.
+Q: Em que ponto está o dossiê de Léa? = Ela ainda não preparou nada / Está pronto / Ela começou há um mês / Ela já o entregou = Mais je n'ai rien préparé ! Moi non plus.
+G: Falar sem especificar
+T: Quelque chose, quelqu'un e rien pedem de antes do adjetivo, e o adjetivo fica no masculino singular: quelque chose de beau, quelqu'un de gentil, rien de grave. O português cola direto: algo bonito.
+T: Chaque é singular e vem sem artigo: chaque étudiant reçoit. Tous les e toutes les são plural: tous les étudiants reçoivent. Os dois podem traduzir todo: chaque jour, tous les jours.
+T: Plusieurs é vários e várias, não muda no feminino e não aceita de: plusieurs villes. Certains é alguns, no sentido de uma parte do grupo: certains étudiants, ou só certains.
+R: Pessoas e coisas|alguém simpático:quelqu'un de sympathique|algo novo:quelque chose de nouveau|nada grave:rien de grave|cada pessoa:chaque personne|cada um:chacun
+R: Partes de um grupo|todos:tous les étudiants|a maioria:la plupart des étudiants|vários:plusieurs étudiants|alguns:certains étudiants|nenhum:aucun étudiant
+N: Em tous les jours, o s de tous não soa. Quando tous está sozinho, no sentido de todos eles, o s soa: ils sont tous venus, tuss.
+V: quelque chose = alguma coisa = = Tu veux boire quelque chose ? = O negativo é rien.
+V: quelque part = em algum lugar = = J'ai laissé mes clés quelque part. = Em lugar nenhum: nulle part.
+V: chaque = cada = = Chaque détail compte. = Sempre singular. Sozinho: chacun, chacune.
+V: plusieurs = vários, várias = = J'ai plusieurs questions. = O s final não soa, salvo antes de vogal.
+V: certains = alguns, certos = = Certains préfèrent le matin. = Feminino: certaines.
+V: la plupart = a maioria = = La plupart des gens sont d'accord. = O verbo vai para o plural.
+V: tous les deux = os dois, ambos = = Ils sont malades tous les deux. = Feminino: toutes les deux.
+V: la bourse = a bolsa de estudos = = Elle a obtenu une bourse. = Bolsa de mão é un sac.
+V: la conférence = a palestra = = La conférence dure une heure. = O palestrante: le conférencier.
+V: s'inscrire = inscrever-se = = Je me suis inscrit au cours. = À + curso. Feminino: inscrite, e o t soa.
+V: le sondage = a pesquisa de opinião = = Selon un sondage, on dort trop peu. = Pesquisa científica é la recherche.
+V: réviser = revisar, estudar para a prova = = Je révise pour l'examen. = Estudar para prova é réviser, e não étudier.
+M: J'ai lu quelque chose ___ dans le journal. = de drôle / drôle / d'une drôle / à drôle = Quelque chose de + adjetivo masculino.
+M: ___ étudiant doit remplir le formulaire. = Chaque / Tous / Plusieurs / Certains = O nome está no singular: chaque.
+M: Il parle ___ langues. = plusieurs / plusieurs de / chaque / plusieures = Sem de, e sem forma feminina.
+M: C'est quelqu'un ___ très patient. = de / que / d'un / à = Quelqu'un de + adjetivo.
+M: La plupart des étudiants ___ chez eux. = révisent / révise / réviser / révisons = La plupart des + plural: verbo no plural.
+M: Ne t'inquiète pas, il n'y a rien ___. = de grave / grave / de la grave / graves = Rien de + adjetivo.
+X: Tu as mangé quelque chose [de] bon ? = uma palavra = De antes do adjetivo.
+X: Mes clés sont [quelque] part dans la maison. = uma palavra = Em algum lugar: quelque part.
+X: [Tous] les lundis, je révise à la bibliothèque. = todos = Tous les + plural masculino.
+X: Certains aiment le bruit, d'autres [préfèrent] le silence. = préférer, no presente = Plural, com é e depois è.
+X: Il y a quatre bus, et [chacun] a sa couleur. = cada um = Sozinho, chaque vira chacun.
+S: Tous les étudiants sont là. / Chaque étudiant est là. / Tous mes étudiants sont là. = Tous les é plural; em chaque se ouve o som ch.
+S: Je n'ai rien de prévu. / Je n'ai rien vu. / Je l'ai prévu. = Rien de prévu: nada marcado.
+O: Conheci alguém interessante. = j'ai rencontré quelqu'un d'intéressant = De vira d' antes de vogal.
+O: Cada estudante recebe uma bolsa. = chaque étudiant reçoit une bourse = Chaque sem artigo, e verbo no singular.
+O: Não tenho nada marcado. = je n'ai rien de prévu = Rien de + particípio.
+C: J'ai plusieurs amis au Canada. = Plusieurs sempre com s, que soa z antes de amis.
+C: Quelqu'un a pris mon sac. = Quelqu'un: apóstrofo e nasal no fim.
+I2: Reportagem de rádio sobre como os estudantes se preparam para as provas.
+D2: Journaliste: Nous avons demandé à cent étudiants où ils révisent. = Perguntamos a cem estudantes onde eles estudam para as provas.
+D2: Journaliste: La plupart restent chez eux, mais certains préfèrent les cafés. = A maioria fica em casa, mas alguns preferem os cafés.
+D2: Journaliste: Et Paul, vous allez quelque part en particulier ? = E você, Paul, vai a algum lugar em especial?
+D2: Paul: Oui, à la laverie ! Il y fait chaud, et personne ne me dérange. = Vou, à lavanderia! Lá é quentinho, e ninguém me incomoda.
+D2: Journaliste: À la laverie ? Quelqu'un vous a donné cette idée ? = À lavanderia? Alguém deu essa ideia a você?
+D2: Paul: Non, ma machine était en panne. J'y suis allé avec mes livres. = Não, minha máquina estava quebrada. Fui para lá com meus livros.
+D2: Paul: Chaque machine tourne quarante minutes : c'est parfait pour un chapitre ! = Cada máquina roda por quarenta minutos: é perfeito para um capítulo!
+Q2: Onde a maioria estuda? = Em casa / Em cafés / Na biblioteca / Na lavanderia = La plupart restent chez eux.
+Q2: Como Paul teve a ideia? = A máquina dele quebrou / Um amigo sugeriu / Ele trabalha lá / A biblioteca fechou = Ma machine était en panne.
+Q2: Para que servem os quarenta minutos? = Para marcar o tempo de um capítulo / Para descansar / Para conversar / Para voltar para casa = C'est parfait pour un chapitre !
+P: Conte uma palestra, aula ou evento recente: o que havia de interessante e o que as pessoas acharam. = Hier, je suis allé à une conférence sur le sommeil. J'ai appris quelque chose de nouveau : chaque personne a son rythme. La plupart des étudiants ont adoré, mais certains ont dormi ! = Usou um indefinido com de:(quelque chose|quelqu'un|rien) (de|d') ?\w+ ; Falou do grupo:chaque|certains|plusieurs|la plupart|tous|toutes|chacun|quelques = J'ai appris quelque chose de… La plupart… Certains…
+P: Descreva a pessoa ideal para dividir um apartamento com você. Use quelqu'un de e rien ou chaque. = Je cherche quelqu'un de calme et de propre. Chaque personne fait la vaisselle à son tour. Le soir, rien de compliqué : on mange et on discute. = Usou quelqu'un de:quelqu'un (de|d') ?\w+ ; Usou rien ou chaque:\brien\b|chaque|chacun = Je cherche quelqu'un de… Chaque…
+L: J'ai raté quelque chose d'intéressant ? = Perdi alguma coisa interessante?
+L: Il n'y a rien de grave. = Não é nada grave.
+L: Certains ont commencé il y a un mois. = Alguns começaram há um mês.
+
+@A2-7-5|Je le lui ai donné|Primeiros passos com dois pronomes: le lui, la lui, me le|dizer a quem você deu, emprestou ou devolveu alguma coisa
+I: No escritório, ninguém acha a chave do armário. Luc investiga.
+D: Luc: Claire, tu as la clé du placard ? Je te l'ai prêtée lundi. = Claire, você está com a chave do armário? Eu te emprestei na segunda.
+D: Claire: Je ne l'ai plus. Thomas en avait besoin, je la lui ai donnée. = Não estou mais com ela. O Thomas precisava, dei para ele.
+D: Luc: Thomas, tu peux me rendre la clé ? = Thomas, você pode me devolver a chave?
+D: Thomas: Je l'ai laissée à Emma mardi. Elle ne me l'a pas rendue. = Deixei com a Emma na terça. Ela não me devolveu.
+D: Luc: Et Emma est en vacances ! Je l'appelle. = E a Emma está de férias! Vou ligar para ela.
+D: Emma: La clé ? Mais Luc, je te l'ai remise vendredi soir ! = A chave? Mas, Luc, eu te entreguei na sexta à noite!
+D: Luc: À moi ? Impossible, je m'en souviendrais ! = A mim? Impossível, eu me lembraria!
+D: Emma: Si, si ! Tu l'as mise dans la poche de ta veste grise. = Entreguei, sim! Você pôs no bolso do seu casaco cinza.
+D: Luc: Attends… Bon, je l'ai. Tu ne le dis à personne, d'accord ? = Espera… Bom, achei. Não conta para ninguém, está bem?
+Q: Para quem Claire deu a chave? = Para Thomas / Para Emma / Para Luc / Para ninguém = Thomas en avait besoin, je la lui ai donnée.
+Q: Onde a chave estava? = No casaco de Luc / Na bolsa de Emma / No armário / Na mesa de Thomas = Tu l'as mise dans la poche de ta veste grise.
+Q: Por que Luc pede segredo? = O erro foi dele / A chave é proibida / Emma está de férias / Ele perdeu a chave de novo = Bon, je l'ai. Tu ne le dis à personne, d'accord ?
+G: Dois pronomes juntos
+T: Em francês, o objeto não some. Em português, basta dizer dei para ele. Em francês, é preciso dizer o quê: je le lui ai donné. Le ou la é a coisa, lui é a pessoa.
+T: Guarde a ordem por frases prontas. Com me e te, a pessoa vem primeiro: il me le donne, je te la prête. Com lui, a coisa vem primeiro: je le lui donne, je la lui prête.
+T: No passado, os dois ficam antes do auxiliar, e le ou la vira l' quando encosta nele: il me l'a donné. Se a coisa é feminina, o particípio ganha e: la clé, je te l'ai rendue.
+R: Pessoa primeiro|ele me dá (o livro):il me le donne|ele me dá (a chave):il me la donne|eu te empresto (o livro):je te le prête|eu te emprestei (o livro):je te l'ai prêté
+R: Coisa primeiro|dou a ele ou a ela (o livro):je le lui donne|dou a ele ou a ela (a chave):je la lui donne|dei a ele ou a ela (o livro):je le lui ai donné|não dei (o livro):je ne le lui ai pas donné
+N: Na fala rápida, muitos franceses engolem o le: je lui ai donné. Você vai ouvir isso, mas em texto e em prova escreva os dois.
+V: prêter = emprestar = = Tu me prêtes ton stylo ? = É de quem dá. Quem recebe emprestado: emprunter.
+V: emprunter = pegar emprestado = = J'ai emprunté un livre à Marc. = À + pessoa, e não de.
+V: rendre = devolver = = Rends-moi mes clés ! = Rendre visite à é visitar alguém.
+V: remettre = entregar, repor = = Je lui ai remis le dossier. = Mais formal que donner.
+V: confier = confiar, deixar aos cuidados = = Elle m'a confié son chat. = Confiar em alguém: faire confiance à.
+V: récupérer = pegar de volta = = Je passe récupérer mes affaires. = Também recuperar as forças.
+V: les affaires = as coisas, os pertences = = Range tes affaires ! = No singular, une affaire é um negócio.
+V: ranger = arrumar, guardar no lugar = = Je range mon bureau le vendredi. = Falso amigo de ranger os dentes: grincer des dents.
+V: le tiroir = a gaveta = = C'est dans le tiroir du haut. = Vem de tirer, puxar.
+V: la poche = o bolso = = Il a toujours les mains dans les poches. = Livro de bolso: un livre de poche.
+V: la bibliothécaire = a bibliotecária = = La bibliothécaire connaît tous les titres. = Masculino igual: le bibliothécaire.
+V: réclamer = pedir de volta, exigir = = Il réclame son argent. = Reclamar de algo é se plaindre de.
+M: Le livre ? Je ___ ai rendu hier, à Sophie. = le lui / lui le / la lui / lui = A coisa antes de lui. Livre é masculino.
+M: Ton stylo ? Je ___ rends tout de suite. = te le / le te / te la / lui le = Com te, a pessoa vem primeiro.
+M: La lettre, le directeur me l'a ___ ce matin. = donnée / donné / donner / donnés = La lettre é feminino e vem antes: donnée.
+M: La photo ? Je ___ envoie ce soir, à ta mère. = la lui / lui la / le lui / la te = Coisa feminina, e lui serve para ele e para ela.
+M: J'ai emprunté cette veste ___ mon frère. = à / de / pour / avec = Emprunter à quelqu'un.
+X: Le dossier ? Il me [l']a donné lundi. = um pronome = Le antes de vogal vira l'.
+X: Le vélo de Paul ? Je [le] lui rends demain. = um pronome = Vélo é masculino, e a coisa vem antes de lui.
+X: La clé de Nadia ? Je la [lui] donne ce soir. = um pronome = A Nadia: lui, também para mulher.
+X: La clé, je te l'ai [rendue] hier. = rendre, particípio = Concorda com la clé: rendue.
+X: Je peux t'[emprunter] ton chargeur ? = pegar emprestado = Quem pede usa emprunter.
+S: Je le lui donne. / Je lui donne. / Je la lui donne. = Escute se há le, nada ou la antes de lui.
+S: Il me l'a dit. / Il me le dit. / Il nous l'a dit. = L'a é passado, le é presente. Me e nous dizem a quem.
+O: Eu o devolvi a ele. = je le lui ai rendu = A coisa, depois lui, depois o auxiliar.
+O: Ela me emprestou (a chave). = elle me l'a prêtée = Me vem antes de l'.
+O: Eu não o dei a ela. = je ne le lui ai pas donné = Ne e pas cercam os pronomes e o auxiliar.
+C: Je te le rends demain matin. = Te le rends: três sílabas curtas. Rends com ds mudo.
+C: La clé, je la lui ai donnée. = Donnée com dois e, por causa de la clé.
+I2: Élise deixa um recado de voz para Marc sobre um livro.
+D2: Élise: Salut Marc ! Tu te souviens de mon livre sur les volcans ? = Oi, Marc! Você se lembra do meu livro sobre os vulcões?
+D2: Élise: Je te l'ai prêté en mars, mais il est à la bibliothèque, pas à moi ! = Eu te emprestei em março, mas ele é da biblioteca, não é meu!
+D2: Élise: La bibliothécaire me le réclame : j'ai déjà douze jours de retard. = A bibliotecária está me cobrando: já estou com doze dias de atraso.
+D2: Élise: Est-ce que tu peux me le rapporter demain ? = Você pode me devolver amanhã?
+D2: Élise: Le matin, je ne serai pas là. Donne-le à mon voisin du premier. = De manhã não vou estar. Entregue ao meu vizinho do primeiro andar.
+D2: Élise: Je lui ai tout expliqué, et il me le donnera le soir. Merci ! = Expliquei tudo a ele, e ele me entrega à noite. Obrigada!
+Q2: De quem é o livro? = Da biblioteca / De Élise / De Marc / Do vizinho = Il est à la bibliothèque, pas à moi !
+Q2: Por que Élise tem pressa? = O prazo já passou / Ela vai viajar / Precisa do livro para um trabalho / O vizinho quer ler = J'ai déjà douze jours de retard.
+Q2: O que Marc deve fazer de manhã? = Deixar o livro com o vizinho / Levar o livro à biblioteca / Entregar o livro a Élise / Ligar para a bibliotecária = Donne-le à mon voisin du premier.
+P: Um amigo pergunta: Tu as toujours mon parapluie ? Diga que já devolveu, a quem, e quando. Use dois pronomes. = Ton parapluie ? Non, je l'ai donné à ta sœur. Je le lui ai rendu samedi, après le dîner. Elle ne te l'a pas dit ? = Usou dois pronomes:\b(le|la|les) lui\b|\b(me|te) (le|la|les)\b|\b(me|te) l' ?a ; Disse quando:hier|lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche|semaine|matin|soir|jours = Ton parapluie ? Je le lui ai…
+P: Escreva a um colega: peça de volta algo que você emprestou, diga quando emprestou e por que precisa. = Salut Hugo ! Tu as encore mon livre d'anatomie ? Je te l'ai prêté il y a un mois et j'en ai besoin pour l'examen de lundi. Tu peux me le rendre demain ? Merci ! = Lembrou o empréstimo:te (l'|les )ai pretee?s? ; Disse por quê:besoin|parce qu|pour|car|examen ; Pediu de volta:rendre|rapporter|recuperer|rends = Tu as encore… ? Je te l'ai prêté… Tu peux me le rendre… ?
+L: Je la lui ai donnée. = Dei a chave para ele.
+L: Tu peux me le rendre demain ? = Você pode me devolver amanhã?
+L: Je te l'ai prêté en mars. = Eu te emprestei em março.
+
+@A2-7-6|Le remplaçant|Missão do bloco 7: primeiro dia num trabalho temporário|ler instruções de trabalho, reagir a um imprevisto e dar notícias à chefia|missao,ler
+I: E-mail que você, Léo, recebe antes de começar um trabalho temporário na organização de um festival.
+D: Directrice: Bonjour Léo, et bienvenue dans l'équipe du festival ! = Bom dia, Léo, e bem-vindo à equipe do festival!
+D: Directrice: Présentez-vous lundi à huit heures et demie : quelqu'un vous donnera votre badge. = Apresente-se na segunda às oito e meia: alguém lhe dará seu crachá.
+D: Directrice: Vous allez remplacer Julien, qui part en congé mardi soir. = Você vai substituir Julien, que sai de férias na terça à noite.
+D: Directrice: Il est en train de préparer un dossier avec chaque tâche. Il vous le remettra lundi. = Ele está preparando um dossiê com cada tarefa. Vai entregá-lo a você na segunda.
+D: Directrice: Attention, la réunion de dix heures est avancée à neuf heures, salle trois. = Atenção, a reunião das dez foi antecipada para as nove, sala três.
+D: Directrice: La plupart des artistes arrivent mercredi. Vous vous occuperez de leur accueil. = A maioria dos artistas chega na quarta. Você cuidará da recepção deles.
+D: Directrice: Si vous avez un empêchement, appelez-moi avant dimanche soir, n'écrivez pas. = Se tiver um imprevisto, me ligue antes de domingo à noite, não escreva.
+D: Directrice: Dernier détail : la cantine est fermée. Apportez quelque chose de froid. À lundi ! = Último detalhe: o refeitório está fechado. Traga alguma coisa fria. Até segunda!
+Q: O que Julien vai entregar a você? = Um dossiê com as tarefas / O crachá / A lista dos artistas / A chave da sala = Un dossier avec chaque tâche. Il vous le remettra lundi.
+Q: A que horas é a reunião de segunda? = Às 9h / Às 8h30 / Às 10h / Às 11h = La réunion de dix heures est avancée à neuf heures.
+Q: O que fazer em caso de imprevisto? = Telefonar para a diretora / Mandar um e-mail / Falar com Julien / Avisar na segunda = Appelez-moi avant dimanche soir, n'écrivez pas.
+Q: O que você precisa levar? = O almoço / Um documento / O crachá / Um casaco = La cantine est fermée. Apportez quelque chose de froid.
+G: Dar notícias no trabalho
+T: Uma mensagem de trabalho curta responde a três perguntas: o que já foi feito (je viens de…), o que está em curso (je suis en train de…) e o que falta (je vais…). Se houver problema, diga o que propõe.
+T: Com a chefia, mantenha vous até que ela proponha tu: on peut se tutoyer. O francês passa ao primeiro nome antes de passar ao tu, então Léo com vous é normal.
+R: Situação do trabalho|feito:je viens d'envoyer la liste|em curso:je suis en train d'appeler les artistes|a fazer:je vais préparer la salle|condição:si le train est à l'heure, il sera là à midi|entrega:je le lui ai remis ce matin
+R: Oferecer e pedir ajuda|oferecer:je peux m'en occuper|pedir:vous pouvez me montrer ?|avisar:je vous préviens s'il y a un problème|tranquilizar:ce n'est rien de grave
+N: Un congé é um período de folga ou férias a que o empregado tem direito: être en congé, poser un congé. Sair de férias, em geral: partir en vacances.
+V: le remplaçant = o substituto = = Le remplaçant commence lundi. = Feminino: la remplaçante. Ç antes de a.
+V: l'équipe = a equipe = = Toute l'équipe est là. = Feminino. Travailler en équipe.
+V: le badge = o crachá = = N'oubliez pas votre badge. = Masculino.
+V: être en congé = estar de folga ou de férias = = Il est en congé jusqu'au dix. = Congé maladie: licença médica.
+V: la tâche = a tarefa = = C'est une tâche facile. = Com circunflexo. Sem ele, une tache é uma mancha.
+V: s'occuper de = cuidar de, encarregar-se de = = Je m'occupe des billets. = Je m'en occupe: deixa comigo.
+V: la cantine = o refeitório = = On mange à la cantine. = De empresa ou escola. Falso amigo: a cantina italiana é un restaurant italien.
+V: accueillir = receber (pessoas) = = On accueille les artistes à la gare. = Presente: j'accueille.
+V: se débrouiller = se virar = = Je me débrouille en français. = Il se débrouille bien é elogio.
+V: être au courant = estar sabendo = = Vous êtes au courant ? = De + assunto.
+V: en attendant = enquanto isso = = En attendant, prenez un café. = Expressão fixa.
+V: le lendemain = o dia seguinte = = Il est revenu le lendemain. = Em relação ao passado. Amanhã é demain.
+M: Le badge ? L'agent ___ a donné à l'entrée. = me l' / l'me / me le / me lui = Me antes de l', e l' por causa de a.
+M: ___ vous arrivez en retard, appelez-moi. = Si / Se / S' / Quand que = Condição: si, inteiro antes de vous.
+M: Je ne peux pas te parler, je suis ___ accueillir un groupe. = en train d' / en train de / venir d' / en train à = De vira d' antes de vogal.
+M: Dans ce dossier, il y a ___ importantes. = plusieurs choses / plusieurs de choses / chaque choses / quelque chose = Plusieurs + plural, sem de.
+M: ___ j'accueillais les artistes, il préparait la salle. = Pendant que / Pendant / Pendant de / Depuis = Duas ações ao mesmo tempo, com verbo.
+X: Tout va bien, il n'y a rien [de] grave. = uma palavra = Rien de + adjetivo.
+X: Ne vous inquiétez pas, je m'en [occupe]. = s'occuper, no presente = Je m'en occupe: deixa comigo.
+X: Si le train [est] en retard, nous vous attendrons. = être = Si + presente, resultado no futuro.
+X: Julien n'est plus là, il [vient] de partir. = venir, no presente = Passado recente.
+X: Vous êtes au [courant] ? La salle a changé. = uma palavra = Être au courant: estar sabendo.
+S: Il vous le remettra lundi. / Il vous remettra lundi. / Il le remettra lundi. = Escute vous e le, os dois antes do verbo.
+S: Je m'occupe de tout. / Je m'occupe de toi. / On s'occupe de tout. = Tout tem u fechado, toi soa tuá.
+O: Eu cuido da recepção dos artistas. = je m'occupe de l'accueil des artistes = S'occuper de.
+O: Vocês estão sabendo da mudança? = vous êtes au courant du changement ? = Être au courant de + le: du.
+O: Ele acabou de me entregar o dossiê. = il vient de me remettre le dossier = Me antes do infinitivo.
+C: Julien est en congé jusqu'à lundi. = Congé com acento agudo. Jusqu'à com apóstrofo.
+C: Quelqu'un vous donnera votre badge. = Donnera, no futuro, com dois n.
+I2: Segunda-feira, oito horas. Nadia, da recepção, deixa um recado no seu telefone.
+D2: Nadia: Bonjour Léo, c'est Nadia, de l'accueil. Julien vient d'appeler : il est malade. = Bom dia, Léo, é a Nadia, da recepção. O Julien acabou de ligar: está doente.
+D2: Nadia: Ce n'est rien de grave, mais il ne viendra pas aujourd'hui. = Não é nada grave, mas ele não vem hoje.
+D2: Nadia: Le dossier est sur son ordinateur, et personne ne connaît le mot de passe ! = O dossiê está no computador dele, e ninguém sabe a senha!
+D2: Nadia: Je le lui ai demandé par message. J'attends sa réponse. = Pedi a ele por mensagem. Estou esperando a resposta.
+D2: Nadia: En attendant, une journaliste arrive à onze heures pour visiter la scène. = Enquanto isso, uma jornalista chega às onze para visitar o palco.
+D2: Nadia: Je suis débordée. Est-ce que vous pouvez vous occuper d'elle ? = Estou atolada de trabalho. Você pode cuidar dela?
+D2: Nadia: Si elle pose des questions difficiles, souriez et appelez la directrice ! = Se ela fizer perguntas difíceis, sorria e chame a diretora!
+Q2: Por que Nadia não consegue abrir o dossiê? = Falta a senha / O computador quebrou / Julien levou o arquivo / A sala está fechada = Personne ne connaît le mot de passe !
+Q2: O que ela já fez? = Escreveu a Julien / Ligou para a diretora / Recebeu a jornalista / Reiniciou o computador = Je le lui ai demandé par message.
+Q2: O que ela pede a você? = Receber a jornalista / Ligar para Julien / Preparar o palco / Ficar na recepção = Est-ce que vous pouvez vous occuper d'elle ?
+P: Responda a Nadia: aceite, faça uma pergunta sobre a visita e diga o que vai fazer se houver problema. = Bonjour Nadia, d'accord, je m'occupe de la journaliste. Où est-ce que je dois l'attendre à onze heures ? S'il y a un problème, je vous appelle tout de suite. Léo = Aceitou:d'accord|m'(en )?occupe|bien sur|pas de probleme|entendu|avec plaisir|oui ; Fez uma pergunta:\bou\b|quelle?|comment|est-ce qu|combien|qui|quand ; Usou uma condição:\bsi\b|s'il|s'ils = D'accord, je m'occupe de… Où est-ce que… ? Si…
+P: Fim do dia. Escreva um e-mail curto à diretora: o que foi feito, o que está em andamento e o que falta. = Bonjour Madame, la visite de la journaliste s'est bien passée. Je viens de recevoir le dossier de Julien et je suis en train de le lire. Demain matin, je vais appeler les artistes. Bonne soirée, Léo = Abriu com saudação:bonjour|bonsoir ; Disse o que já fez:viens d|\b(ai|est|a|suis|s'est) (\w+ )?\w+(e|ee|u|ue|is|it|i)\b ; Disse o que está em curso ou falta:en train d|\bvais\b|demain|il reste|je dois ; Fechou a mensagem:cordialement|bonne (soiree|journee)|a demain|merci = Bonjour, la visite… Je viens de… Je suis en train de… Demain, je vais…
+P: Conte a um amigo seu primeiro dia: o imprevisto, o que você fazia quando ele aconteceu e como terminou. = Quelle journée ! Pendant que je buvais mon café, on m'a dit que Julien était malade. J'ai accueilli une journaliste tout seul, et quand elle est partie, elle m'a dit merci. Finalement, c'était génial ! = Ligou duas ações:pendant qu|quand|au moment ; Contou no passado:\b(ai|a|est|suis|s'est|m'est) (\w+ )?\w+(e|ee|u|ue|is|it|i)\b ; Avaliou:c'etait|j'etais|j'ai ador|ca m'a plu|genial|bien = Pendant que… Quand… Finalement, c'était…
+L: Je m'en occupe tout de suite. = Vou cuidar disso agora mesmo.
+L: Ce n'est rien de grave. = Não é nada grave.
+L: Si vous avez un empêchement, appelez-moi. = Se tiver um imprevisto, me ligue.

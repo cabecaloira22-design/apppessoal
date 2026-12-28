@@ -1,0 +1,386 @@
+# B1, bloco 7: mundos francófonos
+
+@B1-7-1|Le français de là-bas|Uma língua, várias palavras: ça se dit, on appelle ça|entender diferenças entre países francófonos e resolver um mal-entendido
+I: Julien, francês, está em Montréal e chega à casa de Chloé para uma refeição.
+D: Chloé: Julien ? Mais il est sept heures du soir ! On t'a attendu pour dîner… à midi. = Julien? Mas são sete da noite! A gente te esperou para o almoço… ao meio-dia.
+D: Julien: À midi ? Mais tu m'as écrit : viens dîner samedi ! = Ao meio-dia? Mas você me escreveu: vem jantar no sábado!
+D: Chloé: Ben oui, dîner ! Chez nous, le matin on déjeune, le midi on dîne et le soir on soupe. = Pois é, "dîner"! Aqui, de manhã a gente "déjeune", ao meio-dia "dîne" e à noite "soupe".
+D: Julien: En France, le dîner, c'est le soir. Et moi qui avais mis une chemise… = Na França, o "dîner" é à noite. E eu que tinha até posto camisa social…
+D: Chloé: Ma mère avait préparé une tarte au sucre exprès pour toi. Elle a cru que tu étais malade. = Minha mãe tinha feito uma torta de açúcar especialmente para você. Achou que você estava doente.
+D: Julien: Je suis vraiment désolé. Et il ne reste plus de tarte, j'imagine ? = Sinto muito mesmo. E não sobrou torta, imagino?
+D: Chloé: Un tout petit morceau. Allez, entre, on allait justement souper. = Um pedacinho de nada. Vai, entra, a gente ia jantar agora mesmo.
+D: Julien: Avec plaisir ! La prochaine fois, je demanderai l'heure, pas le repas. = Com prazer! Da próxima vez, vou perguntar a hora, e não a refeição.
+Q: Qual foi o mal-entendido? = A mesma palavra indica refeições diferentes / Chloé escreveu o dia errado / Julien se perdeu no caminho / Chloé esqueceu que tinha convidado = Chez nous, le midi on dîne. En France, le dîner, c'est le soir.
+Q: O que a mãe de Chloé pensou? = Que Julien estava doente / Que ele não gostava de torta / Que ele tinha se perdido / Que ele era mal-educado = Elle a cru que tu étais malade.
+Q: Que fera Julien la prochaine fois ? = Il demandera l'heure exacte / Il arrivera plus tôt / Il apportera le dessert / Il téléphonera avant de partir = Je demanderai l'heure, pas le repas.
+G: Ça se dit, on appelle ça
+T: Para falar de usos da língua, o francês põe se antes do verbo, e a coisa vira sujeito: ce mot se dit au Québec, ça s'écrit avec un accent. É o nosso isso se diz, isso se escreve, mas o se nunca vai para depois do verbo.
+T: Funciona também com hábitos: ce plat se mange froid, ça ne se fait pas. Esta última é uma crítica: isso não se faz.
+T: Para dar o nome de uma coisa, use on appelle ça + nome, sem preposição: chez nous, on appelle ça une fin de semaine.
+R: Falar de uma palavra|como se diz:comment ça se dit ?|como se escreve:ça s'écrit comment ?|pronúncia:le t ne se prononce pas|nome local:ici, on appelle ça un cornet|usa-se:ce mot ne s'utilise plus
+R: No Québec|de manhã:le déjeuner|ao meio-dia:le dîner|à noite:le souper
+R: Na França|de manhã:le petit déjeuner|ao meio-dia:le déjeuner|à noite:le dîner
+N: Belgas e suíços também costumam dizer déjeuner, dîner e souper como no Québec. No Québec, um e-mail é un courriel, e o fim de semana, la fin de semaine.
+V: souper = jantar (Québec, Bélgica, Suíça) = = On soupe à six heures. = Na França, soa antigo ou indica uma ceia tarde da noite.
+V: exprès = de propósito, especialmente = = Je suis venu exprès pour toi. = O s final não soa, e o e é aberto.
+V: un morceau = um pedaço = = Tu veux un morceau de tarte ? = Também uma música: un morceau de piano.
+V: un courriel = um e-mail = = Je t'envoie un courriel. = Palavra do Québec, aceita também na França, onde se diz mais mail.
+V: magasiner = fazer compras = = On va magasiner samedi ? = Québec. Na França: faire les magasins, faire du shopping.
+V: la fin de semaine = o fim de semana = = Bonne fin de semaine ! = Québec. Na França, le week-end.
+V: pareil = igual, a mesma coisa = = Chez nous, c'est pareil. = Informal com que: pareil qu'en France.
+V: une caissière = uma caixa (pessoa) = = La caissière m'a rendu la monnaie. = Masculino: un caissier.
+V: l'essence = a gasolina = = Il n'y a plus d'essence. = Encher o tanque: faire le plein.
+V: franchement = francamente, sinceramente = = Franchement, je préfère l'autre. = Abre bem uma opinião sincera.
+V: se faire comprendre = fazer-se entender = = J'arrive à me faire comprendre. = Se faire + infinitivo.
+V: un malentendu = um mal-entendu = = C'était un simple malentendu. = De mal + entendre.
+M: Ce mot ___ surtout au Québec. = se dit / dit / dit-se / se dire = O nome da coisa é sujeito, com se: se dit.
+M: Chez nous, on appelle ça ___ souper. = un / par / à un / pour = On appelle ça + nome, sem preposição.
+M: « Forêt », ça ___ avec un accent circonflexe. = s'écrit / écrit-se / écrit / s'écrire = O se vem antes do verbo.
+M: Parler la bouche pleine, ça ne ___ pas ! = se fait / fait / se faire / est fait = Regra social: ça ne se fait pas.
+M: À Montréal, si on t'invite à dîner, on t'attend en général ___. = à midi / à minuit / au lever du soleil / dans la soirée = No Québec, le dîner é a refeição do meio-dia.
+X: Comment ça se [prononce] ? Le t est muet ? = prononcer = Sujeito ça: se prononce.
+X: Ici, on [appelle] ça une fin de semaine. = appeler = Appeler dobra o l: appelle.
+X: Ce fromage [se] mange avec du pain. = uma palavra = O queijo não come: ele é comido. Daí o se.
+X: Je parle mal, mais j'arrive à me [faire] comprendre. = fazer = Se faire comprendre: fazer-se entender.
+X: Il ne [reste] plus de tarte, désolé. = rester, presente = Il reste: sobra. O sujeito il não muda.
+O: Como se diz isso em francês? = comment ça se dit en français = Ça se dit: isso se diz.
+O: Esta palavra não se usa mais. = ce mot ne s'utilise plus = Ne vem antes de se.
+O: Aqui a gente chama isso de fim de semana. = ici on appelle ça une fin de semaine = Appeler ça + nome, sem de.
+C: ça ne se fait pas = Fait, com t mudo.
+C: il reste un petit morceau de tarte = Morceau: plural em x, morceaux.
+I2: Num programa de rádio, ouvintes de três países apresentam palavras do seu dia a dia.
+D2: Journaliste: Aujourd'hui, vos mots de tous les jours. On commence par Marc, qui nous appelle de Liège, en Belgique. = Hoje, as palavras do seu dia a dia. Começamos com Marc, que nos liga de Liège, na Bélgica.
+D2: Marc: Bonjour ! Ici, soixante-dix se dit septante, et quatre-vingt-dix se dit nonante. Les touristes français comprennent, mais ça les fait sourire. = Bom dia! Aqui, setenta se diz "septante", e noventa se diz "nonante". Os turistas franceses entendem, mas acham graça.
+D2: Journaliste: Et quatre-vingts, alors ? = E oitenta, então?
+D2: Marc: Pareil qu'en France. C'est en Suisse que ça change, et encore, pas partout. = Igual à França. É na Suíça que muda, e mesmo assim não em todo lugar.
+D2: Luc: Je confirme ! À Lausanne, on dit huitante. Et si la caissière vous propose un cornet, ce n'est pas une glace, c'est un sac. = Confirmo! Em Lausanne, a gente diz "huitante". E se a moça do caixa oferecer um "cornet", não é sorvete, é uma sacola.
+D2: Nadia: Et moi, je vous appelle de Dakar. Chez nous, pour acheter de l'essence, on va à l'essencerie. Franchement, c'est plus logique que station-service ! = E eu estou ligando de Dakar. Aqui, para comprar gasolina, a gente vai à "essencerie". Francamente, é mais lógico do que "station-service"!
+D2: Journaliste: Je vote pour l'essencerie ! Et vous, chers auditeurs, quel mot voulez-vous offrir à vos voisins francophones ? = Voto em "essencerie"! E vocês, caros ouvintes, que palavra querem dar de presente aos vizinhos francófonos?
+Q2: Em Lausanne, o que é um cornet? = Uma sacola / Um sorvete / Um pão / Um recibo = Ce n'est pas une glace, c'est un sac.
+Q2: Como Marc diz oitenta? = Quatre-vingts / Huitante / Octante / Nonante = Pareil qu'en France. Quem diz huitante é o ouvinte suíço.
+Q2: Pourquoi Nadia préfère-t-elle « essencerie » ? = Elle trouve ce mot plus logique / Il est plus court / Il est plus ancien / Tout le monde le connaît = C'est plus logique que station-service.
+P: Explique a um francês duas palavras ou hábitos do português da sua região: o que se diz, o que quer dizer e quando se usa. = Chez moi, à Minas, on dit « trem » pour parler de n'importe quelle chose. Ça s'utilise tout le temps, en famille ou entre amis. Un petit pain au fromage, on appelle ça un « pão de queijo », et ça se mange chaud. = Situou o lugar:chez (moi|nous)|au bresil|a \w+|dans ma region|ici ; Usou se + verbo ou on appelle ça:se dit|s'utilise|se mange|s'ecrit|se prononce|se boit|se fait|on appelle|s'appelle ; Explicou o sentido:veut dire|pour (parler|dire)|signifie|c'est|comme = Chez nous, on dit… Ça veut dire… Ça s'utilise…
+P: Você chegou na hora errada por causa de uma palavra. Peça desculpas e explique o mal-entendido. = Je suis vraiment désolé, c'est un malentendu ! Pour moi, dîner, ça veut dire manger le soir. Je ne savais pas qu'au Québec, ça se disait pour le midi. = Pediu desculpas:desole|pardon|excuse ; Explicou o mal-entendido:malentendu|croyais|pensais|veut dire|savais pas|pour moi|compris = Je suis désolé… Pour moi… ça veut dire…
+L: Comment ça se dit chez vous ? = Como se diz isso na sua terra?
+L: Ici, on appelle ça une fin de semaine. = Aqui, a gente chama isso de fim de semana.
+L: Franchement, c'est plus logique. = Francamente, é mais lógico.
+
+@B1-7-2|Choc culturel|Expectativa e surpresa: bien que e malgré|contar um choque cultural sem julgar o outro
+I: Inès, brasileira, faz intercâmbio em Lyon e conta a Antoine seu primeiro jantar em família.
+D: Antoine: Alors, ce premier dîner chez les parents de Paul ? = E aí, como foi o primeiro jantar na casa dos pais do Paul?
+D: Inès: Une catastrophe ! Pour faire bonne impression, je suis arrivée avec un quart d'heure d'avance. = Uma catástrofe! Para causar boa impressão, cheguei quinze minutos adiantada.
+D: Antoine: En avance ? Aïe ! Chez nous, on arrive plutôt dix minutes après l'heure prévue. = Adiantada? Ai! Aqui, a gente costuma chegar uns dez minutos depois da hora marcada.
+D: Inès: Je l'ai compris quand sa mère a ouvert en peignoir. Malgré sa surprise, elle a été adorable. = Entendi quando a mãe dele abriu a porta de roupão. Apesar da surpresa, ela foi um amor.
+D: Antoine: Et à table, ça s'est bien passé ? = E à mesa, correu tudo bem?
+D: Inès: J'ai repris deux fois de la quiche. Personne ne m'avait dit que c'était seulement l'entrée ! = Repeti a quiche duas vezes. Ninguém tinha me dito que era só a entrada!
+D: Antoine: Et après, il y avait le plat, le fromage et le dessert… = E depois ainda vinham o prato principal, o queijo e a sobremesa…
+D: Inès: Exactement. Et bien que je n'aie rien pu finir, ils m'ont réinvitée pour dimanche. = Exatamente. E embora eu não tenha conseguido terminar nada, me convidaram de novo para domingo.
+D: Antoine: Alors, garde de la place pour le dessert, et surtout, ne sonne pas avant l'heure ! = Então guarde lugar para a sobremesa e, principalmente, não toque a campainha antes da hora!
+Q: Por que Inès chegou cedo? = Queria causar boa impressão / Errou o horário / Ia ajudar na cozinha / O ônibus passou antes = Pour faire bonne impression, je suis arrivée avec un quart d'heure d'avance.
+Q: Por que ela não terminou o jantar? = Comeu demais logo na entrada / Não gostou do prato / Estava com vergonha / Passou mal = J'ai repris deux fois de la quiche… c'était seulement l'entrée.
+Q: Comment la mère de Paul a-t-elle réagi ? = Elle a été très gentille / Elle a refusé d'ouvrir / Elle s'est mise en colère / Elle n'a rien remarqué = Malgré sa surprise, elle a été adorable.
+G: Bien que e malgré
+T: Os dois mostram que algo aconteceu contra a expectativa. Bien que vem com frase e pede subjuntivo, como o nosso embora: bien qu'il fasse froid, je sors.
+T: Malgré vem com substantivo ou pronome, sem preposição: malgré le froid, je sors. O brasileiro tende a pôr um de por causa de apesar de. Malgré do não existe.
+T: Même si diz quase o mesmo que bien que, mas com indicativo: même s'il fait froid, je sors. Na conversa, é a saída mais comum.
+T: Se a ação do bien que já passou, use o subjuntivo de avoir ou être + particípio: bien que j'aie trop mangé, bien qu'elle soit partie.
+R: Apesar disso|com frase, subjuntivo:bien qu'il soit tard, je reste|passado:bien qu'il ait plu, on a marché|com frase, indicativo:même s'il est tard, je reste|com nome:malgré l'heure, je reste|na frase seguinte:il est tard ; pourtant, je reste
+N: Chegar alguns minutos depois da hora a um jantar em casa de alguém se chama le quart d'heure de politesse. Para consulta, aula ou restaurante, a regra é a hora exata.
+V: bien que = embora = = Bien qu'il soit fatigué, il sourit. = Sempre com subjuntivo.
+V: malgré = apesar de = = Malgré la pluie, nous sommes sortis. = Direto no substantivo. Malgré tout: apesar de tudo.
+V: faire bonne impression = causar boa impressão = = Je voulais faire bonne impression. = Sem artigo.
+V: un quart d'heure = quinze minutos, um quarto de hora = = Attends-moi un quart d'heure. = Muito mais comum em francês que em português.
+V: un peignoir = um roupão = = Il a ouvert la porte en peignoir. = En indica o que se veste: en robe, en costume.
+V: adorable = um amor, encantador = = Tes parents sont adorables. = Para pessoa gentil. Soa carinhoso.
+V: reprendre de = repetir, servir-se de novo de = = Tu reprends du riz ? = O de se junta ao artigo: du, de la, des.
+V: garder de la place = guardar lugar (no estômago) = = Garde de la place pour le fromage. = Também se diz j'ai encore de la place.
+V: une gaffe = uma gafe = = J'ai fait une gaffe. = Verbo faire. Faire gaffe é outra coisa: tomar cuidado.
+V: un de ces jours = um dia desses = = On se voit un de ces jours ! = Vago de propósito, como em português.
+V: accueillir à bras ouverts = receber de braços abertos = = Ils m'ont accueilli à bras ouverts. = Accueillir: atenção ao -ue-.
+V: par politesse = por educação = = Il a dit oui par politesse. = Éducation é a formação ou a criação.
+M: ___ la fatigue, elle a continué à marcher. = Malgré / Bien que / Même si / Malgré de = Antes de substantivo: malgré, sem de.
+M: ___ il soit timide, il parle à tout le monde. = Bien qu' / Même s' / Malgré / Pourtant = Soit é subjuntivo, pedido por bien que.
+M: Même s'il ___ froid, les enfants jouent dehors. = fait / fasse / fera / faire = Même si pede indicativo.
+M: Bien que nous ___ en retard, ils nous ont attendus. = soyons / sommes / étions / serons = Bien que pede subjuntivo: soyons.
+M: Bien qu'elle ___ trop mangé, elle a pris un dessert. = ait / a / est / soit = Subjuntivo de avoir + particípio: ait mangé.
+X: Bien que je ne [comprenne] pas tout, je m'amuse. = comprendre = Subjuntivo: que je comprenne.
+X: Il est venu [malgré] la neige. = apesar de = Malgré, seguido direto do artigo.
+X: Même [si] c'est loin, j'irai te voir. = uma palavra = Même si + indicativo.
+X: Bien que ce [soit] cher, on y retourne souvent. = être = Bien que ce soit: embora seja.
+X: Je n'ai plus faim, mais j'ai dit oui [par] politesse. = uma palavra = Motivo: par politesse, par peur, par amour.
+O: Apesar do frio, saímos sem casaco. = malgré le froid, nous sommes sortis sans manteau = Malgré + artigo, sem de.
+O: Embora seja tarde, vou ficar um pouco. = bien qu'il soit tard, je vais rester un peu = Bien qu'il soit.
+O: Cheguei quinze minutos adiantado. = je suis arrivé avec un quart d'heure d'avance = Avec… d'avance: com… de antecedência.
+C: bien qu'il soit tard, je reste = Bien qu'il soit: ouve-se quil, e soit sem t.
+C: elle a ouvert la porte en peignoir = Peignoir: gn soa como nh.
+I2: LER Thomas, francês, escreve de Belo Horizonte a uma amiga.
+D2: Thomas: Salut Claire ! Voilà trois semaines que je vis à Belo Horizonte, et j'ai déjà fait ma première gaffe. = Oi, Claire! Faz três semanas que moro em Belo Horizonte e já cometi minha primeira gafe.
+D2: Thomas: Vendredi, un collègue m'a dit : passe à la maison un de ces jours ! J'ai répondu : d'accord, demain à seize heures. Il a eu l'air surpris. = Na sexta, um colega me disse: passa lá em casa um dia desses! Respondi: combinado, amanhã às dezesseis horas. Ele pareceu surpreso.
+D2: Thomas: Le lendemain, j'ai sonné chez lui avec une bouteille. Malgré son étonnement, il m'a accueilli à bras ouverts et a appelé la moitié de sa famille. = No dia seguinte, toquei a campainha dele com uma garrafa. Apesar do espanto, ele me recebeu de braços abertos e chamou metade da família.
+D2: Thomas: J'ai appris plus tard que cette phrase est souvent une façon d'être gentil, et pas une vraie invitation. = Fiquei sabendo depois que essa frase muitas vezes é um jeito de ser gentil, e não um convite de verdade.
+D2: Thomas: Bien que je me sois senti un peu ridicule, j'ai passé un après-midi formidable, avec du café, du fromage et des cousins partout. = Embora eu tenha me sentido meio ridículo, passei uma tarde ótima, com café, queijo e primos por todo lado.
+D2: Thomas: Maintenant, quand on me dit de passer, je demande en riant : c'est vrai, ou c'est par politesse ? Je t'embrasse. Thomas. = Agora, quando me dizem para passar lá, pergunto rindo: é de verdade ou é por educação? Um beijo. Thomas.
+Q2: Qual foi a gafe de Thomas? = Levou ao pé da letra um convite vago / Chegou atrasado à casa do colega / Levou o presente errado / Recusou a comida = Cette phrase est souvent une façon d'être gentil, et pas une vraie invitation.
+Q2: Como terminou a visita? = Com uma tarde agradável em família / Com um pedido de desculpas / Com um jantar no restaurante / Com o colega irritado = J'ai passé un après-midi formidable.
+Q2: Que fait Thomas depuis cette histoire ? = Il demande si l'invitation est sérieuse / Il refuse toutes les invitations / Il téléphone le lendemain / Il invite ses collègues chez lui = C'est vrai, ou c'est par politesse ?
+P: Conte um choque cultural que você viveu ou imagina viver na França: o que esperava, o que aconteceu e como reagiu. = À Paris, j'ai dit bonjour à tout le monde dans le métro. Bien que je sois quelqu'un de sociable, je me suis senti ridicule, parce que personne ne répondait. Malgré tout, une vieille dame m'a souri. = Contou no passado:(j'ai|je suis|je me suis|on a|on m'a) \w+ ; Usou bien que ou malgré:bien qu|malgre ; Disse como reagiu:senti|surpris|content|gene|ridicule|souri|compris|desole|excuse|reagi = À…, j'ai… Bien que je sois… Malgré…
+P: Dê três conselhos a um francês convidado para uma festa na sua cidade. = N'arrive pas à l'heure exacte : tu serais le premier ! Même si tu n'as plus faim, goûte à tout. Et si on te propose de danser, accepte, bien que ce soit difficile au début. = Deu conselhos:n'\w+ pas|ne \w+ pas|il faut|tu (dois|devrais|peux)|\b(arrive|apporte|goute|accepte|viens|prends|demande|mange|danse|parle) ; Usou uma ressalva:bien qu|malgre|meme s = N'arrive pas… Même si… Il faut…
+L: Malgré sa surprise, elle a été adorable. = Apesar da surpresa, ela foi um amor.
+L: Bien que je sois fatigué, je viens. = Embora eu esteja cansado, eu vou.
+L: J'ai encore fait une gaffe ! = Cometi mais uma gafe!
+
+@B1-7-3|Carnet de route|Ler o passé simple e recontar em voz alta|entender uma crônica de viagem e contá-la com suas palavras|ler
+I: Leia uma página do caderno de viagem de uma escritora no Marrocos.
+D: Narratrice: Nous roulions depuis l'aube vers un village de l'Atlas. Il faisait froid, et les vitres du taxi ne fermaient plus. = Rodávamos desde o amanhecer rumo a uma aldeia do Atlas. Fazia frio, e os vidros do táxi não fechavam mais.
+D: Narratrice: Soudain, la voiture s'arrêta. Le chauffeur descendit, regarda le moteur et ne dit pas un mot. = De repente, o carro parou. O motorista desceu, olhou o motor e não disse uma palavra.
+D: Narratrice: Un vieil homme apparut sur le chemin, avec un âne chargé de bois. Il nous salua et nous fit signe de le suivre. = Um velho apareceu no caminho, com um burro carregado de lenha. Ele nos cumprimentou e fez sinal para que o seguíssemos.
+D: Narratrice: Chez lui, sa femme alluma le feu et prépara du thé à la menthe. Personne ne parlait la même langue, mais tout le monde riait. = Na casa dele, a mulher acendeu o fogo e preparou chá de hortelã. Ninguém falava a mesma língua, mas todo mundo ria.
+D: Narratrice: Deux heures plus tard, le chauffeur revint, les mains noires et le sourire aux lèvres. Le moteur marchait. = Duas horas depois, o motorista voltou, com as mãos pretas e um sorriso nos lábios. O motor funcionava.
+D: Narratrice: Je voulus laisser un billet sur le plateau. Le vieil homme le prit, le glissa dans ma poche et posa la main sur son cœur. = Quis deixar uma nota na bandeja. O velho a pegou, enfiou no meu bolso e pôs a mão no coração.
+D: Narratrice: Quand nous arrivâmes enfin, la nuit était tombée. J'ai oublié le nom de l'hôtel, mais pas le goût de ce thé. = Quando enfim chegamos, a noite tinha caído. Esqueci o nome do hotel, mas não o gosto daquele chá.
+Q: Por que os viajantes pararam? = O carro quebrou / A estrada estava fechada / O motorista estava cansado / O velho pediu carona = La voiture s'arrêta. Le chauffeur regarda le moteur.
+Q: O que o velho fez com o dinheiro? = Devolveu à viajante / Entregou à mulher / Deu ao motorista / Deixou na bandeja = Il le prit, le glissa dans ma poche.
+Q: Qu'est-ce qui est resté dans la mémoire de la narratrice ? = Le goût du thé / Le nom de l'hôtel / Le froid du matin / Le bruit du moteur = J'ai oublié le nom de l'hôtel, mais pas le goût de ce thé.
+G: Reconhecer o passé simple
+T: Il s'arrêta, il prit, il revint: é o passado dos livros, dos contos e de certas crônicas. Tem o mesmo sentido do passé composé, para fatos que fazem a história andar. O cenário continua no imparfait.
+T: Você precisa reconhecer, e não produzir. Ninguém conversa em passé simple. Ao contar a mesma história em voz alta, troque: il s'arrêta vira il s'est arrêté.
+T: As formas ajudam o brasileiro: il parla lembra ele falou, e ils parlèrent, eles falaram. Os verbos em -er fazem -a no singular e -èrent no plural. Muitos outros fazem -it, -ut ou -int.
+R: Do livro para a conversa|il regarda:il a regardé|il descendit:il est descendu|il prit:il a pris|il voulut:il a voulu|elles revinrent:elles sont revenues
+R: Irregulares muito frequentes|foi, era:il fut|teve:il eut|fez:il fit|disse:il dit|viu:il vit|veio:il vint
+N: Il fit é de faire, e il fut, de être. E cuidado: il dit e il finit são iguais no presente e no passé simple. Só o contexto decide.
+V: l'aube = o amanhecer = = Nous sommes partis à l'aube. = O fim da tarde é le crépuscule.
+V: rouler = rodar, andar (de carro) = = On a roulé toute la nuit. = Rouler vite: dirigir rápido.
+V: soudain = de repente = = Soudain, la porte s'est ouverte. = Mais escrito que tout à coup.
+V: un chemin = um caminho, uma estradinha = = Ce chemin mène au lac. = Perguntar o caminho: demander son chemin.
+V: faire signe de = fazer sinal para = = Il m'a fait signe d'entrer. = Faire signe à alguém de fazer.
+V: allumer = acender, ligar = = Allume la lampe, s'il te plaît. = Para fogo, luz e aparelhos.
+V: la menthe = a hortelã, a menta = = Un thé à la menthe, merci. = À la indica o sabor.
+V: un plateau = uma bandeja = = Elle a posé les verres sur le plateau. = Também um planalto, ou o cenário de TV.
+V: glisser = enfiar de leve, escorregar = = Il a glissé la lettre sous la porte. = Attention, ça glisse ! Cuidado, está escorregando!
+V: le goût = o gosto, o sabor = = J'aime le goût du citron. = Verbo: goûter, provar.
+V: la nuit tombe = anoitece, a noite cai = = En hiver, la nuit tombe tôt. = Com être no passado: la nuit est tombée.
+V: refroidir = esfriar = = Bois ton café, il va refroidir. = Fica frio: refroidit.
+M: « Elle prit le train de nuit. » À l'oral, on dit : elle ___ le train de nuit. = a pris / prend / prenait / est prise = Prit é passé simple de prendre: a pris.
+M: « Il fut très malade. » Le verbe est ___. = être / faire / avoir / falloir = Il fut vem de être. De faire seria il fit.
+M: « Ils parlèrent longtemps. » À l'oral : ils ___ longtemps. = ont parlé / parlaient / parlent / sont parlés = -èrent é plural dos verbos em -er.
+M: « Soudain, un homme entra. » À l'oral : un homme ___. = est entré / a entré / entrait / entre = Entrer usa être.
+M: « Il pleuvait quand elle arriva. » Le verbe qui décrit le décor est ___. = pleuvait / arriva / quand / elle = O imparfait pinta o cenário, e o passé simple traz a ação.
+X: Elle revint le lendemain : elle est [revenue] le lendemain. = revenir, passé composé = Revenir usa être e concorda com elle.
+X: Il fit un long voyage : il a [fait] un long voyage. = faire, passé composé = Il fit: il a fait.
+X: Nous vîmes la mer : nous avons [vu] la mer. = voir, passé composé = Particípio de voir: vu.
+X: Il m'a fait [signe] d'entrer. = sinal = Expressão sem artigo: faire signe.
+X: Il eut une idée : il a [eu] une idée. = avoir, passé composé = Il eut: il a eu. Os dois se pronunciam com ü.
+O: De repente, o carro parou. = soudain la voiture s'est arrêtée = Contando em voz alta: passé composé.
+O: Ele me fez sinal para segui-lo. = il m'a fait signe de le suivre = Faire signe de + infinitivo.
+O: Quando chegamos, a noite tinha caído. = quand nous sommes arrivés, la nuit était tombée = Plus-que-parfait com être.
+C: la voiture s'arrêta au milieu du chemin = O circunflexo está no ê de arrêter. O a final é do passé simple.
+C: il posa la main sur son cœur = Cœur se escreve com œ.
+I2: De volta em casa, a escritora conta o episódio a Luc, com um detalhe que não está no livro.
+D2: Luc: J'ai adoré ta page sur le thé. C'est vraiment arrivé ? = Adorei sua página sobre o chá. Aconteceu mesmo?
+D2: Claire: Oui, tout est vrai. Mais je n'ai pas raconté la fin. = Sim, é tudo verdade. Mas não contei o final.
+D2: Luc: Vas-y, je t'écoute ! = Conta, estou ouvindo!
+D2: Claire: Le soir, à l'hôtel, j'ai vidé mes poches. J'ai retrouvé mon billet… et un petit sac de menthe séchée. = À noite, no hotel, esvaziei os bolsos. Encontrei minha nota… e um saquinho de hortelã seca.
+D2: Luc: C'est le vieil homme qui l'avait mis là ? = Foi o velho que tinha posto ali?
+D2: Claire: Sa femme, je pense. Elle m'avait aidée à remettre mon manteau. = A mulher dele, acho. Ela tinha me ajudado a pôr o casaco de volta.
+D2: Luc: Et pourquoi tu ne l'as pas écrit ? = E por que você não escreveu isso?
+D2: Claire: Parce qu'on m'aurait accusée d'inventer ! Tiens, bois ton thé avant qu'il refroidisse. C'est justement cette menthe-là. = Porque teriam me acusado de inventar! Toma, beba seu chá antes que esfrie. É justamente aquela hortelã.
+Q2: O que Claire encontrou no bolso, além da nota? = Hortelã seca / Uma carta / Uma foto / Uma chave = Un petit sac de menthe séchée.
+Q2: Por que esse detalhe não está no livro? = Ela temia que não acreditassem / Ela tinha esquecido / A mulher pediu segredo / Não cabia na página = On m'aurait accusée d'inventer.
+Q2: Que boit Luc à la fin ? = Le thé fait avec la menthe du voyage / Un café froid / Un thé acheté à l'hôtel / Un verre d'eau = C'est justement cette menthe-là.
+P: Reconte a página do caderno para um amigo, em voz de conversa: quatro ou cinco frases, sem passé simple. = Ils allaient vers un village de l'Atlas quand le taxi s'est arrêté. Un vieil homme les a invités chez lui et sa femme a préparé du thé. Le chauffeur a réparé la voiture. La voyageuse a voulu payer, mais l'homme lui a rendu le billet. = Contou a parada do carro:(arrete|panne|taxi|voiture|moteur) ; Usou o passé composé:(a|ont|est|sont|s'est) \w+(e|i|u|s|t|es|is|us)\b ; Falou da hospitalidade:the|invite|accueilli|chez lui|maison ; Contou o que houve com o dinheiro:billet|argent|payer|poche = Ils allaient… quand… Un vieil homme… Elle a voulu payer, mais…
+P: Conte um encontro inesperado numa viagem sua: cenário no imparfait, ação no passé composé. = Il faisait nuit et j'étais perdu dans une petite ville. Une dame m'a vu et m'a fait signe de monter dans sa voiture. Elle m'a conduit jusqu'à la gare et n'a rien voulu accepter. = Pintou o cenário:(faisait|etait|etais|avait|avais|pleuvait|attendais|marchais|roulai|voyageais|etions) ; Contou a ação:(m'a|j'ai|je suis|a|on a|est|nous a) \w+ ; Apresentou a pessoa:dame|homme|femme|monsieur|garcon|fille|vieux|vieil|gens|voisin|chauffeur|quelqu'un|touriste|etudiant = Il faisait… J'étais… Soudain, une dame m'a…
+L: Soudain, la voiture s'est arrêtée. = De repente, o carro parou.
+L: Il m'a fait signe de le suivre. = Ele me fez sinal para segui-lo.
+L: Je n'ai pas oublié le goût de ce thé. = Não esqueci o gosto daquele chá.
+
+@B1-7-4|La cuisine des autres|Destacar com ce qui, ce que, ce dont|apresentar um prato, sua origem e o que ele representa
+I: Hugo janta pela primeira vez na casa de Nadia, cuja família é do Senegal.
+D: Hugo: Ça sent incroyablement bon ! Qu'est-ce que c'est ? = Está com um cheiro incrível! O que é?
+D: Nadia: Du thiéboudienne : du riz, du poisson et des légumes. C'est ce que ma mère prépare quand toute la famille est réunie. = Thiéboudienne: arroz, peixe e legumes. É o que minha mãe prepara quando a família toda está reunida.
+D: Hugo: Et ce qui donne cette couleur rouge, c'est quoi ? = E o que dá essa cor vermelha, o que é?
+D: Nadia: La tomate. Le riz cuit dans la sauce, et c'est ce qui fait tout le goût. = O tomate. O arroz cozinha no molho, e é isso que dá todo o sabor.
+D: Hugo: Il n'y a qu'un seul plat ? Tu as oublié les assiettes ? = Só tem uma travessa? Você esqueceu os pratos?
+D: Nadia: Non, on mange tous dans le même plat ! Chacun reste devant sa part, et on pousse les meilleurs morceaux vers l'invité. = Não, todo mundo come da mesma travessa! Cada um fica na sua parte, e a gente empurra os melhores pedaços para o convidado.
+D: Hugo: Ah, c'est pour ça que j'ai une montagne de poisson devant moi ! = Ah, é por isso que tenho uma montanha de peixe na minha frente!
+D: Nadia: Voilà. Ce dont j'ai peur, c'est que tu n'aies plus faim pour le dessert. = Pois é. Do que eu tenho medo é de você não ter mais fome para a sobremesa.
+D: Hugo: Ne t'inquiète pas. Ce que je ne finis pas, je l'emporte ! = Não se preocupe. O que eu não terminar, eu levo!
+Q: Por que não há pratos na mesa? = Todos comem da mesma travessa / Nadia se esqueceu deles / Os pratos estão sujos / O prato se come com pão = On mange tous dans le même plat.
+Q: Por que Hugo tem tanto peixe à sua frente? = É o convidado / Pediu mais / Os outros não gostam / Sentou no lugar de Nadia = On pousse les meilleurs morceaux vers l'invité.
+Q: Qu'est-ce qui donne son goût au riz ? = Il cuit dans la sauce / On le mange très chaud / Il est préparé la veille / On y ajoute du citron = Le riz cuit dans la sauce, et c'est ce qui fait tout le goût.
+G: Ce qui, ce que, ce dont
+T: Os três traduzem o nosso o que. A escolha depende do papel na frase. Ce qui é sujeito e vem antes do verbo: ce qui me plaît. Ce que é objeto e vem antes de um novo sujeito: ce que j'aime.
+T: Ce dont entra quando o verbo pede de: avoir peur de, être fier de, avoir envie de. Ce dont j'ai envie, c'est d'un café.
+T: Começar por ce qui ou ce que e retomar com c'est dá destaque: ce que je préfère, c'est la sauce. É a forma francesa de dizer o que eu prefiro mesmo é o molho.
+R: Qual deles?|sujeito:ce qui compte, c'est le goût|objeto:ce que je préfère, c'est la sauce|verbo com de:ce dont je suis fier, c'est ma recette|tudo o que:tout ce que tu veux
+N: O thiéboudienne é o prato nacional do Senegal. O nome vem do wolof, língua muito falada no país, e a grafia em francês varia.
+V: ça sent bon = está com cheiro bom = = Ça sent bon dans la cuisine ! = Sentir com adjetivo no masculino. Contrário: ça sent mauvais.
+V: cuire = cozinhar (o alimento) = = Le riz cuit dans la sauce. = Quem cozinha é a pessoa: elle cuisine.
+V: réuni = reunido = = Toute la famille est réunie. = Une réunion é sobretudo de trabalho.
+V: une part = uma parte, uma fatia = = Tu veux une autre part de gâteau ? = Porção que cabe a cada um.
+V: pousser = empurrar = = Poussez la porte, s'il vous plaît. = Puxar é tirer. Pousser não é puxar!
+V: emporter = levar consigo = = C'est à emporter ou sur place ? = Levar uma coisa ao sair.
+V: avoir honte de = ter vergonha de = = Il a honte de son accent. = Vergonha tímida é la gêne.
+V: être fier de = ter orgulho de = = Je suis fier de toi. = Feminino: fière. O r soa nos dois.
+V: gras = gorduroso = = Ce fromage est très gras. = Feminino: grasse. O dia: faire la grasse matinée, dormir até tarde.
+V: se disputer = disputar entre si, brigar = = Deux villes se disputent cette recette. = Com objeto, é disputar alguma coisa.
+V: un amateur = um apreciador, um amador = = C'est un amateur de fromage. = Aqui não quer dizer iniciante.
+V: compter = ter importância, contar = = Ce qui compte, c'est d'être ensemble. = Mesmo verbo de contar números.
+M: ___ me plaît, c'est l'ambiance. = Ce qui / Ce que / Ce dont / Que = Sujeito de plaît: ce qui.
+M: ___ je préfère, c'est le dessert. = Ce que / Ce qui / Ce dont / Quoi = Objeto de préfère: ce que.
+M: ___ elle est fière, c'est sa recette. = Ce dont / Ce qu' / Ce qui / De que = Être fier de: ce dont.
+M: Prends tout ___ tu veux. = ce que / ce qui / que / dont = Tudo o que: tout ce que.
+M: Je ne comprends pas ___ se passe. = ce qui / ce que / qu'est-ce qui / ce dont = Sujeito de se passe: ce qui.
+X: Ce [dont] j'ai envie, c'est d'un bon café. = uma palavra = Avoir envie de: ce dont.
+X: Ce [qui] compte, c'est le goût. = uma palavra = Sujeito de compte: qui.
+X: Ce [que] ma grand-mère cuisine est toujours délicieux. = uma palavra = Objeto de cuisine: que.
+X: Ça [sent] bon ! Tu as fait un gâteau ? = sentir = Ça sent bon: cheira bem.
+X: Elle est très [fière] de son fils. = orgulhosa = Fier faz fière no feminino.
+O: O que eu prefiro é a sobremesa. = ce que je préfère, c'est le dessert = Ce que… c'est…
+O: É do que mais preciso. = c'est ce dont j'ai le plus besoin = Avoir besoin de: ce dont.
+O: Não sei o que aconteceu. = je ne sais pas ce qui s'est passé = Sujeito de se passer: ce qui.
+C: ce qui compte, c'est le goût = Compte: mpt se reduz a um som nasal e t.
+C: tout ce que tu veux = Tout, com t mudo antes de ce.
+I2: LER Uma revista de culinária conta a história de um prato do Québec.
+D2: Article: Des frites, du fromage en grains et une sauce brune bien chaude : voilà la poutine, sans doute le plat le plus connu du Québec. = Batatas fritas, queijo em grãos e um molho escuro bem quente: eis a poutine, provavelmente o prato mais conhecido do Québec.
+D2: Article: Elle est née à la campagne, dans les années cinquante. Ce qui était au départ un plat rapide et bon marché a ensuite conquis les grandes villes. = Ela nasceu no interior, nos anos cinquenta. O que no começo era um prato rápido e barato depois conquistou as grandes cidades.
+D2: Article: Qui l'a inventée ? Plusieurs villes se disputent cet honneur, et chacune a sa propre histoire à raconter. = Quem a inventou? Várias cidades disputam essa honra, e cada uma tem sua própria história para contar.
+D2: Article: Ce qui compte vraiment, disent les amateurs, c'est le fromage : quand il est bien frais, il fait un petit bruit sous la dent. = O que realmente importa, dizem os apreciadores, é o queijo: quando está bem fresco, faz um barulhinho entre os dentes.
+D2: Article: Pendant longtemps, certains ont eu un peu honte de ce plat simple et gras. Aujourd'hui, on en trouve même dans des restaurants chics. = Por muito tempo, alguns tiveram um pouco de vergonha desse prato simples e gorduroso. Hoje, ele é encontrado até em restaurantes chiques.
+D2: Article: Ce dont beaucoup de Québécois sont fiers, ce n'est donc pas seulement une recette. C'est aussi un souvenir de fin de soirée, partagé entre amis. = O que orgulha muitos quebequenses, portanto, não é só uma receita. É também uma lembrança de fim de noite, dividida entre amigos.
+Q2: Quem inventou a poutine, segundo o texto? = Não há acordo sobre isso / Um chef de um restaurante chique / Um grupo de amigos de Montréal / Um produtor de queijo = Plusieurs villes se disputent cet honneur.
+Q2: Como se reconhece um bom queijo de poutine? = Pelo barulho ao morder / Pela cor escura / Pelo cheiro forte / Pela textura derretida = Quand il est bien frais, il fait un petit bruit sous la dent.
+Q2: Comment l'image de ce plat a-t-elle changé ? = On en était parfois gêné, on en est fier / Il était cher, il est devenu bon marché / Il était à la mode, on l'a oublié / Il venait des villes, il est parti à la campagne = Certains ont eu un peu honte… Aujourd'hui, on en trouve même dans des restaurants chics.
+P: Apresente a um francês um prato da sua família: ingredientes, origem e o que ele representa. = Chez nous, le dimanche, on mange du poulet avec du riz et des légumes. C'est ce que mon grand-père préparait pour toute la famille. Ce que je préfère, c'est la sauce. Ce dont je suis fier, c'est de connaître sa recette. = Citou ingredientes:riz|poulet|viande|poisson|fromage|haricot|legume|farine|sauce|mais|manioc|oeuf|sucre|lait|tomate|pomme ; Usou ce qui, ce que ou ce dont:ce (qui|que|qu'|dont) ; Usou outro deles ou repetiu:ce (qui|que|qu'|dont).*ce (qui|que|qu'|dont) ; Falou da origem ou da memória:famille|grand|mere|pere|region|tradition|enfance|dimanche|fete|\bnee?\b|vient = Chez nous, on mange… Ce que je préfère, c'est… Ce dont je suis fier, c'est…
+P: Alguém serviu um prato que você não consegue terminar. Recuse mais uma porção com gentileza e elogie. = Merci beaucoup, c'était délicieux, mais je n'ai vraiment plus faim. Ce qui m'a surpris, c'est le goût du citron. Est-ce que je peux emporter une petite part ? = Recusou com cortesia:merci|c'est gentil|desole ; Explicou:plus faim|trop mange|plus de place|fini ; Elogiou:delicieux|bon|excellent|gout|adore|surpris|merveilleux|regale = Merci, c'était… mais… Ce que j'ai préféré, c'est…
+L: Ça sent incroyablement bon ! = Está com um cheiro incrível!
+L: Ce que je préfère, c'est la sauce. = O que eu prefiro é o molho.
+L: Ce dont je suis fier, c'est ma recette. = Do que me orgulho é da minha receita.
+
+@B1-7-5|Partir ou rester ?|O que teria sido: hipóteses e regrets, tu me manques|pesar uma escolha de vida e falar do que se perde e se ganha
+I: Sophie recebeu uma proposta de trabalho no exterior e pede a opinião de Marc.
+D: Sophie: On me propose un poste à Montréal. Toi qui y as vécu six ans, tu partirais ? = Me ofereceram um cargo em Montréal. Você, que morou lá seis anos, iria?
+D: Marc: Sans hésiter. Si je n'étais pas parti, je ne serais pas la même personne aujourd'hui. = Sem hesitar. Se eu não tivesse ido, não seria a mesma pessoa hoje.
+D: Sophie: Et pourtant, tu es rentré. = E, no entanto, você voltou.
+D: Marc: Mon père est tombé malade. Si j'étais resté là-bas, je l'aurais regretté toute ma vie. = Meu pai ficou doente. Se eu tivesse ficado lá, teria me arrependido a vida toda.
+D: Sophie: Et le travail ? Tu as retrouvé la même chose ici ? = E o trabalho? Você conseguiu a mesma coisa aqui?
+D: Marc: Non. Si j'avais gardé mon poste, je gagnerais deux fois plus. Mais je verrais mon père deux fois par an. = Não. Se eu tivesse ficado no cargo, ganharia o dobro. Mas veria meu pai duas vezes por ano.
+D: Sophie: Qu'est-ce qui t'a le plus manqué, à Montréal ? = Do que você mais sentiu falta em Montréal?
+D: Marc: Les dimanches en famille. Et maintenant que je suis ici, c'est la neige qui me manque… et les amis. = Dos domingos em família. E agora que estou aqui, sinto falta é da neve… e dos amigos.
+D: Sophie: En somme, on regrette toujours quelque chose. = Em suma, a gente sempre se arrepende de alguma coisa.
+D: Marc: Oui. Alors, autant choisir ce qu'on veut regretter ! = Sim. Então é melhor escolher do que se arrepender!
+Q: Por que Marc voltou? = Por causa da saúde do pai / Por causa do frio / Porque perdeu o cargo / Porque ganhava pouco = Mon père est tombé malade.
+Q: O que ele perdeu ao voltar? = Um salário melhor / A casa que tinha comprado / O contato com a família / A nacionalidade canadense = Si j'avais gardé mon poste, je gagnerais deux fois plus.
+Q: Que conseille Marc, au fond ? = De partir, en acceptant qu'on perd toujours quelque chose / De rester près de sa famille / D'attendre une meilleure offre / De partir pour gagner plus = Sans hésiter. Autant choisir ce qu'on veut regretter.
+G: Passado irreal com efeito hoje, manquer
+T: Você já conhece si j'avais su, je serais venu, em que tudo ficou no passado. Quando a consequência é de hoje, a segunda parte vai para o condicional simples: si j'avais gardé mon poste, je gagnerais plus aujourd'hui.
+T: Lamentar um fato: regretter de + infinitivo. Se o fato já passou, avoir ou être + particípio: je regrette d'être parti, je regrette de ne pas avoir appris l'allemand.
+T: Manquer funciona ao contrário do português. Quem faz falta é o sujeito: tu me manques, você me faz falta, ou seja, sinto sua falta. Je te manque quer dizer que você sente a minha.
+R: Se eu tivesse…|efeito no passado:si j'étais resté, je l'aurais vu|efeito hoje:si j'étais resté, je vivrais là-bas|arrependimento:je regrette d'être parti|sem arrependimento:je ne regrette pas d'avoir essayé
+R: Sentir falta|de você:tu me manques|da minha mãe:ma mère me manque|dos amigos:mes amis me manquent|ele sente de nós:nous lui manquons
+N: Saudade não tem palavra única em francês. Conforme o caso: tu me manques, j'ai le mal du pays, j'ai la nostalgie de cette époque.
+V: manquer à = fazer falta a = = Tu manques beaucoup à tes parents. = Seus pais sentem sua falta. Manquer le train é perder o trem.
+V: sans hésiter = sem hesitar = = Elle a accepté sans hésiter. = Hesitar entre duas coisas: hésiter entre.
+V: tomber malade = ficar doente, adoecer = = Il est tombé malade en mars. = Com être. Para doença, não use rester nem devenir.
+V: regretter de = arrepender-se de = = Je regrette d'avoir crié. = Com infinitivo. Na carta formal, lamentar.
+V: en somme = em suma = = En somme, tout le monde est content. = Também bref, na conversa.
+V: autant = é melhor, tanto faz então = = Il pleut, autant rester ici. = Autant + infinitivo: já que é assim, melhor.
+V: toute ma vie = a vida toda = = Je m'en souviendrai toute ma vie. = Português: artigo. Francês: possessivo.
+V: par peur = por medo = = Il n'a rien dit par peur. = Sem artigo. Par peur de se tromper.
+V: une librairie = uma livraria = = Elle travaille dans une librairie. = A biblioteca é la bibliothèque.
+V: la caisse = o caixa = = Le chat dort sur la caisse. = De loja ou supermercado. Também uma caixa grande.
+V: refuser = recusar = = J'ai refusé leur offre. = Refuser de + infinitivo.
+V: se dire = pensar consigo mesmo = = Je me suis dit que c'était trop tard. = Literalmente, dizer a si mesmo.
+M: Si j'avais étudié le droit, je ___ avocat aujourd'hui. = serais / serai / étais / sois = Efeito hoje: condicional simples.
+M: Je pense souvent à ma sœur. Elle ___. = me manque / je manque / manque de moi / je la manque = Quem faz falta é o sujeito: elle.
+M: Je regrette ___ si vite à son message. = d'avoir répondu / de répondu / avoir répondu / que répondre = Regretter de + avoir + particípio.
+M: Si tu ___ ce travail, tu habiterais à Genève maintenant. = avais accepté / aurais accepté / as accepté / accepterais = Depois de si, nunca condicional.
+M: Le bus ne passe plus. ___ rentrer à pied ! = Autant / Tant / Tellement / Aussi = Autant + infinitivo: então é melhor.
+X: Si nous étions partis plus tôt, nous [serions] déjà chez nous. = être = Efeito agora: condicional presente.
+X: Tes amis te [manquent] ? = manquer, presente = O sujeito é tes amis, no plural.
+X: Je regrette de ne pas [avoir] pris de photos. = uma palavra = Infinitivo passado de prendre: avoir pris.
+X: Il est [tombé] malade juste avant le voyage. = ficar (doente) = Tomber malade, com être.
+X: Si je n'avais pas raté ce train, je ne t'[aurais] jamais rencontrée. = avoir = Tudo no passado: condicional passado.
+O: Sinto falta dos meus amigos. = mes amis me manquent = Quem faz falta é o sujeito.
+O: Não me arrependo de ter ido embora. = je ne regrette pas d'être parti = Partir usa être.
+O: Se eu tivesse ficado, eu ganharia mais. = si j'étais resté, je gagnerais plus = Passado irreal com efeito hoje.
+C: tu me manques beaucoup = Manques: qu, e s mudo.
+C: je regrette d'avoir refusé = Refusé é particípio, com acento.
+I2: Élise recusou um emprego em Lisboa há cinco anos. Ela deixa um áudio para uma amiga que hesita.
+D2: Élise: Salut Emma, c'est Élise. Tu me demandes si je regrette d'avoir refusé ce poste à Lisbonne. = Oi, Emma, é a Élise. Você me pergunta se eu me arrependo de ter recusado aquele cargo em Lisboa.
+D2: Élise: La première année, oui, tous les jours. Je regardais les photos de celle qui l'avait accepté, et je me disais : ça aurait pu être moi. = No primeiro ano, sim, todo dia. Eu olhava as fotos de quem tinha aceitado e pensava: podia ter sido eu.
+D2: Élise: Et puis, j'ai ouvert ma librairie. Si j'étais partie, elle n'existerait pas, et je n'aurais pas ce gros chat qui dort sur la caisse. = Aí abri minha livraria. Se eu tivesse ido, ela não existiria, e eu não teria esse gato gordo que dorme em cima do caixa.
+D2: Élise: Ce que je regrette, ce n'est pas d'être restée. C'est d'avoir dit non par peur, sans même visiter la ville. = O que eu lamento não é ter ficado. É ter dito não por medo, sem nem visitar a cidade.
+D2: Élise: Alors, un conseil : passe trois jours là-bas, marche dans les rues, parle aux gens, et décide après. = Então, um conselho: passe três dias lá, ande pelas ruas, converse com as pessoas e decida depois.
+D2: Élise: Et si tu pars, tu vas me manquer. Mais ça, ce n'est pas une raison pour rester ! Je t'embrasse. = E se você for, vou sentir sua falta. Mas isso não é motivo para ficar! Um beijo.
+Q2: De que Élise se arrepende de verdade? = Do motivo da recusa / De ter ficado / De ter aberto a livraria / De ter visitado a cidade = C'est d'avoir dit non par peur.
+Q2: O que não existiria se ela tivesse ido? = A livraria dela / A amizade com Emma / O apartamento dela / O cargo em Lisboa = Si j'étais partie, elle n'existerait pas.
+Q2: Que conseille-t-elle à Emma ? = D'aller voir la ville avant de décider / D'accepter tout de suite / De rester pour leur amitié / D'ouvrir un commerce = Passe trois jours là-bas… et décide après.
+P: Pense numa escolha importante da sua vida. O que seria diferente hoje se você tivesse escolhido outra coisa? = Si j'avais choisi le droit au lieu de la médecine, je travaillerais déjà. J'aurais plus de temps, mais mes amis de la fac me manqueraient. Je ne regrette pas d'avoir choisi ce chemin. = Montou a hipótese no passado:\bs(i|'il).*(avais|avait|etais|etait|avions|etions) \w+ ; Disse o efeito hoje:\w+r(ais|ait|ions|aient)\b ; Falou de arrependimento:regrett|heureu|content|dommage = Si j'avais choisi…, je… aujourd'hui. Je ne regrette pas de…
+P: Você está morando fora. Escreva a alguém da família dizendo do que e de quem sente falta. = Salut maman, tout va bien ici, mais tu me manques. Les repas du dimanche me manquent aussi. Je ne regrette pas d'être parti, mais j'ai un peu le mal du pays. = Disse de quem sente falta:(me|m') ?manqu ; Falou de uma segunda coisa:aussi|et|surtout|mal du pays|manqu.*manqu ; Equilibrou:mais|pourtant|malgre|heureusement|cependant = Tu me manques. … me manquent aussi. Mais…
+L: Tu me manques beaucoup. = Sinto muito a sua falta.
+L: Si j'étais resté, je gagnerais plus. = Se eu tivesse ficado, ganharia mais.
+L: Je ne regrette pas d'être parti. = Não me arrependo de ter ido.
+
+@B1-7-6|Un an ailleurs|Missão do bloco 7: aconselhar quem vai partir|comparar experiências no exterior e responder a um amigo indeciso|missao
+I: Um programa de rádio recebe Emma, que passa um ano em Bruxelas, e Luc, que está na cidade de Québec.
+D: Journaliste: Vous avez tout quitté pour un an. Emma, qu'est-ce qui vous a surprise à Bruxelles ? = Vocês largaram tudo por um ano. Emma, o que surpreendeu você em Bruxelas?
+D: Emma: Les langues ! Tout est écrit en français et en néerlandais. Bien que je lise les deux noms, je me trompe encore d'arrêt de tram. = As línguas! Tudo é escrito em francês e em holandês. Embora eu leia os dois nomes, ainda erro a parada do bonde.
+D: Journaliste: Et vous, Luc, à Québec ? = E você, Luc, em Québec?
+D: Luc: Malgré tout ce qu'on m'avait dit, j'ai sous-estimé le froid. Le premier jour, mes cheveux mouillés ont gelé dans la rue. = Apesar de tudo o que tinham me dito, subestimei o frio. No primeiro dia, meu cabelo molhado congelou na rua.
+D: Journaliste: Vous avez pensé à rentrer ? = Pensou em voltar?
+D: Luc: Oui, en janvier. Et puis mes voisins m'ont appris à patiner. Si j'étais rentré, je n'aurais jamais connu ça. = Sim, em janeiro. Aí meus vizinhos me ensinaram a patinar. Se eu tivesse voltado, nunca teria conhecido isso.
+D: Emma: Moi, ce qui m'a aidée, c'est une chorale. J'y allais pour chanter, et j'y ai trouvé une bande d'amis. = No meu caso, o que me ajudou foi um coral. Eu ia para cantar e achei ali uma turma de amigos.
+D: Journaliste: Donc, votre conseil, c'est de s'inscrire quelque part ? = Então o conselho de vocês é se inscrever em alguma coisa?
+D: Emma: Exactement. N'importe où, mais dès la première semaine ! = Exatamente. Em qualquer lugar, mas já na primeira semana!
+Q: Que dificuldade Emma ainda tem? = Errar a parada do bonde / Entender o sotaque / Fazer amigos / Suportar o frio = Je me trompe encore d'arrêt de tram.
+Q: O que fez Luc ficar? = Os vizinhos e a patinação / Um coral / A chegada do verão / Um emprego novo = Mes voisins m'ont appris à patiner.
+Q: Quel conseil Emma donne-t-elle ? = Rejoindre vite une activité / Apprendre une troisième langue / Attendre quelques mois / Rentrer souvent chez soi = S'inscrire quelque part, dès la première semaine.
+G: Aconselhar quem hesita
+T: Um bom conselho por escrito tem quatro passos: mostrar que entendeu, dar a sua posição, contar um exemplo e deixar a decisão com o outro. Je comprends que tu hésites. À ta place, je partirais. C'est toi qui décides.
+T: Reaproveite o bloco: bien que e malgré para o obstáculo, ce qui e ce dont para destacar, si j'avais… para o arrependimento, tu me manques para o que fica para trás.
+T: Je comprends que tu hésites pede subjuntivo, porque comprendre, aqui, é achar natural. Nos verbos em -er, a diferença não aparece: que tu hésites. Aparece em je comprends que tu sois inquiet.
+R: Para responder|entender:je comprends que tu sois inquiet|posição:à ta place, je partirais|obstáculo:malgré la distance, vous resterez proches|arrependimento:si tu refuses, tu risques de le regretter|liberdade:c'est à toi de décider
+N: Bruxelas é oficialmente bilíngue, francês e holandês. Québec é ao mesmo tempo o nome da província e o da sua capital. Por isso se diz au Québec para a província e à Québec para a cidade.
+V: tout quitter = largar tudo = = Il a tout quitté pour voyager. = Tout vai entre o auxiliar e o particípio.
+V: se tromper d'arrêt = errar a parada = = Je me suis trompé d'arrêt. = Se tromper de, sem artigo: de jour, de porte.
+V: sous-estimer = subestimar = = J'ai sous-estimé la difficulté. = Contrário: surestimer.
+V: geler = congelar = = Le lac a gelé cette nuit. = Il gèle: está geando, faz menos de zero.
+V: patiner = patinar = = On patine sur la rivière. = Patins: des patins.
+V: une chorale = um coral = = Elle chante dans une chorale. = Feminino. O recife é le corail.
+V: une bande d'amis = uma turma de amigos = = C'est ma bande d'amis du lycée. = Banda de música é un groupe.
+V: attirer = atrair = = Ce projet m'attire beaucoup. = Falso parente de atirar, que é tirer.
+V: la solitude = a solidão = = La solitude me fait peur. = Sozinho: seul.
+V: soutenir = apoiar = = Ma famille me soutient. = Conjuga como tenir. Um apoio: un soutien.
+V: s'en mordre les doigts = arrepender-se amargamente = = Il a refusé, et il s'en mord les doigts. = Imagem: morder os dedos de arrependimento.
+V: à ma place = no meu lugar = = Que ferais-tu à ma place ? = À ta place, com condicional, dá conselho.
+M: Je comprends que tu ___ peur de partir seul. = aies / as / auras / avais eu = Comprendre que, no sentido de achar natural: subjuntivo.
+M: ___ me fait peur, c'est la solitude. = Ce qui / Ce que / Ce dont / Qui = Sujeito de fait: ce qui.
+M: ___ le prix du billet, ils sont venus me voir. = Malgré / Bien que / Même si / Pourtant = Com substantivo: malgré.
+M: Si tu avais dit oui, tu ___ déjà là-bas. = serais / seras / étais / aurais = Efeito hoje: condicional de être.
+M: ___ ta place, j'accepterais. = À / Dans / En / Sur = Conselho: à ta place.
+X: Ta famille va te [manquer], c'est normal. = fazer falta = Quem faz falta é ta famille.
+X: Bien que ce [soit] loin, on viendra te voir. = être = Bien que + subjuntivo.
+X: Je me suis trompé [de] porte. = uma palavra = Se tromper de, sem artigo.
+X: C'est à toi [de] décider. = uma palavra = C'est à alguém de fazer: cabe a você.
+X: Ce [dont] j'ai besoin, c'est d'un conseil. = uma palavra = Avoir besoin de: ce dont.
+O: No seu lugar, eu aceitaria. = à ta place, j'accepterais = À ta place + condicional.
+O: O que me atrai é o estágio. = ce qui m'attire, c'est le stage = Ce qui: sujeito.
+O: Se eu tivesse recusado, eu me arrependeria. = si j'avais refusé, je le regretterais = Regretter leva o objeto: le.
+C: malgré la distance, il me soutient = Soutient: como tient, com t mudo.
+C: c'est à toi de décider = C'est à: faz a ligação com t.
+I2: LER Um amigo escreve pedindo conselho.
+D2: Thomas: Salut ! J'ai une nouvelle, et j'ai besoin de ton avis. On m'accepte pour un semestre à Liège, en Belgique. = Oi! Tenho uma novidade e preciso da sua opinião. Me aceitaram para um semestre em Liège, na Bélgica.
+D2: Thomas: Ce qui m'attire, c'est le stage : l'équipe est excellente, et j'aurais un vrai projet à moi. = O que me atrai é o estágio: a equipe é excelente, e eu teria um projeto só meu.
+D2: Thomas: Ce dont j'ai peur, c'est la solitude. Bien que je sois bavard, je mets des mois à me faire de vrais amis. = Do que eu tenho medo é da solidão. Embora eu seja falante, levo meses para fazer amigos de verdade.
+D2: Thomas: En plus, ma copine reste ici. Elle dit qu'elle me soutient, mais je vois bien qu'elle est triste. = Além disso, minha namorada fica aqui. Ela diz que me apoia, mas dá para ver que está triste.
+D2: Thomas: L'année dernière, j'ai déjà refusé un séjour en Suisse, et je m'en mords encore les doigts. = No ano passado, já recusei uma temporada na Suíça, e me arrependo amargamente até hoje.
+D2: Thomas: Je dois répondre avant vendredi. Qu'est-ce que tu ferais à ma place ? Sois franc ! = Tenho que responder antes de sexta. O que você faria no meu lugar? Seja franco!
+Q2: O que mais preocupa Thomas na partida? = Ficar sozinho / Não entender a língua / Gastar demais / Trabalhar mal na equipe = Ce dont j'ai peur, c'est la solitude.
+Q2: O que aconteceu no ano anterior? = Ele recusou uma oportunidade e lamenta / Ele morou na Suíça / Ele terminou um namoro / Ele não foi aceito num estágio = J'ai déjà refusé un séjour en Suisse, et je m'en mords encore les doigts.
+Q2: Que pense vraiment sa copine, selon Thomas ? = Elle est triste, même si elle l'encourage / Elle veut partir avec lui / Elle est contre ce départ et le dit / Elle est contente d'être seule = Elle dit qu'elle me soutient, mais je vois bien qu'elle est triste.
+P: Responda a Thomas em cinco a sete frases: mostre que entendeu, dê sua posição, responda ao medo da solidão e fale da namorada. = Salut Thomas ! Je comprends que tu sois inquiet, mais à ta place, je partirais. Si tu refuses encore, tu vas le regretter, comme l'année dernière. Pour la solitude, inscris-toi à une activité dès la première semaine. Ta copine va te manquer, c'est sûr. Malgré la distance, vous pourrez vous voir souvent : la Belgique, ce n'est pas si loin. C'est à toi de décider ! = Mostrou que entendeu:comprends|normal|c'est vrai|imagine ; Deu a posição:a ta place|si j'etais toi|je (partirais|resterais|dirais|refuserais|pense)|accepte|pars|reste ; Respondeu à solidão:solitude|seul|amis|inscri|activite|rencontr ; Falou da namorada:copine|distance|elle|vous = Salut Thomas ! Je comprends que… À ta place, je… Ta copine…
+P: Um ouvinte pergunta por que deveria conhecer a sua cidade. Convença-o: o que atrai, o que surpreende e o que ele deve provar. = Ce qui attire les visiteurs, c'est l'accueil. Bien que ma ville soit loin de la mer, on ne s'ennuie jamais. Ce qui surprend, c'est la cuisine : goûtez le fromage avec un café ! Si vous étiez venu l'année dernière, vous seriez déjà amoureux de Minas. = Destacou com ce qui ou ce que:ce (qui|que|qu'|dont) ; Usou uma ressalva:bien qu|malgre|meme s|pourtant ; Recomendou algo:gout|mang|visit|il faut|essay|prenez|decouvr|voir|allez|venez = Ce qui attire… Bien que ma ville soit… Goûtez…
+P: Escreva o recado que você deixaria no seu último dia de um ano no exterior: o que descobriu, do que vai sentir falta e um arrependimento. = Merci à tous pour cette année. J'ai découvert une ville froide et des gens adorables. Nos soirées vont me manquer. Je regrette de ne pas avoir appris à patiner plus tôt. Si je n'étais pas venu, je n'aurais jamais connu tout ça ! = Contou uma descoberta:decouvert|appris|connu|compris|rencontre ; Disse do que sentirá falta:manqu ; Falou de arrependimento:regrett|j'aurais (du|pu|aime)|dommage|si j'avais|si je n'etais = J'ai découvert… … va me manquer. Je regrette de…
+L: À ta place, je partirais. = No seu lugar, eu iria.
+L: Vos amis vont vous manquer. = Vocês vão sentir falta dos amigos.
+L: C'est à toi de décider. = Quem decide é você.

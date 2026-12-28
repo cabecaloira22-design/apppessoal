@@ -8,25 +8,26 @@ const fr=(t,c='')=>`<span lang="fr" class="fr ${c}">${esc(t)}</span>`;
 let S=null,toque=Date.now();
 
 /* ---------- conteúdo ---------- */
-const CT={curso:null,aulas:{},ordem:[],itens:{},porK:{},vocab:{},verbos:[],cenas:[]};
+const CT={curso:null,aulas:{},ordem:[],itens:{},porK:{},vocab:{},verbos:[],cenas:[],nivel:{}};
 async function carregarConteudo(){
   const j=u=>fetch(u).then(r=>{if(!r.ok)throw new Error(u);return r.json();});
   [CT.curso,CT.verbos,CT.cenas]=await Promise.all([j('curso.json'),j('verbos.json'),j('cenas.json')]);
-  CT.ordem=CT.curso.blocos.flatMap(b=>b.aulas);
-  for(const a of await Promise.all(CT.ordem.map(id=>j(`aulas/${id}.json`)))){
-    CT.aulas[a.id]=a;const via=x=>({...x,a:x.a&&a.id+'/'+x.a});
-    const reg=(x,h,dial,ehT)=>{const y=via(x);CT.itens[x.id]={x:y,h,aula:a.id,dial,ehT};const k=x.k||x.id;(CT.porK[k]=CT.porK[k]||[]).push(x.id);};
-    const dial=b=>({nome:b.nome,intro:b.intro,falas:b.falas.map(via)});
-    a.blocos.forEach(b=>{const d=b.falas?dial(b):null;if(d)a.dial=d;
-      (b.itens||[]).forEach(x=>reg(x,b.tipo==='fala'?'fala':b.tipo==='producao'?'escrita':b.tipo==='listening'||x.t==='dit'||x.t==='esc'?'escuta':x.t==='par'?'vocabulario':/leitura$/.test(x.k||'')?'leitura':'gramatica',d));
-      (b.vocab||[]).forEach(w=>{CT.vocab[w.id]={...via(w),aula:a.id};});});
-    if(a.transferencia){const d=dial(a.transferencia);a.tdial=d;a.transferencia.itens.forEach(x=>reg(x,x.t==='aberta'?'escrita':'escuta',d,true));}
+  CT.ordem=CT.curso.niveis.flatMap(n=>n.blocos.flatMap(b=>b.aulas));
+  CT.curso.niveis.forEach(n=>n.blocos.forEach(b=>b.aulas.forEach(a=>{CT.nivel[a]=n.id;})));
+  for(const pac of await Promise.all(CT.curso.niveis.map(n=>j(`pacotes/${n.id}.json`))))for(const a of pac){
+    CT.aulas[a.id]=a;
+    const reg=(x,h,dial,ehT)=>{CT.itens[x.id]={x,h,aula:a.id,dial,ehT};const k=x.k||x.id;(CT.porK[k]=CT.porK[k]||[]).push(x.id);};
+    const dial=(b,ch)=>({chave:a.id+ch,nome:b.nome,intro:b.intro,ler:!!b.ler,falas:b.falas});
+    a.blocos.forEach(b=>{let d=null;if(b.falas){d=dial(b,b.n===2?'/2':'');a[b.n===2?'dial2':'dial']=d;}
+      (b.itens||[]).forEach(x=>reg(x,b.tipo==='fala'?'fala':b.tipo==='producao'?'escrita':b.ler?'leitura':b.tipo==='listening'||x.t==='dit'||x.t==='esc'?'escuta':x.t==='par'?'vocabulario':/leitura$/.test(x.k||'')?'leitura':'gramatica',d));
+      (b.vocab||[]).forEach(w=>{CT.vocab[w.id]={...w,aula:a.id};});});
+    if(a.transferencia){const d=dial(a.transferencia,'/t');a.tdial=d;a.transferencia.itens.forEach(x=>reg(x,x.t==='aberta'?'escrita':'escuta',d,true));}
   }
 }
 
 /* ---------- áudio ---------- */
 const som=new Audio();som.preload='auto';let parar=null;
-function tocar(a,vel=1){som.pause();som.src=`audio/${a}.mp3`;som.load();som.preservesPitch=som.webkitPreservesPitch=true;som.defaultPlaybackRate=som.playbackRate=vel;return som.play();}
+function tocar(a,vel=1){som.pause();som.src=`${/^(verbos|padaria)\//.test(a)?'audio':'som'}/${a}.mp3`;som.load();som.preservesPitch=som.webkitPreservesPitch=true;som.defaultPlaybackRate=som.playbackRate=vel;return som.play();}
 function silenciar(){if(parar){const f=parar;parar=null;f();}som.pause();}
 const avisar=t=>{const e=$('#er');if(e)e.textContent=t;};
 const falhou=e=>{if(e&&e.name==='AbortError')return;if(S&&S.p&&S.p.dial)S.semAudio=true;avisar('O áudio não tocou. Confira a internet e toque de novo.');const b=$('#ler');if(b)b.hidden=false;};
@@ -49,7 +50,7 @@ function resolver(id){
   if(h>=0){const a=b.slice(0,h),q=b.slice(h+1);
     if(q==='carta'||q==='pal')return{...p,v:q==='carta'?'carta':'palavra',w:CT.vocab[a],aula:CT.vocab[a].aula,nome:q==='carta'?'Revisão':'Palavras'};
     const A=CT.aulas[a];if(q==='licao')return{...p,v:'licao',aula:a,bl:A.blocos.find(x=>x.tipo==='licao'),nome:'Descoberta'};
-    return{...p,v:q==='txt'?'texto':'dialogo',aula:a,dial:q==='tdial'?A.tdial:A.dial,nome:q==='tdial'?A.tdial.nome:'Escuta'};}
+    const d=q==='tdial'?A.tdial:q.endsWith('2')?A.dial2:A.dial;return{...p,v:q.startsWith('txt')?'texto':'dialogo',aula:a,dial:d,nome:d.nome};}
   const c=CT.itens[b];if(!c)return null;
   const nomes={escuta:'Escuta',gramatica:'Prática',vocabulario:'Vocabulário',escrita:'Sua vez',fala:'Fala',leitura:'Leitura'};
   return{...p,v:c.x.t==='aberta'?'aberta':c.h==='fala'?'fala':'item',x:c.x,h:c.h,aula:c.aula,dial:c.dial,nome:modo==='refaz'?'De novo, com o que você viu':modo==='rev'?'Revisão':nomes[c.h]};
@@ -57,7 +58,7 @@ function resolver(id){
 function passosAula(id,{semSom}={}){
   const o=[];for(const b of CT.aulas[id].blocos){
     const its=(b.itens||[]).filter(x=>!(semSom&&['dit','esc'].includes(x.t))).map(x=>x.id);
-    if(b.tipo==='listening')semSom?o.push(id+'#txt',...its):o.push(id+'#dial',...its,id+'#txt');
+    if(b.tipo==='listening'){const n=b.n===2?'2':'';semSom||b.ler?o.push(id+'#txt'+n,...its):o.push(id+'#dial'+n,...its,id+'#txt'+n);}
     else if(b.tipo==='licao')o.push(id+'#licao',...b.vocab.map(w=>w.id+'#pal'));
     else o.push(...its);}
   return o;
@@ -102,27 +103,27 @@ function telaPausa(){
 
 /* ---------- etapas de entrada ---------- */
 const player=p=>`<div class="ouvir"><button data-dial="1">${ic('player-play')}Ouvir</button><button data-dial="0.75">${ic('player-play')}Devagar</button></div>`;
-const kd=p=>p.dial===CT.aulas[p.aula].tdial?p.aula+'/t':p.aula;
+const kd=p=>p.dial.chave;
 async function tocarDialogo(vel){const p=S.p,k=kd(p),s=S;avisar('');const ok=await ouvirFila(p.dial.falas.map(f=>f.a),vel);return ok&&S===s;}
 function contarPlay(vel){const k=kd(S.p);S.play[k]=(S.play[k]||0)+1;if(vel<1)S.lento[k]=true;salvarAnd();}
 const falasHtml=(d,aberto)=>`<div class="falas">${d.falas.map(f=>`<div class="lin"><div><span class="sub">${esc(f.q)}</span><br>${fr(f.f)}<details ${aberto?'open':''}><summary>Tradução</summary>${esc(f.p)}</details></div>${somBt(f.a,'a fala')}</div>`).join('')}</div>`;
 function pDialogo(p){app.innerHTML=topo(p)+`<h1>${esc(p.dial.intro||'Ouça a situação')}</h1>${player(p)}<p class="sub">Ouça sem ler. O texto fica disponível depois das perguntas.</p><button class="lk" id="ler" hidden>O áudio não toca. Ler em vez de ouvir</button>`+pe(cont('Responder'));
-  const l=$('#ler');l.onclick=()=>{S.lido[kd(p)]=true;const t=p.id.replace(/#t?dial$/,'#txt');S.ordem=S.ordem.filter(i=>i!==t||p.dial===CT.aulas[p.aula].tdial);mostrarTexto(p);};}
-function mostrarTexto(p){app.innerHTML=topo(p)+'<h1>Leia a conversa</h1><p class="sub">Esta parte vai contar como leitura, não como escuta.</p>'+falasHtml(p.dial)+pe(cont('Responder'));folga();}
-function pTexto(p){if(S.semSom){S.lido[kd(p)]=true;return mostrarTexto(p);}
+  const l=$('#ler');l.onclick=()=>{S.lido[kd(p)]=true;const t=p.id.replace(/#dial(2?)$/,'#txt$1');S.ordem=S.ordem.filter(i=>i!==t);mostrarTexto(p);};}
+function mostrarTexto(p){app.innerHTML=topo(p)+(p.dial.ler?`<h1>${esc(p.dial.intro)}</h1><p class="sub">Leia uma vez sem abrir as traduções.</p>`:'<h1>Leia a conversa</h1><p class="sub">Esta parte vai contar como leitura, não como escuta.</p>')+falasHtml(p.dial)+pe(cont('Responder'));folga();}
+function pTexto(p){if(S.semSom||p.dial.ler){S.lido[kd(p)]=true;return mostrarTexto(p);}
   app.innerHTML=topo(p)+`<h1>Agora leia enquanto ouve</h1>${player(p)}${falasHtml(p.dial)}`+pe(cont());}
 function pLicao(p){const b=p.bl,T=b.tabelas||[{n:'parler',l:b.tabela}];
-  app.innerHTML=topo(p)+`<h1>${esc(b.titulo)}</h1>${b.texto.map(t=>`<p>${esc(t)}</p>`).join('')}${b.relogio?'<div class="relogio" id="rel"></div>':''}${T.map(t=>`<section class="tab"><h3>${esc(t.n)}</h3>${t.l.map(([s,v,a])=>`<div class="lin"><div>${s.endsWith(':')?`<span class="sub">${esc(s.slice(0,-1))}</span><br>`:fr(s,'leve')+(s.endsWith("'")?'':' ')}${fr(v)}</div>${somBt(p.aula+'/'+a,v)}</div>`).join('')}</section>`).join('')}<p>${esc(b.nota)}</p>`+pe(cont());
+  app.innerHTML=topo(p)+`<h1>${esc(b.titulo)}</h1>${b.texto.map(t=>`<p>${esc(t)}</p>`).join('')}${b.relogio?'<div class="relogio" id="rel"></div>':''}${T.map(t=>`<section class="tab"><h3>${esc(t.n)}</h3>${t.l.map(([s,v,a])=>`<div class="lin"><div>${s.endsWith(':')?`<span class="sub">${esc(s.slice(0,-1))}</span><br>`:fr(s,'leve')+(s.endsWith("'")?'':' ')}${fr(v)}</div>${somBt(a,v)}</div>`).join('')}</section>`).join('')}<p>${esc(b.nota)}</p>`+pe(cont());
   if(b.relogio)relogio(p,T[0].l);}
 /* Relógio acessível: 14h45 e 15h15 lado a lado com a expressão. */
 function relogio(p,l){let i=0;const des=()=>{const q=i?[3,15]:[2,45],m=q[1]*6,h=(q[0]+q[1]/60)*30,pt=(g,r)=>`${50+r*Math.sin(g*Math.PI/180)},${50-r*Math.cos(g*Math.PI/180)}`;
   $('#rel').innerHTML=`<svg viewBox="0 0 100 100" role="img" aria-label="Relógio marcando ${i?'15h15':'14h45'}"><circle cx="50" cy="50" r="46" class="mostrador"/>${[...Array(12)].map((_,k)=>`<line x1="${pt(k*30,46).split(',')[0]}" y1="${pt(k*30,46).split(',')[1]}" x2="${pt(k*30,40).split(',')[0]}" y2="${pt(k*30,40).split(',')[1]}"/>`).join('')}<polyline points="50,50 ${pt(h,24)}" class="hora"/><polyline points="50,50 ${pt(m,36)}" class="min"/></svg><div>${['14h45','15h15'].map((t,k)=>`<button class="op" data-r="${k}" aria-pressed="${k===i}">${t}<br>${fr(l[k][1])}</button>`).join('')}</div>`;
-  $$('[data-r]').forEach(b=>b.onclick=()=>{i=+b.dataset.r;des();ouvirUm(p.aula+'/'+l[i][2]);});};des();}
-function pPalavra(p){const w=p.w;app.innerHTML=topo(p)+`<div class="verbete"><h1>${fr(w.f)}</h1><p class="sub">soa como “${esc(w.s)}”</p><p class="grande">${esc(w.p)}</p><p>${fr(w.e)}</p><p class="sub">${esc(w.o)}</p></div>${S.semSom?'':ouvirBts(w.a)}`+pe(cont());if(!S.semSom)ouvirUm(w.a);}
+  $$('[data-r]').forEach(b=>b.onclick=()=>{i=+b.dataset.r;des();ouvirUm(l[i][2]);});};des();}
+function pPalavra(p){const w=p.w;app.innerHTML=topo(p)+`<div class="verbete"><h1>${fr(w.f)}</h1>${w.s?`<p class="sub">soa como “${esc(w.s)}”</p>`:''}<p class="grande">${esc(w.p)}</p><p>${fr(w.e)}</p><p class="sub">${esc(w.o)}</p></div>${S.semSom?'':ouvirBts(w.a)}`+pe(cont());if(!S.semSom)ouvirUm(w.a);}
 
 /* ---------- registro de respostas ---------- */
 async function registrar(p,o){
-  const x=p.x||{},ef=p.dial&&S.lido[kd(p)]?'leitura':p.h,k=p.v==='carta'?p.w.id:ef!==p.h?p.id&&base(p.id)+'~leitura':x.k||x.id;
+  const x=p.x||{},ef=p.dial&&S.lido[kd(p)]&&p.h==='escuta'?'leitura':p.h,k=p.v==='carta'?p.w.id:ef!==p.h?p.id&&base(p.id)+'~leitura':x.k||x.id;
   const d={k,item:p.v==='carta'?p.w.id:x.id,aula:p.aula,ver:CT.aulas[p.aula].versao||1,h:ef||'vocabulario',modo:p.modo,prim:p.modo!=='refaz'&&!S.res[p.id],aval:'auto',ajuda:false,reps:p.dial?S.play[kd(p)]||0:0,lento:!!(p.dial&&S.lento[kd(p)]),seg:Math.min(600,Math.round((agora()-S.t0)/1000)),...o};
   if(p.modo==='refaz')d.ajuda=true;
   if(p.dial&&S.viu[kd(p)]&&ef==='escuta')d.ajuda=true;
@@ -135,16 +136,16 @@ async function registrar(p,o){
 
 /* ---------- questões ---------- */
 const acentos='<div class="acentos" role="group" aria-label="Letras francesas">'+[...'àâçéèêëîïôùûüœ’'].map(c=>`<button type="button" data-l="${c}">${c}</button>`).join('')+'</div>';
-function respostaCheia(x){return x.t==='mc'?(x.q.includes('___')?x.q.replace('___',x.op[x.c]).replace(/' /g,"'"):x.op[x.c]):x.t==='esc'?x.op[x.c]:x.t==='txt'?(x.q.includes('___')?x.q.replace('___',x.r[0]):x.r[0]):x.r?x.r[0][0].toUpperCase()+x.r[0].slice(1).replace('paris','Paris'):'';}
+function respostaCheia(x){return x.t==='mc'?(x.q.includes('___')?x.q.replace('___',x.op[x.c]).replace(/' /g,"'"):x.op[x.c]):x.t==='esc'?x.op[x.c]:x.t==='txt'?(x.q.includes('___')?x.q.replace('___',x.r[0]):x.r[0]):x.r?x.r[0][0].toUpperCase()+x.r[0].slice(1):'';}
 function ligarAcentos(){const t=$('#tx');$$('[data-l]').forEach(b=>{b.onpointerdown=e=>e.preventDefault();b.onclick=()=>{const i=t.selectionStart,f=t.selectionEnd;t.setRangeText(b.dataset.l,i,f,'end');t.focus();t.dispatchEvent(new Event('input'));};});}
 const rascunho=p=>{const t=$('#tx');if(!t)return;t.value=S.rasc[p.id]||'';let z;t.oninput=()=>{avisar('');S.rasc[p.id]=t.value;clearTimeout(z);const s=S;z=setTimeout(()=>{if(S===s)salvarAnd();},600);};};
 function pItem(p){
-  const x=p.x,mult=x.t==='mc'||x.t==='esc',lido=p.dial&&S.lido[kd(p)];let sel=null,ordem=[],c='';
+  const x=p.x,mult=x.t==='mc'||x.t==='esc',lido=p.dial&&(S.lido[kd(p)]||p.dial.ler);let sel=null,ordem=[],c='';
   if(mult)c=(x.t==='esc'?ouvirBts(x.a):'')+Motor.embaralhar(x.op.map((_,k)=>k),S.semente+p.id).map(k=>`<button class="op" aria-pressed="false" data-op="${k}">${esc(x.op[k])}</button>`).join('');
   else if(x.t==='ord')c='<div class="fichas" id="fa" aria-label="Sua frase"></div><div class="fichas b" id="fb"></div>';
   else if(x.t!=='par')c=(x.t==='dit'?ouvirBts(x.a):x.d?`<p class="sub">Complete com: <b>${esc(x.d)}</b></p>`:'')+`<input type="text" id="tx" ${x.d===''?'':'lang="fr"'} autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" aria-label="Sua resposta" aria-describedby="er">${acentos}`;
   const ajudas=S.sim?'':`<div class="ajudas">${x.pista?'<button class="lk" id="pis">Pista</button>':''}${p.dial&&!lido?'<button class="lk" id="ver">Não entendi este trecho</button>':''}<button class="lk" id="ns">Não sei</button></div>`;
-  app.innerHTML=topo(p)+(p.dial?(lido?`<details class="painel"><summary>Reler a conversa</summary>${falasHtml(p.dial)}</details>`:player(p)):'')+`<p class="q" ${x.q.includes('___')?'lang="fr"':''}>${esc(x.q)}</p>${x.t==='ord'?'<p class="sub">Monte a frase em francês.</p>':''}<div id="corpo">${c}</div>${ajudas}<div id="ap"></div>`+pe(S.sim?`<div class="duas"><button class="go2" id="ant" ${S.i?'':'hidden'}>Anterior</button><button class="go" id="vf">${S.i===S.ordem.length-1?'Entregar':'Próxima'}</button></div>`:'<button class="go" id="vf">Verificar</button>');
+  app.innerHTML=topo(p)+(p.dial?(lido?`<details class="painel"><summary>Reler o texto</summary>${falasHtml(p.dial)}</details>`:player(p)):'')+`<p class="q" ${x.q.includes('___')?'lang="fr"':''}>${esc(x.q)}</p>${x.t==='ord'?'<p class="sub">Monte a frase em francês.</p>':''}<div id="corpo">${c}</div>${ajudas}<div id="ap"></div>`+pe(S.sim?`<div class="duas"><button class="go2" id="ant" ${S.i?'':'hidden'}>Anterior</button><button class="go" id="vf">${S.i===S.ordem.length-1?'Entregar':'Próxima'}</button></div>`:'<button class="go" id="vf">Verificar</button>');
   if(x.t==='par')return pares(p);
   if(!S.semSom&&(x.t==='dit'||x.t==='esc'))ouvirUm(x.a);
   $$('.op').forEach(o=>o.onclick=()=>{sel=+o.dataset.op;avisar('');$$('.op').forEach(q=>q.setAttribute('aria-pressed',q===o));if(S.sim)S.esc[p.id]=sel;});
@@ -195,7 +196,7 @@ function pares(p){
 }
 /* Produção própria: o app aponta as informações que reconheceu, mostra um modelo, e quem conclui é você. */
 function pAberta(p){
-  const x=p.x;app.innerHTML=topo(p)+(p.dial&&!S.lido[kd(p)]&&!S.semSom?player(p):'')+`<p class="q">${esc(x.q)}</p><textarea id="tx" lang="fr" rows="4" autocapitalize="sentences" autocorrect="off" spellcheck="false" aria-label="Sua resposta em francês" aria-describedby="er"></textarea>${acentos}<div class="ajudas"><button class="lk" id="pis">Pista</button><button class="lk" id="pu">Pular</button></div><div id="ap"></div>`+pe('<button class="go" id="vf">Comparar com um modelo</button>');
+  const x=p.x;app.innerHTML=topo(p)+(p.dial&&!p.dial.ler&&!S.lido[kd(p)]&&!S.semSom?player(p):'')+`<p class="q">${esc(x.q)}</p><textarea id="tx" lang="fr" rows="4" autocapitalize="sentences" autocorrect="off" spellcheck="false" aria-label="Sua resposta em francês" aria-describedby="er"></textarea>${acentos}<div class="ajudas"><button class="lk" id="pis">Pista</button><button class="lk" id="pu">Pular</button></div><div id="ap"></div>`+pe('<button class="go" id="vf">Comparar com um modelo</button>');
   rascunho(p);ligarAcentos();$('#pis').onclick=()=>{S.pista=true;$('#ap').innerHTML=`<p class="dica">${esc(x.pista)}</p>`;};
   $('#pu').onclick=async()=>{if(await registrar(p,{res:'pulado',aval:'autoav',resp:''}))seguir();};
   $('#vf').onclick=()=>{const t=$('#tx').value.trim();if(!t)return avisar('Escreva sua resposta ou toque em Pular.');

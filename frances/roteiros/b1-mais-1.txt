@@ -1,0 +1,226 @@
++e10-1
+Q: O que aconteceu com o passaporte? = O cachorro roeu uma parte / Foi roubado no aeroporto / Ficou no táxi / Estava vencido = Il l'a mangé ? À moitié.
+I2: Num programa de rádio, uma ouvinte, Élise, conta um jantar inesquecível.
+D2: Journaliste: Élise, vous nous appelez pour raconter votre pire dîner. On vous écoute ! = Élise, a senhora ligou para contar o seu pior jantar. Estamos ouvindo!
+D2: Élise: J'avais invité ma future belle-mère. J'avais tout préparé, j'avais même acheté des fleurs. = Eu tinha convidado minha futura sogra. Tinha preparado tudo, tinha até comprado flores.
+D2: Journaliste: Et que s'est-il passé ? = E o que aconteceu?
+D2: Élise: Quand elle a sonné, il y avait une odeur bizarre : j'avais laissé le gratin au four pendant trois heures ! = Quando ela tocou a campainha, havia um cheiro estranho: eu tinha deixado o gratinado no forno por três horas!
+D2: Journaliste: Vous l'aviez oublié ? = A senhora tinha esquecido?
+D2: Élise: Non, je m'étais endormie sur le canapé. J'étais si stressée que je n'avais pas dormi la veille. = Não, eu tinha pegado no sono no sofá. Estava tão nervosa que não tinha dormido na noite anterior.
+D2: Journaliste: Et votre belle-mère, elle l'a mal pris ? = E sua sogra, levou a mal?
+D2: Élise: Elle a éclaté de rire. Elle avait apporté une pizza : son fils l'avait prévenue que je cuisinais très mal ! = Ela caiu na gargalhada. Tinha levado uma pizza: o filho a tinha avisado de que eu cozinhava muito mal!
+Q2: Por que a comida ficou tempo demais no forno? = Élise tinha adormecido / Élise tinha saído para comprar flores / O forno estava com defeito / A sogra tinha se atrasado = Je m'étais endormie sur le canapé.
+Q2: Por que a sogra levou uma pizza? = O filho a tinha avisado / Ela não gosta de gratinado / Élise tinha pedido / Ela sentiu o cheiro da rua = Son fils l'avait prévenue que je cuisinais très mal.
+V: la belle-mère = a sogra = = Ma belle-mère arrive demain. = Também a madrasta. O contexto separa.
+V: laisser = deixar = = J'ai laissé mes clés chez toi. = Largar uma pessoa ou um emprego é quitter.
+V: le four = o forno = = Le gâteau est au four. = O micro-ondas: le micro-ondes.
+V: l'odeur = o cheiro = = Quelle bonne odeur ! = Feminino: une odeur.
+V: sonner = tocar a campainha, tocar = = Quelqu'un a sonné à la porte. = Também telefone e despertador. Tocar um instrumento é jouer de.
+V: éclater de rire = cair na gargalhada = = Elle a éclaté de rire. = O contrário existe: éclater en sanglots, cair no choro.
+V: se rendre compte = perceber, dar-se conta = = Je me suis rendu compte de mon erreur. = Rendu fica invariável nesta expressão.
+M: Je n'avais plus faim, parce que j'___ déjà dîné. = avais / étais / aurais / avait = Antes do outro passado, com je: j'avais dîné.
+M: Elle ne connaissait pas la ville, car elle n'y ___ jamais allée. = était / avait / serait / a = Aller usa être, também no plus-que-parfait.
+M: Quand j'ai ouvert le frigo, j'ai compris que mon frère ___ tout le gâteau. = avait mangé / avait manger / était mangé / mangera = Primeiro ele comeu, depois eu abri: avait mangé.
+X: Nous nous [étions] perdus, alors nous avons demandé notre chemin. = être, imparfait = Reflexivo com être: nous nous étions perdus.
+X: Ça sentait mauvais : j'avais [laissé] le gâteau au four. = laisser = Avoir no imparfait + particípio.
+X: Il m'a rendu le livre que je lui avais [prêté]. = prêter = O empréstimo veio antes da devolução.
+S: Elle s'était endormie. / Elle s'est endormie. / Elle s'endormait. = S'était: ela já dormia antes do outro fato.
+O: Ela tinha esquecido o nosso encontro. = elle avait oublié notre rendez-vous = Oublier é direto e usa avoir.
+O: Nós nunca tínhamos visto neve. = nous n'avions jamais vu de neige = Jamais entre auxiliar e particípio, e de depois da negação.
+C: il avait déjà mangé = Sem som de z antes de avait: é il, singular.
+L: Je m'étais endormi sur le canapé. = Eu tinha pegado no sono no sofá.
+L: Elle a éclaté de rire. = Ela caiu na gargalhada.
+
++e10-2
+Q: O que Chloé está procurando para a associação? = Voluntários / Doações em dinheiro / Professores particulares / Uma sala = Celle pour laquelle tu cherches des bénévoles ? Oui.
+I2: LER Uma reportagem sobre uma biblioteca diferente das outras.
+D2: Article: À Grenoble, une bibliothèque prête autre chose que des livres : des outils, des tentes, des machines à coudre et même des appareils à raclette. = Em Grenoble, uma biblioteca empresta mais do que livros: ferramentas, barracas, máquinas de costura e até aparelhos de raclette.
+D2: Article: L'idée vient de Sophie Morel, une habitante dont la cave débordait d'objets oubliés. = A ideia é de Sophie Morel, uma moradora cujo porão transbordava de objetos esquecidos.
+D2: Article: « On achète tous une perceuse dont on se sert dix minutes par an », explique-t-elle. = "Todo mundo compra uma furadeira que usa dez minutos por ano", explica ela.
+D2: Article: Les membres versent trente euros par an, une somme grâce à laquelle l'association fait réparer les appareils. = Os membros pagam trinta euros por ano, quantia graças à qual a associação manda consertar os aparelhos.
+D2: Article: En décembre, l'objet dont tout le monde a envie, c'est l'appareil à raclette : il faut s'inscrire dès octobre. = Em dezembro, o objeto que todo mundo quer é o aparelho de raclette: é preciso se inscrever já em outubro.
+D2: Article: Mais ce dont Sophie est le plus fière, c'est que les voisins se parlent enfin. = Mas o que mais orgulha Sophie é que os vizinhos enfim conversam.
+Q2: De onde veio a ideia de Sophie? = De um porão cheio de coisas sem uso / De uma viagem a outra cidade / De uma briga entre vizinhos / De uma furadeira quebrada = Une habitante dont la cave débordait d'objets oubliés.
+Q2: À quoi sert l'argent des membres ? = À faire réparer les appareils / À acheter des livres / À payer Sophie / À louer une cave = Une somme grâce à laquelle l'association fait réparer les appareils.
+Q2: Do que Sophie mais se orgulha? = Da conversa entre os vizinhos / Do número de membros / Do dinheiro economizado / Do aparelho de raclette = Ce dont Sophie est le plus fière, c'est que les voisins se parlent enfin.
+V: se servir de = usar = = Je me sers de cette application tous les jours. = Daí o dont: l'outil dont je me sers.
+V: l'outil = a ferramenta = = Il me faut un outil pour ouvrir ça. = O l final não soa: uti.
+V: être fier de = ter orgulho de = = Je suis fier de toi. = Feminino: fière.
+V: s'inscrire = inscrever-se = = Je me suis inscrit à un cours de danse. = Com à: s'inscrire à.
+V: la tente = a barraca = = On a dormi sous la tente. = Soa igual a la tante, a tia.
+V: déborder = transbordar = = La valise déborde de vêtements. = Je suis débordé: estou atolado de trabalho.
+V: emprunter = pegar emprestado = = J'ai emprunté une tente à mon frère. = Com à, onde o português usa de.
+M: Voici l'application ___ je me sers tous les jours. = dont / que / laquelle / à qui = Se servir de: dont.
+M: C'est un ami avec ___ je m'entends bien. = qui / que / dont / quoi = Pessoa depois de preposição: qui.
+M: J'ai des voisins ___ les enfants jouent du piano. = dont / que / qui / où = Cujos filhos: dont les enfants, com artigo.
+X: Le film [dont] tout le monde parle dure trois heures. = uma palavra = Parler de: dont.
+X: La chaise sur [laquelle] tu es assis est cassée. = lequel ou outra forma dele = Chaise é feminino singular: laquelle.
+X: Le stylo avec [lequel] j'écris est à toi. = lequel ou outra forma dele = Stylo é masculino singular: lequel.
+S: L'ami dont il parle. / L'ami à qui il parle. / L'ami qui lui parle. = Dont: ele fala sobre o amigo. À qui: fala com o amigo.
+O: É a ferramenta de que eu preciso. = c'est l'outil dont j'ai besoin = Avoir besoin de: dont.
+O: Tenho muito orgulho do meu irmão. = je suis très fier de mon frère = Être fier de.
+C: c'est un projet dont je suis fier = O r de fier soa. O t de projet e o t de dont não.
+L: C'est un outil dont je me sers tous les jours. = É uma ferramenta que uso todos os dias.
+L: Voilà ce dont je suis le plus fier. = É disso que mais me orgulho.
+
++e10-3
+Q: O que Hugo já fez em relação a Genebra? = Visitou a cidade uma vez / Morou lá por um tempo / Recusou a vaga / Alugou um apartamento = J'y suis allé une fois.
+I2: Nadia e Luc falam de um cachorro que viram num abrigo.
+D2: Nadia: Tu te souviens du chien qu'on a vu au refuge ? = Você se lembra do cachorro que a gente viu no abrigo?
+D2: Luc: Bien sûr que je m'en souviens ! J'en ai même rêvé cette nuit. = Claro que me lembro! Até sonhei com ele esta noite.
+D2: Nadia: Alors, on l'adopte ? = Então, vamos adotar?
+D2: Luc: Il faut y réfléchir. Un chien, on doit s'en occuper tous les jours. = É preciso pensar bem. De cachorro a gente tem que cuidar todo dia.
+D2: Nadia: Je m'en occuperai le matin. Et toi, le soir, ça te fera bouger ! = Eu cuido dele de manhã. E você, à noite, assim se mexe um pouco!
+D2: Luc: Et pendant les vacances ? Tu y as pensé ? = E nas férias? Você pensou nisso?
+D2: Nadia: Oui, j'en ai parlé à ma sœur. Elle est d'accord pour le garder. = Pensei, falei disso com minha irmã. Ela topa ficar com ele.
+D2: Luc: Bon, je t'avoue tout : j'ai signé les papiers hier. = Bom, vou confessar tudo: assinei os papéis ontem.
+Q2: Quem ficaria com o cachorro nas férias? = A irmã de Nadia / O abrigo / Luc / Um vizinho = J'en ai parlé à ma sœur. Elle est d'accord pour le garder.
+Q2: O que se descobre no fim? = Luc já tinha cuidado da adoção / Luc não quer mais o cachorro / Outra família adotou o cachorro / Nadia assinou tudo sozinha = J'ai signé les papiers hier.
+V: s'occuper de = cuidar de = = Je m'occupe des enfants ce soir. = Também encarregar-se: je m'en occupe !
+V: réfléchir à = pensar bem em, refletir sobre = = Je dois réfléchir à ta proposition. = Mais demorado que penser. Com y: j'y réfléchis.
+V: avouer = confessar = = J'avoue que j'ai eu peur. = Coisas que custam a dizer.
+V: bouger = mexer-se = = Ne bouge pas, je prends une photo ! = Na conversa, também sair: ce week-end, on ne bouge pas.
+V: le refuge = o abrigo = = On a trouvé ce chat au refuge. = De animais ou de montanha.
+V: tenir à = ter apego a, fazer questão de = = Je tiens beaucoup à cette photo. = Com y: j'y tiens.
+V: s'habituer à = acostumar-se com = = On s'habitue vite au froid. = Com à, e daí je m'y habitue.
+M: Ce vieux pull ? Je ne le jette pas, j'___ tiens ! = y / en / le / lui = Tenir à quelque chose: y.
+M: Le bruit de la rue ? On s'___ habitue. = y / en / le / lui = S'habituer à: y.
+M: Qui prépare le dîner ? Je m'___ occupe ! = en / y / le / lui = S'occuper de: en.
+X: Mes grands-parents sont loin, mais je pense souvent à [eux]. = pronome, para pessoas = Pessoas depois de penser à: eux.
+X: Du café ? Non merci, j'[en] ai déjà bu. = uma palavra = Du café, quantidade indefinida: en.
+X: Ta proposition est intéressante, je vais [y] réfléchir. = uma palavra = Réfléchir à: y antes do infinitivo.
+S: Il s'en souvient. / Il s'en souvenait. / Il se souvient. = Entre s' e souvient há um som nasal: en.
+O: Não me acostumo com isso. = je ne m'y habitue pas = Ne antes do pronome, pas depois do verbo.
+O: Vou cuidar disso. = je vais m'en occuper = Os dois pronomes ficam antes do infinitivo.
+C: j'y tiens beaucoup = J'y soa jí. Tiens termina em som nasal.
+L: Je m'en occupe ! = Eu cuido disso!
+L: Il faut y réfléchir. = É preciso pensar bem nisso.
+
++e10-4
+Q: O que Léa respondeu ao diretor? = Que Antoine já tinha terminado o dossiê / Que Antoine chegaria tarde / Que o cliente tinha ligado / Que não sabia de nada = Que tu l'avais fini hier soir.
+I2: LER Inès faltou à reunião do prédio, e um vizinho escreve para ela.
+D2: Julien: Bonjour Inès, vous m'aviez demandé de vous raconter la réunion de l'immeuble. Voici l'essentiel. = Bom dia, Inès. A senhora tinha pedido que eu contasse como foi a reunião do prédio. Aqui vai o essencial.
+D2: Julien: La gardienne a annoncé qu'elle prendrait sa retraite en juin. Tout le monde lui a demandé si elle resterait dans le quartier. = A zeladora anunciou que se aposentaria em junho. Todo mundo perguntou se ela continuaria no bairro.
+D2: Julien: Ensuite, monsieur Roche a prétendu que quelqu'un jouait du piano après minuit. = Depois, o senhor Roche alegou que alguém tocava piano depois da meia-noite.
+D2: Julien: Je lui ai répondu que c'était impossible, car le seul piano de l'immeuble était cassé depuis un an. = Respondi que era impossível, pois o único piano do prédio estava quebrado havia um ano.
+D2: Julien: Il a fini par reconnaître qu'il laissait sa radio allumée pour son chat ! = Ele acabou admitindo que deixava o rádio ligado para o gato!
+D2: Julien: Enfin, on nous a conseillé de fermer la porte du jardin, car un vélo avait disparu. À bientôt, Julien. = Por fim, nos aconselharam a fechar a porta do jardim, pois uma bicicleta tinha sumido. Até logo, Julien.
+Q2: Que va faire la gardienne en juin ? = Arrêter de travailler / Changer d'immeuble / Partir en vacances / Vendre son piano = Elle a annoncé qu'elle prendrait sa retraite.
+Q2: De onde vinha a música? = Do rádio do próprio senhor Roche / Do piano de um vizinho / Do apartamento de Inès / Do jardim = Il laissait sa radio allumée pour son chat.
+Q2: Por que os moradores devem fechar a porta do jardim? = Uma bicicleta sumiu / O gato foge / A porta faz barulho / A zeladora vai sair = On nous a conseillé de fermer la porte, car un vélo avait disparu.
+V: prendre sa retraite = aposentar-se = = Mon père a pris sa retraite à soixante ans. = Estar aposentado: être à la retraite.
+V: l'immeuble = o prédio = = Il y a dix appartements dans l'immeuble. = Falso amigo: imóvel, em geral, é un bien immobilier.
+V: finir par = acabar por = = Il a fini par accepter. = Com infinitivo: acabou aceitando.
+V: disparaître = desaparecer = = Mes lunettes ont disparu ! = Particípio: disparu. Usa avoir.
+V: allumé = aceso, ligado = = La radio est restée allumée. = O contrário é éteint.
+V: car = pois = = Je rentre, car il est tard. = Mais escrito que parce que, e nunca abre a frase.
+V: prétendre que = alegar que = = Il prétend qu'il n'a rien entendu. = Falso amigo: pretender é avoir l'intention de.
+M: Elle nous a demandé ___ nous avions entendu du bruit. = si / que / ce que / est-ce que = Pergunta de sim ou não: demander si.
+M: Il m'a conseillé ___ la porte. = de fermer / fermer / à fermer / fermant = Conseiller à quelqu'un de + infinitivo.
+M: Elle m'a promis qu'elle me ___ le lendemain. = rappellerait / rappellera / rappeler / rappellerais = Futuro visto do passado, com elle: rappellerait.
+X: Il voulait savoir [ce] que je faisais dans la vie. = uma palavra = Pergunta indireta com o quê: ce que.
+X: Elle a dit qu'elle n'[avait] rien vu la veille. = avoir = Fato anterior à fala: plus-que-parfait.
+X: En mai, il nous a dit qu'il [partirait] en juin. = partir = Futuro visto do passado: condicional.
+S: Elle a dit qu'elle partait. / Elle a dit qu'elle partirait. / Elle a dit qu'elle était partie. = Partait tem só duas sílabas: não há ri no meio, como em partirait.
+O: Ele acabou aceitando. = il a fini par accepter = Finir par + infinitivo.
+O: Ela disse que não sabia. = elle a dit qu'elle ne savait pas = Je ne sais pas vira elle ne savait pas.
+C: il a répondu qu'il était malade = Répondu termina em u. Qu'il leva apóstrofo.
+L: Elle a dit qu'elle prendrait sa retraite en juin. = Ela disse que se aposentaria em junho.
+L: Il a fini par dire la vérité. = Ele acabou dizendo a verdade.
+
++e10-5
+Q: Como o casal conseguiu localizar Jeanne? = Publicando uma foto na internet / Perguntando aos vizinhos / Procurando o irmão dela / Viajando a Marselha = Il a publié une photo sur internet. Trois jours plus tard, Jeanne a appelé.
+I2: Dois meses depois, uma jornalista entrevista Paul, o dono da casa.
+D2: Journaliste: Paul, comment cette lettre est-elle arrivée derrière un mur ? = Paul, como essa carta foi parar atrás de uma parede?
+D2: Paul: La boîte aux lettres était fixée au mur, et le fond était abîmé. La lettre avait glissé à l'intérieur. = A caixa de correio ficava presa à parede, e o fundo estava estragado. A carta tinha escorregado lá para dentro.
+D2: Journaliste: Comment Jeanne a-t-elle réagi en la lisant ? = Como Jeanne reagiu ao ler a carta?
+D2: Paul: Elle est restée longtemps silencieuse. Puis elle nous a dit qu'elle avait gardé toutes les photos de son frère. = Ficou muito tempo em silêncio. Depois nos disse que tinha guardado todas as fotos do irmão.
+D2: Journaliste: Et l'histoire s'arrête là ? = E a história acaba aí?
+D2: Paul: Pas du tout ! Son frère avait une fille dont elle ignorait l'existence. Elles se sont rencontrées chez nous le mois dernier. = De jeito nenhum! O irmão tinha uma filha cuja existência ela desconhecia. As duas se conheceram na nossa casa, no mês passado.
+D2: Journaliste: C'était émouvant ? = Foi emocionante?
+D2: Paul: Très. On voulait seulement refaire la salle de bains, et on a réuni une famille ! = Muito. A gente só queria reformar o banheiro e acabou reunindo uma família!
+Q2: Como a carta foi parar atrás da parede? = Caiu por uma caixa de correio estragada / O irmão a escondeu ali / Um morador a guardou em segredo / Um pedreiro a esqueceu numa obra = Le fond était abîmé. La lettre avait glissé à l'intérieur.
+Q2: Quem Jeanne conheceu na casa de Paul? = Uma sobrinha / Uma irmã / A viúva do irmão / Uma antiga vizinha = Son frère avait une fille dont elle ignorait l'existence.
+V: abîmé = estragado, danificado = = La couverture du livre est abîmée. = Para objetos. Comida vencida é périmée.
+V: glisser = escorregar, deslizar = = J'ai glissé sur la neige. = Chão escorregadio: ça glisse !
+V: ignorer = desconhecer, não saber = = J'ignore son adresse. = Também fingir que não vê alguém.
+V: la boîte aux lettres = a caixa de correio = = Il y a un colis dans la boîte aux lettres. = Na tela, a caixa de entrada é la boîte de réception.
+V: se rencontrer = conhecer-se, encontrar-se = = Ils se sont rencontrés à Lyon. = O primeiro encontro. Com hora marcada: se retrouver.
+V: émouvant = emocionante, comovente = = C'est un film très émouvant. = A pessoa fica émue. Emocionante de aventura é passionnant.
+V: pas du tout = de jeito nenhum = = Je ne suis pas du tout d'accord. = Sozinho, responde: Ça te gêne ? Pas du tout !
+M: La lettre ___ Jeanne attendait n'est jamais arrivée. = que / dont / qui / laquelle = Attendre é direto, sem de: que.
+M: Paul a raconté qu'il ___ la lettre par hasard. = avait trouvé / avait trouver / était trouvé / trouvera = O achado veio antes do relato: avait trouvé.
+M: Elle a relu la lettre ___ dire un mot. = sans / en / avec / au lieu = Sans + infinitivo: sem dizer.
+M: Cette histoire est incroyable, tout le monde ___ parle. = en / y / la / lui = Parler de: en.
+X: En [rangeant] la cave, il a trouvé de vieilles photos. = ranger = Ao arrumar: en rangeant. O e conserva o som de j.
+X: Elles se sont [rencontrées] le mois dernier. = se rencontrer = Reflexivo com être: concorda com elles.
+X: C'est une histoire [dont] je me souviendrai longtemps. = uma palavra = Se souvenir de: dont.
+X: Elle ne savait pas que son frère lui [avait] écrit. = avoir = A carta é anterior: avait écrit.
+S: Ils s'étaient disputés. / Ils se sont disputés. / Ils se disputaient. = S'étaient: a briga veio antes de outro fato.
+O: Ela ignorava a existência da carta. = elle ignorait l'existence de la lettre = Ignorer é direto e aqui significa não saber.
+O: Eles se conheceram por acaso. = ils se sont rencontrés par hasard = Por acaso: par hasard.
+C: elle a gardé toutes les photos = Toutes, feminino plural: o t soa, o es não.
+L: Elle est restée longtemps silencieuse. = Ela ficou muito tempo em silêncio.
+L: L'histoire ne s'arrête pas là. = A história não acaba aí.
+
++e11-1
+Q: Por que Inès diz que Paul conta com a presença de Karim? = É aniversário de Paul / É a despedida de Paul / Karim prometeu cantar / Paul não conhece ninguém = Paul veut que tu sois là, c'est son anniversaire.
+I2: Sophie deixa um recado de voz para o irmão, Julien.
+D2: Sophie: Julien, c'est ta sœur. Il faut absolument que tu me rappelles avant ce soir. = Julien, é sua irmã. Você precisa me ligar sem falta antes de hoje à noite.
+D2: Sophie: Mamie sort de l'hôpital demain, et j'aimerais qu'on soit deux pour l'accueillir. = A vovó sai do hospital amanhã, e eu gostaria que fôssemos nós dois recebê-la.
+D2: Sophie: Elle ne veut pas qu'on s'inquiète, mais je crains que l'escalier soit trop fatigant pour elle. = Ela não quer que a gente se preocupe, mas receio que a escada seja cansativa demais para ela.
+D2: Sophie: Moi, je prépare sa chambre. Toi, il faudrait que tu fasses les courses. = Eu preparo o quarto dela. Você teria que fazer as compras.
+D2: Sophie: Prends des fruits, mais pas de chocolat ! Le médecin préfère qu'elle évite le sucre. = Compre frutas, mas nada de chocolate! O médico prefere que ela evite açúcar.
+D2: Sophie: Et surtout, ne lui parle pas de la fête de dimanche : il vaut mieux que ça reste une surprise ! = E, principalmente, não fale com ela da festa de domingo: é melhor que continue sendo surpresa!
+Q2: Qual é a tarefa de Julien? = Fazer as compras / Preparar o quarto / Buscar um remédio / Organizar a festa = Toi, il faudrait que tu fasses les courses.
+Q2: O que é preciso esconder da avó? = A festa de domingo / A preocupação do médico / O chocolate / O problema da escada = Ne lui parle pas de la fête de dimanche.
+V: accueillir = receber, acolher = = Elle nous a accueillis avec un café. = Presente: j'accueille. O substantivo é l'accueil.
+V: craindre que = recear que = = Je crains qu'il soit trop tard. = Mais formal que avoir peur que. Também com subjuntivo.
+V: faire les courses = fazer as compras do dia a dia = = Je fais les courses le samedi. = Comprar roupa por prazer é faire du shopping.
+V: éviter = evitar = = J'évite le café le soir. = Com verbo, leva de: éviter de fumer.
+V: il vaut mieux que = é melhor que = = Il vaut mieux que tu partes maintenant. = Pede subjuntivo. Sem que, infinitivo: il vaut mieux partir.
+V: l'escalier = a escada = = L'escalier est à gauche. = De prédio. A móvel, de encostar, é l'échelle.
+V: absolument = sem falta, de qualquer jeito = = Tu dois absolument voir ce film ! = Absolument pas é de forma alguma.
+M: Il vaut mieux que vous ___ le médecin. = appeliez / appelez / appellerez / appeler = Subjuntivo com vous: appeliez, com i.
+M: Je veux ___ médecin. = devenir / que je devienne / de devenir / à devenir = Mesmo sujeito: vouloir + infinitivo, sem preposição.
+M: Je suis sûr qu'elle ___ la vérité. = dit / dise / dire / disent = Certeza pede indicativo: elle dit.
+X: Il faut que vous [soyez] patients. = être = Subjuntivo irregular: que vous soyez.
+X: J'aimerais que tu [prennes] le train. = prendre = Ils prennent, que tu prennes.
+X: Ma mère veut que je [finisse] mes études. = finir = Ils finissent, que je finisse.
+S: Il faut qu'on parte. / Il faut partir. / Il faut qu'on parle. = Parte termina em som de t; parle, em som de l.
+O: É melhor que ele fique aqui. = il vaut mieux qu'il reste ici = Il vaut mieux que + subjuntivo.
+O: Receio que ele esteja doente. = je crains qu'il soit malade = Craindre que + subjuntivo de être.
+C: il faut que tu dormes un peu = Dormes: o m soa, o es final não.
+L: Il vaut mieux que tu restes ici. = É melhor que você fique aqui.
+L: Il faut absolument que tu me rappelles. = Você precisa me ligar de volta sem falta.
+
++e11-2
+Q: Que vantagem Thomas vê no trabalho remoto? = Economiza tempo / Custa menos / Permite morar longe / Melhora a concentração = Mais on gagne du temps.
+I2: LER Dois leitores respondem a uma revista: é preciso acabar com a lição de casa?
+D2: Claire: Je suis mère de trois enfants, et je ne crois pas que les devoirs soient utiles. À dix-neuf heures, tout le monde est fatigué, et ça finit en larmes. = Sou mãe de três filhos e não acredito que a lição de casa seja útil. Às dezenove horas todo mundo está cansado, e a coisa acaba em lágrimas.
+D2: Claire: Surtout, je trouve ça injuste : certains enfants ont des parents qui peuvent les aider, d'autres sont seuls devant leur cahier. = Acima de tudo, acho injusto: algumas crianças têm pais que podem ajudar, outras ficam sozinhas diante do caderno.
+D2: Antoine: Je comprends l'argument de Claire. Cependant, j'enseigne depuis vingt ans, et je vois que relire sa leçon dix minutes, seul, aide à s'organiser. = Entendo o argumento de Claire. No entanto, dou aula há vinte anos e vejo que reler a matéria por dez minutos, sozinho, ajuda a se organizar.
+D2: Antoine: Cela dit, j'admets que nous en donnons parfois trop. = Dito isso, admito que às vezes passamos lição demais.
+D2: Claire: Alors, il me semble que nous sommes presque d'accord. Et si les élèves faisaient ces dix minutes à l'école, avant de rentrer ? = Então me parece que estamos quase de acordo. E se os alunos fizessem esses dez minutos na escola, antes de voltar para casa?
+Q2: Pourquoi Claire trouve-t-elle les devoirs injustes ? = Tous les élèves n'ont pas d'aide chez eux / Les professeurs notent trop sévèrement / Ses enfants ont plus de travail que les autres / Les cahiers coûtent cher = Certains ont des parents qui peuvent les aider, d'autres sont seuls.
+Q2: O que Antoine admite? = Que às vezes há lição demais / Que a lição não serve para nada / Que os pais ajudam demais / Que não sabe organizar os alunos = J'admets que nous en donnons parfois trop.
+Q2: Que solução Claire propõe no fim? = Dez minutos de estudo na própria escola / Lição só no fim de semana / Aulas para os pais / Exercícios em grupo pela internet = Et si les élèves faisaient ces dix minutes à l'école ?
+V: les devoirs = a lição de casa = = Tu as fini tes devoirs ? = No plural. No singular, le devoir é o dever moral ou uma tarefa.
+V: convaincre = convencer = = Tu m'as convaincu ! = Particípio: convaincu. Convincente: convaincant.
+V: il me semble que = me parece que = = Il me semble que tu as raison. = Suaviza a opinião. Pede indicativo.
+V: cela dit = dito isso, mesmo assim = = C'est cher. Cela dit, c'est très bon. = Abre uma ressalva ao que você mesmo disse.
+V: admettre = admitir = = J'admets que j'ai eu tort. = Particípio: admis. Quem passou num exame também é admis.
+V: enseigner = dar aula, ensinar = = Elle enseigne l'histoire. = A quem: enseigner à des adultes.
+V: la larme = a lágrima = = Elle avait les larmes aux yeux. = Être en larmes: estar em prantos.
+M: Il me semble que tu ___ raison. = as / aies / es / avoir = Il me semble que pede indicativo, e ter razão usa avoir.
+M: Je comprends votre idée, ___ je ne la partage pas. = cependant / donc / car / puisque = Primeiro concede, depois se opõe: cependant.
+M: Je ne ___ pas du tout d'accord avec cet article. = suis / ai / fais / sois = Estar de acordo: être d'accord.
+X: Je ne crois pas que ce [soit] une bonne idée. = être = Opinião negada: subjuntivo.
+X: Je pense que vous [avez] tort. = avoir = Opinião afirmada: indicativo. Estar errado: avoir tort.
+X: Selon [moi], les devoirs sont utiles. = pronome: é a minha opinião = Depois de selon, o pronome tônico: moi.
+S: Je ne partage pas cet avis. / Je ne partage plus cet avis. / Je partage aussi cet avis. = Pas nega. Plus, sem s, é não mais.
+O: Você não me convenceu. = tu ne m'as pas convaincu = O pronome fica antes do auxiliar.
+O: Eu entendo o seu argumento. = je comprends ton argument = Argument é masculino: ton argument.
+C: il me semble que c'est injuste = Semble tem som nasal, como em temps.
+L: Je comprends ton argument, mais je ne suis pas convaincu. = Entendo seu argumento, mas não estou convencido.
+L: Cela dit, tu as raison sur un point. = Dito isso, você tem razão num ponto.
