@@ -87,7 +87,7 @@ V: s'habiller = vestir-se = = Je m'habille en cinq minutes. = O h é mudo: je m'
 V: le sourire = o sorriso = = Elle a un beau sourire. = Masculino. O verbo sorrir também é sourire.
 M: Nous ___ retrouvons devant la gare. = nous / se / leur / on = O pronome acompanha o sujeito: nous nous retrouvons.
 M: ___-toi, le bus arrive ! = Dépêche / Dépêches / Dépêcher / Dépêchez = Imperativo com tu de verbo em -er: sem s.
-M: Vous ___ à quelle heure ? = vous réveillez / se réveillez / vous réveiller / êtes réveiller = Com vous, o pronome é vous: vous vous réveillez.
+M: Vous ___ à quelle heure le lundi ? = vous réveillez / se réveillez / vous réveiller / êtes réveiller = Com vous, o pronome é vous: vous vous réveillez.
 X: Je ne [me] sens pas bien. = uma palavra = Se sentir com je: je me sens.
 X: Ce matin, elle s'est [habillée] en dix minutes. = s'habiller = Reflexivo com être: concorda com elle.
 X: Dimanche, nous nous [sommes] levés tard. = uma palavra, o auxiliar = Os reflexivos usam être: nous sommes.

@@ -8,6 +8,8 @@ MULHERES={"Léa","Inès","Claire","Sophie","Annonce","Article","Narratrice","Ven
 VOZ2={"Emma","Nadia","Chloé","Journaliste","Directrice"}
 ANTIGAS={"Cliente":"F","Recepção":"F","Accueil":"F","Dame":"F","Amiga":"F","Collègue":"F"}
 erros=[];avisos=[]
+ORDENS=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'ordens.json')))  # outra ordem que também é francês correto
+outras=lambda f:[f]+([ORDENS[f.strip()]] if f.strip() in ORDENS else [])
 def er(o,m): erros.append(f"{o}: {m}")
 def sem(s): return unicodedata.normalize('NFD',s.replace('œ','oe').replace('Œ','oe')).encode('ascii','ignore').decode()
 def limpar(s):
@@ -51,7 +53,7 @@ def itens(o,tag,s,n,dial=False):
     if tag=='O':
         pt,f,ex=partes(o,s,3);w=re.sub(r'[,;!?.]','',f).split()
         if not 3<=len(w)<=11: er(o,f"O deve ter de 3 a 11 palavras: {f}")
-        return{"t":"ord","q":pt,"w":mist(w,pt),"r":[re.sub(r'[,;!?.]','',f)],"ex":ex,"a":som(f)}
+        return{"t":"ord","q":pt,"w":mist(w,pt),"r":outras(re.sub(r'[,;!?.]','',f)),"ex":ex,"a":som(f)}
     if tag=='S':
         a,ex=partes(o,s,2);a=alts(o,a);return{"t":"esc","q":"Qual frase você ouviu?","op":a,"c":0,"ex":ex,"a":som(a[0])}
     if tag=='C':

@@ -9,7 +9,8 @@ App pessoal de francês. Site estático em https://cabecaloira22-design.github.i
 - `dados.js`: gravação no aparelho (IndexedDB), fila de envio, sincronização, conflitos e cópia de segurança.
 - `sessao.js`: áudio, questões, fala e andamento da aula. `telas.js`: as cinco abas e os ajustes.
 - `sw.js`: uso sem internet. Só responde por esta pasta e nunca guarda dados da conta.
-- `curso.json`, `aulas/`, `verbos.json`, `cenas.json`, `audio/`: conteúdo.
+- `curso.json`, `pacotes/` (um arquivo por nível), `som/`, `verbos.json`, `cenas.json`, `audio/` (verbos e padaria): conteúdo. `pacotes/` e `som/` são gerados: não edite à mão.
+- `roteiros/`: o texto das 240 aulas, que é o que se edita. `GUIA.md` explica o formato e `PLANO.md`, o currículo.
 - `migracoes/`: SQL já aplicado. As tabelas `frances_*` são da versão anterior e ficaram intactas.
 
 ## Como os dados funcionam
@@ -26,14 +27,16 @@ Podem ficar públicos: URL do projeto, chave `anon`, aulas e áudios. Nunca colo
     node testes/conteudo.mjs
     python3 testes/fluxos.py            # Playwright, com servidor falso
 
-## Adicionar uma aula
+## Corrigir ou acrescentar conteúdo
 
-1. Copie uma aula de `aulas/` e troque o `id` e os ids dos itens. Ids publicados nunca mudam. Se corrigir uma questão, aumente `versao`.
-2. Itens com o mesmo `k` são variações do mesmo ponto e dividem a mesma revisão.
-3. Gere os áudios: `python3 ferramentas/gerar_audio.py aulas/ID.json audio/ID PASTA_DAS_VOZES`.
-4. Inclua o id em `curso.json` e na lista de `sw.js`, e aumente a versão em `sw.js` e `config.js`. Sem isso, o iPhone continua com a versão antiga.
+1. Edite o roteiro em `roteiros/`. Não insira nem tire linhas no meio de uma aula publicada: os ids seguem a ordem, e o histórico depende deles.
+2. `python3 ferramentas/compilar.py` confere tudo e grava `pacotes/` e `ferramentas/clipes.json`.
+3. `python3 ferramentas/gerar_audio.py PASTA_DAS_VOZES` gera só os áudios que mudaram e apaga os que sobraram.
+4. Aumente a versão em `sw.js` e `config.js`. Sem isso, o iPhone continua com a versão antiga.
 5. Rode os testes.
 
-Outra voz: ajuste `HOMENS` e as vozes no gerador. Outro idioma: novo `curso` em `config.js` e novos pacotes, porque os registros já são separados por curso.
+`ferramentas/ordens.json` guarda a segunda ordem aceita nas questões de montar frase.
+
+Outra voz: ajuste `HOMENS`, `MULHERES` e `VOZ2` em `compilar.py` e as vozes em `gerar_audio.py`. Outro idioma: novo `curso` em `config.js` e novos pacotes, porque os registros já são separados por curso.
 
 Vozes sintéticas do projeto Piper: siwis (dados SIWIS, CC BY 4.0) e upmc (dados UPMC, CC BY-SA 4.0). Ícones Tabler (MIT).

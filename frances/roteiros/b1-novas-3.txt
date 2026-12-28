@@ -32,7 +32,7 @@ V: de confiance = de confiança = = C'est une personne de confiance. = Confiar e
 V: au quotidien = no dia a dia = = Le bruit est difficile à vivre au quotidien. = Un quotidien também é um jornal diário.
 M: Il vaudrait mieux que tu ___ un médecin. = voies / vois / verras / voir = Il vaudrait mieux que + subjuntivo.
 M: Tu ferais mieux ___ te coucher. = de / à / que / pour = Faire mieux de + infinitivo.
-M: À ta place, je ___ la vérité. = dirais / dis / dise / dire = À ta place + condicional.
+M: À ta place, je lui ___ toute la vérité. = dirais / dis / dise / dire = À ta place + condicional.
 M: Il est tard, il vaudrait mieux ___. = rentrer / que rentrer / rentrons / de rentrer = Sem dizer quem age: infinitivo direto.
 M: Vous feriez mieux de ___ répondre à ce message. = ne pas / ne / pas / non = Ne pas fica junto antes do infinitivo.
 X: Il vaudrait mieux que vous [soyez] à l'heure. = être = Subjuntivo de être com vous: soyez.

@@ -102,7 +102,7 @@ function telaCurso(){
 /* Oito questões por nível. Com seis certas, sobe; com menos, para. Mede só escuta curta e gramática. */
 function telaTeste(){
   const T={nv:0,i:0,r:[],l:[]},pac=nv=>{const its=Object.entries(CT.itens).filter(([i,c])=>CT.nivel[c.aula]===nv&&!c.dial&&!c.ehT&&(c.x.t==='mc'&&c.h==='gramatica'||c.x.t==='esc'&&!modos().semSom)),m=h=>Motor.embaralhar(its.filter(([,c])=>h?c.x.t==='esc':c.x.t==='mc'),novoId()).map(x=>x[0]),e=m(true).slice(0,3);return[...m(false).slice(0,8-e.length),...e];};
-  const fim=async()=>{const N=NIVEIS(),ok=T.r.filter(x=>x.ok>=6).length,alvo=N[Math.min(ok,N.length-1)].id;await D.doc('teste:'+novoId(),{dia:D.hoje(),r:T.r,alvo,criado:agora()});
+  const fim=async()=>{T.fim=true;const N=NIVEIS(),ok=T.r.filter(x=>x.ok>=6).length,alvo=N[Math.min(ok,N.length-1)].id;await D.doc('teste:'+novoId(),{dia:D.hoje(),r:T.r,alvo,criado:agora()});
     app.innerHTML=volta('Resultado do teste')+`<p class="resumo">Sugestão: começar pelo ${alvo}.</p><section class="tab">${T.r.map(x=>`<p><b>${x.nv}</b>: ${x.ok} de ${x.n} certas</p>`).join('')}</section><p>O teste vê gramática e escuta de frases curtas. Fala, escrita e textos longos não foram avaliados. Se as primeiras aulas ficarem fáceis ou difíceis demais, mude em Ajustes.</p><button class="go" id="ac">Começar pelo ${alvo}</button><button class="go2" data-volta>Manter como está</button>`;
     $('#ac').onclick=async()=>{await D.doc('perfil',{...D.perfil,inicio:alvo==='A1'?'zero':alvo});nvSel=null;sub=null;aba='hoje';mostrar();scrollTo(0,0);};};
   const des=()=>{const N=NIVEIS()[T.nv];if(!T.l.length)T.l=pac(N.id);
@@ -110,7 +110,7 @@ function telaTeste(){
     if(!T.i)T.r.push({nv:N.id,ok:0,n:T.l.length});const x=CT.itens[T.l[T.i]].x;let sel=null;
     app.innerHTML=volta('Teste de nível',`${N.id}, questão ${T.i+1} de ${T.l.length}`)+(x.t==='esc'?ouvirBts(x.a):'')+`<p class="q" lang="${x.t==='esc'?'pt-BR':'fr'}">${esc(x.q)}</p>${Motor.embaralhar(x.op.map((_,k)=>k),T.l[T.i]).map(k=>`<button class="op" lang="fr" aria-pressed="false" data-op="${k}">${esc(x.op[k])}</button>`).join('')}<div class="erro" id="er" aria-live="polite"></div><button class="go" id="ok">Próxima</button><button class="go2" id="ns">Não sei</button>`;
     if(x.t==='esc')ouvirUm(x.a);$$('.op').forEach(o=>o.onclick=()=>{sel=+o.dataset.op;avisar('');$$('.op').forEach(q=>q.setAttribute('aria-pressed',q===o));});
-    const vai=c=>{if(c)T.r.at(-1).ok++;T.i++;des();scrollTo(0,0);};$('#ok').onclick=()=>sel===null?avisar('Escolha uma opção ou toque em Não sei.'):vai(sel===x.c);$('#ns').onclick=()=>vai(false);};des();
+    const vai=c=>{if(T.fim)return;if(c)T.r.at(-1).ok++;T.i++;des();scrollTo(0,0);};$('#ok').onclick=()=>sel===null?avisar('Escolha uma opção ou toque em Não sei.'):vai(sel===x.c);$('#ns').onclick=()=>vai(false);};des();
 }
 
 /* ---------- praticar ---------- */

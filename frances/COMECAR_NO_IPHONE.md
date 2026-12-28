@@ -6,7 +6,7 @@
 4. Responda às perguntas do primeiro acesso e toque em **Começar treino**.
 5. Na primeira fala, o iPhone pede acesso ao microfone e ao reconhecimento de fala. Pode recusar: dá para gravar, escrever ou pular.
 
-**Sem internet:** em Ajustes (a engrenagem), toque em **Baixar os áudios** com Wi-Fi.
+**Sem internet:** em Ajustes (a engrenagem), escolha o nível e toque em **Baixar os áudios deste nível** com Wi-Fi. Cada nível tem algumas dezenas de MB.
 
 **Está salvo?** Na tela Hoje, o texto no fim diz **Salvo na nuvem**. Se disser **envio pendente**, abra o app com internet. O que ainda não foi enviado se perde se você apagar o app.
 

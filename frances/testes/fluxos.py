@@ -138,13 +138,15 @@ async def main():
     ok(f'{len(alvo)} aulas vão até o fim',await g.evaluate('a=>a.every(i=>feitas().has(i))',alvo))
     await g.evaluate("sub=['teste'];mostrar()")
     for k in range(200):
+        await g.wait_for_timeout(60)
         if not await g.query_selector('#ns'): break
-        n=await g.evaluate("document.querySelector('.pag .sub').textContent");q=await g.evaluate("Object.values(CT.itens).find(c=>c.x.q===document.querySelector('.q').dataset.q)?.x.c??0") if False else 0
+        n=await g.evaluate("document.querySelector('.pag .sub')?.textContent||''")
+        if not n: break
         if n.startswith(('A1','A2')):
             await g.evaluate("()=>{const t=document.querySelector('.q').textContent.replace(/\\u00a0/g,' '),o=[...document.querySelectorAll('.op')].map(b=>b.textContent.replace(/\\u00a0/g,' '));const c=Object.values(CT.itens).find(c=>c.x.op&&c.x.q===t&&c.x.op.length===o.length&&c.x.op.every(z=>o.includes(z)));document.querySelector(`[data-op='${c.x.c}']`).click()}");await g.click('#ok')
         else: await g.click('#ns')
-    t=await g.inner_text('.resumo');ok('teste sobe de nível com acertos e para nos erros','B1' in t,t);await foto(g,'24-teste')
-    await g.click('#ac');ok('ponto de partida passa a valer',await g.evaluate("ordemMinha().every(a=>['B1','B2','C1'].includes(CT.nivel[a]))"))
+    await g.wait_for_selector('.resumo');t=await g.inner_text('.resumo');ok('teste sobe de nível com acertos e para nos erros','B1' in t,t);await foto(g,'24-teste')
+    await g.click('#ac');await g.wait_for_timeout(400);ok('ponto de partida passa a valer',await g.evaluate("ordemMinha().every(a=>['B1','B2','C1'].includes(CT.nivel[a]))"),await g.evaluate("[D.perfil.inicio,ordemMinha().slice(0,3).join()]"))
     await g.evaluate("D.doc('perfil',{...D.perfil,inicio:'zero'})")
     await foto(g,'13-curso') if not await g.evaluate("sub=null;aba='curso';mostrar()") else None
     # 11. treino e simulado
